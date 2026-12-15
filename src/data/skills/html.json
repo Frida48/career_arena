@@ -1,0 +1,4324 @@
+{
+ "track": "html",
+ "name": "HTML",
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "html-b-q1-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <p> elementi yaranacaq?",
+      "code": "<div>\n  <a href=\"#\">keçid</a>\n  <p>mətn</p>\n  <img src=\"x.png\" alt=\"şəkil\">\n  <a href=\"#\">keçid</a>\n  <ul><li>bənd</li></ul>\n  <span>mətn</span>\n  <ul><li>bənd</li></ul>\n  <img src=\"x.png\" alt=\"şəkil\">\n</div>",
+      "lang": "html",
+      "options": [
+       "3",
+       "4",
+       "0",
+       "1",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 1"
+     },
+     {
+      "id": "html-b-q1-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu abzas brauzerdə hansı mətn kimi görünür?",
+      "code": "<p>&copy; 2025 Şirkət</p>",
+      "lang": "html",
+      "options": [
+       "2025 Şirkət",
+       "&copy; 2025 Şirkət",
+       "(c) 2025 Şirkət",
+       "copy 2025 Şirkət",
+       "© 2025 Şirkət"
+      ],
+      "correctIndex": 4,
+      "explanation": "&lt; → <, &gt; → >, &amp; → &, &copy; → ©, &nbsp; → qırılmaz boşluq. Düzgün cavab: © 2025 Şirkət"
+     },
+     {
+      "id": "html-b-q1-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <a> elementi yaranacaq?",
+      "code": "<div>\n  <span>mətn</span>\n  <p>mətn</p>\n  <span>mətn</span>\n  <ul><li>bənd</li></ul>\n  <ul><li>bənd</li></ul>\n  <a href=\"#\">keçid</a>\n</div>",
+      "lang": "html",
+      "answer": "1",
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 1"
+     },
+     {
+      "id": "html-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerin defolt stilləri ilə hansı söz qalın (bold) görünür?",
+      "code": "<p><code>bulud</code> <mark>dağ</mark> <strong>dəniz</strong> <em>qələm</em></p>",
+      "lang": "html",
+      "options": [
+       "bulud",
+       "heç biri",
+       "dağ",
+       "qələm",
+       "dəniz"
+      ],
+      "correctIndex": 4,
+      "explanation": "<strong> və <b> defolt olaraq qalın; <em> və <i> kursiv, <u> altıxətli, <mark> fonla vurğulanmış göstərilir. Düzgün cavab: dəniz"
+     },
+     {
+      "id": "html-b-q1-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Mətni kursivlə göstərib vurğu bildirən teq hansıdır?",
+      "options": [
+       "<i-em>",
+       "<em>",
+       "<italic>",
+       "<emph>",
+       "<strong>"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: <em>"
+     },
+     {
+      "id": "html-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu başlığın səviyyəsi neçədir (1 — ən vacib)?",
+      "code": "<h3>Başlıq</h3>",
+      "lang": "html",
+      "options": [
+       "2",
+       "5",
+       "4",
+       "3",
+       "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "html-b-q1-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <a> elementi yaranacaq?",
+      "code": "<div>\n  <a href=\"#\">keçid</a>\n  <br>\n  <ul><li>bənd</li></ul>\n  <br>\n  <p>mətn</p>\n  <p>mətn</p>\n</div>",
+      "lang": "html",
+      "options": [
+       "3",
+       "1",
+       "2",
+       "4",
+       "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 1"
+     },
+     {
+      "id": "html-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerin defolt stilləri ilə hansı söz qalın (bold) görünür?",
+      "code": "<p><i>bulud</i> <em>kitab</em> <b>ulduz</b> <code>meşə</code></p>",
+      "lang": "html",
+      "options": [
+       "bulud",
+       "heç biri",
+       "kitab",
+       "meşə",
+       "ulduz"
+      ],
+      "correctIndex": 4,
+      "explanation": "<strong> və <b> defolt olaraq qalın; <em> və <i> kursiv, <u> altıxətli, <mark> fonla vurğulanmış göstərilir. Düzgün cavab: ulduz"
+     },
+     {
+      "id": "html-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Siyahıda «Armud» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"5\">\n  <li>Şaftalı</li>\n  <li>Nar</li>\n  <li>Armud</li>\n  <li>Üzüm</li>\n  <li>Ərik</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "3",
+       "8",
+       "5",
+       "7",
+       "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-b-q1-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Cədvəl xanası (adi məlumat xanası) hansı teqlə yazılır? (yalnız adı)",
+      "answer": "td",
+      "explanation": "Düzgün cavab: td"
+     },
+     {
+      "id": "html-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li>Şaftalı</li>\n  <li>Nar</li>\n  <li>Banan</li>\n  <li>Limon</li>\n  <li>Ərik</li>\n</ul>",
+      "lang": "html",
+      "options": [
+       "5",
+       "6",
+       "4",
+       "3",
+       "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-b-q1-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "HTML şərhi necə yazılır?",
+      "options": [
+       "/* şərh */",
+       "<comment>şərh</comment>",
+       "# şərh",
+       "<!-- şərh -->",
+       "// şərh"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: <!-- şərh -->"
+     },
+     {
+      "id": "html-b-q1-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerin defolt stilləri ilə hansı söz qalın (bold) görünür?",
+      "code": "<p><b>yol</b> <mark>ulduz</mark> <code>bulud</code> <small>dağ</small></p>",
+      "lang": "html",
+      "options": [
+       "yol",
+       "dağ",
+       "ulduz",
+       "bulud",
+       "heç biri"
+      ],
+      "correctIndex": 0,
+      "explanation": "<strong> və <b> defolt olaraq qalın; <em> və <i> kursiv, <u> altıxətli, <mark> fonla vurğulanmış göstərilir. Düzgün cavab: yol"
+     },
+     {
+      "id": "html-b-q1-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementə unikal identifikator vermək üçün hansı atribut istifadə olunur?",
+      "options": [
+       "id",
+       "class",
+       "name",
+       "key",
+       "uid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: id"
+     },
+     {
+      "id": "html-b-q1-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li>Heyva</li>\n  <!-- <li>Şaftalı</li> -->\n  <li hidden>Limon</li>\n  <li>Üzüm</li>\n  <!-- <li>Armud</li> -->\n</ul>",
+      "lang": "html",
+      "answer": "2",
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-b-q1-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Siyahıda «Üzüm» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"4\">\n  <li>Gilas</li>\n  <li>Üzüm</li>\n  <li>Alma</li>\n</ol>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Siyahıda «Ərik» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"3\">\n  <li>Ərik</li>\n  <li>Şaftalı</li>\n  <li>Üzüm</li>\n  <li>Gilas</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "2",
+       "4",
+       "0",
+       "3",
+       "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-b-q1-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li>Limon</li>\n  <li>Banan</li>\n  <li>Ərik</li>\n  <li>Nar</li>\n</ul>",
+      "lang": "html",
+      "options": [
+       "2",
+       "6",
+       "3",
+       "4",
+       "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Nömrəli (sıralı) siyahı hansı teqlə yaradılır?",
+      "options": [
+       "<ol>",
+       "<dl>",
+       "<list>",
+       "<li>",
+       "<ul>"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: <ol>"
+     },
+     {
+      "id": "html-b-q1-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <a> elementi yaranacaq?",
+      "code": "<div>\n  <ul><li>bənd</li></ul>\n  <span>mətn</span>\n  <ul><li>bənd</li></ul>\n  <ul><li>bənd</li></ul>\n  <span>mətn</span>\n  <!-- <a>gizli</a> -->\n</div>",
+      "lang": "html",
+      "answer": "0",
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 0"
+     }
+    ],
+    [
+     {
+      "id": "html-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Siyahıda «Şaftalı» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"4\">\n  <li>Banan</li>\n  <li>Şaftalı</li>\n  <li>Nar</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "2",
+       "6",
+       "5",
+       "4",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-b-q2-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <!-- <li>Heyva</li> -->\n  <li>Armud</li>\n  <li>Ərik</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "1",
+       "2",
+       "0",
+       "3",
+       "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-b-q2-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerin defolt stilləri ilə hansı söz qalın (bold) görünür?",
+      "code": "<p><strong>günəş</strong> <u>kitab</u> <mark>dağ</mark> <i>çiçək</i></p>",
+      "lang": "html",
+      "options": [
+       "günəş",
+       "çiçək",
+       "kitab",
+       "heç biri",
+       "dağ"
+      ],
+      "correctIndex": 0,
+      "explanation": "<strong> və <b> defolt olaraq qalın; <em> və <i> kursiv, <u> altıxətli, <mark> fonla vurğulanmış göstərilir. Düzgün cavab: günəş"
+     },
+     {
+      "id": "html-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bir neçə elementə eyni CSS stilini tətbiq etmək üçün adətən hansı atribut istifadə olunur?",
+      "options": [
+       "name",
+       "class",
+       "style-group",
+       "type",
+       "id"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: class"
+     },
+     {
+      "id": "html-b-q2-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerin defolt stilləri ilə hansı söz qalın (bold) görünür?",
+      "code": "<p><small>meşə</small> <strong>yol</strong> <mark>dəniz</mark> <code>çiçək</code></p>",
+      "lang": "html",
+      "options": [
+       "çiçək",
+       "heç biri",
+       "yol",
+       "dəniz",
+       "meşə"
+      ],
+      "correctIndex": 2,
+      "explanation": "<strong> və <b> defolt olaraq qalın; <em> və <i> kursiv, <u> altıxətli, <mark> fonla vurğulanmış göstərilir. Düzgün cavab: yol"
+     },
+     {
+      "id": "html-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu abzas brauzerdə hansı mətn kimi görünür?",
+      "code": "<p>A &amp;lt; B</p>",
+      "lang": "html",
+      "options": [
+       "A &lt; B",
+       "A lt B",
+       "A < B",
+       "A & B",
+       "A &amp;lt; B"
+      ],
+      "correctIndex": 0,
+      "explanation": "&lt; → <, &gt; → >, &amp; → &, &copy; → ©, &nbsp; → qırılmaz boşluq. Düzgün cavab: A &lt; B"
+     },
+     {
+      "id": "html-b-q2-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li>Gilas</li>\n  <li>Alma</li>\n  <li>Nar</li>\n  <!-- <li>Armud</li> -->\n</ul>",
+      "lang": "html",
+      "options": [
+       "4",
+       "5",
+       "3",
+       "2",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-b-q2-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <p> elementi yaranacaq?",
+      "code": "<div>\n  <ul><li>bənd</li></ul>\n  <p>mətn</p>\n  <br>\n  <br>\n  <a href=\"#\">keçid</a>\n  <p>mətn</p>\n  <span>mətn</span>\n  <br>\n</div>",
+      "lang": "html",
+      "options": [
+       "0",
+       "2",
+       "4",
+       "1",
+       "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Siyahıda «Ərik» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"4\">\n  <li>Ərik</li>\n  <li>Banan</li>\n  <li>Şaftalı</li>\n  <li>Limon</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "4",
+       "5",
+       "0",
+       "3",
+       "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-b-q2-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Siyahıda «Heyva» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"3\">\n  <li>Üzüm</li>\n  <li>Gilas</li>\n  <li>Banan</li>\n  <li>Nar</li>\n  <li>Heyva</li>\n</ol>",
+      "lang": "html",
+      "answer": "7",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-b-q2-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Nömrəsiz (markerli) siyahı yaradan teqin adı nədir?",
+      "answer": "ul",
+      "explanation": "Düzgün cavab: ul"
+     },
+     {
+      "id": "html-b-q2-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Şəklin enini piksel ilə təyin edən atribut hansıdır?",
+      "options": [
+       "w",
+       "width",
+       "size",
+       "scale",
+       "length"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: width"
+     },
+     {
+      "id": "html-b-q2-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Keçidi yeni tabda açmaq üçün hansı atribut istifadə olunur?",
+      "options": [
+       "new=\"tab\"",
+       "target=\"_blank\"",
+       "open=\"new\"",
+       "rel=\"new\"",
+       "href=\"_blank\""
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: target=\"_blank\""
+     },
+     {
+      "id": "html-b-q2-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <img> elementi yaranacaq?",
+      "code": "<div>\n  <br>\n  <a href=\"#\">keçid</a>\n  <img src=\"x.png\" alt=\"şəkil\">\n  <ul><li>bənd</li></ul>\n  <a href=\"#\">keçid</a>\n</div>",
+      "lang": "html",
+      "options": [
+       "2",
+       "1",
+       "3",
+       "4",
+       "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 1"
+     },
+     {
+      "id": "html-b-q2-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <a> elementi yaranacaq?",
+      "code": "<div>\n  <span>mətn</span>\n  <span>mətn</span>\n  <ul><li>bənd</li></ul>\n  <ul><li>bənd</li></ul>\n  <a href=\"#\">keçid</a>\n  <ul><li>bənd</li></ul>\n  <ul><li>bənd</li></ul>\n  <p>mətn</p>\n</div>",
+      "lang": "html",
+      "answer": "1",
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 1"
+     },
+     {
+      "id": "html-b-q2-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Banan</li>\n  <li>Heyva</li>\n  <li>Ərik</li>\n  <li>Limon</li>\n  <li>Şaftalı</li>\n</ol>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Şəkil əlavə etmək üçün hansı teq istifadə olunur?",
+      "options": [
+       "<src>",
+       "<pic>",
+       "<img>",
+       "<image>",
+       "<picture-src>"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: <img>"
+     },
+     {
+      "id": "html-b-q2-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <a> elementi yaranacaq?",
+      "code": "<div>\n  <span>mətn</span>\n  <p>mətn</p>\n  <ul><li>bənd</li></ul>\n  <span>mətn</span>\n  <img src=\"x.png\" alt=\"şəkil\">\n  <!-- <a>gizli</a> -->\n  <a href=\"#\">keçid</a>\n</div>",
+      "lang": "html",
+      "options": [
+       "3",
+       "4",
+       "2",
+       "1",
+       "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 1"
+     },
+     {
+      "id": "html-b-q2-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu başlığın səviyyəsi neçədir (1 — ən vacib)?",
+      "code": "<h4>Başlıq</h4>",
+      "lang": "html",
+      "options": [
+       "2",
+       "6",
+       "3",
+       "5",
+       "4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "html-b-q2-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Şaftalı</li>\n  <li>Alma</li>\n  <li hidden>Gilas</li>\n</ol>",
+      "lang": "html",
+      "answer": "2",
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 2"
+     }
+    ],
+    [
+     {
+      "id": "html-b-q3-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "<a href=\"mailto:info@site.az\"> keçidi nə edir?",
+      "options": [
+       "telefon zəngi edir",
+       "faylı yükləyir",
+       "səhifəni yeniləyir",
+       "keçid işləmir",
+       "e-poçt proqramında yeni məktub açır"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: e-poçt proqramında yeni məktub açır"
+     },
+     {
+      "id": "html-b-q3-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Siyahıda «Nar» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"2\">\n  <li>Nar</li>\n  <li>Ərik</li>\n  <li>Alma</li>\n  <li>Heyva</li>\n  <li>Armud</li>\n</ol>",
+      "lang": "html",
+      "answer": "2",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-b-q3-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerin defolt stilləri ilə hansı söz qalın (bold) görünür?",
+      "code": "<p><code>ulduz</code> <mark>dəniz</mark> <strong>dağ</strong> <em>bulud</em></p>",
+      "lang": "html",
+      "options": [
+       "ulduz",
+       "dəniz",
+       "bulud",
+       "dağ",
+       "heç biri"
+      ],
+      "correctIndex": 3,
+      "explanation": "<strong> və <b> defolt olaraq qalın; <em> və <i> kursiv, <u> altıxətli, <mark> fonla vurğulanmış göstərilir. Düzgün cavab: dağ"
+     },
+     {
+      "id": "html-b-q3-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <a> elementi yaranacaq?",
+      "code": "<div>\n  <p>mətn</p>\n  <br>\n  <a href=\"#\">keçid</a>\n  <span>mətn</span>\n  <br>\n  <p>mətn</p>\n  <span>mətn</span>\n  <ul><li>bənd</li></ul>\n</div>",
+      "lang": "html",
+      "answer": "1",
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 1"
+     },
+     {
+      "id": "html-b-q3-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Cədvəldə başlıq xanası hansı teqlə yazılır?",
+      "options": [
+       "<head>",
+       "<td>",
+       "<th>",
+       "<thead>",
+       "<caption>"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: <th>"
+     },
+     {
+      "id": "html-b-q3-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Armud</li>\n  <li>Gilas</li>\n  <!-- <li>Alma</li> -->\n  <li>Limon</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "2",
+       "5",
+       "1",
+       "4",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-b-q3-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <p> elementi yaranacaq?",
+      "code": "<div>\n  <img src=\"x.png\" alt=\"şəkil\">\n  <a href=\"#\">keçid</a>\n  <p>mətn</p>\n  <p>mətn</p>\n  <img src=\"x.png\" alt=\"şəkil\">\n  <a href=\"#\">keçid</a>\n  <img src=\"x.png\" alt=\"şəkil\">\n  <img src=\"x.png\" alt=\"şəkil\">\n</div>",
+      "lang": "html",
+      "options": [
+       "2",
+       "3",
+       "1",
+       "4",
+       "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-b-q3-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <p> elementi yaranacaq?",
+      "code": "<div>\n  <!-- <p>gizli</p> -->\n  <a href=\"#\">keçid</a>\n  <ul><li>bənd</li></ul>\n  <ul><li>bənd</li></ul>\n  <ul><li>bənd</li></ul>\n  <a href=\"#\">keçid</a>\n  <img src=\"x.png\" alt=\"şəkil\">\n  <p>mətn</p>\n  <a href=\"#\">keçid</a>\n</div>",
+      "lang": "html",
+      "options": [
+       "3",
+       "4",
+       "2",
+       "1",
+       "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 1"
+     },
+     {
+      "id": "html-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Şaftalı</li>\n  <li>Armud</li>\n  <li>Heyva</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "4",
+       "2",
+       "1",
+       "5",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-b-q3-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu abzas brauzerdə hansı mətn kimi görünür?",
+      "code": "<p>Qiymət: 10&nbsp;AZN</p>",
+      "lang": "html",
+      "options": [
+       "Qiymət: 10AZN",
+       "Qiymət: 10 AZN",
+       "Qiymət: 10&nbsp;AZN",
+       "Qiymət: 10nbspAZN",
+       "Qiymət: 10;AZN"
+      ],
+      "correctIndex": 1,
+      "explanation": "&lt; → <, &gt; → >, &amp; → &, &copy; → ©, &nbsp; → qırılmaz boşluq. Düzgün cavab: Qiymət: 10 AZN"
+     },
+     {
+      "id": "html-b-q3-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Siyahı elementini yaradan teqin adı nədir?",
+      "answer": "li",
+      "explanation": "Düzgün cavab: li"
+     },
+     {
+      "id": "html-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Siyahıda «Şaftalı» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"2\">\n  <li>Nar</li>\n  <li>Üzüm</li>\n  <li>Limon</li>\n  <li>Şaftalı</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "5",
+       "6",
+       "4",
+       "2",
+       "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu başlığın səviyyəsi neçədir (1 — ən vacib)?",
+      "code": "<h2>Başlıq</h2>",
+      "lang": "html",
+      "options": [
+       "4",
+       "3",
+       "2",
+       "1",
+       "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "html-b-q3-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerin defolt stilləri ilə hansı söz qalın (bold) görünür?",
+      "code": "<p><b>meşə</b> <code>dəniz</code> <small>günəş</small> <i>yol</i></p>",
+      "lang": "html",
+      "options": [
+       "yol",
+       "heç biri",
+       "dəniz",
+       "günəş",
+       "meşə"
+      ],
+      "correctIndex": 4,
+      "explanation": "<strong> və <b> defolt olaraq qalın; <em> və <i> kursiv, <u> altıxətli, <mark> fonla vurğulanmış göstərilir. Düzgün cavab: meşə"
+     },
+     {
+      "id": "html-b-q3-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Alma</li>\n  <li>Ərik</li>\n  <li hidden>Nar</li>\n</ol>",
+      "lang": "html",
+      "answer": "2",
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-b-q3-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Siyahıda «Alma» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"5\">\n  <li>Şaftalı</li>\n  <li>Alma</li>\n  <li>Limon</li>\n  <li>Armud</li>\n</ol>",
+      "lang": "html",
+      "answer": "6",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-b-q3-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Keçidin ünvanı hansı atributda yazılır?",
+      "options": [
+       "target",
+       "href",
+       "url",
+       "link",
+       "src"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: href"
+     },
+     {
+      "id": "html-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Siyahıda «Limon» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"5\">\n  <li>Üzüm</li>\n  <li>Heyva</li>\n  <li>Armud</li>\n  <li>Limon</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "9",
+       "4",
+       "8",
+       "7",
+       "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 8"
+     },
+     {
+      "id": "html-b-q3-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li hidden>Limon</li>\n  <li>Heyva</li>\n  <li>Alma</li>\n</ul>",
+      "lang": "html",
+      "options": [
+       "1",
+       "0",
+       "2",
+       "3",
+       "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Tərif siyahısı (termin və izah) üçün hansı teq istifadə olunur?",
+      "options": [
+       "<tl>",
+       "<ol>",
+       "<ul>",
+       "<dl>",
+       "<def>"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: <dl>"
+     }
+    ],
+    [
+     {
+      "id": "html-b-q4-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Siyahıda «Armud» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"2\">\n  <li>Armud</li>\n  <li>Banan</li>\n  <li>Şaftalı</li>\n  <li>Nar</li>\n  <li>Gilas</li>\n</ol>",
+      "lang": "html",
+      "answer": "2",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-b-q4-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <!-- <li>Alma</li> -->\n  <li>Banan</li>\n  <li>Gilas</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "3",
+       "1",
+       "4",
+       "0",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-b-q4-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li>Üzüm</li>\n  <li hidden>Ərik</li>\n  <li>Alma</li>\n</ul>",
+      "lang": "html",
+      "answer": "2",
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-b-q4-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Səhifənin görünən məzmunu hansı teqin içində yerləşir?",
+      "options": [
+       "<html-content>",
+       "<meta>",
+       "<body>",
+       "<head>",
+       "<main-body>"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: <body>"
+     },
+     {
+      "id": "html-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Cədvəlin başlığını (adını) göstərən teq hansıdır?",
+      "options": [
+       "<th>",
+       "<thead-title>",
+       "<title>",
+       "<caption>",
+       "<label>"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: <caption>"
+     },
+     {
+      "id": "html-b-q4-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Keçid (link) yaratmaq üçün hansı teq istifadə olunur?",
+      "options": [
+       "<link>",
+       "<url>",
+       "<a>",
+       "<nav>",
+       "<href>"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: <a>"
+     },
+     {
+      "id": "html-b-q4-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "<a> teqində keçidin ünvanını göstərən atributun adı nədir?",
+      "answer": "href",
+      "explanation": "Düzgün cavab: href"
+     },
+     {
+      "id": "html-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Üfüqi ayırıcı xətt hansı teqlə çəkilir?",
+      "options": [
+       "<br>",
+       "<line>",
+       "<hl>",
+       "<hr>",
+       "<sep>"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: <hr>"
+     },
+     {
+      "id": "html-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <img> elementi yaranacaq?",
+      "code": "<div>\n  <img src=\"x.png\" alt=\"şəkil\">\n  <ul><li>bənd</li></ul>\n  <a href=\"#\">keçid</a>\n  <span>mətn</span>\n  <p>mətn</p>\n  <ul><li>bənd</li></ul>\n  <ul><li>bənd</li></ul>\n</div>",
+      "lang": "html",
+      "options": [
+       "4",
+       "0",
+       "2",
+       "3",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 1"
+     },
+     {
+      "id": "html-b-q4-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Siyahıda «Limon» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"3\">\n  <li>Alma</li>\n  <li>Üzüm</li>\n  <li>Limon</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "3",
+       "2",
+       "4",
+       "6",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-b-q4-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerin defolt stilləri ilə hansı söz qalın (bold) görünür?",
+      "code": "<p><small>qələm</small> <i>meşə</i> <code>dağ</code> <strong>dəniz</strong></p>",
+      "lang": "html",
+      "options": [
+       "dəniz",
+       "dağ",
+       "heç biri",
+       "meşə",
+       "qələm"
+      ],
+      "correctIndex": 0,
+      "explanation": "<strong> və <b> defolt olaraq qalın; <em> və <i> kursiv, <u> altıxətli, <mark> fonla vurğulanmış göstərilir. Düzgün cavab: dəniz"
+     },
+     {
+      "id": "html-b-q4-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Siyahıda «Alma» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"3\">\n  <li>Nar</li>\n  <li>Heyva</li>\n  <li>Ərik</li>\n  <li>Armud</li>\n  <li>Alma</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "6",
+       "7",
+       "3",
+       "5",
+       "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-b-q4-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Şəklin fayl ünvanı hansı atributda yazılır? (yalnız atributun adını yazın)",
+      "answer": "src",
+      "explanation": "Düzgün cavab: src"
+     },
+     {
+      "id": "html-b-q4-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <img> elementi yaranacaq?",
+      "code": "<div>\n  <img src=\"x.png\" alt=\"şəkil\">\n  <p>mətn</p>\n  <p>mətn</p>\n  <a href=\"#\">keçid</a>\n  <br>\n  <br>\n</div>",
+      "lang": "html",
+      "options": [
+       "3",
+       "2",
+       "0",
+       "4",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 1"
+     },
+     {
+      "id": "html-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerin defolt stilləri ilə hansı söz qalın (bold) görünür?",
+      "code": "<p><code>dəniz</code> <i>qələm</i> <strong>bulud</strong> <u>dağ</u></p>",
+      "lang": "html",
+      "options": [
+       "heç biri",
+       "bulud",
+       "dəniz",
+       "qələm",
+       "dağ"
+      ],
+      "correctIndex": 1,
+      "explanation": "<strong> və <b> defolt olaraq qalın; <em> və <i> kursiv, <u> altıxətli, <mark> fonla vurğulanmış göstərilir. Düzgün cavab: bulud"
+     },
+     {
+      "id": "html-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Səhifəyə xarici CSS faylı hansı teqlə qoşulur?",
+      "options": [
+       "<link rel=\"stylesheet\" href=\"stil.css\">",
+       "<link src=\"stil.css\">",
+       "<script src=\"stil.css\">",
+       "<css href=\"stil.css\">",
+       "<style src=\"stil.css\">"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: <link rel=\"stylesheet\" href=\"stil.css\">"
+     },
+     {
+      "id": "html-b-q4-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li>Banan</li>\n  <li>Ərik</li>\n  <li>Şaftalı</li>\n  <li>Nar</li>\n  <li>Heyva</li>\n</ul>",
+      "lang": "html",
+      "options": [
+       "3",
+       "6",
+       "4",
+       "5",
+       "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-b-q4-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <a> elementi yaranacaq?",
+      "code": "<div>\n  <img src=\"x.png\" alt=\"şəkil\">\n  <p>mətn</p>\n  <br>\n  <br>\n  <img src=\"x.png\" alt=\"şəkil\">\n</div>",
+      "lang": "html",
+      "answer": "0",
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 0"
+     },
+     {
+      "id": "html-b-q4-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu abzas brauzerdə hansı mətn kimi görünür?",
+      "code": "<p>5 &lt; 7 &amp;&amp; 9 &gt; 3</p>",
+      "lang": "html",
+      "options": [
+       "5 < 7 && 9 > 3",
+       "5 < 7 & 9 > 3",
+       "5 lt 7 amp amp 9 gt 3",
+       "5 7 9 3",
+       "5 &lt; 7 &amp;&amp; 9 &gt; 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "&lt; → <, &gt; → >, &amp; → &, &copy; → ©, &nbsp; → qırılmaz boşluq. Düzgün cavab: 5 < 7 && 9 > 3"
+     },
+     {
+      "id": "html-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu başlığın səviyyəsi neçədir (1 — ən vacib)?",
+      "code": "<h6>Başlıq</h6>",
+      "lang": "html",
+      "options": [
+       "7",
+       "8",
+       "5",
+       "6",
+       "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 6"
+     }
+    ],
+    [
+     {
+      "id": "html-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Cədvəldə sətir hansı teqlə yaradılır?",
+      "options": [
+       "<tr>",
+       "<th>",
+       "<table-row>",
+       "<row>",
+       "<td>"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: <tr>"
+     },
+     {
+      "id": "html-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Səhifənin dilini (məsələn, Azərbaycan dili) göstərmək üçün <html> teqinə hansı atribut yazılır?",
+      "options": [
+       "dir=\"az\"",
+       "language=\"az\"",
+       "locale=\"az\"",
+       "charset=\"az\"",
+       "lang=\"az\""
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: lang=\"az\""
+     },
+     {
+      "id": "html-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Siyahıda «Gilas» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"4\">\n  <li>Limon</li>\n  <li>Armud</li>\n  <li>Nar</li>\n  <li>Üzüm</li>\n  <li>Gilas</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "4",
+       "5",
+       "7",
+       "8",
+       "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 8"
+     },
+     {
+      "id": "html-b-q5-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerin defolt stilləri ilə hansı söz qalın (bold) görünür?",
+      "code": "<p><mark>qələm</mark> <strong>ulduz</strong> <code>dağ</code> <i>yol</i></p>",
+      "lang": "html",
+      "options": [
+       "qələm",
+       "heç biri",
+       "dağ",
+       "yol",
+       "ulduz"
+      ],
+      "correctIndex": 4,
+      "explanation": "<strong> və <b> defolt olaraq qalın; <em> və <i> kursiv, <u> altıxətli, <mark> fonla vurğulanmış göstərilir. Düzgün cavab: ulduz"
+     },
+     {
+      "id": "html-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Siyahıda «Üzüm» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"6\">\n  <li>Şaftalı</li>\n  <li>Üzüm</li>\n  <li>Ərik</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "6",
+       "8",
+       "2",
+       "7",
+       "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-b-q5-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li>Nar</li>\n  <!-- <li>Heyva</li> -->\n  <li>Limon</li>\n</ul>",
+      "lang": "html",
+      "options": [
+       "3",
+       "4",
+       "0",
+       "1",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-b-q5-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <a> elementi yaranacaq?",
+      "code": "<div>\n  <a href=\"#\">keçid</a>\n  <span>mətn</span>\n  <a href=\"#\">keçid</a>\n  <a href=\"#\">keçid</a>\n  <br>\n</div>",
+      "lang": "html",
+      "answer": "3",
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-b-q5-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Paraqraf (abzas) yaratmaq üçün hansı teq istifadə olunur? (yalnız teqin adını yazın, məsələn: div)",
+      "answer": "p",
+      "explanation": "Düzgün cavab: p"
+     },
+     {
+      "id": "html-b-q5-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin üzərinə siçan gətiriləndə ipucu mətni göstərən atribut hansıdır?",
+      "options": [
+       "tooltip",
+       "title",
+       "hint",
+       "alt",
+       "info"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: title"
+     },
+     {
+      "id": "html-b-q5-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <p> elementi yaranacaq?",
+      "code": "<div>\n  <!-- <p>gizli</p> -->\n  <ul><li>bənd</li></ul>\n  <a href=\"#\">keçid</a>\n  <span>mətn</span>\n  <span>mətn</span>\n  <ul><li>bənd</li></ul>\n</div>",
+      "lang": "html",
+      "answer": "0",
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 0"
+     },
+     {
+      "id": "html-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu başlığın səviyyəsi neçədir (1 — ən vacib)?",
+      "code": "<h5>Başlıq</h5>",
+      "lang": "html",
+      "options": [
+       "3",
+       "5",
+       "6",
+       "7",
+       "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "html-b-q5-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Siyahıda «Alma» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol start=\"4\">\n  <li>Üzüm</li>\n  <li>Alma</li>\n  <li>Heyva</li>\n  <li>Armud</li>\n</ol>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-b-q5-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Üzüm</li>\n  <li>Banan</li>\n  <li>Limon</li>\n  <li>Şaftalı</li>\n  <li>Gilas</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "5",
+       "6",
+       "3",
+       "7",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-b-q5-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <a> elementi yaranacaq?",
+      "code": "<div>\n  <ul><li>bənd</li></ul>\n  <br>\n  <a href=\"#\">keçid</a>\n  <img src=\"x.png\" alt=\"şəkil\">\n  <br>\n  <a href=\"#\">keçid</a>\n</div>",
+      "lang": "html",
+      "options": [
+       "4",
+       "1",
+       "0",
+       "3",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-b-q5-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Üzüm</li>\n  <!-- <li>Nar</li> -->\n  <li hidden>Limon</li>\n</ol>",
+      "lang": "html",
+      "answer": "1",
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 1"
+     },
+     {
+      "id": "html-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzer bu kodu təhlil edəndə DOM-da neçə <span> elementi yaranacaq?",
+      "code": "<div>\n  <br>\n  <ul><li>bənd</li></ul>\n  <img src=\"x.png\" alt=\"şəkil\">\n  <span>mətn</span>\n  <a href=\"#\">keçid</a>\n  <p>mətn</p>\n</div>",
+      "lang": "html",
+      "options": [
+       "2",
+       "1",
+       "0",
+       "3",
+       "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Şərhin içindəki teqlər element yaratmır. Düzgün cavab: 1"
+     },
+     {
+      "id": "html-b-q5-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı element sətirdaxili (inline) elementdir?",
+      "options": [
+       "<div>",
+       "<p>",
+       "<h2>",
+       "<span>",
+       "<ul>"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: <span>"
+     },
+     {
+      "id": "html-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerin defolt stilləri ilə hansı söz qalın (bold) görünür?",
+      "code": "<p><small>günəş</small> <em>meşə</em> <b>yol</b> <mark>ulduz</mark></p>",
+      "lang": "html",
+      "options": [
+       "günəş",
+       "ulduz",
+       "yol",
+       "heç biri",
+       "meşə"
+      ],
+      "correctIndex": 2,
+      "explanation": "<strong> və <b> defolt olaraq qalın; <em> və <i> kursiv, <u> altıxətli, <mark> fonla vurğulanmış göstərilir. Düzgün cavab: yol"
+     },
+     {
+      "id": "html-b-q5-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ən vacib (ən böyük) başlıq hansı teqlə yazılır?",
+      "options": [
+       "<head>",
+       "<h1>",
+       "<h6>",
+       "<title>",
+       "<header>"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: <h1>"
+     },
+     {
+      "id": "html-b-q5-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu abzas brauzerdə hansı mətn kimi görünür?",
+      "code": "<p>&lt;b&gt;qalın&lt;/b&gt;</p>",
+      "lang": "html",
+      "options": [
+       "qalın",
+       "<b>qalın</b>",
+       "&lt;b&gt;qalın&lt;/b&gt;",
+       "b qalın b",
+       "<qalın>"
+      ],
+      "correctIndex": 1,
+      "explanation": "&lt; → <, &gt; → >, &amp; → &, &copy; → ©, &nbsp; → qırılmaz boşluq. Düzgün cavab: <b>qalın</b>"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "html-i-q1-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Armud</li>\n  <li>Banan\n    <ul>\n      <li>Banan 1</li>\n      <li>Banan 2</li>\n      <li>Banan 3</li>\n    </ul>\n  </li>\n  <!-- <li>Ərik</li> -->\n</ol>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-i-q1-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Siyahıda «Şaftalı» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"A\" start=\"6\">\n  <li>Alma</li>\n  <li>Gilas</li>\n  <li>Ərik</li>\n  <li>Şaftalı</li>\n  <li>Limon</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "J",
+       "D",
+       "9",
+       "H",
+       "I"
+      ],
+      "correctIndex": 4,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: I"
+     },
+     {
+      "id": "html-i-q1-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Ərik</li>\n  <li>Üzüm\n    <ul>\n      <li>Üzüm 1</li>\n      <li>Üzüm 2</li>\n      <li>Üzüm 3</li>\n    </ul>\n  </li>\n  <!-- <li>Heyva</li> -->\n  <li>Gilas</li>\n  <!-- <li>Şaftalı</li> -->\n</ol>",
+      "lang": "html",
+      "answer": "6",
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-i-q1-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Siyahıda «Nar» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"i\" start=\"4\">\n  <li>Nar</li>\n  <li>Alma</li>\n  <li>Armud</li>\n  <li>Şaftalı</li>\n  <li>Banan</li>\n</ol>",
+      "lang": "html",
+      "answer": "iv",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: iv"
+     },
+     {
+      "id": "html-i-q1-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Mətn» sözünü birbaşa əhatə edən element hansıdır və onun neçə əcdad elementi var (body-ni saymadan)?",
+      "code": "<nav>\n  <section>\n    <article>\n      <ul>\n        <li>\n          Mətn\n        </li>\n      </ul>\n    </article>\n  </section>\n</nav>",
+      "lang": "html",
+      "options": [
+       "li, 4",
+       "ul, 3",
+       "li, 5",
+       "nav, 4",
+       "li, 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ən daxili teq mətni birbaşa əhatə edir; ondan yuxarıdakı teqlər onun əcdadlarıdır. Düzgün cavab: li, 4"
+     },
+     {
+      "id": "html-i-q1-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Cədvəl 3 sətir, 4 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td colspan=\"2\">A</td>\n    <td colspan=\"2\" rowspan=\"2\">B</td>\n  </tr>\n  <tr>\n    <td>C</td>\n    <td>D</td>\n  </tr>\n  <tr>\n    <td>E</td>\n    <td>F</td>\n    <td>G</td>\n    <td>H</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "8",
+       "6",
+       "7",
+       "9",
+       "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 8"
+     },
+     {
+      "id": "html-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" name=\"seher\" value=\"1\">\n  <input type=\"text\" name=\"ad\" value=\"1\" disabled>\n  <input type=\"checkbox\" name=\"yas\" value=\"1\">\n  <input type=\"hidden\" name=\"qeyd\" value=\"1\">\n  <input type=\"checkbox\" name=\"kod\" value=\"1\" checked>\n  <input type=\"hidden\" name=\"soyad\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "4",
+       "2",
+       "5",
+       "6",
+       "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-i-q1-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Cədvəl 2 sətir, 4 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td colspan=\"2\">B</td>\n    <td>C</td>\n  </tr>\n  <tr>\n    <td>D</td>\n    <td colspan=\"2\">E</td>\n    <td>F</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "7",
+       "8",
+       "4",
+       "6",
+       "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Siyahıda «Üzüm» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"a\" start=\"4\">\n  <li>Nar</li>\n  <li>Üzüm</li>\n  <li>Gilas</li>\n  <li>Ərik</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "d",
+       "e",
+       "5",
+       "b",
+       "f"
+      ],
+      "correctIndex": 1,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: e"
+     },
+     {
+      "id": "html-i-q1-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"hidden\" name=\"yas\" value=\"1\">\n  <input type=\"checkbox\" name=\"soyad\" value=\"1\" checked>\n  <input type=\"hidden\" name=\"kod\" value=\"1\">\n  <input type=\"hidden\" name=\"qeyd\" value=\"1\">\n  <input type=\"checkbox\" name=\"email\" value=\"1\">\n  <input type=\"hidden\" name=\"ad\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "6",
+       "4",
+       "7",
+       "5",
+       "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Siyahıda «Alma» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"a\" start=\"2\">\n  <li>Üzüm</li>\n  <li>Heyva</li>\n  <li>Banan</li>\n  <li>Ərik</li>\n  <li>Alma</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "f",
+       "6",
+       "b",
+       "g",
+       "e"
+      ],
+      "correctIndex": 0,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: f"
+     },
+     {
+      "id": "html-i-q1-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Heyva\n    <ul>\n      <li>Heyva 1</li>\n      <li>Heyva 2</li>\n      <li>Heyva 3</li>\n    </ul>\n  </li>\n  <li>Şaftalı\n    <ul>\n      <li>Şaftalı 1</li>\n      <li>Şaftalı 2</li>\n      <li>Şaftalı 3</li>\n    </ul>\n  </li>\n  <li>Ərik</li>\n  <li>Üzüm</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "8",
+       "12",
+       "10",
+       "9",
+       "11"
+      ],
+      "correctIndex": 2,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 10"
+     },
+     {
+      "id": "html-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"checkbox\" name=\"kod\" value=\"1\" checked>\n  <input type=\"text\" name=\"soyad\" value=\"1\" disabled>\n  <input type=\"checkbox\" name=\"email\" value=\"1\">\n  <input type=\"checkbox\" name=\"yas\" value=\"1\" checked>\n  <input type=\"text\" value=\"seher\">\n  <input type=\"text\" name=\"tel\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "4",
+       "2",
+       "3",
+       "5",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-i-q1-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td colspan=\"2\">A</td>\n    <td>B</td>\n    <td>C</td>\n  </tr>\n  <tr>\n    <td>D</td>\n    <td>E</td>\n    <td colspan=\"2\">F</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-i-q1-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Cədvəl 3 sətir, 3 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td colspan=\"2\" rowspan=\"2\">A</td>\n    <td>B</td>\n  </tr>\n  <tr>\n    <td>C</td>\n  </tr>\n  <tr>\n    <td>D</td>\n    <td>E</td>\n    <td>F</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "6",
+       "8",
+       "4",
+       "5",
+       "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-i-q1-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Formun məlumatı URL-də göstərmədən göndərməsi üçün hansı metod istifadə olunur?",
+      "options": [
+       "GET",
+       "POST",
+       "PUT-URL",
+       "SEND",
+       "HIDE"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: POST"
+     },
+     {
+      "id": "html-i-q1-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Formun məlumatı göndərəcəyi ünvan hansı atributda yazılır?",
+      "answer": "action",
+      "explanation": "Düzgün cavab: action"
+     },
+     {
+      "id": "html-i-q1-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "<label for=\"email\"> hansı elementlə əlaqələnir?",
+      "options": [
+       "class=\"email\" olan elementlə",
+       "ilk input elementi ilə",
+       "id=\"email\" olan elementlə",
+       "name=\"email\" olan elementlə",
+       "type=\"email\" olan elementlə"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: id=\"email\" olan elementlə"
+     },
+     {
+      "id": "html-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Mətn» sözünü birbaşa əhatə edən element hansıdır və onun neçə əcdad elementi var (body-ni saymadan)?",
+      "code": "<section>\n  <main>\n    <header>\n      <p>\n        Mətn\n      </p>\n    </header>\n  </main>\n</section>",
+      "lang": "html",
+      "options": [
+       "p, 4",
+       "p, 3",
+       "p, 2",
+       "section, 3",
+       "header, 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ən daxili teq mətni birbaşa əhatə edir; ondan yuxarıdakı teqlər onun əcdadlarıdır. Düzgün cavab: p, 3"
+     },
+     {
+      "id": "html-i-q1-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li>Heyva\n    <ul>\n      <li>Heyva 1</li>\n      <li>Heyva 2</li>\n      <li>Heyva 3</li>\n    </ul>\n  </li>\n  <!-- <li>Armud</li> -->\n  <li>Limon</li>\n</ul>",
+      "lang": "html",
+      "options": [
+       "4",
+       "3",
+       "6",
+       "5",
+       "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 5"
+     }
+    ],
+    [
+     {
+      "id": "html-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Mətn» sözünü birbaşa əhatə edən element hansıdır və onun neçə əcdad elementi var (body-ni saymadan)?",
+      "code": "<header>\n  <div>\n    <p>\n      Mətn\n    </p>\n  </div>\n</header>",
+      "lang": "html",
+      "options": [
+       "p, 1",
+       "div, 1",
+       "header, 2",
+       "p, 2",
+       "p, 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ən daxili teq mətni birbaşa əhatə edir; ondan yuxarıdakı teqlər onun əcdadlarıdır. Düzgün cavab: p, 2"
+     },
+     {
+      "id": "html-i-q2-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Siyahıda «Banan» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"i\" start=\"3\">\n  <li>Gilas</li>\n  <li>Nar</li>\n  <li>Banan</li>\n  <li>Şaftalı</li>\n</ol>",
+      "lang": "html",
+      "answer": "v",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: v"
+     },
+     {
+      "id": "html-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Cədvəl 2 sətir, 4 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td colspan=\"2\">A</td>\n    <td>B</td>\n    <td>C</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\">D</td>\n    <td colspan=\"2\">E</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "5",
+       "3",
+       "4",
+       "6",
+       "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-i-q2-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" value=\"seher\">\n  <input type=\"text\" name=\"ad\" value=\"1\" readonly>\n  <input type=\"text\" name=\"kod\" value=\"1\" disabled>\n  <input type=\"text\" name=\"soyad\" value=\"1\">\n  <input type=\"checkbox\" name=\"qeyd\" value=\"1\" checked>\n  <input type=\"text\" value=\"yas\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "2",
+       "5",
+       "3",
+       "1",
+       "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-i-q2-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Cədvəl 3 sətir, 4 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td rowspan=\"2\">A</td>\n    <td>B</td>\n    <td>C</td>\n    <td rowspan=\"2\">D</td>\n  </tr>\n  <tr>\n    <td rowspan=\"2\">E</td>\n    <td>F</td>\n  </tr>\n  <tr>\n    <td>G</td>\n    <td>H</td>\n    <td>I</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "11",
+       "7",
+       "9",
+       "8",
+       "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 9"
+     },
+     {
+      "id": "html-i-q2-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Siyahıda «Nar» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"A\" start=\"4\">\n  <li>Üzüm</li>\n  <li>Banan</li>\n  <li>Nar</li>\n  <li>Heyva</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "C",
+       "G",
+       "6",
+       "F",
+       "E"
+      ],
+      "correctIndex": 3,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: F"
+     },
+     {
+      "id": "html-i-q2-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Ərik</li>\n  <li>Limon</li>\n  <li>Banan\n    <ul>\n      <li>Banan 1</li>\n      <li>Banan 2</li>\n    </ul>\n  </li>\n  <li>Üzüm</li>\n  <li>Gilas\n    <ul>\n      <li>Gilas 1</li>\n      <li>Gilas 2</li>\n    </ul>\n  </li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "8",
+       "7",
+       "10",
+       "9",
+       "11"
+      ],
+      "correctIndex": 3,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 9"
+     },
+     {
+      "id": "html-i-q2-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Açılan seçim siyahısı (dropdown) yaradan teqin adı nədir?",
+      "answer": "select",
+      "explanation": "Düzgün cavab: select"
+     },
+     {
+      "id": "html-i-q2-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" name=\"seher\" value=\"1\" disabled>\n  <input type=\"text\" name=\"qeyd\" value=\"1\" disabled>\n  <input type=\"text\" name=\"kod\" value=\"1\" readonly>\n  <input type=\"hidden\" name=\"ad\" value=\"1\">\n  <input type=\"text\" name=\"yas\" value=\"1\" readonly>\n  <input type=\"checkbox\" name=\"tel\" value=\"1\" checked>\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "5",
+       "2",
+       "3",
+       "4",
+       "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-i-q2-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Siyahıda «Limon» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"a\" start=\"3\">\n  <li>Banan</li>\n  <li>Limon</li>\n  <li>Alma</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "4",
+       "e",
+       "b",
+       "c",
+       "d"
+      ],
+      "correctIndex": 4,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: d"
+     },
+     {
+      "id": "html-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" name=\"ad\" value=\"1\" readonly>\n  <input type=\"text\" name=\"seher\" value=\"1\" readonly>\n  <input type=\"text\" name=\"yas\" value=\"1\">\n  <input type=\"text\" name=\"tel\" value=\"1\" disabled>\n  <input type=\"text\" name=\"email\" value=\"1\">\n  <input type=\"checkbox\" name=\"soyad\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "2",
+       "6",
+       "3",
+       "4",
+       "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-i-q2-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li>Alma\n    <ul>\n      <li>Alma 1</li>\n      <li>Alma 2</li>\n      <li>Alma 3</li>\n    </ul>\n  </li>\n  <li hidden>Ərik</li>\n  <li>Şaftalı</li>\n  <li>Gilas\n    <ul>\n      <li>Gilas 1</li>\n      <li>Gilas 2</li>\n    </ul>\n  </li>\n  <li>Nar</li>\n</ul>",
+      "lang": "html",
+      "options": [
+       "8",
+       "7",
+       "11",
+       "10",
+       "9"
+      ],
+      "correctIndex": 4,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 9"
+     },
+     {
+      "id": "html-i-q2-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Cədvəl 3 sətir, 3 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td colspan=\"2\" rowspan=\"2\">A</td>\n    <td rowspan=\"2\">B</td>\n  </tr>\n  <tr>\n  </tr>\n  <tr>\n    <td colspan=\"2\">C</td>\n    <td>D</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "4",
+       "6",
+       "2",
+       "3",
+       "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Mətn» sözünü birbaşa əhatə edən element hansıdır və onun neçə əcdad elementi var (body-ni saymadan)?",
+      "code": "<div>\n  <section>\n    <nav>\n      <p>\n        Mətn\n      </p>\n    </nav>\n  </section>\n</div>",
+      "lang": "html",
+      "options": [
+       "div, 3",
+       "p, 2",
+       "p, 3",
+       "nav, 2",
+       "p, 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ən daxili teq mətni birbaşa əhatə edir; ondan yuxarıdakı teqlər onun əcdadlarıdır. Düzgün cavab: p, 3"
+     },
+     {
+      "id": "html-i-q2-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Alma\n    <ul>\n      <li>Alma 1</li>\n      <li>Alma 2</li>\n      <li>Alma 3</li>\n    </ul>\n  </li>\n  <li>Nar</li>\n  <li>Armud</li>\n  <li>Gilas</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "8",
+       "7",
+       "6",
+       "9",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-i-q2-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Cədvəl 2 sətir, 3 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td colspan=\"2\">A</td>\n    <td>B</td>\n  </tr>\n  <tr>\n    <td>C</td>\n    <td>D</td>\n    <td>E</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sənədin simvol kodlaşdırmasını UTF-8 təyin edən teq hansıdır?",
+      "options": [
+       "<html charset=\"utf\">",
+       "<meta charset=\"UTF-8\">",
+       "<meta lang=\"UTF-8\">",
+       "<meta encoding=\"UTF-8\">",
+       "<charset>UTF-8</charset>"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: <meta charset=\"UTF-8\">"
+     },
+     {
+      "id": "html-i-q2-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Armud</li>\n  <li>Heyva</li>\n  <li hidden>Nar</li>\n  <li>Gilas</li>\n</ol>",
+      "lang": "html",
+      "answer": "3",
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-i-q2-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Mobil cihazlarda düzgün miqyas üçün hansı meta teq istifadə olunur?",
+      "options": [
+       "<meta http-equiv=\"viewport\">",
+       "<meta name=\"mobile\" content=\"yes\">",
+       "<meta charset=\"mobile\">",
+       "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+       "<meta name=\"scale\" content=\"1\">"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+     },
+     {
+      "id": "html-i-q2-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Siyahıda «Alma» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"i\" start=\"2\">\n  <li>Alma</li>\n  <li>Heyva</li>\n  <li>Şaftalı</li>\n  <li>Üzüm</li>\n  <li>Banan</li>\n</ol>",
+      "lang": "html",
+      "answer": "ii",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: ii"
+     }
+    ],
+    [
+     {
+      "id": "html-i-q3-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Mətn» sözünü birbaşa əhatə edən element hansıdır və onun neçə əcdad elementi var (body-ni saymadan)?",
+      "code": "<article>\n  <nav>\n    <p>\n      Mətn\n    </p>\n  </nav>\n</article>",
+      "lang": "html",
+      "options": [
+       "article, 2",
+       "nav, 1",
+       "p, 2",
+       "p, 3",
+       "p, 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ən daxili teq mətni birbaşa əhatə edir; ondan yuxarıdakı teqlər onun əcdadlarıdır. Düzgün cavab: p, 2"
+     },
+     {
+      "id": "html-i-q3-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Cədvəl 2 sətir, 4 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td colspan=\"2\" rowspan=\"2\">B</td>\n    <td>C</td>\n  </tr>\n  <tr>\n    <td>D</td>\n    <td>E</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"checkbox\" name=\"yas\" value=\"1\">\n  <input type=\"text\" name=\"email\" value=\"1\" readonly>\n  <input type=\"checkbox\" name=\"kod\" value=\"1\">\n  <input type=\"text\" value=\"soyad\">\n  <input type=\"hidden\" name=\"qeyd\" value=\"1\">\n  <input type=\"text\" name=\"seher\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "1",
+       "5",
+       "4",
+       "2",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-i-q3-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Səhifənin yuxarı hissəsi (loqo, menyu) üçün semantik teqin adı nədir?",
+      "answer": "header",
+      "explanation": "Düzgün cavab: header"
+     },
+     {
+      "id": "html-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li>Alma</li>\n  <li>Heyva</li>\n  <li>Limon</li>\n  <li>Gilas\n    <ul>\n      <li>Gilas 1</li>\n      <li>Gilas 2</li>\n      <li>Gilas 3</li>\n    </ul>\n  </li>\n</ul>",
+      "lang": "html",
+      "options": [
+       "7",
+       "5",
+       "6",
+       "8",
+       "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-i-q3-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td rowspan=\"2\">A</td>\n    <td rowspan=\"2\">B</td>\n    <td>C</td>\n    <td rowspan=\"2\">D</td>\n  </tr>\n  <tr>\n    <td>E</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "2",
+       "6",
+       "4",
+       "5",
+       "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-i-q3-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Mətn» sözünü birbaşa əhatə edən element hansıdır və onun neçə əcdad elementi var (body-ni saymadan)?",
+      "code": "<header>\n  <nav>\n    <main>\n      <article>\n        <span>\n          Mətn\n        </span>\n      </article>\n    </main>\n  </nav>\n</header>",
+      "lang": "html",
+      "options": [
+       "article, 3",
+       "span, 4",
+       "header, 4",
+       "span, 3",
+       "span, 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ən daxili teq mətni birbaşa əhatə edir; ondan yuxarıdakı teqlər onun əcdadlarıdır. Düzgün cavab: span, 4"
+     },
+     {
+      "id": "html-i-q3-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "<div> ilə <span> arasındakı əsas fərq nədir?",
+      "options": [
+       "span blok, div sətirdaxilidir",
+       "div blok, span isə sətirdaxili (inline) elementdir",
+       "span yalnız şəkil saxlayır",
+       "fərq yoxdur",
+       "div yalnız mətn saxlayır"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: div blok, span isə sətirdaxili (inline) elementdir"
+     },
+     {
+      "id": "html-i-q3-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Cədvəldə xananı iki sütun genişliyinə yaymaq üçün hansı atribut istifadə olunur?",
+      "answer": "colspan",
+      "explanation": "Düzgün cavab: colspan"
+     },
+     {
+      "id": "html-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <!-- <li>Üzüm</li> -->\n  <li hidden>Gilas</li>\n  <li>Şaftalı</li>\n  <li>Alma</li>\n  <li>Ərik</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "1",
+       "2",
+       "4",
+       "5",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-i-q3-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li hidden>Gilas</li>\n  <!-- <li>Banan</li> -->\n  <li>Nar\n    <ul>\n      <li>Nar 1</li>\n      <li>Nar 2</li>\n      <li>Nar 3</li>\n    </ul>\n  </li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "6",
+       "3",
+       "5",
+       "4",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-i-q3-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Siyahıda «Nar» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"a\" start=\"4\">\n  <li>Banan</li>\n  <li>Armud</li>\n  <li>Nar</li>\n  <li>Şaftalı</li>\n</ol>",
+      "lang": "html",
+      "answer": "f",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: f"
+     },
+     {
+      "id": "html-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Müstəqil şəkildə paylaşıla bilən məzmun (məsələn, bloq yazısı) üçün hansı teq uyğundur?",
+      "options": [
+       "<section>",
+       "<article>",
+       "<blog>",
+       "<aside>",
+       "<div>"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: <article>"
+     },
+     {
+      "id": "html-i-q3-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Siyahıda «Limon» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"a\" start=\"6\">\n  <li>Üzüm</li>\n  <li>Banan</li>\n  <li>Limon</li>\n  <li>Nar</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "h",
+       "g",
+       "c",
+       "8",
+       "i"
+      ],
+      "correctIndex": 0,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: h"
+     },
+     {
+      "id": "html-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"checkbox\" name=\"yas\" value=\"1\">\n  <input type=\"text\" name=\"kod\" value=\"1\">\n  <input type=\"text\" name=\"email\" value=\"1\">\n  <input type=\"text\" name=\"qeyd\" value=\"1\" disabled>\n  <input type=\"checkbox\" name=\"tel\" value=\"1\" checked>\n  <input type=\"text\" name=\"seher\" value=\"1\" readonly>\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "6",
+       "2",
+       "5",
+       "3",
+       "4"
+      ],
+      "correctIndex": 4,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-i-q3-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Cədvəl 3 sətir, 4 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td colspan=\"2\" rowspan=\"2\">A</td>\n    <td colspan=\"2\" rowspan=\"2\">B</td>\n  </tr>\n  <tr>\n  </tr>\n  <tr>\n    <td colspan=\"2\">C</td>\n    <td>D</td>\n    <td>E</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "7",
+       "6",
+       "5",
+       "3",
+       "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-i-q3-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li hidden>Şaftalı</li>\n  <li>Gilas\n    <ul>\n      <li>Gilas 1</li>\n      <li>Gilas 2</li>\n    </ul>\n  </li>\n  <li>Üzüm\n    <ul>\n      <li>Üzüm 1</li>\n      <li>Üzüm 2</li>\n      <li>Üzüm 3</li>\n    </ul>\n  </li>\n  <li>Alma</li>\n</ul>",
+      "lang": "html",
+      "answer": "8",
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 8"
+     },
+     {
+      "id": "html-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Siyahıda «Alma» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"a\" start=\"3\">\n  <li>Heyva</li>\n  <li>Alma</li>\n  <li>Ərik</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "e",
+       "4",
+       "d",
+       "c",
+       "b"
+      ],
+      "correctIndex": 2,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: d"
+     },
+     {
+      "id": "html-i-q3-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" name=\"kod\" value=\"1\">\n  <input type=\"hidden\" name=\"yas\" value=\"1\">\n  <input type=\"checkbox\" name=\"soyad\" value=\"1\" checked>\n  <input type=\"checkbox\" name=\"ad\" value=\"1\">\n  <input type=\"text\" name=\"email\" value=\"1\" disabled>\n  <input type=\"text\" name=\"qeyd\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "6",
+       "2",
+       "4",
+       "3",
+       "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Seçim siyahısında (select) variant hansı teqlə yazılır?",
+      "options": [
+       "<li>",
+       "<select-item>",
+       "<option>",
+       "<choice>",
+       "<item>"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: <option>"
+     }
+    ],
+    [
+     {
+      "id": "html-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Mətn» sözünü birbaşa əhatə edən element hansıdır və onun neçə əcdad elementi var (body-ni saymadan)?",
+      "code": "<section>\n  <article>\n    <div>\n      Mətn\n    </div>\n  </article>\n</section>",
+      "lang": "html",
+      "options": [
+       "div, 2",
+       "article, 1",
+       "div, 3",
+       "div, 1",
+       "section, 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ən daxili teq mətni birbaşa əhatə edir; ondan yuxarıdakı teqlər onun əcdadlarıdır. Düzgün cavab: div, 2"
+     },
+     {
+      "id": "html-i-q4-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Naviqasiya keçidləri qrupu üçün hansı semantik teq uyğundur?",
+      "options": [
+       "<aside>",
+       "<menu-links>",
+       "<header-nav>",
+       "<links>",
+       "<nav>"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: <nav>"
+     },
+     {
+      "id": "html-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li>Nar</li>\n  <li>Ərik</li>\n  <li>Alma</li>\n  <li>Armud\n    <ul>\n      <li>Armud 1</li>\n      <li>Armud 2</li>\n    </ul>\n  </li>\n</ul>",
+      "lang": "html",
+      "options": [
+       "8",
+       "4",
+       "6",
+       "7",
+       "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-i-q4-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Şaftalı\n    <ul>\n      <li>Şaftalı 1</li>\n      <li>Şaftalı 2</li>\n    </ul>\n  </li>\n  <li>Nar\n    <ul>\n      <li>Nar 1</li>\n      <li>Nar 2</li>\n      <li>Nar 3</li>\n    </ul>\n  </li>\n  <li>Limon</li>\n  <li>Heyva</li>\n</ol>",
+      "lang": "html",
+      "answer": "9",
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 9"
+     },
+     {
+      "id": "html-i-q4-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Səhifənin alt hissəsi (müəllif hüquqları, əlaqə) üçün semantik teqin adı nədir?",
+      "answer": "footer",
+      "explanation": "Düzgün cavab: footer"
+     },
+     {
+      "id": "html-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" name=\"qeyd\" value=\"1\">\n  <input type=\"checkbox\" name=\"yas\" value=\"1\">\n  <input type=\"checkbox\" name=\"email\" value=\"1\">\n  <input type=\"text\" name=\"soyad\" value=\"1\">\n  <input type=\"text\" name=\"tel\" value=\"1\">\n  <input type=\"text\" name=\"ad\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "3",
+       "2",
+       "4",
+       "5",
+       "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-i-q4-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Cədvəl 3 sətir, 4 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td colspan=\"2\">A</td>\n    <td colspan=\"2\">B</td>\n  </tr>\n  <tr>\n    <td>C</td>\n    <td colspan=\"2\">D</td>\n    <td>E</td>\n  </tr>\n  <tr>\n    <td>F</td>\n    <td>G</td>\n    <td>H</td>\n    <td>I</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "7",
+       "11",
+       "10",
+       "9",
+       "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 9"
+     },
+     {
+      "id": "html-i-q4-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td>B</td>\n    <td>C</td>\n    <td>D</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\">E</td>\n    <td>F</td>\n    <td>G</td>\n  </tr>\n  <tr>\n    <td>H</td>\n    <td colspan=\"2\">I</td>\n    <td>J</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-i-q4-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Heyva</li>\n  <!-- <li>Nar</li> -->\n  <li>Alma</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "4",
+       "2",
+       "3",
+       "1",
+       "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-i-q4-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Mətn» sözünü birbaşa əhatə edən element hansıdır və onun neçə əcdad elementi var (body-ni saymadan)?",
+      "code": "<header>\n  <div>\n    <article>\n      Mətn\n    </article>\n  </div>\n</header>",
+      "lang": "html",
+      "options": [
+       "article, 3",
+       "article, 1",
+       "header, 2",
+       "div, 1",
+       "article, 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Ən daxili teq mətni birbaşa əhatə edir; ondan yuxarıdakı teqlər onun əcdadlarıdır. Düzgün cavab: article, 2"
+     },
+     {
+      "id": "html-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <!-- <li>Alma</li> -->\n  <li>Üzüm</li>\n  <li>Ərik\n    <ul>\n      <li>Ərik 1</li>\n      <li>Ərik 2</li>\n      <li>Ərik 3</li>\n    </ul>\n  </li>\n</ul>",
+      "lang": "html",
+      "options": [
+       "5",
+       "7",
+       "4",
+       "6",
+       "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-i-q4-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Siyahıda «Gilas» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"A\" start=\"6\">\n  <li>Üzüm</li>\n  <li>Gilas</li>\n  <li>Şaftalı</li>\n  <li>Ərik</li>\n  <li>Nar</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "7",
+       "G",
+       "F",
+       "H",
+       "B"
+      ],
+      "correctIndex": 1,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: G"
+     },
+     {
+      "id": "html-i-q4-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Siyahıda «Şaftalı» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"a\" start=\"5\">\n  <li>Alma</li>\n  <li>Şaftalı</li>\n  <li>Banan</li>\n</ol>",
+      "lang": "html",
+      "answer": "f",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: f"
+     },
+     {
+      "id": "html-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Səhifənin əsas, unikal məzmunu üçün hansı semantik teq istifadə olunur?",
+      "options": [
+       "<main>",
+       "<article-main>",
+       "<section>",
+       "<content>",
+       "<body>"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: <main>"
+     },
+     {
+      "id": "html-i-q4-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Siyahıda «Limon» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"A\" start=\"4\">\n  <li>Limon</li>\n  <li>Ərik</li>\n  <li>Heyva</li>\n  <li>Armud</li>\n  <li>Alma</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "C",
+       "D",
+       "E",
+       "A",
+       "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: D"
+     },
+     {
+      "id": "html-i-q4-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Mətn» sözünü birbaşa əhatə edən element hansıdır və onun neçə əcdad elementi var (body-ni saymadan)?",
+      "code": "<article>\n  <nav>\n    <main>\n      <span>\n        Mətn\n      </span>\n    </main>\n  </nav>\n</article>",
+      "lang": "html",
+      "options": [
+       "span, 3",
+       "span, 2",
+       "span, 4",
+       "main, 2",
+       "article, 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ən daxili teq mətni birbaşa əhatə edir; ondan yuxarıdakı teqlər onun əcdadlarıdır. Düzgün cavab: span, 3"
+     },
+     {
+      "id": "html-i-q4-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Radio düymələrinin bir qrupa birləşməsi üçün nə eyni olmalıdır?",
+      "options": [
+       "value atributu",
+       "class atributu",
+       "id atributu",
+       "name atributu",
+       "type və value birlikdə"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: name atributu"
+     },
+     {
+      "id": "html-i-q4-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td colspan=\"2\" rowspan=\"2\">A</td>\n    <td rowspan=\"2\">B</td>\n  </tr>\n  <tr>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "2",
+       "1",
+       "3",
+       "4",
+       "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-i-q4-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Cədvəl 2 sətir, 3 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td>B</td>\n    <td rowspan=\"2\">C</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\">D</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" name=\"tel\" value=\"1\">\n  <input type=\"text\" name=\"kod\" value=\"1\" readonly>\n  <input type=\"text\" name=\"yas\" value=\"1\" readonly>\n  <input type=\"text\" name=\"seher\" value=\"1\">\n  <input type=\"checkbox\" name=\"email\" value=\"1\" checked>\n  <input type=\"text\" name=\"soyad\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "5",
+       "4",
+       "6",
+       "7",
+       "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 6"
+     }
+    ],
+    [
+     {
+      "id": "html-i-q5-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Çoxsətirli mətn sahəsi yaradan teqin adı nədir?",
+      "answer": "textarea",
+      "explanation": "Düzgün cavab: textarea"
+     },
+     {
+      "id": "html-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Cədvəl 2 sətir, 4 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td>B</td>\n    <td>C</td>\n    <td>D</td>\n  </tr>\n  <tr>\n    <td>E</td>\n    <td>F</td>\n    <td colspan=\"2\">G</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "9",
+       "7",
+       "5",
+       "6",
+       "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-i-q5-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Siyahıda «Armud» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"a\" start=\"2\">\n  <li>Limon</li>\n  <li>Üzüm</li>\n  <li>Armud</li>\n  <li>Alma</li>\n</ol>",
+      "lang": "html",
+      "answer": "d",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: d"
+     },
+     {
+      "id": "html-i-q5-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Mətn» sözünü birbaşa əhatə edən element hansıdır və onun neçə əcdad elementi var (body-ni saymadan)?",
+      "code": "<section>\n  <nav>\n    <div>\n      <span>\n        Mətn\n      </span>\n    </div>\n  </nav>\n</section>",
+      "lang": "html",
+      "options": [
+       "section, 3",
+       "div, 2",
+       "span, 2",
+       "span, 4",
+       "span, 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Ən daxili teq mətni birbaşa əhatə edir; ondan yuxarıdakı teqlər onun əcdadlarıdır. Düzgün cavab: span, 3"
+     },
+     {
+      "id": "html-i-q5-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li>Limon\n    <ul>\n      <li>Limon 1</li>\n      <li>Limon 2</li>\n      <li>Limon 3</li>\n    </ul>\n  </li>\n  <li>Üzüm</li>\n  <li>Banan\n    <ul>\n      <li>Banan 1</li>\n      <li>Banan 2</li>\n    </ul>\n  </li>\n</ul>",
+      "lang": "html",
+      "answer": "8",
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 8"
+     },
+     {
+      "id": "html-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Gilas</li>\n  <li>Limon</li>\n  <li>Üzüm\n    <ul>\n      <li>Üzüm 1</li>\n      <li>Üzüm 2</li>\n    </ul>\n  </li>\n  <li>Şaftalı\n    <ul>\n      <li>Şaftalı 1</li>\n      <li>Şaftalı 2</li>\n    </ul>\n  </li>\n  <li hidden>Banan</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "9",
+       "8",
+       "7",
+       "6",
+       "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 8"
+     },
+     {
+      "id": "html-i-q5-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ul>\n  <li hidden>Nar</li>\n  <li>Üzüm</li>\n  <li>Alma</li>\n  <li hidden>Armud</li>\n</ul>",
+      "lang": "html",
+      "answer": "2",
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-i-q5-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" name=\"yas\" value=\"1\">\n  <input type=\"hidden\" name=\"qeyd\" value=\"1\">\n  <input type=\"checkbox\" name=\"seher\" value=\"1\" checked>\n  <input type=\"text\" name=\"email\" value=\"1\" readonly>\n  <input type=\"hidden\" name=\"ad\" value=\"1\">\n  <input type=\"checkbox\" name=\"soyad\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "5",
+       "7",
+       "4",
+       "3",
+       "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Mətn» sözünü birbaşa əhatə edən element hansıdır və onun neçə əcdad elementi var (body-ni saymadan)?",
+      "code": "<div>\n  <main>\n    <p>\n      Mətn\n    </p>\n  </main>\n</div>",
+      "lang": "html",
+      "options": [
+       "p, 3",
+       "div, 2",
+       "p, 1",
+       "p, 2",
+       "main, 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ən daxili teq mətni birbaşa əhatə edir; ondan yuxarıdakı teqlər onun əcdadlarıdır. Düzgün cavab: p, 2"
+     },
+     {
+      "id": "html-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Mətn» sözünü birbaşa əhatə edən element hansıdır və onun neçə əcdad elementi var (body-ni saymadan)?",
+      "code": "<header>\n  <article>\n    <span>\n      <p>\n        Mətn\n      </p>\n    </span>\n  </article>\n</header>",
+      "lang": "html",
+      "options": [
+       "p, 2",
+       "header, 3",
+       "p, 3",
+       "p, 4",
+       "span, 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ən daxili teq mətni birbaşa əhatə edir; ondan yuxarıdakı teqlər onun əcdadlarıdır. Düzgün cavab: p, 3"
+     },
+     {
+      "id": "html-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Formdakı sahənin doldurulmasını məcburi edən atribut hansıdır?",
+      "options": [
+       "validate",
+       "mandatory",
+       "needed",
+       "must",
+       "required"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: required"
+     },
+     {
+      "id": "html-i-q5-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Siyahıda «Nar» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"A\" start=\"6\">\n  <li>Ərik</li>\n  <li>Nar</li>\n  <li>Banan</li>\n  <li>Heyva</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "H",
+       "7",
+       "G",
+       "B",
+       "F"
+      ],
+      "correctIndex": 2,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: G"
+     },
+     {
+      "id": "html-i-q5-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Siyahıda «Ərik» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"A\" start=\"2\">\n  <li>Armud</li>\n  <li>Heyva</li>\n  <li>Şaftalı</li>\n  <li>Ərik</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "5",
+       "E",
+       "D",
+       "F",
+       "B"
+      ],
+      "correctIndex": 1,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: E"
+     },
+     {
+      "id": "html-i-q5-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "data-* atributları nə üçündür?",
+      "options": [
+       "SEO üçün açar sözlər yazmaq üçün",
+       "forma məlumatını göndərmək üçün",
+       "CSS stillərini qoşmaq üçün",
+       "şəkil yükləmək üçün",
+       "elementə xüsusi məlumat saxlamaq üçün"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: elementə xüsusi məlumat saxlamaq üçün"
+     },
+     {
+      "id": "html-i-q5-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Brauzerdə bu kod göstəriləndə neçə siyahı elementi (li) görünəcək?",
+      "code": "<ol>\n  <li>Limon</li>\n  <li>Gilas</li>\n  <li>Nar\n    <ul>\n      <li>Nar 1</li>\n      <li>Nar 2</li>\n      <li>Nar 3</li>\n    </ul>\n  </li>\n  <!-- <li>Armud</li> -->\n</ol>",
+      "lang": "html",
+      "options": [
+       "6",
+       "8",
+       "4",
+       "7",
+       "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Şərh (<!-- -->) içindəki və hidden atributlu elementlər göstərilmir; daxili siyahının elementləri də sayılır. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-i-q5-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "E-poçt ünvanı üçün yoxlama aparan input tipi hansıdır?",
+      "options": [
+       "type=\"mail\"",
+       "type=\"text-email\"",
+       "type=\"address\"",
+       "type=\"e-mail\"",
+       "type=\"email\""
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: type=\"email\""
+     },
+     {
+      "id": "html-i-q5-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Siyahıda «Limon» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol type=\"i\" start=\"6\">\n  <li>Limon</li>\n  <li>Alma</li>\n  <li>Şaftalı</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "vi",
+       "i",
+       "v",
+       "6",
+       "vii"
+      ],
+      "correctIndex": 0,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: vi"
+     },
+     {
+      "id": "html-i-q5-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" name=\"tel\" value=\"1\">\n  <input type=\"text\" value=\"seher\">\n  <input type=\"checkbox\" name=\"email\" value=\"1\" checked>\n  <input type=\"checkbox\" name=\"soyad\" value=\"1\" checked>\n  <input type=\"text\" name=\"yas\" value=\"1\">\n  <input type=\"hidden\" name=\"qeyd\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "3",
+       "7",
+       "4",
+       "6",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-i-q5-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td rowspan=\"2\">A</td>\n    <td rowspan=\"2\">B</td>\n    <td rowspan=\"2\">C</td>\n    <td rowspan=\"2\">D</td>\n  </tr>\n  <tr>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "5",
+       "3",
+       "2",
+       "6",
+       "4"
+      ],
+      "correctIndex": 4,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-i-q5-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td colspan=\"2\">A</td>\n    <td>B</td>\n    <td>C</td>\n  </tr>\n  <tr>\n    <td>D</td>\n    <td rowspan=\"2\">E</td>\n    <td colspan=\"2\">F</td>\n  </tr>\n  <tr>\n    <td>G</td>\n    <td>H</td>\n    <td>I</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "html-a-q1-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"hidden\" name=\"tel\" value=\"1\">\n  <input type=\"checkbox\" name=\"soyad\" value=\"1\">\n  <input type=\"text\" name=\"seher\" value=\"1\">\n  <input type=\"checkbox\" name=\"kod\" value=\"1\">\n  <input type=\"checkbox\" name=\"yas\" value=\"1\" checked>\n  <input type=\"text\" name=\"qeyd\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q1-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" value=\"kod\">\n  <input type=\"text\" value=\"qeyd\">\n  <input type=\"checkbox\" name=\"seher\" value=\"1\">\n  <input type=\"checkbox\" name=\"email\" value=\"1\">\n  <input type=\"text\" value=\"ad\">\n  <input type=\"checkbox\" name=\"soyad\" value=\"1\" checked>\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "2",
+       "0",
+       "4",
+       "3",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 1"
+     },
+     {
+      "id": "html-a-q1-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" value=\"soyad\">\n  <input type=\"text\" name=\"seher\" value=\"1\">\n  <input type=\"hidden\" name=\"email\" value=\"1\">\n  <input type=\"text\" name=\"qeyd\" value=\"1\">\n  <input type=\"text\" value=\"yas\">\n  <input type=\"checkbox\" name=\"kod\" value=\"1\" checked>\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "4",
+       "2",
+       "5",
+       "6",
+       "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q1-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"checkbox\" name=\"tel\" value=\"1\">\n  <input type=\"hidden\" name=\"qeyd\" value=\"1\">\n  <input type=\"text\" name=\"seher\" value=\"1\" readonly>\n  <input type=\"text\" name=\"yas\" value=\"1\">\n  <input type=\"checkbox\" name=\"email\" value=\"1\" checked>\n  <input type=\"text\" name=\"soyad\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "5",
+       "4",
+       "3",
+       "6",
+       "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-a-q1-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"hidden\" name=\"tel\" value=\"1\">\n  <input type=\"text\" value=\"ad\">\n  <input type=\"text\" name=\"seher\" value=\"1\">\n  <input type=\"text\" name=\"kod\" value=\"1\">\n  <input type=\"text\" name=\"soyad\" value=\"1\" readonly>\n  <input type=\"text\" name=\"yas\" value=\"1\" disabled>\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "6",
+       "4",
+       "2",
+       "3",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q1-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" name=\"kod\" value=\"1\">\n  <input type=\"text\" name=\"soyad\" value=\"1\" readonly>\n  <input type=\"text\" name=\"ad\" value=\"1\" readonly>\n  <input type=\"text\" name=\"qeyd\" value=\"1\">\n  <input type=\"checkbox\" name=\"seher\" value=\"1\" checked>\n  <input type=\"hidden\" name=\"yas\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "7",
+       "4",
+       "5",
+       "6",
+       "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-a-q1-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Armud» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"10\">\n  <li>Armud</li>\n  <li>Üzüm</li>\n  <li>Nar</li>\n  <li>Ərik</li>\n</ol>",
+      "lang": "html",
+      "answer": "10",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 10"
+     },
+     {
+      "id": "html-a-q1-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"checkbox\" name=\"soyad\" value=\"1\" checked>\n  <input type=\"hidden\" name=\"tel\" value=\"1\">\n  <input type=\"checkbox\" name=\"ad\" value=\"1\" checked>\n  <input type=\"checkbox\" name=\"email\" value=\"1\" checked>\n  <input type=\"checkbox\" name=\"qeyd\" value=\"1\">\n  <input type=\"text\" name=\"yas\" value=\"1\" readonly>\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "3",
+       "4",
+       "7",
+       "5",
+       "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-a-q1-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"hidden\" name=\"tel\" value=\"1\">\n  <input type=\"text\" name=\"yas\" value=\"1\">\n  <input type=\"hidden\" name=\"email\" value=\"1\">\n  <input type=\"text\" name=\"kod\" value=\"1\">\n  <input type=\"text\" name=\"soyad\" value=\"1\">\n  <input type=\"checkbox\" name=\"qeyd\" value=\"1\" checked>\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "7",
+       "5",
+       "6",
+       "8",
+       "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-a-q1-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"checkbox\" name=\"ad\" value=\"1\">\n  <input type=\"text\" name=\"qeyd\" value=\"1\" disabled>\n  <input type=\"text\" name=\"kod\" value=\"1\">\n  <input type=\"text\" name=\"yas\" value=\"1\">\n  <input type=\"text\" value=\"tel\">\n  <input type=\"text\" value=\"email\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "2",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-a-q1-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Ekran oxuyucusuna elementin adını bildirmək üçün istifadə olunan ARIA atributu nədir? (aria-... formasında)",
+      "answer": "aria-label",
+      "explanation": "Düzgün cavab: aria-label"
+     },
+     {
+      "id": "html-a-q1-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Armud» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"7\">\n  <li>Armud</li>\n  <li>Limon</li>\n  <li>Ərik</li>\n  <li>Nar</li>\n</ol>",
+      "lang": "html",
+      "answer": "7",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-a-q1-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"checkbox\" name=\"seher\" value=\"1\">\n  <input type=\"text\" name=\"email\" value=\"1\">\n  <input type=\"checkbox\" name=\"qeyd\" value=\"1\">\n  <input type=\"hidden\" name=\"kod\" value=\"1\">\n  <input type=\"text\" name=\"tel\" value=\"1\" readonly>\n  <input type=\"text\" name=\"yas\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "4",
+       "3",
+       "6",
+       "5",
+       "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q1-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"checkbox\" name=\"tel\" value=\"1\" checked>\n  <input type=\"text\" value=\"soyad\">\n  <input type=\"text\" name=\"qeyd\" value=\"1\">\n  <input type=\"text\" name=\"kod\" value=\"1\">\n  <input type=\"checkbox\" name=\"seher\" value=\"1\">\n  <input type=\"text\" name=\"email\" value=\"1\" readonly>\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q1-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "<input> elementində dəyəri müntəzəm ifadə ilə yoxlamaq üçün hansı atribut istifadə olunur?",
+      "answer": "pattern",
+      "explanation": "Düzgün cavab: pattern"
+     },
+     {
+      "id": "html-a-q1-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Cədvəl 3 sətir, 3 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td colspan=\"2\">B</td>\n  </tr>\n  <tr>\n    <td rowspan=\"2\">C</td>\n    <td rowspan=\"2\">D</td>\n    <td>E</td>\n  </tr>\n  <tr>\n    <td>F</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "6",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-a-q1-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"checkbox\" name=\"yas\" value=\"1\">\n  <input type=\"text\" value=\"soyad\">\n  <input type=\"checkbox\" name=\"ad\" value=\"1\" checked>\n  <input type=\"checkbox\" name=\"email\" value=\"1\">\n  <input type=\"text\" name=\"kod\" value=\"1\" readonly>\n  <input type=\"checkbox\" name=\"seher\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "1",
+       "3",
+       "0",
+       "2",
+       "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-a-q1-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Heyva» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"9\">\n  <li>Ərik</li>\n  <li>Gilas</li>\n  <li>Heyva</li>\n</ol>",
+      "lang": "html",
+      "answer": "7",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-a-q1-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" value=\"qeyd\">\n  <input type=\"checkbox\" name=\"tel\" value=\"1\">\n  <input type=\"text\" name=\"kod\" value=\"1\">\n  <input type=\"hidden\" name=\"soyad\" value=\"1\">\n  <input type=\"checkbox\" name=\"email\" value=\"1\">\n  <input type=\"text\" name=\"ad\" value=\"1\" disabled>\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "options": [
+       "0",
+       "3",
+       "1",
+       "2",
+       "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 2"
+     },
+     {
+      "id": "html-a-q1-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Cədvəl 3 sətir, 3 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td colspan=\"2\">A</td>\n    <td rowspan=\"2\">B</td>\n  </tr>\n  <tr>\n    <td rowspan=\"2\">C</td>\n    <td>D</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\">E</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 5"
+     }
+    ],
+    [
+     {
+      "id": "html-a-q2-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Fərqli ekran ölçüləri üçün fərqli şəkil faylları təklif etmək üçün <img>-də hansı atribut istifadə olunur?",
+      "options": [
+       "srcs",
+       "sizes-src",
+       "altset",
+       "media",
+       "srcset"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: srcset"
+     },
+     {
+      "id": "html-a-q2-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "<template> elementinin məzmunu haqqında hansı doğrudur?",
+      "options": [
+       "yalnız CSS-də istifadə olunur",
+       "iframe kimi yüklənir",
+       "səhifədə göstərilmir, JavaScript ilə klonlanaraq istifadə olunur",
+       "serverə göndərilir",
+       "dərhal göstərilir"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: səhifədə göstərilmir, JavaScript ilə klonlanaraq istifadə olunur"
+     },
+     {
+      "id": "html-a-q2-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Cədvəl 3 sətir, 4 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td colspan=\"2\" rowspan=\"2\">B</td>\n    <td>C</td>\n  </tr>\n  <tr>\n    <td rowspan=\"2\">D</td>\n    <td>E</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\">F</td>\n    <td>G</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "7",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-a-q2-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "async atributlu skriptlər haqqında hansı doğrudur?",
+      "options": [
+       "yalnız səhifə tam yüklənəndən sonra icra olunur",
+       "yükləndiyi kimi icra olunur, icra sırası təmin edilmir",
+       "heç vaxt bloklamır və icra olunmur",
+       "yalnız modullar üçündür",
+       "həmişə sənəddəki sıra ilə icra olunur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: yükləndiyi kimi icra olunur, icra sırası təmin edilmir"
+     },
+     {
+      "id": "html-a-q2-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skriptin HTML təhlilini bloklamadan yüklənib, təhlil bitdikdən sonra icra olunması üçün hansı atribut yazılır?",
+      "answer": "defer",
+      "explanation": "Düzgün cavab: defer"
+     },
+     {
+      "id": "html-a-q2-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Cədvəl 3 sətir, 3 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td>B</td>\n    <td rowspan=\"2\">C</td>\n  </tr>\n  <tr>\n    <td rowspan=\"2\">D</td>\n    <td>E</td>\n  </tr>\n  <tr>\n    <td>F</td>\n    <td>G</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "7",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-a-q2-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Keçiddə rel=\"noopener\" nə üçün istifadə olunur?",
+      "options": [
+       "keçidin rəngini dəyişmək üçün",
+       "yeni açılan səhifənin window.opener vasitəsilə əvvəlki səhifəyə çıxışını kəsmək üçün",
+       "keçidi eyni tabda açmaq üçün",
+       "keçidi əvvəlcədən yükləmək üçün",
+       "keçidi axtarış sistemlərindən gizlətmək üçün"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: yeni açılan səhifənin window.opener vasitəsilə əvvəlki səhifəyə çıxışını kəsmək üçün"
+     },
+     {
+      "id": "html-a-q2-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "<picture> elementi nə üçündür?",
+      "options": [
+       "şəkli çəkmək (canvas) üçün",
+       "şərtlərə (media, format) görə fərqli şəkil mənbələri təklif etmək üçün",
+       "şəkillərə başlıq əlavə etmək üçün",
+       "şəkil qalereyası yaratmaq üçün",
+       "SVG faylı yaratmaq üçün"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: şərtlərə (media, format) görə fərqli şəkil mənbələri təklif etmək üçün"
+     },
+     {
+      "id": "html-a-q2-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" name=\"seher\" value=\"1\" readonly>\n  <input type=\"text\" name=\"ad\" value=\"1\">\n  <input type=\"text\" value=\"qeyd\">\n  <input type=\"text\" name=\"kod\" value=\"1\" readonly>\n  <input type=\"text\" name=\"yas\" value=\"1\">\n  <input type=\"hidden\" name=\"soyad\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-a-q2-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Şəklin yalnız ekrana yaxınlaşanda yüklənməsi üçün hansı atribut istifadə olunur?",
+      "options": [
+       "preload=\"none\"",
+       "async",
+       "lazy=\"true\"",
+       "defer",
+       "loading=\"lazy\""
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: loading=\"lazy\""
+     },
+     {
+      "id": "html-a-q2-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Limon» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"11\">\n  <li>Heyva</li>\n  <li>Limon</li>\n  <li>Şaftalı</li>\n  <li>Alma</li>\n  <li>Ərik</li>\n</ol>",
+      "lang": "html",
+      "answer": "10",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 10"
+     },
+     {
+      "id": "html-a-q2-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "ARIA atributlarının əsas məqsədi nədir?",
+      "options": [
+       "yardımçı texnologiyalar (ekran oxuyucuları) üçün əlçatanlığı artırmaq",
+       "formları yoxlamaq",
+       "SEO reytinqini yüksəltmək",
+       "animasiya yaratmaq",
+       "səhifənin sürətini artırmaq"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: yardımçı texnologiyalar (ekran oxuyucuları) üçün əlçatanlığı artırmaq"
+     },
+     {
+      "id": "html-a-q2-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" name=\"email\" value=\"1\">\n  <input type=\"text\" name=\"kod\" value=\"1\" readonly>\n  <input type=\"text\" name=\"soyad\" value=\"1\" disabled>\n  <input type=\"text\" value=\"tel\">\n  <input type=\"checkbox\" name=\"yas\" value=\"1\" checked>\n  <input type=\"text\" name=\"seher\" value=\"1\" readonly>\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q2-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Armud» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"9\">\n  <li>Nar</li>\n  <li>Armud</li>\n  <li>Banan</li>\n</ol>",
+      "lang": "html",
+      "answer": "8",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 8"
+     },
+     {
+      "id": "html-a-q2-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "<details> elementinin həmişə görünən başlığını təyin edən teqin adı nədir?",
+      "answer": "summary",
+      "explanation": "Düzgün cavab: summary"
+     },
+     {
+      "id": "html-a-q2-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Banan» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"7\">\n  <li>Banan</li>\n  <li>Limon</li>\n  <li>Alma</li>\n</ol>",
+      "lang": "html",
+      "answer": "7",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-a-q2-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Cədvəl 2 sətir, 3 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td colspan=\"2\">B</td>\n  </tr>\n  <tr>\n    <td>C</td>\n    <td>D</td>\n    <td>E</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-a-q2-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bir səhifədə neçə <main> elementi görünə bilər (hidden olmayan)?",
+      "options": [
+       "istənilən sayda",
+       "heç biri — köhnəlib",
+       "yalnız bir",
+       "hər section üçün bir",
+       "ən çox iki"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: yalnız bir"
+     },
+     {
+      "id": "html-a-q2-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "<base href=\"https://site.az/a/\"> teqi nəyə təsir edir?",
+      "options": [
+       "formların metoduna",
+       "yalnız şəkillərə",
+       "səhifənin dilinə",
+       "yalnız CSS fayllarına",
+       "səhifədəki bütün nisbi ünvanların həll olunmasına"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: səhifədəki bütün nisbi ünvanların həll olunmasına"
+     },
+     {
+      "id": "html-a-q2-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "<input type=\"number\" min=\"1\" max=\"10\" step=\"3\"> üçün hansı dəyər etibarlıdır (valid)?",
+      "options": [
+       "11",
+       "0",
+       "5",
+       "6",
+       "7"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 7"
+     }
+    ],
+    [
+     {
+      "id": "html-a-q3-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Siyahıda «Üzüm» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"7\">\n  <li>Nar</li>\n  <li>Üzüm</li>\n  <li>Ərik</li>\n  <li>Şaftalı</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "2",
+       "8",
+       "5",
+       "6",
+       "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-a-q3-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Ərik» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"6\">\n  <li>Limon</li>\n  <li>Ərik</li>\n  <li>Nar</li>\n</ol>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-a-q3-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Siyahıda «Armud» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"8\">\n  <li>Armud</li>\n  <li>Limon</li>\n  <li>Üzüm</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "9",
+       "5",
+       "7",
+       "1",
+       "8"
+      ],
+      "correctIndex": 4,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 8"
+     },
+     {
+      "id": "html-a-q3-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Siyahıda «Nar» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"9\">\n  <li>Şaftalı</li>\n  <li>Limon</li>\n  <li>Üzüm</li>\n  <li>Nar</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "12",
+       "4",
+       "6",
+       "5",
+       "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-a-q3-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Siyahıda «Banan» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"7\">\n  <li>Gilas</li>\n  <li>Banan</li>\n  <li>Alma</li>\n  <li>Ərik</li>\n  <li>Heyva</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "2",
+       "8",
+       "7",
+       "5",
+       "6"
+      ],
+      "correctIndex": 4,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-a-q3-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td rowspan=\"2\">B</td>\n    <td colspan=\"2\">C</td>\n  </tr>\n  <tr>\n    <td>D</td>\n    <td>E</td>\n    <td>F</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q3-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Siyahıda «Alma» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"7\">\n  <li>Alma</li>\n  <li>Heyva</li>\n  <li>Üzüm</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "7",
+       "1",
+       "6",
+       "8",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-a-q3-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Cədvəl 3 sətir, 3 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td colspan=\"2\">A</td>\n    <td>B</td>\n  </tr>\n  <tr>\n    <td rowspan=\"2\">C</td>\n    <td>D</td>\n    <td>E</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\">F</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "6",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" name=\"seher\" value=\"1\">\n  <input type=\"text\" name=\"email\" value=\"1\">\n  <input type=\"text\" name=\"kod\" value=\"1\">\n  <input type=\"text\" name=\"tel\" value=\"1\">\n  <input type=\"text\" name=\"ad\" value=\"1\">\n  <input type=\"text\" name=\"yas\" value=\"1\" disabled>\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-a-q3-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" value=\"ad\">\n  <input type=\"checkbox\" name=\"yas\" value=\"1\">\n  <input type=\"text\" name=\"email\" value=\"1\" readonly>\n  <input type=\"text\" name=\"tel\" value=\"1\">\n  <input type=\"text\" name=\"kod\" value=\"1\" readonly>\n  <input type=\"checkbox\" name=\"qeyd\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "3",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-a-q3-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Siyahıda «Heyva» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"7\">\n  <li>Üzüm</li>\n  <li>Heyva</li>\n  <li>Limon</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "5",
+       "2",
+       "7",
+       "8",
+       "6"
+      ],
+      "correctIndex": 4,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-a-q3-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Siyahıda «Gilas» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"11\">\n  <li>Nar</li>\n  <li>Banan</li>\n  <li>Şaftalı</li>\n  <li>Gilas</li>\n  <li>Limon</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "14",
+       "4",
+       "7",
+       "8",
+       "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 8"
+     },
+     {
+      "id": "html-a-q3-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Siyahıda «Gilas» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"6\">\n  <li>Gilas</li>\n  <li>Üzüm</li>\n  <li>Nar</li>\n  <li>Alma</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "1",
+       "6",
+       "7",
+       "2",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-a-q3-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "JavaScript-lə klonlanmaq üçün göstərilməyən HTML fraqmenti saxlayan teqin adı nədir?",
+      "answer": "template",
+      "explanation": "Düzgün cavab: template"
+     },
+     {
+      "id": "html-a-q3-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"checkbox\" name=\"yas\" value=\"1\" checked>\n  <input type=\"hidden\" name=\"tel\" value=\"1\">\n  <input type=\"text\" value=\"seher\">\n  <input type=\"checkbox\" name=\"email\" value=\"1\" checked>\n  <input type=\"text\" name=\"qeyd\" value=\"1\" readonly>\n  <input type=\"hidden\" name=\"soyad\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-a-q3-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Siyahıda «Ərik» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"9\">\n  <li>Ərik</li>\n  <li>Şaftalı</li>\n  <li>Heyva</li>\n  <li>Gilas</li>\n  <li>Banan</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "4",
+       "9",
+       "1",
+       "8",
+       "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 9"
+     },
+     {
+      "id": "html-a-q3-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Limon» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"7\">\n  <li>Limon</li>\n  <li>Şaftalı</li>\n  <li>Ərik</li>\n</ol>",
+      "lang": "html",
+      "answer": "7",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-a-q3-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td>B</td>\n    <td rowspan=\"2\">C</td>\n    <td rowspan=\"2\">D</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\">E</td>\n  </tr>\n  <tr>\n    <td>F</td>\n    <td>G</td>\n    <td>H</td>\n    <td>I</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q3-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Şəklin fərqli ölçüdə versiyalarını vergüllə sadalamaq üçün istifadə olunan <img> atributunun adı nədir?",
+      "answer": "srcset",
+      "explanation": "Düzgün cavab: srcset"
+     },
+     {
+      "id": "html-a-q3-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Siyahıda «Gilas» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"11\">\n  <li>Armud</li>\n  <li>Üzüm</li>\n  <li>Heyva</li>\n  <li>Nar</li>\n  <li>Gilas</li>\n</ol>",
+      "lang": "html",
+      "options": [
+       "6",
+       "7",
+       "8",
+       "5",
+       "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 7"
+     }
+    ],
+    [
+     {
+      "id": "html-a-q4-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Cədvəl 3 sətir, 4 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td rowspan=\"2\">A</td>\n    <td colspan=\"2\">B</td>\n    <td rowspan=\"2\">C</td>\n  </tr>\n  <tr>\n    <td>D</td>\n    <td>E</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\">F</td>\n    <td>G</td>\n    <td>H</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "10",
+       "7",
+       "9",
+       "8",
+       "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 8"
+     },
+     {
+      "id": "html-a-q4-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Cədvəl 3 sətir, 4 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td>B</td>\n    <td colspan=\"2\">C</td>\n  </tr>\n  <tr>\n    <td rowspan=\"2\">D</td>\n    <td colspan=\"2\">E</td>\n    <td>F</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\">G</td>\n    <td>H</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "10",
+       "9",
+       "8",
+       "7",
+       "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 8"
+     },
+     {
+      "id": "html-a-q4-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td rowspan=\"2\">B</td>\n    <td>C</td>\n  </tr>\n  <tr>\n    <td>D</td>\n    <td>E</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "1",
+       "3",
+       "2",
+       "5",
+       "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-a-q4-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"text\" name=\"email\" value=\"1\">\n  <input type=\"text\" name=\"yas\" value=\"1\">\n  <input type=\"text\" name=\"soyad\" value=\"1\">\n  <input type=\"text\" name=\"qeyd\" value=\"1\">\n  <input type=\"checkbox\" name=\"tel\" value=\"1\" checked>\n  <input type=\"text\" name=\"seher\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "6",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-a-q4-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td colspan=\"2\">B</td>\n    <td>C</td>\n  </tr>\n  <tr>\n    <td>D</td>\n    <td colspan=\"2\" rowspan=\"2\">E</td>\n    <td>F</td>\n  </tr>\n  <tr>\n    <td>G</td>\n    <td>H</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q4-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Cədvəl 3 sətir, 3 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td rowspan=\"2\">A</td>\n    <td rowspan=\"2\">B</td>\n    <td rowspan=\"2\">C</td>\n  </tr>\n  <tr>\n  </tr>\n  <tr>\n    <td colspan=\"2\">D</td>\n    <td>E</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "5",
+       "7",
+       "6",
+       "4",
+       "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-a-q4-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td rowspan=\"2\">A</td>\n    <td>B</td>\n    <td>C</td>\n  </tr>\n  <tr>\n    <td rowspan=\"2\">D</td>\n    <td>E</td>\n  </tr>\n  <tr>\n    <td>F</td>\n    <td>G</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "2",
+       "5",
+       "3",
+       "4",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-a-q4-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Üzüm» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"9\">\n  <li>Heyva</li>\n  <li>Üzüm</li>\n  <li>Banan</li>\n</ol>",
+      "lang": "html",
+      "answer": "8",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 8"
+     },
+     {
+      "id": "html-a-q4-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"hidden\" name=\"qeyd\" value=\"1\">\n  <input type=\"text\" name=\"yas\" value=\"1\">\n  <input type=\"hidden\" name=\"seher\" value=\"1\">\n  <input type=\"text\" name=\"ad\" value=\"1\">\n  <input type=\"text\" name=\"soyad\" value=\"1\">\n  <input type=\"text\" name=\"tel\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "6",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-a-q4-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td rowspan=\"2\">A</td>\n    <td>B</td>\n    <td>C</td>\n    <td>D</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\">E</td>\n    <td>F</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "6",
+       "4",
+       "3",
+       "2",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q4-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Üzüm» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"6\">\n  <li>Banan</li>\n  <li>Üzüm</li>\n  <li>Limon</li>\n  <li>Alma</li>\n</ol>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-a-q4-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td colspan=\"2\">B</td>\n    <td>C</td>\n  </tr>\n  <tr>\n    <td>D</td>\n    <td>E</td>\n    <td>F</td>\n    <td>G</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\">H</td>\n    <td colspan=\"2\">I</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "4",
+       "6",
+       "2",
+       "3",
+       "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q4-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Səhifədəki bütün nisbi ünvanlar üçün əsas URL təyin edən teqin adı nədir?",
+      "answer": "base",
+      "explanation": "Düzgün cavab: base"
+     },
+     {
+      "id": "html-a-q4-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"hidden\" name=\"email\" value=\"1\">\n  <input type=\"checkbox\" name=\"tel\" value=\"1\">\n  <input type=\"text\" name=\"seher\" value=\"1\" readonly>\n  <input type=\"hidden\" name=\"qeyd\" value=\"1\">\n  <input type=\"text\" name=\"yas\" value=\"1\">\n  <input type=\"text\" name=\"soyad\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-a-q4-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Banan» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"6\">\n  <li>Ərik</li>\n  <li>Armud</li>\n  <li>Alma</li>\n  <li>Banan</li>\n</ol>",
+      "lang": "html",
+      "answer": "3",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 3"
+     },
+     {
+      "id": "html-a-q4-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Cədvəl 3 sətir, 3 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td rowspan=\"2\">A</td>\n    <td rowspan=\"2\">B</td>\n    <td>C</td>\n  </tr>\n  <tr>\n    <td>D</td>\n  </tr>\n  <tr>\n    <td colspan=\"2\">E</td>\n    <td>F</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "5",
+       "4",
+       "8",
+       "7",
+       "6"
+      ],
+      "correctIndex": 4,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-a-q4-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td colspan=\"2\" rowspan=\"2\">B</td>\n    <td>C</td>\n  </tr>\n  <tr>\n    <td>D</td>\n    <td>E</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q4-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td rowspan=\"2\">A</td>\n    <td rowspan=\"2\">B</td>\n    <td>C</td>\n    <td>D</td>\n  </tr>\n  <tr>\n    <td>E</td>\n    <td>F</td>\n  </tr>\n  <tr>\n    <td>G</td>\n    <td colspan=\"2\">H</td>\n    <td>I</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "4",
+       "3",
+       "6",
+       "5",
+       "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bu cədvəl neçə sütundan ibarət olacaq?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td>B</td>\n    <td>C</td>\n    <td>D</td>\n  </tr>\n  <tr>\n    <td>E</td>\n    <td colspan=\"2\">F</td>\n    <td>G</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "options": [
+       "3",
+       "2",
+       "6",
+       "5",
+       "4"
+      ],
+      "correctIndex": 4,
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q4-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Cədvəl 3 sətir, 3 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td rowspan=\"2\">A</td>\n    <td colspan=\"2\">B</td>\n  </tr>\n  <tr>\n    <td rowspan=\"2\">C</td>\n    <td>D</td>\n  </tr>\n  <tr>\n    <td>E</td>\n    <td>F</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "6",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 6"
+     }
+    ],
+    [
+     {
+      "id": "html-a-q5-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Keçidə klikləyəndə brauzer hansı ünvana gedəcək?",
+      "code": "<!-- Səhifənin ünvanı: https://site.az/blog/2025/yazi.html -->\n<a href=\"/haqqinda.html\">Keçid</a>",
+      "lang": "html",
+      "options": [
+       "https://site.az/haqqinda.html",
+       "https://site.az/blog/2025/yazi.html?sehife=2",
+       "https://site.az/blog/2025/img/logo.png",
+       "https://site.az/blog/2025/yazi.html#bolme",
+       "https://cdn.site.az/app.js"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nisbi ünvan cari səhifənin qovluğuna görə həll olunur: «../» bir qovluq yuxarı, «/» saytın kökü deməkdir. Düzgün cavab: https://site.az/haqqinda.html"
+     },
+     {
+      "id": "html-a-q5-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Cədvəl 3 sətir, 4 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td rowspan=\"2\">A</td>\n    <td rowspan=\"2\">B</td>\n    <td rowspan=\"2\">C</td>\n    <td>D</td>\n  </tr>\n  <tr>\n    <td rowspan=\"2\">E</td>\n  </tr>\n  <tr>\n    <td>F</td>\n    <td colspan=\"2\">G</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "7",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-a-q5-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Gilas» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"5\">\n  <li>Şaftalı</li>\n  <li>Gilas</li>\n  <li>Banan</li>\n</ol>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q5-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Keçidə klikləyəndə brauzer hansı ünvana gedəcək?",
+      "code": "<!-- Səhifənin ünvanı: https://site.az/blog/2025/yazi.html -->\n<a href=\"../css/stil.css\">Keçid</a>",
+      "lang": "html",
+      "options": [
+       "https://site.az/blog/2025/sekil.png",
+       "https://site.az/blog/2025/css/stil.css",
+       "https://site.az/css/stil.css",
+       "https://site.az/blog/2025/img/logo.png",
+       "https://site.az/blog/css/stil.css"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi ünvan cari səhifənin qovluğuna görə həll olunur: «../» bir qovluq yuxarı, «/» saytın kökü deməkdir. Düzgün cavab: https://site.az/blog/css/stil.css"
+     },
+     {
+      "id": "html-a-q5-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Keçidə klikləyəndə brauzer hansı ünvana gedəcək?",
+      "code": "<!-- Səhifənin ünvanı: https://site.az/kurs/html/dars.html -->\n<a href=\"#bolme\">Keçid</a>",
+      "lang": "html",
+      "options": [
+       "https://site.az/kurs/html/dars.html#bolme",
+       "https://cdn.site.az/app.js",
+       "https://site.az/kurs/html/sekil.png",
+       "https://site.az/index.html",
+       "https://site.az/#bolme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nisbi ünvan cari səhifənin qovluğuna görə həll olunur: «../» bir qovluq yuxarı, «/» saytın kökü deməkdir. Düzgün cavab: https://site.az/kurs/html/dars.html#bolme"
+     },
+     {
+      "id": "html-a-q5-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"checkbox\" name=\"seher\" value=\"1\" checked>\n  <input type=\"checkbox\" name=\"soyad\" value=\"1\" checked>\n  <input type=\"text\" name=\"kod\" value=\"1\" readonly>\n  <input type=\"text\" name=\"tel\" value=\"1\">\n  <input type=\"checkbox\" name=\"ad\" value=\"1\" checked>\n  <input type=\"checkbox\" name=\"qeyd\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "5",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 5"
+     },
+     {
+      "id": "html-a-q5-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Gilas» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"8\">\n  <li>Banan</li>\n  <li>Gilas</li>\n  <li>Alma</li>\n  <li>Ərik</li>\n  <li>Heyva</li>\n</ol>",
+      "lang": "html",
+      "answer": "7",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-a-q5-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Keçidə klikləyəndə brauzer hansı ünvana gedəcək?",
+      "code": "<!-- Səhifənin ünvanı: https://site.az/kurs/html/dars.html -->\n<a href=\"?sehife=2\">Keçid</a>",
+      "lang": "html",
+      "options": [
+       "https://site.az/haqqinda.html",
+       "https://site.az/?sehife=2",
+       "https://site.az/kurs/html/dars.html#bolme",
+       "https://site.az/kurs/html/dars.html?sehife=2",
+       "https://site.az/index.html"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nisbi ünvan cari səhifənin qovluğuna görə həll olunur: «../» bir qovluq yuxarı, «/» saytın kökü deməkdir. Düzgün cavab: https://site.az/kurs/html/dars.html?sehife=2"
+     },
+     {
+      "id": "html-a-q5-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Keçidə klikləyəndə brauzer hansı ünvana gedəcək?",
+      "code": "<!-- Səhifənin ünvanı: https://shop.az/mehsullar/index.html -->\n<a href=\"./img/logo.png\">Keçid</a>",
+      "lang": "html",
+      "options": [
+       "https://shop.az/mehsullar/x.png",
+       "https://shop.az/index.html",
+       "https://shop.az/mehsullar/img/logo.png",
+       "https://shop.az/mehsullar/index.html?sehife=2",
+       "https://cdn.site.az/app.js"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nisbi ünvan cari səhifənin qovluğuna görə həll olunur: «../» bir qovluq yuxarı, «/» saytın kökü deməkdir. Düzgün cavab: https://shop.az/mehsullar/img/logo.png"
+     },
+     {
+      "id": "html-a-q5-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Cədvəl 2 sətir, 4 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td>A</td>\n    <td colspan=\"2\">B</td>\n    <td rowspan=\"2\">C</td>\n  </tr>\n  <tr>\n    <td>D</td>\n    <td>E</td>\n    <td>F</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "6",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 6"
+     },
+     {
+      "id": "html-a-q5-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Siyahıda «Banan» elementinin qarşısında hansı nömrə (marker) göstəriləcək?",
+      "code": "<ol reversed start=\"11\">\n  <li>Heyva</li>\n  <li>Alma</li>\n  <li>Gilas</li>\n  <li>Ərik</li>\n  <li>Banan</li>\n</ol>",
+      "lang": "html",
+      "answer": "7",
+      "explanation": "start ilk nömrəni, type nömrələmə növünü (A, a, i), reversed isə azalan sıranı təyin edir. Düzgün cavab: 7"
+     },
+     {
+      "id": "html-a-q5-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Cədvəl 2 sətir, 3 sütundan ibarətdir. Kodda neçə td elementi var?",
+      "code": "<table border=\"1\">\n  <tr>\n    <td colspan=\"2\">A</td>\n    <td>B</td>\n  </tr>\n  <tr>\n    <td>C</td>\n    <td colspan=\"2\">D</td>\n  </tr>\n</table>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "colspan xananı üfüqi, rowspan isə şaquli istiqamətdə genişləndirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q5-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Keçidə klikləyəndə brauzer hansı ünvana gedəcək?",
+      "code": "<!-- Səhifənin ünvanı: https://site.az/a/b/c.html -->\n<a href=\"../../index.html\">Keçid</a>",
+      "lang": "html",
+      "options": [
+       "https://cdn.site.az/app.js",
+       "https://site.az/a/b/sekil.png",
+       "https://site.az/index.html",
+       "https://site.az/a/b/img/logo.png",
+       "https://site.az/a/b/x.png"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nisbi ünvan cari səhifənin qovluğuna görə həll olunur: «../» bir qovluq yuxarı, «/» saytın kökü deməkdir. Düzgün cavab: https://site.az/index.html"
+     },
+     {
+      "id": "html-a-q5-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "<iframe>-in imkanlarını məhdudlaşdıran atributun adı nədir?",
+      "answer": "sandbox",
+      "explanation": "Düzgün cavab: sandbox"
+     },
+     {
+      "id": "html-a-q5-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Keçidə klikləyəndə brauzer hansı ünvana gedəcək?",
+      "code": "<!-- Səhifənin ünvanı: https://shop.az/mehsullar/index.html -->\n<a href=\"//cdn.site.az/app.js\">Keçid</a>",
+      "lang": "html",
+      "options": [
+       "https://shop.az/mehsullar/index.html#bolme",
+       "https://shop.az/mehsullar/sekil.png",
+       "https://shop.az/css/stil.css",
+       "https://cdn.site.az/app.js",
+       "https://site.az/cdn.site.az/app.js"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nisbi ünvan cari səhifənin qovluğuna görə həll olunur: «../» bir qovluq yuxarı, «/» saytın kökü deməkdir. Düzgün cavab: https://cdn.site.az/app.js"
+     },
+     {
+      "id": "html-a-q5-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"checkbox\" name=\"seher\" value=\"1\" checked>\n  <input type=\"text\" name=\"qeyd\" value=\"1\" readonly>\n  <input type=\"hidden\" name=\"yas\" value=\"1\">\n  <input type=\"text\" name=\"kod\" value=\"1\" disabled>\n  <input type=\"text\" name=\"ad\" value=\"1\" readonly>\n  <input type=\"checkbox\" name=\"tel\" value=\"1\">\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q5-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Keçidə klikləyəndə brauzer hansı ünvana gedəcək?",
+      "code": "<!-- Səhifənin ünvanı: https://site.az/kurs/html/dars.html -->\n<a href=\"sekil.png\">Keçid</a>",
+      "lang": "html",
+      "options": [
+       "https://site.az/haqqinda.html",
+       "https://site.az/kurs/html/img/logo.png",
+       "https://cdn.site.az/app.js",
+       "https://site.az/kurs/html/x.png",
+       "https://site.az/kurs/html/sekil.png"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi ünvan cari səhifənin qovluğuna görə həll olunur: «../» bir qovluq yuxarı, «/» saytın kökü deməkdir. Düzgün cavab: https://site.az/kurs/html/sekil.png"
+     },
+     {
+      "id": "html-a-q5-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Keçidə klikləyəndə brauzer hansı ünvana gedəcək?",
+      "code": "<!-- Səhifənin ünvanı: https://shop.az/mehsullar/index.html -->\n<a href=\"img/../x.png\">Keçid</a>",
+      "lang": "html",
+      "options": [
+       "https://shop.az/mehsullar/img/logo.png",
+       "https://shop.az/mehsullar/x.png",
+       "https://shop.az/mehsullar/index.html?sehife=2",
+       "https://shop.az/mehsullar/img/../x.png",
+       "https://shop.az/haqqinda.html"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nisbi ünvan cari səhifənin qovluğuna görə həll olunur: «../» bir qovluq yuxarı, «/» saytın kökü deməkdir. Düzgün cavab: https://shop.az/mehsullar/x.png"
+     },
+     {
+      "id": "html-a-q5-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "İstifadəçi heç nəyi dəyişmədən formu göndərir. URL-də neçə ad=dəyər cütü olacaq? (submit düyməsinin adı yoxdur)",
+      "code": "<form action=\"/gonder\" method=\"get\">\n  <input type=\"checkbox\" name=\"yas\" value=\"1\" checked>\n  <input type=\"hidden\" name=\"seher\" value=\"1\">\n  <input type=\"text\" name=\"email\" value=\"1\" readonly>\n  <input type=\"text\" name=\"tel\" value=\"1\">\n  <input type=\"text\" name=\"kod\" value=\"1\" disabled>\n  <input type=\"text\" name=\"soyad\" value=\"1\" disabled>\n  <input type=\"submit\">\n</form>",
+      "lang": "html",
+      "answer": "4",
+      "explanation": "disabled sahələr, name atributu olmayan sahələr və işarələnməmiş checkbox-lar göndərilmir; hidden və readonly sahələr göndərilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "html-a-q5-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Keçidə klikləyəndə brauzer hansı ünvana gedəcək?",
+      "code": "<!-- Səhifənin ünvanı: https://site.az/kurs/html/dars.html -->\n<a href=\"/haqqinda.html\">Keçid</a>",
+      "lang": "html",
+      "options": [
+       "https://site.az/index.html",
+       "https://site.az/kurs/html/dars.html?sehife=2",
+       "https://site.az/haqqinda.html",
+       "https://site.az/kurs/css/stil.css",
+       "https://site.az/kurs/html/img/logo.png"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nisbi ünvan cari səhifənin qovluğuna görə həll olunur: «../» bir qovluq yuxarı, «/» saytın kökü deməkdir. Düzgün cavab: https://site.az/haqqinda.html"
+     }
+    ]
+   ]
+  }
+ ]
+}

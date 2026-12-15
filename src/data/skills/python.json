@@ -1,0 +1,4428 @@
+{
+ "track": "python",
+ "name": "Python",
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "python-b-q1-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "name = \"Murad\"\nage = 18\nprint(f\"{name}:{age + 1}\")",
+      "lang": "python",
+      "options": [
+       "Murad:18",
+       "{name}:{age + 1}",
+       "Murad:181",
+       "name:age + 1",
+       "Murad:19"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: Murad:19"
+     },
+     {
+      "id": "python-b-q1-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 27\nb = 3\nprint(a // b + 8)",
+      "lang": "python",
+      "answer": "17",
+      "explanation": "«//» əməli «+» əməlindən əvvəl yerinə yetirilir. Düzgün cavab: 17"
+     },
+     {
+      "id": "python-b-q1-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 45 / 5\ny = 45 // 5\nprint(x, y)",
+      "lang": "python",
+      "options": [
+       "9.0 9",
+       "9.0 9.0",
+       "9 9",
+       "0 9",
+       "9 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "«/» həmişə float, «//» isə tam bölmə nəticəsi verir. Düzgün cavab: 9.0 9"
+     },
+     {
+      "id": "python-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "n = 70\nk = 0\nwhile n > 1:\n    n = n // 3\n    k += 1\nprint(k)",
+      "lang": "python",
+      "options": [
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "python-b-q1-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "nums = [5, 21, 25, 23, 3]\nprint(nums[-5] + nums[2])",
+      "lang": "python",
+      "options": [
+       "28",
+       "46",
+       "31",
+       "26",
+       "30"
+      ],
+      "correctIndex": 4,
+      "explanation": "Mənfi indeks siyahının sonundan sayılır: -1 son elementdir. Düzgün cavab: 30"
+     },
+     {
+      "id": "python-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 6, 3):\n    t += i\nprint(t)",
+      "lang": "python",
+      "options": [
+       "5",
+       "4",
+       "6",
+       "7",
+       "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "range(1, 6, 3) 6 ədədini daxil etmir. Düzgün cavab: 5"
+     },
+     {
+      "id": "python-b-q1-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «14» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = 18\nb = 4\nprint(a ___ b)",
+      "lang": "python",
+      "options": [
+       "+",
+       "*",
+       "//",
+       "-",
+       "%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər operatorla nəticəni hesablayın. Düzgün cavab: -"
+     },
+     {
+      "id": "python-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 4\nb = 6\nprint(a > b or a != b, not a == b)",
+      "lang": "python",
+      "options": [
+       "True True",
+       "1 0",
+       "True False",
+       "False True",
+       "False False"
+      ],
+      "correctIndex": 0,
+      "explanation": "Müqayisə operatorları True/False qaytarır. Düzgün cavab: True True"
+     },
+     {
+      "id": "python-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [6, 11, 10, 4]\na.sort()\nprint(a[0], a[-1])",
+      "lang": "python",
+      "options": [
+       "6 10",
+       "11 4",
+       "4 11",
+       "6 4",
+       "5 11"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4 11"
+     },
+     {
+      "id": "python-b-q1-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı funksiya dəyişənin tipini qaytarır?",
+      "options": [
+       "class()",
+       "kind()",
+       "typeof()",
+       "type()",
+       "gettype()"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: type()"
+     },
+     {
+      "id": "python-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 32\nb = 4\nprint(a % b + 8)",
+      "lang": "python",
+      "options": [
+       "36",
+       "8",
+       "16",
+       "136",
+       "16.0"
+      ],
+      "correctIndex": 1,
+      "explanation": "«%» əməli «+» əməlindən əvvəl yerinə yetirilir. Düzgün cavab: 8"
+     },
+     {
+      "id": "python-b-q1-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «u» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"dunya\"\nprint(s[___])",
+      "lang": "python",
+      "options": [
+       "1",
+       "-1",
+       "-3",
+       "-2",
+       "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "python-b-q1-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 9\nif x > 2:\n    print(\"A\")\nelif x > 0:\n    print(\"B\")\nelif x == 0:\n    print(\"C\")\nelse:\n    print(\"D\")",
+      "lang": "python",
+      "options": [
+       "D",
+       "AB",
+       "C",
+       "A",
+       "B"
+      ],
+      "correctIndex": 3,
+      "explanation": "if/elif zəncirində yalnız ilk doğru şərtin bloku işləyir. Düzgün cavab: A"
+     },
+     {
+      "id": "python-b-q1-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 27\nb = 9\nprint(a // b + 2)",
+      "lang": "python",
+      "answer": "5",
+      "explanation": "«//» əməli «+» əməlindən əvvəl yerinə yetirilir. Düzgün cavab: 5"
+     },
+     {
+      "id": "python-b-q1-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 8\nx += 9\nx *= 4\nx -= 8\nprint(x)",
+      "lang": "python",
+      "answer": "60",
+      "explanation": "Düzgün cavab: 60"
+     },
+     {
+      "id": "python-b-q1-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"telefon\"\nprint(s.upper()[:2])",
+      "lang": "python",
+      "options": [
+       "EL",
+       "te",
+       "Te",
+       "TEL",
+       "TE"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: TE"
+     },
+     {
+      "id": "python-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «6» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "total = 0\nfor i in range(___):\n    total += 1\nprint(total)",
+      "lang": "python",
+      "options": [
+       "7",
+       "6",
+       "0, 5",
+       "1, 6",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "python-b-q1-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqramın çıxışı «k» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"kitab\"\nprint(s[___])",
+      "lang": "python",
+      "answer": "0",
+      "explanation": "Düzgün cavab: 0"
+     },
+     {
+      "id": "python-b-q1-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(2, 11, 3):\n    t += i\nprint(t)",
+      "lang": "python",
+      "answer": "15",
+      "explanation": "range(2, 11, 3) 11 ədədini daxil etmir. Düzgün cavab: 15"
+     },
+     {
+      "id": "python-b-q1-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "print(\"1\" + \"3\")",
+      "lang": "python",
+      "options": [
+       "13",
+       "3",
+       "4",
+       "1 3",
+       "1+3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 13"
+     }
+    ],
+    [
+     {
+      "id": "python-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı açar söz dövrü dərhal dayandırır?",
+      "options": [
+       "return_loop",
+       "break",
+       "stop",
+       "continue",
+       "exit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: break"
+     },
+     {
+      "id": "python-b-q2-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "res = \"\"\nfor i in range(6):\n    res += \"*\"\nprint(len(res))",
+      "lang": "python",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "python-b-q2-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(0, 8, 2):\n    t += i\nprint(t)",
+      "lang": "python",
+      "answer": "12",
+      "explanation": "range(0, 8, 2) 8 ədədini daxil etmir. Düzgün cavab: 12"
+     },
+     {
+      "id": "python-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 11\nif x > 11:\n    print(\"A\")\nelif x > 7:\n    print(\"B\")\nelif x == 7:\n    print(\"C\")\nelse:\n    print(\"D\")",
+      "lang": "python",
+      "options": [
+       "AB",
+       "C",
+       "A",
+       "B",
+       "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "if/elif zəncirində yalnız ilk doğru şərtin bloku işləyir. Düzgün cavab: B"
+     },
+     {
+      "id": "python-b-q2-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "res = \"\"\nfor i in range(4):\n    res += \"x\"\nprint(len(res))",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "python-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 5\nb = 5\nprint(a > b and a != b, not a == b)",
+      "lang": "python",
+      "options": [
+       "True False",
+       "False True",
+       "1 0",
+       "False False",
+       "True True"
+      ],
+      "correctIndex": 3,
+      "explanation": "Müqayisə operatorları True/False qaytarır. Düzgün cavab: False False"
+     },
+     {
+      "id": "python-b-q2-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 15 / 4\ny = 15 // 4\nprint(x, y)",
+      "lang": "python",
+      "options": [
+       "4.75 3",
+       "3 4",
+       "3.75 3",
+       "3.75 3.75",
+       "3 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "«/» həmişə float, «//» isə tam bölmə nəticəsi verir. Düzgün cavab: 3.75 3"
+     },
+     {
+      "id": "python-b-q2-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «7» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "total = 0\nfor i in range(___):\n    total += 1\nprint(total)",
+      "lang": "python",
+      "options": [
+       "8",
+       "7",
+       "1, 7",
+       "0, 6",
+       "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "python-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "nums = [19, 28, 7, 17, 3]\nprint(nums[-4] + nums[1])",
+      "lang": "python",
+      "options": [
+       "56",
+       "47",
+       "57",
+       "35",
+       "55"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mənfi indeks siyahının sonundan sayılır: -1 son elementdir. Düzgün cavab: 56"
+     },
+     {
+      "id": "python-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «10» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = 30\nb = 3\nprint(a ___ b)",
+      "lang": "python",
+      "options": [
+       "+",
+       "-",
+       "%",
+       "//",
+       "*"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər operatorla nəticəni hesablayın. Düzgün cavab: //"
+     },
+     {
+      "id": "python-b-q2-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "n = 68\nk = 0\nwhile n > 1:\n    n = n // 2\n    k += 1\nprint(k)",
+      "lang": "python",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "python-b-q2-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"kompyuter\"\nprint(s[0:7])",
+      "lang": "python",
+      "options": [
+       "ompyute",
+       "ompyut",
+       "kompyu",
+       "kompyute",
+       "kompyut"
+      ],
+      "correctIndex": 4,
+      "explanation": "Kəsikdə başlanğıc indeks daxildir, son indeks daxil deyil. Düzgün cavab: kompyut"
+     },
+     {
+      "id": "python-b-q2-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "nums = [21, 16, 11, 13, 19]\nprint(nums[-2] + nums[2])",
+      "lang": "python",
+      "answer": "24",
+      "explanation": "Mənfi indeks siyahının sonundan sayılır: -1 son elementdir. Düzgün cavab: 24"
+     },
+     {
+      "id": "python-b-q2-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "name = \"Sevda\"\nage = 15\nprint(f\"{name}:{age + 1}\")",
+      "lang": "python",
+      "options": [
+       "Sevda:15",
+       "{name}:{age + 1}",
+       "Sevda:151",
+       "Sevda:16",
+       "name:age + 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: Sevda:16"
+     },
+     {
+      "id": "python-b-q2-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "print(int(\"3\") + 7)",
+      "lang": "python",
+      "options": [
+       "10",
+       "3 7",
+       "21",
+       "11",
+       "37"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 10"
+     },
+     {
+      "id": "python-b-q2-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «e» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"kompyuter\"\nprint(s[___])",
+      "lang": "python",
+      "options": [
+       "-4",
+       "3",
+       "1",
+       "7",
+       "-7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "python-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [6, 19, 11, 4]\na.sort()\nprint(a[0], a[-1])",
+      "lang": "python",
+      "options": [
+       "19 4",
+       "5 19",
+       "6 4",
+       "6 11",
+       "4 19"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 4 19"
+     },
+     {
+      "id": "python-b-q2-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "n = 42\nk = 0\nwhile n > 1:\n    n = n // 3\n    k += 1\nprint(k)",
+      "lang": "python",
+      "options": [
+       "3",
+       "2",
+       "5",
+       "4",
+       "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "python-b-q2-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 7\nb = 3\nprint(a // b + 2)",
+      "lang": "python",
+      "options": [
+       "6",
+       "3",
+       "4.333333333333334",
+       "4",
+       "23"
+      ],
+      "correctIndex": 3,
+      "explanation": "«//» əməli «+» əməlindən əvvəl yerinə yetirilir. Düzgün cavab: 4"
+     },
+     {
+      "id": "python-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 9, 1):\n    t += i\nprint(t)",
+      "lang": "python",
+      "options": [
+       "8",
+       "28",
+       "45",
+       "36",
+       "35"
+      ],
+      "correctIndex": 3,
+      "explanation": "range(1, 9, 1) 9 ədədini daxil etmir. Düzgün cavab: 36"
+     }
+    ],
+    [
+     {
+      "id": "python-b-q3-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 29 / 5\ny = 29 // 5\nprint(x, y)",
+      "lang": "python",
+      "options": [
+       "4 5",
+       "5.8 5.8",
+       "5 5",
+       "5 6",
+       "5.8 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "«/» həmişə float, «//» isə tam bölmə nəticəsi verir. Düzgün cavab: 5.8 5"
+     },
+     {
+      "id": "python-b-q3-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 2\nx += 3\nx *= 3\nx -= 2\nprint(x)",
+      "lang": "python",
+      "answer": "13",
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "python-b-q3-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «9» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "total = 0\nfor i in range(___):\n    total += 1\nprint(total)",
+      "lang": "python",
+      "options": [
+       "1, 9",
+       "9",
+       "8",
+       "10",
+       "0, 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "python-b-q3-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 5\nb = 2\nprint(a > b and a != b, not a == b)",
+      "lang": "python",
+      "options": [
+       "1 0",
+       "False False",
+       "False True",
+       "True True",
+       "True False"
+      ],
+      "correctIndex": 3,
+      "explanation": "Müqayisə operatorları True/False qaytarır. Düzgün cavab: True True"
+     },
+     {
+      "id": "python-b-q3-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 3\nif x > 4:\n    print(\"A\")\nelif x > 1:\n    print(\"B\")\nelif x == 1:\n    print(\"C\")\nelse:\n    print(\"D\")",
+      "lang": "python",
+      "options": [
+       "C",
+       "B",
+       "A",
+       "D",
+       "AB"
+      ],
+      "correctIndex": 1,
+      "explanation": "if/elif zəncirində yalnız ilk doğru şərtin bloku işləyir. Düzgün cavab: B"
+     },
+     {
+      "id": "python-b-q3-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "name = \"Elvin\"\nage = 12\nprint(f\"{name}:{age + 1}\")",
+      "lang": "python",
+      "options": [
+       "Elvin:13",
+       "{name}:{age + 1}",
+       "Elvin:121",
+       "Elvin:12",
+       "name:age + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Elvin:13"
+     },
+     {
+      "id": "python-b-q3-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «i» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"istanbul\"\nprint(s[___])",
+      "lang": "python",
+      "options": [
+       "0",
+       "5",
+       "6",
+       "-4",
+       "-3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 0"
+     },
+     {
+      "id": "python-b-q3-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 21\nb = 2\nprint(a // b + 5)",
+      "lang": "python",
+      "answer": "15",
+      "explanation": "«//» əməli «+» əməlindən əvvəl yerinə yetirilir. Düzgün cavab: 15"
+     },
+     {
+      "id": "python-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «9» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = 16\nb = 7\nprint(a ___ b)",
+      "lang": "python",
+      "options": [
+       "-",
+       "+",
+       "//",
+       "*",
+       "%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər operatorla nəticəni hesablayın. Düzgün cavab: -"
+     },
+     {
+      "id": "python-b-q3-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"telefon\"\nprint(s[2:4])",
+      "lang": "python",
+      "options": [
+       "e",
+       "le",
+       "lef",
+       "ele",
+       "l"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kəsikdə başlanğıc indeks daxildir, son indeks daxil deyil. Düzgün cavab: le"
+     },
+     {
+      "id": "python-b-q3-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "n = 44\nk = 0\nwhile n > 1:\n    n = n // 2\n    k += 1\nprint(k)",
+      "lang": "python",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "python-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "nums = [18, 9, 29, 16, 22]\nprint(nums[-5] + nums[3])",
+      "lang": "python",
+      "options": [
+       "35",
+       "25",
+       "47",
+       "40",
+       "34"
+      ],
+      "correctIndex": 4,
+      "explanation": "Mənfi indeks siyahının sonundan sayılır: -1 son elementdir. Düzgün cavab: 34"
+     },
+     {
+      "id": "python-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "n = 26\nk = 0\nwhile n > 1:\n    n = n // 2\n    k += 1\nprint(k)",
+      "lang": "python",
+      "options": [
+       "6",
+       "4",
+       "2",
+       "3",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "python-b-q3-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqramın çıxışı «l» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"alma\"\nprint(s[___])",
+      "lang": "python",
+      "answer": "1",
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "python-b-q3-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [2, 3, 13, 9]\na.insert(1, 29)\nprint(a[1], a[2])",
+      "lang": "python",
+      "options": [
+       "3 13",
+       "29 3",
+       "3 29",
+       "30 3",
+       "2 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 29 3"
+     },
+     {
+      "id": "python-b-q3-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 29\nb = 6\nprint(a % b + 3)",
+      "lang": "python",
+      "options": [
+       "8",
+       "7",
+       "7.833333333333333",
+       "177",
+       "26"
+      ],
+      "correctIndex": 0,
+      "explanation": "«%» əməli «+» əməlindən əvvəl yerinə yetirilir. Düzgün cavab: 8"
+     },
+     {
+      "id": "python-b-q3-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"bak\"\nprint(s * 3)",
+      "lang": "python",
+      "options": [
+       "bakbakbakbak",
+       "bakbak",
+       "bababa",
+       "bak3",
+       "bakbakbak"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: bakbakbak"
+     },
+     {
+      "id": "python-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "round(2.5) ifadəsinin Python 3-də qiyməti nədir?",
+      "options": [
+       "2.0",
+       "2",
+       "3",
+       "3.0",
+       "2.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "python-b-q3-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqramın çıxışı «r» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"kompyuter\"\nprint(s[___])",
+      "lang": "python",
+      "answer": "8",
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "python-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "print(type(8 / 1).__name__)",
+      "lang": "python",
+      "options": [
+       "float",
+       "number",
+       "double",
+       "str",
+       "int"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: float"
+     }
+    ],
+    [
+     {
+      "id": "python-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 16\nif x > 12:\n    print(\"A\")\nelif x > 2:\n    print(\"B\")\nelif x == 2:\n    print(\"C\")\nelse:\n    print(\"D\")",
+      "lang": "python",
+      "options": [
+       "A",
+       "C",
+       "B",
+       "AB",
+       "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "if/elif zəncirində yalnız ilk doğru şərtin bloku işləyir. Düzgün cavab: A"
+     },
+     {
+      "id": "python-b-q4-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(0, 6, 1):\n    t += i\nprint(t)",
+      "lang": "python",
+      "options": [
+       "10",
+       "16",
+       "21",
+       "6",
+       "15"
+      ],
+      "correctIndex": 4,
+      "explanation": "range(0, 6, 1) 6 ədədini daxil etmir. Düzgün cavab: 15"
+     },
+     {
+      "id": "python-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [11, 3, 1, 9]\na.insert(1, 33)\nprint(a[1], a[2])",
+      "lang": "python",
+      "options": [
+       "3 1",
+       "33 3",
+       "11 3",
+       "34 3",
+       "3 33"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 33 3"
+     },
+     {
+      "id": "python-b-q4-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 4\nb = 5\nprint(a > b or a != b, not a == b)",
+      "lang": "python",
+      "options": [
+       "False False",
+       "1 0",
+       "True False",
+       "True True",
+       "False True"
+      ],
+      "correctIndex": 3,
+      "explanation": "Müqayisə operatorları True/False qaytarır. Düzgün cavab: True True"
+     },
+     {
+      "id": "python-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 17\nb = 8\nprint(a // b + 9)",
+      "lang": "python",
+      "options": [
+       "10",
+       "145",
+       "11",
+       "11.125",
+       "18"
+      ],
+      "correctIndex": 2,
+      "explanation": "«//» əməli «+» əməlindən əvvəl yerinə yetirilir. Düzgün cavab: 11"
+     },
+     {
+      "id": "python-b-q4-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"telefon\"\nprint(len(s) * 2)",
+      "lang": "python",
+      "options": [
+       "6",
+       "9",
+       "15",
+       "14",
+       "13"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 14"
+     },
+     {
+      "id": "python-b-q4-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "nums = [19, 5, 25, 4, 11]\nprint(nums[4] + nums[2])",
+      "lang": "python",
+      "options": [
+       "15",
+       "29",
+       "36",
+       "16",
+       "37"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mənfi indeks siyahının sonundan sayılır: -1 son elementdir. Düzgün cavab: 36"
+     },
+     {
+      "id": "python-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «u» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"istanbul\"\nprint(s[___])",
+      "lang": "python",
+      "options": [
+       "4",
+       "6",
+       "5",
+       "-1",
+       "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "python-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «8» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "total = 0\nfor i in range(___):\n    total += 1\nprint(total)",
+      "lang": "python",
+      "options": [
+       "9",
+       "8",
+       "1, 8",
+       "0, 7",
+       "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "python-b-q4-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "n = 78\nk = 0\nwhile n > 1:\n    n = n // 2\n    k += 1\nprint(k)",
+      "lang": "python",
+      "options": [
+       "6",
+       "4",
+       "7",
+       "5",
+       "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "python-b-q4-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "res = \"\"\nfor i in range(3):\n    res += \"#\"\nprint(len(res))",
+      "lang": "python",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "python-b-q4-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «4» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = 16\nb = 4\nprint(a ___ b)",
+      "lang": "python",
+      "options": [
+       "%",
+       "-",
+       "+",
+       "*",
+       "//"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər operatorla nəticəni hesablayın. Düzgün cavab: //"
+     },
+     {
+      "id": "python-b-q4-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(2, 11, 2):\n    t += i\nprint(t)",
+      "lang": "python",
+      "answer": "30",
+      "explanation": "range(2, 11, 2) 11 ədədini daxil etmir. Düzgün cavab: 30"
+     },
+     {
+      "id": "python-b-q4-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 13\nb = 9\nprint(a % b + 4)",
+      "lang": "python",
+      "answer": "8",
+      "explanation": "«%» əməli «+» əməlindən əvvəl yerinə yetirilir. Düzgün cavab: 8"
+     },
+     {
+      "id": "python-b-q4-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "nums = [20, 26, 25, 29, 2]\nprint(nums[2] + nums[0])",
+      "lang": "python",
+      "answer": "45",
+      "explanation": "Mənfi indeks siyahının sonundan sayılır: -1 son elementdir. Düzgün cavab: 45"
+     },
+     {
+      "id": "python-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"telefon\"\nprint(s[0:3])",
+      "lang": "python",
+      "options": [
+       "el",
+       "te",
+       "ele",
+       "tele",
+       "tel"
+      ],
+      "correctIndex": 4,
+      "explanation": "Kəsikdə başlanğıc indeks daxildir, son indeks daxil deyil. Düzgün cavab: tel"
+     },
+     {
+      "id": "python-b-q4-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı əməliyyat qüvvətə yüksəltmədir?",
+      "options": [
+       "^",
+       "**",
+       "pow^",
+       "%%",
+       "//"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: **"
+     },
+     {
+      "id": "python-b-q4-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "total = 0\nfor i in range(___):\n    total += 1\nprint(total)",
+      "lang": "python",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "python-b-q4-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "name = \"Nigar\"\nage = 12\nprint(f\"{name}:{age + 1}\")",
+      "lang": "python",
+      "options": [
+       "name:age + 1",
+       "Nigar:121",
+       "{name}:{age + 1}",
+       "Nigar:13",
+       "Nigar:12"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: Nigar:13"
+     },
+     {
+      "id": "python-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 42 / 8\ny = 42 // 8\nprint(x, y)",
+      "lang": "python",
+      "options": [
+       "5 6",
+       "5 5",
+       "5.25 5",
+       "2 5",
+       "5.25 5.25"
+      ],
+      "correctIndex": 2,
+      "explanation": "«/» həmişə float, «//» isə tam bölmə nəticəsi verir. Düzgün cavab: 5.25 5"
+     }
+    ],
+    [
+     {
+      "id": "python-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «4» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = 17\nb = 4\nprint(a ___ b)",
+      "lang": "python",
+      "options": [
+       "%",
+       "-",
+       "+",
+       "//",
+       "*"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər operatorla nəticəni hesablayın. Düzgün cavab: //"
+     },
+     {
+      "id": "python-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"dunya\"\nprint(s.upper()[:3])",
+      "lang": "python",
+      "options": [
+       "dun",
+       "DUNY",
+       "UNY",
+       "DUN",
+       "Dun"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: DUN"
+     },
+     {
+      "id": "python-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [12, 3, 7, 18]\na.append(31)\na.pop(0)\nprint(len(a), a[0])",
+      "lang": "python",
+      "options": [
+       "4 3",
+       "3 3",
+       "5 3",
+       "4 12",
+       "5 12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4 3"
+     },
+     {
+      "id": "python-b-q5-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqramın çıxışı «h» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"python\"\nprint(s[___])",
+      "lang": "python",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "python-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 35 / 2\ny = 35 // 2\nprint(x, y)",
+      "lang": "python",
+      "options": [
+       "1 17",
+       "17.5 17.5",
+       "17 18",
+       "17.5 17",
+       "17 17"
+      ],
+      "correctIndex": 3,
+      "explanation": "«/» həmişə float, «//» isə tam bölmə nəticəsi verir. Düzgün cavab: 17.5 17"
+     },
+     {
+      "id": "python-b-q5-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "print(int(\"3\") + 5)",
+      "lang": "python",
+      "options": [
+       "8",
+       "15",
+       "35",
+       "3 5",
+       "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "python-b-q5-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(0, 9, 2):\n    t += i\nprint(t)",
+      "lang": "python",
+      "options": [
+       "5",
+       "20",
+       "12",
+       "21",
+       "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "range(0, 9, 2) 9 ədədini daxil etmir. Düzgün cavab: 20"
+     },
+     {
+      "id": "python-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 3\nb = 1\nprint(a > b or a != b, not a == b)",
+      "lang": "python",
+      "options": [
+       "1 0",
+       "True True",
+       "False True",
+       "True False",
+       "False False"
+      ],
+      "correctIndex": 1,
+      "explanation": "Müqayisə operatorları True/False qaytarır. Düzgün cavab: True True"
+     },
+     {
+      "id": "python-b-q5-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = 38\nb = 2\nprint(a // b + 9)",
+      "lang": "python",
+      "options": [
+       "85",
+       "28.0",
+       "28",
+       "9",
+       "45"
+      ],
+      "correctIndex": 2,
+      "explanation": "«//» əməli «+» əməlindən əvvəl yerinə yetirilir. Düzgün cavab: 28"
+     },
+     {
+      "id": "python-b-q5-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "res = \"\"\nfor i in range(3):\n    res += \"ab\"\nprint(len(res))",
+      "lang": "python",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "python-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"kompyuter\"\nprint(s[0:5])",
+      "lang": "python",
+      "options": [
+       "ompyu",
+       "ompy",
+       "komp",
+       "kompy",
+       "kompyu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kəsikdə başlanğıc indeks daxildir, son indeks daxil deyil. Düzgün cavab: kompy"
+     },
+     {
+      "id": "python-b-q5-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "n = 46\nk = 0\nwhile n > 1:\n    n = n // 2\n    k += 1\nprint(k)",
+      "lang": "python",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "python-b-q5-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 10\nif x > 12:\n    print(\"A\")\nelif x > 7:\n    print(\"B\")\nelif x == 7:\n    print(\"C\")\nelse:\n    print(\"D\")",
+      "lang": "python",
+      "options": [
+       "A",
+       "B",
+       "AB",
+       "C",
+       "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "if/elif zəncirində yalnız ilk doğru şərtin bloku işləyir. Düzgün cavab: B"
+     },
+     {
+      "id": "python-b-q5-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «y» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"dunya\"\nprint(s[___])",
+      "lang": "python",
+      "options": [
+       "3",
+       "0",
+       "-5",
+       "-1",
+       "-3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "python-b-q5-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "nums = [10, 20, 18, 16, 26]\nprint(nums[-5] + nums[1])",
+      "lang": "python",
+      "options": [
+       "20",
+       "40",
+       "30",
+       "28",
+       "31"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mənfi indeks siyahının sonundan sayılır: -1 son elementdir. Düzgün cavab: 30"
+     },
+     {
+      "id": "python-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "input() funksiyası istifadəçidən oxuduğu dəyəri hansı tipdə qaytarır?",
+      "options": [
+       "int",
+       "str",
+       "list",
+       "bool",
+       "float"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: str"
+     },
+     {
+      "id": "python-b-q5-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "name = \"Sevda\"\nage = 12\nprint(f\"{name}:{age + 1}\")",
+      "lang": "python",
+      "options": [
+       "Sevda:13",
+       "Sevda:12",
+       "Sevda:121",
+       "name:age + 1",
+       "{name}:{age + 1}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Sevda:13"
+     },
+     {
+      "id": "python-b-q5-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "nums = [19, 3, 25, 11, 28]\nprint(nums[2] + nums[4])",
+      "lang": "python",
+      "answer": "53",
+      "explanation": "Mənfi indeks siyahının sonundan sayılır: -1 son elementdir. Düzgün cavab: 53"
+     },
+     {
+      "id": "python-b-q5-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 7\nx += 8\nx *= 4\nx -= 7\nprint(x)",
+      "lang": "python",
+      "answer": "53",
+      "explanation": "Düzgün cavab: 53"
+     },
+     {
+      "id": "python-b-q5-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «4» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "total = 0\nfor i in range(___):\n    total += 1\nprint(total)",
+      "lang": "python",
+      "options": [
+       "0, 3",
+       "4",
+       "1, 4",
+       "3",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "python-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 9):\n    if i % 2 == 0:\n        continue\n    if i > 5:\n        break\n    t += i\nprint(t)",
+      "lang": "python",
+      "options": [
+       "1",
+       "4",
+       "16",
+       "10",
+       "9"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "python-i-q1-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"banana\"\nprint(s.count(\"a\"), s.find(\"a\"), s.rfind(\"a\"))",
+      "lang": "python",
+      "options": [
+       "3 2 6",
+       "3 1 5",
+       "3 1 6",
+       "4 1 5",
+       "3 2 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 3 1 5"
+     },
+     {
+      "id": "python-i-q1-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «Python code» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"python Code\"\nprint(s.___())",
+      "lang": "python",
+      "options": [
+       "upper",
+       "lower",
+       "title",
+       "capitalize",
+       "swapcase"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: capitalize"
+     },
+     {
+      "id": "python-i-q1-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "names = ['Kamran', 'Elvin', 'Nigar']\nscores = [84, 72, 71]\nfor i, (n, s) in enumerate(zip(names, scores), 1):\n    if s == max(scores):\n        print(i, n)",
+      "lang": "python",
+      "options": [
+       "2 Kamran",
+       "0 Kamran",
+       "1 Nigar",
+       "1 Kamran",
+       "0 Elvin"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 1 Kamran"
+     },
+     {
+      "id": "python-i-q1-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «Open source» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"Open Source\"\nprint(s.___())",
+      "lang": "python",
+      "options": [
+       "swapcase",
+       "capitalize",
+       "title",
+       "lower",
+       "upper"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: capitalize"
+     },
+     {
+      "id": "python-i-q1-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a, b, c = 17, 19, 7\na, b = b, a + c\nc = a - b\nprint(a, b, c)",
+      "lang": "python",
+      "answer": "19 24 -5",
+      "explanation": "a, b = b, a + c ifadəsində sağ tərəf əvvəlcə tam hesablanır. Düzgün cavab: 19 24 -5"
+     },
+     {
+      "id": "python-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [1, 2, 4, 6, 7]\nb = [2, 3, 4, 5, 8]\nprint(sorted(set(a) | set(b)))",
+      "lang": "python",
+      "options": [
+       "[2, 4]",
+       "[1, 6, 7]",
+       "[1, 2, 3, 4, 5, 6, 7, 8]",
+       "[1, 3, 5, 6, 7, 8]",
+       "[3, 5, 8]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: [1, 2, 3, 4, 5, 6, 7, 8]"
+     },
+     {
+      "id": "python-i-q1-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "res = [x * x for x in range(7) if x % 2 == 0]\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[4, 16, 36]",
+       "[1, 9, 25]",
+       "[0, 4, 8, 12]",
+       "[0, 2, 4, 6]",
+       "[0, 4, 16, 36]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: [0, 4, 16, 36]"
+     },
+     {
+      "id": "python-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «Open Source» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"Open Source\"\nprint(s.___())",
+      "lang": "python",
+      "options": [
+       "swapcase",
+       "lower",
+       "capitalize",
+       "upper",
+       "title"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: title"
+     },
+     {
+      "id": "python-i-q1-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 12):\n    if i % 2 == 0:\n        continue\n    if i > 11:\n        break\n    t += i\nprint(t)",
+      "lang": "python",
+      "options": [
+       "37",
+       "36",
+       "35",
+       "25",
+       "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 36"
+     },
+     {
+      "id": "python-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda çap olunan sətirlər ardıcıl olaraq hansıdır? (sətirlər boşluqla ayrılıb)",
+      "code": "a = [5, 4, 2]\ntry:\n    x = a[3] // 5\n    print(\"ok\", x)\nexcept ZeroDivisionError:\n    print(\"zero\")\nexcept IndexError:\n    print(\"index\")\nfinally:\n    print(\"end\")",
+      "lang": "python",
+      "options": [
+       "ok end",
+       "index end",
+       "zero",
+       "zero end",
+       "end"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: index end"
+     },
+     {
+      "id": "python-i-q1-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [1, 4, 5, 6, 9]\nb = [1, 3, 5, 8, 9]\nprint(sorted(set(a) & set(b)))",
+      "lang": "python",
+      "options": [
+       "[1, 5, 9]",
+       "[3, 4, 6, 8]",
+       "[1, 3, 4, 5, 6, 8, 9]",
+       "[4, 6]",
+       "[3, 8]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: [1, 5, 9]"
+     },
+     {
+      "id": "python-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [4, 5, 6, 7, 8]\nb = [2, 4, 5, 6, 7]\nprint(sorted(set(a) | set(b)))",
+      "lang": "python",
+      "options": [
+       "[8]",
+       "[2]",
+       "[4, 5, 6, 7]",
+       "[2, 4, 5, 6, 7, 8]",
+       "[2, 8]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: [2, 4, 5, 6, 7, 8]"
+     },
+     {
+      "id": "python-i-q1-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 11):\n    if i % 2 == 0:\n        continue\n    if i > 7:\n        break\n    t += i\nprint(t)",
+      "lang": "python",
+      "options": [
+       "25",
+       "9",
+       "1",
+       "17",
+       "16"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 16"
+     },
+     {
+      "id": "python-i-q1-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x, y=3, z=1):\n    return x * y + z\n\nprint(f(4), f(4, z=3), f(4, 4))",
+      "lang": "python",
+      "answer": "13 15 17",
+      "explanation": "Ad ilə ötürülən arqument (z=...) yalnız həmin parametri dəyişir. Düzgün cavab: 13 15 17"
+     },
+     {
+      "id": "python-i-q1-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "d = {\"a\": 9, \"b\": 11}\nd[\"c\"] = d.get(\"c\", 0) + d.get(\"a\")\nd[\"a\"] += 1\nprint(sum(d.values()))",
+      "lang": "python",
+      "answer": "30",
+      "explanation": "Düzgün cavab: 30"
+     },
+     {
+      "id": "python-i-q1-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 11):\n    if i % 3 == 0:\n        continue\n    if i > 10:\n        break\n    t += i\nprint(t)",
+      "lang": "python",
+      "answer": "37",
+      "explanation": "Düzgün cavab: 37"
+     },
+     {
+      "id": "python-i-q1-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x, y=5, z=1):\n    return x * y + z\n\nprint(f(2), f(2, z=5), f(2, 2))",
+      "lang": "python",
+      "options": [
+       "11 15 4",
+       "8 15 5",
+       "10 15 5",
+       "11 15 5",
+       "12 15 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ad ilə ötürülən arqument (z=...) yalnız həmin parametri dəyişir. Düzgün cavab: 11 15 5"
+     },
+     {
+      "id": "python-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 14):\n    if i % 2 == 0:\n        continue\n    if i > 8:\n        break\n    t += i\nprint(t)",
+      "lang": "python",
+      "options": [
+       "1",
+       "49",
+       "17",
+       "15",
+       "16"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 16"
+     },
+     {
+      "id": "python-i-q1-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 13):\n    if i % 3 == 0:\n        continue\n    if i > 10:\n        break\n    t += i\nprint(t)",
+      "lang": "python",
+      "answer": "37",
+      "explanation": "Düzgün cavab: 37"
+     }
+    ],
+    [
+     {
+      "id": "python-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 0.5678\nprint(f\"[{x:6.3f}]\")",
+      "lang": "python",
+      "options": [
+       "[0.568]",
+       "[0.568 ]",
+       "[ 1.568]",
+       "[0.5678]",
+       "[ 0.568]"
+      ],
+      "correctIndex": 4,
+      "explanation": "«:8.2f» — 8 simvol enində, nöqtədən sonra 2 rəqəm, ədəd sağa düzlənir. Düzgün cavab: [ 0.568]"
+     },
+     {
+      "id": "python-i-q2-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "res = [x * x for x in range(8) if x % 2 == 0]\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[0, 4, 16, 36]",
+       "[4, 16, 36]",
+       "[0, 2, 4, 6]",
+       "[0, 4, 16, 36, 64]",
+       "[1, 9, 25, 49]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: [0, 4, 16, 36]"
+     },
+     {
+      "id": "python-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a, b, c = 7, 15, 11\na, b = b, a + c\nc = a - b\nprint(a, b, c)",
+      "lang": "python",
+      "options": [
+       "15 18 -3",
+       "15 26 -11",
+       "15 18 3",
+       "16 18 -3",
+       "15 19 -3"
+      ],
+      "correctIndex": 0,
+      "explanation": "a, b = b, a + c ifadəsində sağ tərəf əvvəlcə tam hesablanır. Düzgün cavab: 15 18 -3"
+     },
+     {
+      "id": "python-i-q2-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "d = {\"a\": 3, \"b\": 11}\nd[\"c\"] = d.get(\"c\", 0) + d.get(\"a\")\nd[\"a\"] += 1\nprint(sum(d.values()))",
+      "lang": "python",
+      "answer": "18",
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "python-i-q2-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"balloon\"\nprint(s.count(\"b\"), s.find(\"b\"), s.rfind(\"b\"))",
+      "lang": "python",
+      "options": [
+       "1 0 0",
+       "1 1 0",
+       "1 1 1",
+       "2 0 0",
+       "1 0 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 1 0 0"
+     },
+     {
+      "id": "python-i-q2-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = list(range(1, 13))\nprint(a[2::-2])",
+      "lang": "python",
+      "options": [
+       "[3, 5, 7, 9, 11]",
+       "[3, 1]",
+       "[4, 2]",
+       "[3, 4, 5, 6, 7, 8, 9, 10]",
+       "[4, 1]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [3, 1]"
+     },
+     {
+      "id": "python-i-q2-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x, y=3, z=1):\n    return x * y + z\n\nprint(f(3), f(3, z=3), f(3, 3))",
+      "lang": "python",
+      "options": [
+       "10 12 9",
+       "9 12 10",
+       "10 12 10",
+       "7 12 10",
+       "11 12 10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ad ilə ötürülən arqument (z=...) yalnız həmin parametri dəyişir. Düzgün cavab: 10 12 10"
+     },
+     {
+      "id": "python-i-q2-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x, y=6, z=1):\n    return x * y + z\n\nprint(f(2), f(2, z=6), f(2, 2))",
+      "lang": "python",
+      "options": [
+       "9 18 5",
+       "13 18 4",
+       "12 18 5",
+       "13 18 5",
+       "14 18 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ad ilə ötürülən arqument (z=...) yalnız həmin parametri dəyişir. Düzgün cavab: 13 18 5"
+     },
+     {
+      "id": "python-i-q2-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x, y=4, z=1):\n    return x * y + z\n\nprint(f(2), f(2, z=4), f(2, 2))",
+      "lang": "python",
+      "answer": "9 12 5",
+      "explanation": "Ad ilə ötürülən arqument (z=...) yalnız həmin parametri dəyişir. Düzgün cavab: 9 12 5"
+     },
+     {
+      "id": "python-i-q2-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x, y=2, z=1):\n    return x * y + z\n\nprint(f(9), f(9, z=2), f(9, 9))",
+      "lang": "python",
+      "answer": "19 20 82",
+      "explanation": "Ad ilə ötürülən arqument (z=...) yalnız həmin parametri dəyişir. Düzgün cavab: 19 20 82"
+     },
+     {
+      "id": "python-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 3.14159\nprint(f\"[{x:6.3f}]\")",
+      "lang": "python",
+      "options": [
+       "[3.1416]",
+       "[ 3.142]",
+       "[3.142 ]",
+       "[ 4.142]",
+       "[3.142]"
+      ],
+      "correctIndex": 1,
+      "explanation": "«:8.2f» — 8 simvol enində, nöqtədən sonra 2 rəqəm, ədəd sağa düzlənir. Düzgün cavab: [ 3.142]"
+     },
+     {
+      "id": "python-i-q2-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "print(sum([x for x in range(6) if ___]))",
+      "lang": "python",
+      "options": [
+       "x % 2 == 0",
+       "x < 3",
+       "x % 3 == 0",
+       "x > 4",
+       "x % 2 == 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: x > 4"
+     },
+     {
+      "id": "python-i-q2-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x, y=3, z=1):\n    return x * y + z\n\nprint(f(5), f(5, z=3), f(5, 5))",
+      "lang": "python",
+      "options": [
+       "17 18 26",
+       "16 18 26",
+       "16 18 25",
+       "15 18 26",
+       "9 18 26"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ad ilə ötürülən arqument (z=...) yalnız həmin parametri dəyişir. Düzgün cavab: 16 18 26"
+     },
+     {
+      "id": "python-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"good morning\"\nt = s.replace(\" \", \"_\", 1)\nprint(t, s.count(\" \"))",
+      "lang": "python",
+      "options": [
+       "good morning 1",
+       "good_morning 3",
+       "good_morning 0",
+       "good_morning 1",
+       "good_morning 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: good_morning 1"
+     },
+     {
+      "id": "python-i-q2-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"hello world\"\nt = s.replace(\"a\", \"@\", 1)\nprint(t, s.count(\"a\"))",
+      "lang": "python",
+      "options": [
+       "hello world 0",
+       "hello world -2",
+       "hello world -1",
+       "hello world 1",
+       "hello world 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: hello world 0"
+     },
+     {
+      "id": "python-i-q2-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 12):\n    if i % 3 == 0:\n        continue\n    if i > 7:\n        break\n    t += i\nprint(t)",
+      "lang": "python",
+      "answer": "19",
+      "explanation": "Düzgün cavab: 19"
+     },
+     {
+      "id": "python-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x, y=2, z=1):\n    return x * y + z\n\nprint(f(3), f(3, z=2), f(3, 3))",
+      "lang": "python",
+      "options": [
+       "6 8 10",
+       "8 8 10",
+       "7 9 10",
+       "7 8 9",
+       "7 8 10"
+      ],
+      "correctIndex": 4,
+      "explanation": "Ad ilə ötürülən arqument (z=...) yalnız həmin parametri dəyişir. Düzgün cavab: 7 8 10"
+     },
+     {
+      "id": "python-i-q2-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a, b, c = 9, 3, 5\na, b = b, a + c\nc = a - b\nprint(a, b, c)",
+      "lang": "python",
+      "answer": "3 14 -11",
+      "explanation": "a, b = b, a + c ifadəsində sağ tərəf əvvəlcə tam hesablanır. Düzgün cavab: 3 14 -11"
+     },
+     {
+      "id": "python-i-q2-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "d = {}\nfor ch in \"mississippi\":\n    d[ch] = d.get(ch, 0) + 1\nprint(len(d), max(d.values()))",
+      "lang": "python",
+      "options": [
+       "4 1",
+       "5 4",
+       "4 4",
+       "11 1",
+       "4 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "d.get(ch, 0) açar yoxdursa 0 qaytarır. Düzgün cavab: 4 4"
+     },
+     {
+      "id": "python-i-q2-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "lambda x: x * 2 nədir?",
+      "options": [
+       "siyahı",
+       "generator",
+       "sinif",
+       "lüğət",
+       "adsız (anonim) funksiya"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: adsız (anonim) funksiya"
+     }
+    ],
+    [
+     {
+      "id": "python-i-q3-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı modul təsadüfi ədədlər üçündür?",
+      "options": [
+       "os",
+       "math",
+       "random",
+       "rand",
+       "sys"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: random"
+     },
+     {
+      "id": "python-i-q3-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "d = {\"a\": 1, \"b\": 17}\nd[\"c\"] = d.get(\"c\", 0) + d.get(\"a\")\nd[\"a\"] += 1\nprint(sum(d.values()))",
+      "lang": "python",
+      "answer": "20",
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "python-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "res = [x * x for x in range(9) if x % 2 == 0]\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[0, 4, 16, 36, 64]",
+       "[4, 16, 36, 64]",
+       "[1, 9, 25, 49]",
+       "[0, 4, 8, 12, 16]",
+       "[0, 2, 4, 6, 8]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: [0, 4, 16, 36, 64]"
+     },
+     {
+      "id": "python-i-q3-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x, y=2, z=1):\n    return x * y + z\n\nprint(f(5), f(5, z=2), f(5, 5))",
+      "lang": "python",
+      "answer": "11 12 26",
+      "explanation": "Ad ilə ötürülən arqument (z=...) yalnız həmin parametri dəyişir. Düzgün cavab: 11 12 26"
+     },
+     {
+      "id": "python-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = list(range(0, 12))\nprint(a[1::3])",
+      "lang": "python",
+      "options": [
+       "[1]",
+       "[1, 2]",
+       "[2, 5, 8, 11]",
+       "[2, 4, 7, 10]",
+       "[1, 4, 7, 10]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: [1, 4, 7, 10]"
+     },
+     {
+      "id": "python-i-q3-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 12):\n    if i % 3 == 0:\n        continue\n    if i > 5:\n        break\n    t += i\nprint(t)",
+      "lang": "python",
+      "answer": "12",
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "python-i-q3-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a, b, c = 3, 15, 16\na, b = b, a + c\nc = a - b\nprint(a, b, c)",
+      "lang": "python",
+      "answer": "15 19 -4",
+      "explanation": "a, b = b, a + c ifadəsində sağ tərəf əvvəlcə tam hesablanır. Düzgün cavab: 15 19 -4"
+     },
+     {
+      "id": "python-i-q3-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "d = {}\nfor ch in \"programming\":\n    d[ch] = d.get(ch, 0) + 1\nprint(len(d), max(d.values()))",
+      "lang": "python",
+      "options": [
+       "8 2",
+       "8 1",
+       "8 3",
+       "9 2",
+       "11 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "d.get(ch, 0) açar yoxdursa 0 qaytarır. Düzgün cavab: 8 2"
+     },
+     {
+      "id": "python-i-q3-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "d = {}\nfor ch in \"kakadu\":\n    d[ch] = d.get(ch, 0) + 1\nprint(len(d), max(d.values()))",
+      "lang": "python",
+      "options": [
+       "4 3",
+       "6 1",
+       "5 2",
+       "4 1",
+       "4 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "d.get(ch, 0) açar yoxdursa 0 qaytarır. Düzgün cavab: 4 2"
+     },
+     {
+      "id": "python-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = list(range(3, 13))\nprint(a[1::-1])",
+      "lang": "python",
+      "options": [
+       "[4, 3]",
+       "[4, 5, 6, 7, 8, 9, 10, 11, 12]",
+       "[4, 5, 6, 7, 8, 9, 10, 11]",
+       "[5, 3]",
+       "[5, 4, 3]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: [4, 3]"
+     },
+     {
+      "id": "python-i-q3-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 11):\n    if i % 3 == 0:\n        continue\n    if i > 6:\n        break\n    t += i\nprint(t)",
+      "lang": "python",
+      "options": [
+       "12",
+       "3",
+       "13",
+       "11",
+       "37"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "python-i-q3-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [1, 4, 6, 7, 9]\nb = [1, 5, 7, 8, 9]\nprint(sorted(set(a) - set(b)))",
+      "lang": "python",
+      "options": [
+       "[1, 4, 5, 6, 7, 8, 9]",
+       "[4, 6]",
+       "[5, 8]",
+       "[1, 7, 9]",
+       "[4, 5, 6, 8]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [4, 6]"
+     },
+     {
+      "id": "python-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «Python Code» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"python Code\"\nprint(s.___())",
+      "lang": "python",
+      "options": [
+       "upper",
+       "swapcase",
+       "title",
+       "lower",
+       "capitalize"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: title"
+     },
+     {
+      "id": "python-i-q3-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "names = ['Nigar', 'Murad', 'Ali']\nscores = [53, 55, 75]\nfor i, (n, s) in enumerate(zip(names, scores), 0):\n    if s == max(scores):\n        print(i, n)",
+      "lang": "python",
+      "options": [
+       "2 Murad",
+       "2 Ali",
+       "2 75",
+       "2 Nigar",
+       "3 Ali"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2 Ali"
+     },
+     {
+      "id": "python-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "d = {}\nfor ch in \"abracadabra\":\n    d[ch] = d.get(ch, 0) + 1\nprint(len(d), max(d.values()))",
+      "lang": "python",
+      "options": [
+       "5 1",
+       "6 5",
+       "5 6",
+       "5 5",
+       "11 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "d.get(ch, 0) açar yoxdursa 0 qaytarır. Düzgün cavab: 5 5"
+     },
+     {
+      "id": "python-i-q3-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda çap olunan sətirlər ardıcıl olaraq hansıdır? (sətirlər boşluqla ayrılıb)",
+      "code": "a = [4, 8, 6]\ntry:\n    x = a[5] // 0\n    print(\"ok\", x)\nexcept ZeroDivisionError:\n    print(\"zero\")\nexcept IndexError:\n    print(\"index\")\nfinally:\n    print(\"end\")",
+      "lang": "python",
+      "options": [
+       "ok end",
+       "zero end",
+       "end",
+       "zero",
+       "index end"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: index end"
+     },
+     {
+      "id": "python-i-q3-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "d = {\"a\": 8, \"b\": 16}\nd[\"c\"] = d.get(\"c\", 0) + d.get(\"a\")\nd[\"a\"] += 1\nprint(sum(d.values()))",
+      "lang": "python",
+      "answer": "33",
+      "explanation": "Düzgün cavab: 33"
+     },
+     {
+      "id": "python-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "res = [x * x for x in range(8) if x % 3 == 0]\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[0, 9, 36]",
+       "[0, 3, 6]",
+       "[0, 6, 12]",
+       "[1, 4, 16, 25, 49]",
+       "[9, 36]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: [0, 9, 36]"
+     },
+     {
+      "id": "python-i-q3-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "d = {}\nfor ch in \"lallala\":\n    d[ch] = d.get(ch, 0) + 1\nprint(len(d), max(d.values()))",
+      "lang": "python",
+      "options": [
+       "3 4",
+       "2 1",
+       "7 1",
+       "2 5",
+       "2 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "d.get(ch, 0) açar yoxdursa 0 qaytarır. Düzgün cavab: 2 4"
+     },
+     {
+      "id": "python-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = list(range(3, 13))\nprint(a[2::-1])",
+      "lang": "python",
+      "options": [
+       "[5, 6, 7, 8, 9, 10, 11, 12]",
+       "[5, 4, 3]",
+       "[6, 4, 3]",
+       "[6, 5, 4, 3]",
+       "[5, 6, 7, 8, 9, 10, 11]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [5, 4, 3]"
+     }
+    ],
+    [
+     {
+      "id": "python-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda çap olunan sətirlər ardıcıl olaraq hansıdır? (sətirlər boşluqla ayrılıb)",
+      "code": "a = [2, 3, 5]\ntry:\n    x = a[5] // 5\n    print(\"ok\", x)\nexcept ZeroDivisionError:\n    print(\"zero\")\nexcept IndexError:\n    print(\"index\")\nfinally:\n    print(\"end\")",
+      "lang": "python",
+      "options": [
+       "zero end",
+       "end",
+       "zero",
+       "index end",
+       "ok end"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: index end"
+     },
+     {
+      "id": "python-i-q4-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a, b, c = 5, 12, 11\na, b = b, a + c\nc = a - b\nprint(a, b, c)",
+      "lang": "python",
+      "options": [
+       "12 17 -4",
+       "12 16 -4",
+       "13 16 -4",
+       "12 16 4",
+       "12 23 -11"
+      ],
+      "correctIndex": 1,
+      "explanation": "a, b = b, a + c ifadəsində sağ tərəf əvvəlcə tam hesablanır. Düzgün cavab: 12 16 -4"
+     },
+     {
+      "id": "python-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "with open(\"f.txt\") as f: konstruksiyasının əsas üstünlüyü nədir?",
+      "options": [
+       "fayl daha sürətli oxunur",
+       "fayl blokdan çıxanda avtomatik bağlanır",
+       "xəta heç vaxt yaranmır",
+       "fayl yalnız oxumaq üçün kopyalanır",
+       "fayl şifrələnir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: fayl blokdan çıxanda avtomatik bağlanır"
+     },
+     {
+      "id": "python-i-q4-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"a-b-c-d\"\nparts = s.split(\"-\")\nprint(len(parts), parts[-1])",
+      "lang": "python",
+      "options": [
+       "4 d",
+       "3 d",
+       "4 a",
+       "5 d",
+       "1 a-b-c-d"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4 d"
+     },
+     {
+      "id": "python-i-q4-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «12» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "print(sum([x for x in range(8) if ___]))",
+      "lang": "python",
+      "options": [
+       "x % 2 == 0",
+       "x % 2 == 1",
+       "x > 4",
+       "x < 3",
+       "x % 3 == 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: x % 2 == 0"
+     },
+     {
+      "id": "python-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "res = [x * x for x in range(7) if x % 3 == 0]\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[9, 36]",
+       "[0, 9, 36]",
+       "[1, 4, 16, 25]",
+       "[0, 3, 6]",
+       "[0, 6, 12]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [0, 9, 36]"
+     },
+     {
+      "id": "python-i-q4-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 8):\n    if i % 3 == 0:\n        continue\n    if i > 7:\n        break\n    t += i\nprint(t)",
+      "lang": "python",
+      "answer": "19",
+      "explanation": "Düzgün cavab: 19"
+     },
+     {
+      "id": "python-i-q4-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "names = ['Elvin', 'Ali', 'Kamran']\nscores = [66, 69, 75]\nfor i, (n, s) in enumerate(zip(names, scores), 1):\n    if s == max(scores):\n        print(i, n)",
+      "lang": "python",
+      "options": [
+       "3 Kamran",
+       "3 Ali",
+       "4 Kamran",
+       "2 Kamran",
+       "2 Elvin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 Kamran"
+     },
+     {
+      "id": "python-i-q4-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x, y=2, z=1):\n    return x * y + z\n\nprint(f(8), f(8, z=2), f(8, 8))",
+      "lang": "python",
+      "answer": "17 18 65",
+      "explanation": "Ad ilə ötürülən arqument (z=...) yalnız həmin parametri dəyişir. Düzgün cavab: 17 18 65"
+     },
+     {
+      "id": "python-i-q4-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "names = ['Leyla', 'Elvin', 'Aysel']\nscores = [76, 96, 94]\nfor i, (n, s) in enumerate(zip(names, scores), 0):\n    if s == max(scores):\n        print(i, n)",
+      "lang": "python",
+      "options": [
+       "1 Leyla",
+       "1 Elvin",
+       "2 Elvin",
+       "1 96",
+       "1 Aysel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 1 Elvin"
+     },
+     {
+      "id": "python-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda çap olunan sətirlər ardıcıl olaraq hansıdır? (sətirlər boşluqla ayrılıb)",
+      "code": "a = [5, 8, 6]\ntry:\n    x = a[3] // 2\n    print(\"ok\", x)\nexcept ZeroDivisionError:\n    print(\"zero\")\nexcept IndexError:\n    print(\"index\")\nfinally:\n    print(\"end\")",
+      "lang": "python",
+      "options": [
+       "index end",
+       "zero end",
+       "ok end",
+       "zero",
+       "end"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: index end"
+     },
+     {
+      "id": "python-i-q4-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a, b, c = 9, 2, 14\na, b = b, a + c\nc = a - b\nprint(a, b, c)",
+      "lang": "python",
+      "answer": "2 23 -21",
+      "explanation": "a, b = b, a + c ifadəsində sağ tərəf əvvəlcə tam hesablanır. Düzgün cavab: 2 23 -21"
+     },
+     {
+      "id": "python-i-q4-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a, b, c = 7, 14, 15\na, b = b, a + c\nc = a - b\nprint(a, b, c)",
+      "lang": "python",
+      "answer": "14 22 -8",
+      "explanation": "a, b = b, a + c ifadəsində sağ tərəf əvvəlcə tam hesablanır. Düzgün cavab: 14 22 -8"
+     },
+     {
+      "id": "python-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x, y=6, z=1):\n    return x * y + z\n\nprint(f(4), f(4, z=6), f(4, 4))",
+      "lang": "python",
+      "options": [
+       "25 30 16",
+       "25 30 17",
+       "24 30 17",
+       "26 30 17",
+       "11 30 17"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ad ilə ötürülən arqument (z=...) yalnız həmin parametri dəyişir. Düzgün cavab: 25 30 17"
+     },
+     {
+      "id": "python-i-q4-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "c = 0\nfor i in range(3):\n    for j in range(i):\n        c += 1\nprint(c)",
+      "lang": "python",
+      "options": [
+       "9",
+       "4",
+       "3",
+       "2",
+       "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "python-i-q4-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı ifadə a siyahısının dayaz (shallow) surətini yaradır?",
+      "options": [
+       "a.copy()",
+       "a.same()",
+       "a.clone()",
+       "copy(a, deep=True)",
+       "b = a"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: a.copy()"
+     },
+     {
+      "id": "python-i-q4-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda çap olunan sətirlər ardıcıl olaraq hansıdır? (sətirlər boşluqla ayrılıb)",
+      "code": "a = [4, 1, 6]\ntry:\n    x = a[5] // 5\n    print(\"ok\", x)\nexcept ZeroDivisionError:\n    print(\"zero\")\nexcept IndexError:\n    print(\"index\")\nfinally:\n    print(\"end\")",
+      "lang": "python",
+      "options": [
+       "end",
+       "ok end",
+       "zero",
+       "zero end",
+       "index end"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: index end"
+     },
+     {
+      "id": "python-i-q4-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "names = ['Murad', 'Aysel', 'Kamran']\nscores = [56, 97, 66]\nfor i, (n, s) in enumerate(zip(names, scores), 1):\n    if s == max(scores):\n        print(i, n)",
+      "lang": "python",
+      "options": [
+       "1 Kamran",
+       "1 Aysel",
+       "2 Murad",
+       "3 Aysel",
+       "2 Aysel"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 2 Aysel"
+     },
+     {
+      "id": "python-i-q4-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "d = {\"a\": 9, \"b\": 10}\nd[\"c\"] = d.get(\"c\", 0) + d.get(\"a\")\nd[\"a\"] += 1\nprint(sum(d.values()))",
+      "lang": "python",
+      "answer": "29",
+      "explanation": "Düzgün cavab: 29"
+     },
+     {
+      "id": "python-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "names = ['Elvin', 'Leyla', 'Nigar']\nscores = [51, 58, 67]\nfor i, (n, s) in enumerate(zip(names, scores), 1):\n    if s == max(scores):\n        print(i, n)",
+      "lang": "python",
+      "options": [
+       "3 Nigar",
+       "2 Elvin",
+       "3 Leyla",
+       "2 Nigar",
+       "4 Nigar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 Nigar"
+     }
+    ],
+    [
+     {
+      "id": "python-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «18» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "print(sum([x for x in range(8) if ___]))",
+      "lang": "python",
+      "options": [
+       "x > 4",
+       "x % 2 == 0",
+       "x % 2 == 1",
+       "x < 3",
+       "x % 3 == 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: x > 4"
+     },
+     {
+      "id": "python-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı ifadə tuple-ı dəyişdirməyə cəhd edəndə xəta verir?",
+      "options": [
+       "t.count(5)",
+       "t[0] = 5",
+       "t + (5,)",
+       "t * 2",
+       "len(t)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: t[0] = 5"
+     },
+     {
+      "id": "python-i-q5-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 13):\n    if i % 2 == 0:\n        continue\n    if i > 12:\n        break\n    t += i\nprint(t)",
+      "lang": "python",
+      "answer": "36",
+      "explanation": "Düzgün cavab: 36"
+     },
+     {
+      "id": "python-i-q5-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "c = 0\nfor i in range(5):\n    for j in range(i):\n        c += 1\nprint(c)",
+      "lang": "python",
+      "options": [
+       "15",
+       "11",
+       "20",
+       "10",
+       "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 10"
+     },
+     {
+      "id": "python-i-q5-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [3, 5, 6, 8, 9]\nb = [1, 2, 4, 5, 9]\nprint(sorted(set(a) | set(b)))",
+      "lang": "python",
+      "options": [
+       "[1, 2, 4]",
+       "[1, 2, 3, 4, 5, 6, 8, 9]",
+       "[1, 2, 3, 4, 6, 8]",
+       "[3, 6, 8]",
+       "[5, 9]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [1, 2, 3, 4, 5, 6, 8, 9]"
+     },
+     {
+      "id": "python-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a, b, c = 6, 11, 2\na, b = b, a + c\nc = a - b\nprint(a, b, c)",
+      "lang": "python",
+      "options": [
+       "12 8 3",
+       "11 9 3",
+       "11 8 3",
+       "11 8 -3",
+       "11 13 -2"
+      ],
+      "correctIndex": 2,
+      "explanation": "a, b = b, a + c ifadəsində sağ tərəf əvvəlcə tam hesablanır. Düzgün cavab: 11 8 3"
+     },
+     {
+      "id": "python-i-q5-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «26» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "print(sum([x for x in range(9) if ___]))",
+      "lang": "python",
+      "options": [
+       "x < 3",
+       "x > 4",
+       "x % 2 == 1",
+       "x % 2 == 0",
+       "x % 3 == 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: x > 4"
+     },
+     {
+      "id": "python-i-q5-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "c = 0\nfor i in range(4):\n    for j in range(i):\n        c += 1\nprint(c)",
+      "lang": "python",
+      "options": [
+       "16",
+       "6",
+       "12",
+       "7",
+       "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "python-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «hELLO wORLD» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"Hello World\"\nprint(s.___())",
+      "lang": "python",
+      "options": [
+       "capitalize",
+       "upper",
+       "lower",
+       "title",
+       "swapcase"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: swapcase"
+     },
+     {
+      "id": "python-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 8):\n    if i % 2 == 0:\n        continue\n    if i > 6:\n        break\n    t += i\nprint(t)",
+      "lang": "python",
+      "options": [
+       "1",
+       "9",
+       "8",
+       "10",
+       "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "python-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «11» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "print(sum([x for x in range(7) if ___]))",
+      "lang": "python",
+      "options": [
+       "x % 3 == 0",
+       "x % 2 == 1",
+       "x % 2 == 0",
+       "x < 3",
+       "x > 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: x > 4"
+     },
+     {
+      "id": "python-i-q5-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "d = {}\nfor ch in \"banana\":\n    d[ch] = d.get(ch, 0) + 1\nprint(len(d), max(d.values()))",
+      "lang": "python",
+      "options": [
+       "3 1",
+       "4 3",
+       "3 3",
+       "6 1",
+       "3 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "d.get(ch, 0) açar yoxdursa 0 qaytarır. Düzgün cavab: 3 3"
+     },
+     {
+      "id": "python-i-q5-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x, y=3, z=1):\n    return x * y + z\n\nprint(f(2), f(2, z=3), f(2, 2))",
+      "lang": "python",
+      "answer": "7 9 5",
+      "explanation": "Ad ilə ötürülən arqument (z=...) yalnız həmin parametri dəyişir. Düzgün cavab: 7 9 5"
+     },
+     {
+      "id": "python-i-q5-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «3» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "print(sum([x for x in range(7) if ___]))",
+      "lang": "python",
+      "options": [
+       "x < 3",
+       "x % 3 == 0",
+       "x > 4",
+       "x % 2 == 0",
+       "x % 2 == 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: x < 3"
+     },
+     {
+      "id": "python-i-q5-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "t = 0\nfor i in range(1, 9):\n    if i % 3 == 0:\n        continue\n    if i > 7:\n        break\n    t += i\nprint(t)",
+      "lang": "python",
+      "answer": "19",
+      "explanation": "Düzgün cavab: 19"
+     },
+     {
+      "id": "python-i-q5-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a, b, c = 4, 16, 10\na, b = b, a + c\nc = a - b\nprint(a, b, c)",
+      "lang": "python",
+      "answer": "16 14 2",
+      "explanation": "a, b = b, a + c ifadəsində sağ tərəf əvvəlcə tam hesablanır. Düzgün cavab: 16 14 2"
+     },
+     {
+      "id": "python-i-q5-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a, b, c = 7, 5, 4\na, b = b, a + c\nc = a - b\nprint(a, b, c)",
+      "lang": "python",
+      "options": [
+       "5 12 -6",
+       "5 11 6",
+       "6 11 -6",
+       "5 9 -4",
+       "5 11 -6"
+      ],
+      "correctIndex": 4,
+      "explanation": "a, b = b, a + c ifadəsində sağ tərəf əvvəlcə tam hesablanır. Düzgün cavab: 5 11 -6"
+     },
+     {
+      "id": "python-i-q5-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "d = {\"a\": 7, \"b\": 11}\nd[\"c\"] = d.get(\"c\", 0) + d.get(\"a\")\nd[\"a\"] += 1\nprint(sum(d.values()))",
+      "lang": "python",
+      "answer": "26",
+      "explanation": "Düzgün cavab: 26"
+     },
+     {
+      "id": "python-i-q5-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = list(range(0, 11))\nprint(a[3::-2])",
+      "lang": "python",
+      "options": [
+       "[3, 1]",
+       "[3, 4, 5, 6, 7, 8]",
+       "[4, 1]",
+       "[3, 5, 7, 9]",
+       "[4, 2, 0]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: [3, 1]"
+     },
+     {
+      "id": "python-i-q5-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a, b, c = 6, 17, 15\na, b = b, a + c\nc = a - b\nprint(a, b, c)",
+      "lang": "python",
+      "options": [
+       "17 21 4",
+       "17 32 -15",
+       "17 21 -4",
+       "17 22 -4",
+       "18 21 -4"
+      ],
+      "correctIndex": 2,
+      "explanation": "a, b = b, a + c ifadəsində sağ tərəf əvvəlcə tam hesablanır. Düzgün cavab: 17 21 -4"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "python-a-q1-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(s):\n    if len(s) <= 1:\n        return s\n    return f(s[1:]) + s[0]\n\nprint(f(\"alma\"))",
+      "lang": "python",
+      "answer": "amla",
+      "explanation": "Düzgün cavab: amla"
+     },
+     {
+      "id": "python-a-q1-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqramın çıxışı «30» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "def f(n):\n    return 1 if n == 0 else n * f(n - 1)\n\nprint(f(___) // 4)",
+      "lang": "python",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "python-a-q1-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Python-da çoxsaylı varislikdə metod axtarış sırası necə adlanır?",
+      "options": [
+       "PEP",
+       "GIL",
+       "LEGB",
+       "ABC",
+       "MRO"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: MRO"
+     },
+     {
+      "id": "python-a-q1-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(a, *rest, k=1, **kw):\n    return a + sum(rest) * k + len(kw)\n\nprint(f(3, 2, k=2, x=0, y=0))",
+      "lang": "python",
+      "answer": "9",
+      "explanation": "*rest artıq mövqe arqumentlərini, **kw isə adlı arqumentləri toplayır. Düzgün cavab: 9"
+     },
+     {
+      "id": "python-a-q1-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class A:\n    def __init__(self):\n        self.v = 8\n    def get(self):\n        return self.v\n\nclass B(A):\n    def __init__(self):\n        super().__init__()\n        self.v += 7\n    def get(self):\n        return super().get() * 2\n\nx = B()\nprint(x.get(), isinstance(x, A))",
+      "lang": "python",
+      "options": [
+       "30 True",
+       "16 True",
+       "22 True",
+       "30 False",
+       "15 True"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 30 True"
+     },
+     {
+      "id": "python-a-q1-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x):\n    try:\n        return 10 // x\n    except ZeroDivisionError:\n        return -1\n    finally:\n        print(\"F\", end=\" \")\n\nprint(f(0) + f(4))",
+      "lang": "python",
+      "options": [
+       "1",
+       "F F 2",
+       "F 1 F",
+       "F F 1",
+       "F 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "finally bloku return-dən əvvəl hər halda işləyir. Düzgün cavab: F F 1"
+     },
+     {
+      "id": "python-a-q1-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def twice(f):\n    def w(x):\n        return f(f(x))\n    return w\n\n@twice\ndef inc(x):\n    return x * 3 + 1\n\nprint(inc(4))",
+      "lang": "python",
+      "options": [
+       "13",
+       "41",
+       "45",
+       "40",
+       "26"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 40"
+     },
+     {
+      "id": "python-a-q1-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class A:\n    def __init__(self):\n        self.v = 7\n    def get(self):\n        return self.v\n\nclass B(A):\n    def __init__(self):\n        super().__init__()\n        self.v += 2\n    def get(self):\n        return super().get() * 2\n\nx = B()\nprint(x.get(), isinstance(x, A))",
+      "lang": "python",
+      "options": [
+       "14 True",
+       "11 True",
+       "9 True",
+       "18 True",
+       "18 False"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 18 True"
+     },
+     {
+      "id": "python-a-q1-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"hello\"\nprint(s[::-1] == s, s[::2], s[-2::-2])",
+      "lang": "python",
+      "answer": "False hlo le",
+      "explanation": "Düzgün cavab: False hlo le"
+     },
+     {
+      "id": "python-a-q1-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "xs = [3, 1, 7, 0, -3, -9]\nr = list(map(lambda v: v * v, filter(lambda v: v < 0, xs)))\nprint(sum(r), len(r))",
+      "lang": "python",
+      "answer": "90 2",
+      "explanation": "Düzgün cavab: 90 2"
+     },
+     {
+      "id": "python-a-q1-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C:\n    count = 0\n    def __init__(self):\n        C.count += 1\n        self.count = C.count * 2\n\nx = C()\ny = C()\nprint(x.count, y.count, C.count)",
+      "lang": "python",
+      "options": [
+       "2 4 2",
+       "4 4 2",
+       "1 2 2",
+       "3 4 2",
+       "2 2 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 2 4 2"
+     },
+     {
+      "id": "python-a-q1-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(n):\n    if n == 0:\n        return 0\n    return n % 10 + f(n // 10)\n\nprint(f(38016))",
+      "lang": "python",
+      "options": [
+       "20",
+       "19",
+       "18",
+       "16",
+       "17"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "python-a-q1-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [7, 4, 1]\nb = a\nc = a[:]\nb.append(0)\nc.append(9)\nprint(len(a), len(b), len(c))",
+      "lang": "python",
+      "options": [
+       "3 4 4",
+       "5 5 5",
+       "5 4 4",
+       "4 4 5",
+       "4 4 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "b = a eyni obyektə istinaddır; a[:] və ya [[0]*2]*3 kimi hallarda obyektlərin paylaşılmasına diqqət edin. Düzgün cavab: 4 4 4"
+     },
+     {
+      "id": "python-a-q1-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def twice(f):\n    def w(x):\n        return f(f(x))\n    return w\n\n@twice\ndef inc(x):\n    return x * 4 + 1\n\nprint(inc(3))",
+      "lang": "python",
+      "answer": "53",
+      "explanation": "Düzgün cavab: 53"
+     },
+     {
+      "id": "python-a-q1-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "xs = [6, -2, -8, 0, 3, 7]\nr = list(map(lambda v: v * v, filter(lambda v: v < 0, xs)))\nprint(sum(r), len(r))",
+      "lang": "python",
+      "answer": "68 2",
+      "explanation": "Düzgün cavab: 68 2"
+     },
+     {
+      "id": "python-a-q1-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def add(x, items=[]):\n    items.append(x)\n    return items\n\nadd(8)\nprint(len(add(4)), add(12)[-2])",
+      "lang": "python",
+      "options": [
+       "2 8",
+       "2 4",
+       "1 4",
+       "1 12",
+       "3 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Defolt siyahı funksiya təyin olunanda bir dəfə yaradılır və çağırışlar arasında paylaşılır. Düzgün cavab: 2 4"
+     },
+     {
+      "id": "python-a-q1-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(a, *rest, k=1, **kw):\n    return a + sum(rest) * k + len(kw)\n\nprint(f(6, 1, 2, 5, k=2, x=0, y=0))",
+      "lang": "python",
+      "answer": "24",
+      "explanation": "*rest artıq mövqe arqumentlərini, **kw isə adlı arqumentləri toplayır. Düzgün cavab: 24"
+     },
+     {
+      "id": "python-a-q1-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "print(16 | 15)",
+      "lang": "python",
+      "answer": "31",
+      "explanation": "Bit əməliyyatı ədədlərin ikilik yazılışı üzərində aparılır. Düzgün cavab: 31"
+     },
+     {
+      "id": "python-a-q1-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "w = ['telefon', 'istanbul', 'proqram', 'masa']\nd = {x[0]: len(x) for x in w}\nprint(len(d), sum(d.values()))",
+      "lang": "python",
+      "answer": "4 26",
+      "explanation": "Eyni açar təkrarlananda son dəyər saxlanılır. Düzgün cavab: 4 26"
+     },
+     {
+      "id": "python-a-q1-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(a, *rest, k=1, **kw):\n    return a + sum(rest) * k + len(kw)\n\nprint(f(1, 5, 6, k=2, x=0, y=0))",
+      "lang": "python",
+      "options": [
+       "26",
+       "14",
+       "24",
+       "23",
+       "25"
+      ],
+      "correctIndex": 4,
+      "explanation": "*rest artıq mövqe arqumentlərini, **kw isə adlı arqumentləri toplayır. Düzgün cavab: 25"
+     }
+    ],
+    [
+     {
+      "id": "python-a-q2-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"kayak\"\nprint(s[::-1] == s, s[::2], s[-2::-2])",
+      "lang": "python",
+      "answer": "True kyk aa",
+      "explanation": "Düzgün cavab: True kyk aa"
+     },
+     {
+      "id": "python-a-q2-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x):\n    try:\n        return 10 // x\n    except ZeroDivisionError:\n        return -1\n    finally:\n        print(\"F\", end=\" \")\n\nprint(f(0) + f(2))",
+      "lang": "python",
+      "options": [
+       "F 4",
+       "F F 5",
+       "F F 4",
+       "F 4 F",
+       "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "finally bloku return-dən əvvəl hər halda işləyir. Düzgün cavab: F F 4"
+     },
+     {
+      "id": "python-a-q2-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(n):\n    if n == 0:\n        return 0\n    return n % 10 + f(n // 10)\n\nprint(f(30408))",
+      "lang": "python",
+      "answer": "15",
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "python-a-q2-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fs = [lambda x: x + i for i in range(3)]\nprint([f(10) for f in fs])",
+      "lang": "python",
+      "options": [
+       "[10, 11, 12]",
+       "[12, 12, 12]",
+       "[13, 13, 13]",
+       "[13, 12, 12]",
+       "[10, 10, 10]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lambda i dəyişənini çağırış anında oxuyur (gec bağlama); dövr bitəndə i son qiymətindədir. Düzgün cavab: [12, 12, 12]"
+     },
+     {
+      "id": "python-a-q2-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "w = ['kompyuter', 'istanbul', 'baki', 'proqram']\nd = {x[0]: len(x) for x in w}\nprint(len(d), sum(d.values()))",
+      "lang": "python",
+      "answer": "4 28",
+      "explanation": "Eyni açar təkrarlananda son dəyər saxlanılır. Düzgün cavab: 4 28"
+     },
+     {
+      "id": "python-a-q2-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(n):\n    if n <= 1:\n        return 1\n    return f(n - 1) + f(n - 2)\n\nprint(f(6))",
+      "lang": "python",
+      "options": [
+       "13",
+       "12",
+       "8",
+       "14",
+       "21"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "python-a-q2-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(a, *rest, k=1, **kw):\n    return a + sum(rest) * k + len(kw)\n\nprint(f(6, 3, 2, k=2, x=0, y=0))",
+      "lang": "python",
+      "answer": "18",
+      "explanation": "*rest artıq mövqe arqumentlərini, **kw isə adlı arqumentləri toplayır. Düzgün cavab: 18"
+     },
+     {
+      "id": "python-a-q2-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "print(12 & 10)",
+      "lang": "python",
+      "answer": "8",
+      "explanation": "Bit əməliyyatı ədədlərin ikilik yazılışı üzərində aparılır. Düzgün cavab: 8"
+     },
+     {
+      "id": "python-a-q2-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "xs = [-4, 5, -6, 8, 0, 6]\nr = list(map(lambda v: v * v, filter(lambda v: v < 0, xs)))\nprint(sum(r), len(r))",
+      "lang": "python",
+      "answer": "52 2",
+      "explanation": "Düzgün cavab: 52 2"
+     },
+     {
+      "id": "python-a-q2-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «optr» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"computer\"\nprint(s[___])",
+      "lang": "python",
+      "options": [
+       "::2",
+       "::-1",
+       "1::2",
+       "::3",
+       "-1::-2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 1::2"
+     },
+     {
+      "id": "python-a-q2-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def twice(f):\n    def w(x):\n        return f(f(x))\n    return w\n\n@twice\ndef inc(x):\n    return x * 3 + 1\n\nprint(inc(6))",
+      "lang": "python",
+      "options": [
+       "59",
+       "38",
+       "58",
+       "63",
+       "19"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 58"
+     },
+     {
+      "id": "python-a-q2-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 6\ndef outer():\n    x = 9\n    def inner():\n        nonlocal x\n        x += 1\n        return x\n    inner()\n    return x\n\nprint(outer(), x)",
+      "lang": "python",
+      "options": [
+       "10 6",
+       "10 10",
+       "9 6",
+       "10 7",
+       "7 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "nonlocal ən yaxın xarici funksiyanın dəyişənini dəyişir, qlobal x toxunulmaz qalır. Düzgün cavab: 10 6"
+     },
+     {
+      "id": "python-a-q2-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def add(x, items=[]):\n    items.append(x)\n    return items\n\nadd(9)\nprint(len(add(4)), add(13)[-2])",
+      "lang": "python",
+      "options": [
+       "2 9",
+       "1 4",
+       "3 4",
+       "2 4",
+       "1 13"
+      ],
+      "correctIndex": 3,
+      "explanation": "Defolt siyahı funksiya təyin olunanda bir dəfə yaradılır və çağırışlar arasında paylaşılır. Düzgün cavab: 2 4"
+     },
+     {
+      "id": "python-a-q2-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def twice(f):\n    def w(x):\n        return f(f(x))\n    return w\n\n@twice\ndef inc(x):\n    return x * 4 + 1\n\nprint(inc(8))",
+      "lang": "python",
+      "options": [
+       "66",
+       "134",
+       "33",
+       "133",
+       "144"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 133"
+     },
+     {
+      "id": "python-a-q2-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(a, *rest, k=1, **kw):\n    return a + sum(rest) * k + len(kw)\n\nprint(f(3, 5, k=2, x=0, y=0))",
+      "lang": "python",
+      "options": [
+       "10",
+       "15",
+       "13",
+       "18",
+       "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "*rest artıq mövqe arqumentlərini, **kw isə adlı arqumentləri toplayır. Düzgün cavab: 15"
+     },
+     {
+      "id": "python-a-q2-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(n):\n    if n == 0:\n        return 0\n    return n % 10 + f(n // 10)\n\nprint(f(44170))",
+      "lang": "python",
+      "answer": "16",
+      "explanation": "Düzgün cavab: 16"
+     },
+     {
+      "id": "python-a-q2-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def twice(f):\n    def w(x):\n        return f(f(x))\n    return w\n\n@twice\ndef inc(x):\n    return x * 2 + 1\n\nprint(inc(6))",
+      "lang": "python",
+      "answer": "27",
+      "explanation": "Düzgün cavab: 27"
+     },
+     {
+      "id": "python-a-q2-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqramın çıxışı «24» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "def f(n):\n    return 1 if n == 0 else n * f(n - 1)\n\nprint(f(___) // 5)",
+      "lang": "python",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "python-a-q2-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C:\n    count = 0\n    def __init__(self):\n        C.count += 1\n        self.count = C.count * 5\n\nx = C()\ny = C()\nprint(x.count, y.count, C.count)",
+      "lang": "python",
+      "options": [
+       "5 10 2",
+       "5 5 2",
+       "6 10 2",
+       "10 10 2",
+       "1 2 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5 10 2"
+     },
+     {
+      "id": "python-a-q2-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "print(25 >> 1)",
+      "lang": "python",
+      "answer": "12",
+      "explanation": "Bit əməliyyatı ədədlərin ikilik yazılışı üzərində aparılır. Düzgün cavab: 12"
+     }
+    ],
+    [
+     {
+      "id": "python-a-q3-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"racecar\"\nprint(s[::-1] == s, s[::2], s[-2::-2])",
+      "lang": "python",
+      "answer": "True rccr aea",
+      "explanation": "Düzgün cavab: True rccr aea"
+     },
+     {
+      "id": "python-a-q3-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "xs = [3, -7, 1, 8, -3, 9]\nr = list(map(lambda v: v * v, filter(lambda v: v < 0, xs)))\nprint(sum(r), len(r))",
+      "lang": "python",
+      "answer": "58 2",
+      "explanation": "Düzgün cavab: 58 2"
+     },
+     {
+      "id": "python-a-q3-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"noon\"\nprint(s[::-1] == s, s[::2], s[-2::-2])",
+      "lang": "python",
+      "answer": "True no on",
+      "explanation": "Düzgün cavab: True no on"
+     },
+     {
+      "id": "python-a-q3-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x):\n    try:\n        return 10 // x\n    except ZeroDivisionError:\n        return -1\n    finally:\n        print(\"F\", end=\" \")\n\nprint(f(0) + f(1))",
+      "lang": "python",
+      "options": [
+       "F 9",
+       "F 9 F",
+       "F F 9",
+       "9",
+       "F F 10"
+      ],
+      "correctIndex": 2,
+      "explanation": "finally bloku return-dən əvvəl hər halda işləyir. Düzgün cavab: F F 9"
+     },
+     {
+      "id": "python-a-q3-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "m = [[0] * 2] * 3\nm[0][1] = 1\nprint(sum(sum(row) for row in m))",
+      "lang": "python",
+      "options": [
+       "4",
+       "3",
+       "2",
+       "0",
+       "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "b = a eyni obyektə istinaddır; a[:] və ya [[0]*2]*3 kimi hallarda obyektlərin paylaşılmasına diqqət edin. Düzgün cavab: 3"
+     },
+     {
+      "id": "python-a-q3-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fs = [lambda x: x + i for i in range(5)]\nprint([f(10) for f in fs])",
+      "lang": "python",
+      "options": [
+       "[10, 11, 12, 13, 14]",
+       "[10, 10, 10, 10, 10]",
+       "[14, 14, 14, 14, 14]",
+       "[15, 14, 14, 14, 14]",
+       "[15, 15, 15, 15, 15]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lambda i dəyişənini çağırış anında oxuyur (gec bağlama); dövr bitəndə i son qiymətindədir. Düzgün cavab: [14, 14, 14, 14, 14]"
+     },
+     {
+      "id": "python-a-q3-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 8\ndef outer():\n    x = 9\n    def inner():\n        nonlocal x\n        x += 1\n        return x\n    inner()\n    return x\n\nprint(outer(), x)",
+      "lang": "python",
+      "options": [
+       "10 10",
+       "10 9",
+       "9 8",
+       "10 8",
+       "11 8"
+      ],
+      "correctIndex": 3,
+      "explanation": "nonlocal ən yaxın xarici funksiyanın dəyişənini dəyişir, qlobal x toxunulmaz qalır. Düzgün cavab: 10 8"
+     },
+     {
+      "id": "python-a-q3-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "w = ['alma', 'telefon', 'kompyuter', 'baki']\nd = {x[0]: len(x) for x in w}\nprint(len(d), sum(d.values()))",
+      "lang": "python",
+      "answer": "4 24",
+      "explanation": "Eyni açar təkrarlananda son dəyər saxlanılır. Düzgün cavab: 4 24"
+     },
+     {
+      "id": "python-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "print(26 & 12)",
+      "lang": "python",
+      "answer": "8",
+      "explanation": "Bit əməliyyatı ədədlərin ikilik yazılışı üzərində aparılır. Düzgün cavab: 8"
+     },
+     {
+      "id": "python-a-q3-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fs = [lambda x, i=i: x * i for i in range(3)]\nprint(sum(f(2) for f in fs))",
+      "lang": "python",
+      "options": [
+       "12",
+       "6",
+       "8",
+       "7",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "python-a-q3-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C:\n    count = 0\n    def __init__(self):\n        C.count += 1\n        self.count = C.count * 4\n\nx = C()\ny = C()\nprint(x.count, y.count, C.count)",
+      "lang": "python",
+      "options": [
+       "5 8 2",
+       "8 8 2",
+       "1 2 2",
+       "4 8 2",
+       "4 4 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 4 8 2"
+     },
+     {
+      "id": "python-a-q3-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "w = ['dunya', 'telefon', 'kompyuter', 'istanbul']\nd = {x[0]: len(x) for x in w}\nprint(len(d), sum(d.values()))",
+      "lang": "python",
+      "answer": "4 29",
+      "explanation": "Eyni açar təkrarlananda son dəyər saxlanılır. Düzgün cavab: 4 29"
+     },
+     {
+      "id": "python-a-q3-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(x):\n    try:\n        return 10 // x\n    except ZeroDivisionError:\n        return -1\n    finally:\n        print(\"F\", end=\" \")\n\nprint(f(0) + f(5))",
+      "lang": "python",
+      "options": [
+       "F 1 F",
+       "F F 2",
+       "F F 1",
+       "F 1",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "finally bloku return-dən əvvəl hər halda işləyir. Düzgün cavab: F F 1"
+     },
+     {
+      "id": "python-a-q3-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def gen(n):\n    for i in range(n):\n        if i % 2:\n            yield i * i\n\ng = gen(4)\nnext(g)\nprint(list(g))",
+      "lang": "python",
+      "options": [
+       "[3]",
+       "[9]",
+       "[10]",
+       "[1, 9]",
+       "[4]"
+      ],
+      "correctIndex": 1,
+      "explanation": "next(g) ilk dəyəri istehlak edir; list(g) yalnız qalanları alır. Düzgün cavab: [9]"
+     },
+     {
+      "id": "python-a-q3-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(n):\n    if n == 0:\n        return 0\n    return n % 10 + f(n // 10)\n\nprint(f(6748))",
+      "lang": "python",
+      "options": [
+       "24",
+       "23",
+       "27",
+       "25",
+       "26"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 25"
+     },
+     {
+      "id": "python-a-q3-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(n):\n    if n == 0:\n        return 0\n    return n % 10 + f(n // 10)\n\nprint(f(95349))",
+      "lang": "python",
+      "answer": "30",
+      "explanation": "Düzgün cavab: 30"
+     },
+     {
+      "id": "python-a-q3-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «adg» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"abcdefgh\"\nprint(s[___])",
+      "lang": "python",
+      "options": [
+       "::3",
+       "1::2",
+       "::-1",
+       "-1::-2",
+       "::2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: ::3"
+     },
+     {
+      "id": "python-a-q3-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(a, *rest, k=1, **kw):\n    return a + sum(rest) * k + len(kw)\n\nprint(f(4, 5, k=2, x=0, y=0))",
+      "lang": "python",
+      "answer": "16",
+      "explanation": "*rest artıq mövqe arqumentlərini, **kw isə adlı arqumentləri toplayır. Düzgün cavab: 16"
+     },
+     {
+      "id": "python-a-q3-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def twice(f):\n    def w(x):\n        return f(f(x))\n    return w\n\n@twice\ndef inc(x):\n    return x * 4 + 1\n\nprint(inc(6))",
+      "lang": "python",
+      "answer": "101",
+      "explanation": "Düzgün cavab: 101"
+     },
+     {
+      "id": "python-a-q3-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqramın çıxışı «1» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "def f(n):\n    return 1 if n == 0 else n * f(n - 1)\n\nprint(f(___) // 2)",
+      "lang": "python",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     }
+    ],
+    [
+     {
+      "id": "python-a-q4-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "xs = [-1, 7, 2, 8, 5, -2]\nr = list(map(lambda v: v * v, filter(lambda v: v < 0, xs)))\nprint(sum(r), len(r))",
+      "lang": "python",
+      "answer": "5 2",
+      "explanation": "Düzgün cavab: 5 2"
+     },
+     {
+      "id": "python-a-q4-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(a, *rest, k=1, **kw):\n    return a + sum(rest) * k + len(kw)\n\nprint(f(6, 3, 2, 4, k=2, x=0, y=0))",
+      "lang": "python",
+      "options": [
+       "17",
+       "26",
+       "24",
+       "27",
+       "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "*rest artıq mövqe arqumentlərini, **kw isə adlı arqumentləri toplayır. Düzgün cavab: 26"
+     },
+     {
+      "id": "python-a-q4-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "print(8 | 3)",
+      "lang": "python",
+      "answer": "11",
+      "explanation": "Bit əməliyyatı ədədlərin ikilik yazılışı üzərində aparılır. Düzgün cavab: 11"
+     },
+     {
+      "id": "python-a-q4-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(a, *rest, k=1, **kw):\n    return a + sum(rest) * k + len(kw)\n\nprint(f(8, 1, 5, 3, k=2, x=0, y=0))",
+      "lang": "python",
+      "answer": "28",
+      "explanation": "*rest artıq mövqe arqumentlərini, **kw isə adlı arqumentləri toplayır. Düzgün cavab: 28"
+     },
+     {
+      "id": "python-a-q4-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class A:\n    def __init__(self):\n        self.v = 3\n    def get(self):\n        return self.v\n\nclass B(A):\n    def __init__(self):\n        super().__init__()\n        self.v += 6\n    def get(self):\n        return super().get() * 2\n\nx = B()\nprint(x.get(), isinstance(x, A))",
+      "lang": "python",
+      "options": [
+       "9 True",
+       "15 True",
+       "18 False",
+       "18 True",
+       "6 True"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 18 True"
+     },
+     {
+      "id": "python-a-q4-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(s):\n    if len(s) <= 1:\n        return s\n    return f(s[1:]) + s[0]\n\nprint(f(\"baki\"))",
+      "lang": "python",
+      "answer": "ikab",
+      "explanation": "Düzgün cavab: ikab"
+     },
+     {
+      "id": "python-a-q4-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «agrtm» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"algorithm\"\nprint(s[___])",
+      "lang": "python",
+      "options": [
+       "::-1",
+       "-1::-2",
+       "::3",
+       "1::2",
+       "::2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: ::2"
+     },
+     {
+      "id": "python-a-q4-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"abcba\"\nprint(s[::-1] == s, s[::2], s[-2::-2])",
+      "lang": "python",
+      "answer": "True aca bb",
+      "explanation": "Düzgün cavab: True aca bb"
+     },
+     {
+      "id": "python-a-q4-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(a, *rest, k=1, **kw):\n    return a + sum(rest) * k + len(kw)\n\nprint(f(8, 2, 5, k=2, x=0, y=0))",
+      "lang": "python",
+      "answer": "24",
+      "explanation": "*rest artıq mövqe arqumentlərini, **kw isə adlı arqumentləri toplayır. Düzgün cavab: 24"
+     },
+     {
+      "id": "python-a-q4-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [7, 8, 6]\nb = a\nc = a[:]\nb.append(0)\nc.append(9)\nprint(len(a), len(b), len(c))",
+      "lang": "python",
+      "options": [
+       "5 4 4",
+       "5 5 5",
+       "4 4 5",
+       "4 4 4",
+       "3 4 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "b = a eyni obyektə istinaddır; a[:] və ya [[0]*2]*3 kimi hallarda obyektlərin paylaşılmasına diqqət edin. Düzgün cavab: 4 4 4"
+     },
+     {
+      "id": "python-a-q4-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def twice(f):\n    def w(x):\n        return f(f(x))\n    return w\n\n@twice\ndef inc(x):\n    return x * 3 + 1\n\nprint(inc(3))",
+      "lang": "python",
+      "answer": "31",
+      "explanation": "Düzgün cavab: 31"
+     },
+     {
+      "id": "python-a-q4-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fs = [lambda x: x + i for i in range(4)]\nprint([f(10) for f in fs])",
+      "lang": "python",
+      "options": [
+       "[14, 13, 13, 13]",
+       "[10, 10, 10, 10]",
+       "[10, 11, 12, 13]",
+       "[14, 14, 14, 14]",
+       "[13, 13, 13, 13]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Lambda i dəyişənini çağırış anında oxuyur (gec bağlama); dövr bitəndə i son qiymətindədir. Düzgün cavab: [13, 13, 13, 13]"
+     },
+     {
+      "id": "python-a-q4-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqramın çıxışı «60» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "def f(n):\n    return 1 if n == 0 else n * f(n - 1)\n\nprint(f(___) // 2)",
+      "lang": "python",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "python-a-q4-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "w = ['masa', 'kitab', 'kompyuter', 'proqram']\nd = {x[0]: len(x) for x in w}\nprint(len(d), sum(d.values()))",
+      "lang": "python",
+      "answer": "3 20",
+      "explanation": "Eyni açar təkrarlananda son dəyər saxlanılır. Düzgün cavab: 3 20"
+     },
+     {
+      "id": "python-a-q4-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def twice(f):\n    def w(x):\n        return f(f(x))\n    return w\n\n@twice\ndef inc(x):\n    return x * 2 + 1\n\nprint(inc(7))",
+      "lang": "python",
+      "answer": "31",
+      "explanation": "Düzgün cavab: 31"
+     },
+     {
+      "id": "python-a-q4-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «cpe» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "s = \"computer\"\nprint(s[___])",
+      "lang": "python",
+      "options": [
+       "-1::-2",
+       "1::2",
+       "::2",
+       "::3",
+       "::-1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: ::3"
+     },
+     {
+      "id": "python-a-q4-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def gen(n):\n    for i in range(n):\n        if i % 2:\n            yield i * i\n\ng = gen(7)\nnext(g)\nprint(list(g))",
+      "lang": "python",
+      "options": [
+       "[3, 5]",
+       "[4, 16, 36]",
+       "[10, 25]",
+       "[9, 25]",
+       "[1, 9, 25]"
+      ],
+      "correctIndex": 3,
+      "explanation": "next(g) ilk dəyəri istehlak edir; list(g) yalnız qalanları alır. Düzgün cavab: [9, 25]"
+     },
+     {
+      "id": "python-a-q4-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "x = 3\ndef outer():\n    x = 6\n    def inner():\n        nonlocal x\n        x += 1\n        return x\n    inner()\n    return x\n\nprint(outer(), x)",
+      "lang": "python",
+      "options": [
+       "7 7",
+       "7 3",
+       "7 4",
+       "6 3",
+       "4 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "nonlocal ən yaxın xarici funksiyanın dəyişənini dəyişir, qlobal x toxunulmaz qalır. Düzgün cavab: 7 3"
+     },
+     {
+      "id": "python-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "@classmethod ilə təyin olunan metodun ilk parametri nədir?",
+      "options": [
+       "heç nə",
+       "obj",
+       "super",
+       "self",
+       "cls"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: cls"
+     },
+     {
+      "id": "python-a-q4-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fs = [lambda x, i=i: x * i for i in range(4)]\nprint(sum(f(2) for f in fs))",
+      "lang": "python",
+      "options": [
+       "12",
+       "13",
+       "11",
+       "20",
+       "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 12"
+     }
+    ],
+    [
+     {
+      "id": "python-a-q5-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def add(x, items=[]):\n    items.append(x)\n    return items\n\nadd(7)\nprint(len(add(3)), add(10)[-2])",
+      "lang": "python",
+      "options": [
+       "3 3",
+       "1 10",
+       "1 3",
+       "2 7",
+       "2 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Defolt siyahı funksiya təyin olunanda bir dəfə yaradılır və çağırışlar arasında paylaşılır. Düzgün cavab: 2 3"
+     },
+     {
+      "id": "python-a-q5-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(a, *rest, k=1, **kw):\n    return a + sum(rest) * k + len(kw)\n\nprint(f(5, 7, 4, 2, k=2, x=0, y=0))",
+      "lang": "python",
+      "options": [
+       "38",
+       "33",
+       "31",
+       "20",
+       "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "*rest artıq mövqe arqumentlərini, **kw isə adlı arqumentləri toplayır. Düzgün cavab: 33"
+     },
+     {
+      "id": "python-a-q5-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqramın çıxışı «1» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "def f(n):\n    return 1 if n == 0 else n * f(n - 1)\n\nprint(f(___) // 5)",
+      "lang": "python",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "python-a-q5-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class A:\n    def __init__(self):\n        self.v = 6\n    def get(self):\n        return self.v\n\nclass B(A):\n    def __init__(self):\n        super().__init__()\n        self.v += 9\n    def get(self):\n        return super().get() * 2\n\nx = B()\nprint(x.get(), isinstance(x, A))",
+      "lang": "python",
+      "options": [
+       "12 True",
+       "30 True",
+       "30 False",
+       "15 True",
+       "24 True"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 30 True"
+     },
+     {
+      "id": "python-a-q5-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "print(26 & 14)",
+      "lang": "python",
+      "answer": "10",
+      "explanation": "Bit əməliyyatı ədədlərin ikilik yazılışı üzərində aparılır. Düzgün cavab: 10"
+     },
+     {
+      "id": "python-a-q5-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def twice(f):\n    def w(x):\n        return f(f(x))\n    return w\n\n@twice\ndef inc(x):\n    return x * 3 + 1\n\nprint(inc(9))",
+      "lang": "python",
+      "options": [
+       "56",
+       "85",
+       "90",
+       "28",
+       "86"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 85"
+     },
+     {
+      "id": "python-a-q5-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "s = \"level\"\nprint(s[::-1] == s, s[::2], s[-2::-2])",
+      "lang": "python",
+      "answer": "True lvl ee",
+      "explanation": "Düzgün cavab: True lvl ee"
+     },
+     {
+      "id": "python-a-q5-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(a, *rest, k=1, **kw):\n    return a + sum(rest) * k + len(kw)\n\nprint(f(7, 5, k=2, x=0, y=0))",
+      "lang": "python",
+      "answer": "19",
+      "explanation": "*rest artıq mövqe arqumentlərini, **kw isə adlı arqumentləri toplayır. Düzgün cavab: 19"
+     },
+     {
+      "id": "python-a-q5-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqramın çıxışı «40» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "def f(n):\n    return 1 if n == 0 else n * f(n - 1)\n\nprint(f(___) // 3)",
+      "lang": "python",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "python-a-q5-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def f(n):\n    if n == 0:\n        return 0\n    return n % 10 + f(n // 10)\n\nprint(f(6274))",
+      "lang": "python",
+      "answer": "19",
+      "explanation": "Düzgün cavab: 19"
+     },
+     {
+      "id": "python-a-q5-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def twice(f):\n    def w(x):\n        return f(f(x))\n    return w\n\n@twice\ndef inc(x):\n    return x * 4 + 1\n\nprint(inc(2))",
+      "lang": "python",
+      "answer": "37",
+      "explanation": "Düzgün cavab: 37"
+     },
+     {
+      "id": "python-a-q5-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fs = [lambda x, i=i: x * i for i in range(5)]\nprint(sum(f(2) for f in fs))",
+      "lang": "python",
+      "options": [
+       "21",
+       "40",
+       "30",
+       "20",
+       "19"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "python-a-q5-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "functools.lru_cache dekoratoru nə edir?",
+      "options": [
+       "funksiyanı asinxron edir",
+       "funksiyanı yalnız bir dəfə işlədir",
+       "yaddaşı təmizləyir",
+       "funksiyanın nəticələrini arqumentlərə görə yadda saxlayır",
+       "funksiyanı paralel işlədir"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: funksiyanın nəticələrini arqumentlərə görə yadda saxlayır"
+     },
+     {
+      "id": "python-a-q5-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [2, 5, 1]\nb = a\nc = a[:]\nb.append(0)\nc.append(9)\nprint(len(a), len(b), len(c))",
+      "lang": "python",
+      "options": [
+       "3 4 4",
+       "4 4 4",
+       "4 4 5",
+       "5 5 5",
+       "5 4 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "b = a eyni obyektə istinaddır; a[:] və ya [[0]*2]*3 kimi hallarda obyektlərin paylaşılmasına diqqət edin. Düzgün cavab: 4 4 4"
+     },
+     {
+      "id": "python-a-q5-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "w = ['baki', 'kitab', 'proqram', 'telefon']\nd = {x[0]: len(x) for x in w}\nprint(len(d), sum(d.values()))",
+      "lang": "python",
+      "answer": "4 23",
+      "explanation": "Eyni açar təkrarlananda son dəyər saxlanılır. Düzgün cavab: 4 23"
+     },
+     {
+      "id": "python-a-q5-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C:\n    count = 0\n    def __init__(self):\n        C.count += 1\n        self.count = C.count * 3\n\nx = C()\ny = C()\nprint(x.count, y.count, C.count)",
+      "lang": "python",
+      "options": [
+       "3 3 2",
+       "4 6 2",
+       "1 2 2",
+       "3 6 2",
+       "6 6 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3 6 2"
+     },
+     {
+      "id": "python-a-q5-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def gen(n):\n    for i in range(n):\n        if i % 2:\n            yield i * i\n\ng = gen(6)\nnext(g)\nprint(list(g))",
+      "lang": "python",
+      "options": [
+       "[3, 5]",
+       "[4, 16]",
+       "[9, 25]",
+       "[10, 25]",
+       "[1, 9, 25]"
+      ],
+      "correctIndex": 2,
+      "explanation": "next(g) ilk dəyəri istehlak edir; list(g) yalnız qalanları alır. Düzgün cavab: [9, 25]"
+     },
+     {
+      "id": "python-a-q5-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "print(7 >> 2)",
+      "lang": "python",
+      "answer": "1",
+      "explanation": "Bit əməliyyatı ədədlərin ikilik yazılışı üzərində aparılır. Düzgün cavab: 1"
+     },
+     {
+      "id": "python-a-q5-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "xs = [-7, 4, -5, 0, 2, 5]\nr = list(map(lambda v: v * v, filter(lambda v: v < 0, xs)))\nprint(sum(r), len(r))",
+      "lang": "python",
+      "answer": "74 2",
+      "explanation": "Düzgün cavab: 74 2"
+     },
+     {
+      "id": "python-a-q5-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "def gen(n):\n    for i in range(n):\n        if i % 2:\n            yield i * i\n\ng = gen(5)\nnext(g)\nprint(list(g))",
+      "lang": "python",
+      "options": [
+       "[10]",
+       "[9]",
+       "[4, 16]",
+       "[1, 9]",
+       "[3]"
+      ],
+      "correctIndex": 1,
+      "explanation": "next(g) ilk dəyəri istehlak edir; list(g) yalnız qalanları alır. Düzgün cavab: [9]"
+     }
+    ]
+   ]
+  }
+ ]
+}

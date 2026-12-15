@@ -72,6 +72,15 @@ tools/question-gen/        # sual bankının generatorları və validator (bax: 
 - Riyaziyyat cavabları kodla iki dəfə hesablanır: düsturla və müstəqil üsulla (sadalama, koordinatlar, ədədi yoxlama); uyğun gəlməsə generator dayanır. Azərbaycan dilinin fonetik və morfoloji sualları qaydalarla (ahəng qanunu, şəkilçilər) qurulur, qalan dil sualları yoxlanılmış banklardandır. Yayımdan əvvəl fənn müəllimi baxsa yaxşı olar.
 - Sualları dəyişmək üçün JSON-u yox, `tools/question-gen/` skriptlərini dəyişib yenidən işə salın.
 
+## Bacarıq testləri
+
+Proqramlaşdırma dilləri, məntiq və analitik düşünmə üzrə ayrıca bank: `src/data/skills/` (yükləyici `index.ts`).
+10 trek — Python, JavaScript, Java, C++, C#, SQL, HTML, CSS, Məntiq, Analitik düşünmə; hər trekdə 3 səviyyə
+(başlanğıc, orta, irəli) × 5 quiz × 20 sual, cəmi **3000 sual**. Başlanğıc və orta səviyyədə hər quizdə 15 qapalı
+(5 variant) və 5 açıq sual, irəli səviyyədə 10 qapalı və 10 açıq sual var. Açıq suallar kodun nəticəsini və ya
+buraxılmış hissəni soruşur. Kod suallarının cavabları proqramları real icra etməklə alınır və `tools/skills-gen/verify.py`
+ilə ayrıca yoxlanılır — ətraflı: `tools/skills-gen/README.md`.
+
 ## Backend
 
 API `server/index.js`-dədir, xarici paket istifadə etmir. Şifrələr `scrypt` ilə hash olunur, sessiya tokenləri və təsdiq kodları bazada hash kimi saxlanır.

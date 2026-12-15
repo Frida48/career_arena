@@ -1,0 +1,4414 @@
+{
+ "track": "java",
+ "name": "Java",
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "java-b-q1-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int t = 0;\n        for (int i = 3; i < 11; i += 2) {\n            t += i;\n        }\n        System.out.println(t);\n    }\n}",
+      "lang": "java",
+      "answer": "24",
+      "explanation": "Düzgün cavab: 24"
+     },
+     {
+      "id": "java-b-q1-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 2;\n        x += x++ * 2;\n        System.out.println(x);\n    }\n}",
+      "lang": "java",
+      "answer": "6",
+      "explanation": "x++ əvvəl köhnə dəyəri qaytarıb sonra artırır, ++x isə əvvəl artırır. Düzgün cavab: 6"
+     },
+     {
+      "id": "java-b-q1-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı əmr ekrana yazıb yeni sətrə keçir?",
+      "options": [
+       "System.println()",
+       "System.out.print()",
+       "console.log()",
+       "System.out.println()",
+       "print()"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: System.out.println()"
+     },
+     {
+      "id": "java-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «18» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 13, b = 5;\n        System.out.println(a ___ b);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "%",
+       "+",
+       "-",
+       "/",
+       "*"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "java-b-q1-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int v = 1;\n        String s = \"\";\n        switch (v) {\n            case 1: s += \"a\";\n            case 2: s += \"b\"; break;\n            case 3: s += \"c\";\n            default: s += \"d\";\n        }\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "a",
+       "b",
+       "d",
+       "ab",
+       "c"
+      ],
+      "correctIndex": 3,
+      "explanation": "break olmayan case-dən sonra icra növbəti case-ə keçir (fall-through). Düzgün cavab: ab"
+     },
+     {
+      "id": "java-b-q1-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int n = 32, k = 0;\n        while (n > 0) {\n            n /= 2;\n            k++;\n        }\n        System.out.println(k);\n    }\n}",
+      "lang": "java",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "java-b-q1-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int c = 0;\n        for (int i = 0; i ___ 5; i++) {\n            c++;\n        }\n        System.out.println(c);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "==",
+       ">",
+       "<",
+       "<=",
+       ">="
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "java-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 12;\n        if (x > 4) {\n            System.out.println(\"A\");\n        } else if (x > 0) {\n            System.out.println(\"B\");\n        } else if (x == 0) {\n            System.out.println(\"C\");\n        } else {\n            System.out.println(\"D\");\n        }\n    }\n}",
+      "lang": "java",
+      "options": [
+       "D",
+       "C",
+       "B",
+       "AB",
+       "A"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "java-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int t = 0;\n        for (int i = 3; i < 8; i += 2) {\n            t += i;\n        }\n        System.out.println(t);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "10",
+       "15",
+       "16",
+       "14",
+       "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "java-b-q1-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 40;\n        int b = 9;\n        System.out.println(a / b + 5);\n    }\n}",
+      "lang": "java",
+      "answer": "9",
+      "explanation": "İki int-in bölünməsi tam ədəd verir, kəsr hissə atılır. Düzgün cavab: 9"
+     },
+     {
+      "id": "java-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        double d = -2.7;\n        int n = (int) d;\n        char ch = (char) 88;\n        System.out.println(n + \" \" + ch);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "-3 X",
+       "-1 X",
+       "-2 X",
+       "-2 Y",
+       "-2 88"
+      ],
+      "correctIndex": 2,
+      "explanation": "(int) çevrilməsi kəsr hissəni sıfıra doğru atır. Düzgün cavab: -2 X"
+     },
+     {
+      "id": "java-b-q1-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 22;\n        int b = 3;\n        System.out.println(a % b + 4);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "23",
+       "1",
+       "70",
+       "11",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "İki int-in bölünməsi tam ədəd verir, kəsr hissə atılır. Düzgün cavab: 5"
+     },
+     {
+      "id": "java-b-q1-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 6;\n        x += 2;\n        x *= 5;\n        x %= 7;\n        System.out.println(x);\n    }\n}",
+      "lang": "java",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "java-b-q1-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        double d = -2.7;\n        int n = (int) d;\n        char ch = (char) 75;\n        System.out.println(n + \" \" + ch);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "-3 K",
+       "-2 L",
+       "-2 75",
+       "-1 K",
+       "-2 K"
+      ],
+      "correctIndex": 4,
+      "explanation": "(int) çevrilməsi kəsr hissəni sıfıra doğru atır. Düzgün cavab: -2 K"
+     },
+     {
+      "id": "java-b-q1-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 1;\n        int y = x++ + ++x;\n        System.out.println(x + \" \" + y);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "3 3",
+       "4 4",
+       "2 4",
+       "3 4",
+       "3 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "x++ əvvəl köhnə dəyəri qaytarıb sonra artırır, ++x isə əvvəl artırır. Düzgün cavab: 3 4"
+     },
+     {
+      "id": "java-b-q1-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 14;\n        if (x > 10) {\n            System.out.println(\"A\");\n        } else if (x > 9) {\n            System.out.println(\"B\");\n        } else if (x == 9) {\n            System.out.println(\"C\");\n        } else {\n            System.out.println(\"D\");\n        }\n    }\n}",
+      "lang": "java",
+      "options": [
+       "B",
+       "AB",
+       "C",
+       "A",
+       "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "java-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        char c = 'd';\n        c += 4;\n        int n = c - 'a';\n        System.out.println(c + \" \" + n);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "h 5",
+       "h 9",
+       "h 6",
+       "h 7",
+       "h 8"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: h 7"
+     },
+     {
+      "id": "java-b-q1-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 9;\n        double x = a / 2;\n        double y = a / 2.0;\n        System.out.println(x + \" \" + y);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "4.0 4.5",
+       "4.0 4.0",
+       "5.0 4.5",
+       "4.5 4.5",
+       "4 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "a / 2 əvvəlcə tam bölünür, sonra double-a çevrilir; a / 2.0 isə həqiqi bölmədir. Düzgün cavab: 4.0 4.5"
+     },
+     {
+      "id": "java-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"istanbul\";\n        System.out.println(s.length() + \" \" + s.charAt(1));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "10 s",
+       "8 t",
+       "7 s",
+       "8 s",
+       "9 s"
+      ],
+      "correctIndex": 3,
+      "explanation": "substring(a, b) a indeksini daxil edir, b-ni daxil etmir. Düzgün cavab: 8 s"
+     },
+     {
+      "id": "java-b-q1-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(2 + 1 + \"S\");\n    }\n}",
+      "lang": "java",
+      "options": [
+       "S 3",
+       "S21",
+       "S3",
+       "3S",
+       "21S"
+      ],
+      "correctIndex": 3,
+      "explanation": "«+» soldan sağa işləyir: sətirlə rastlaşandan sonra birləşdirmə olur. Düzgün cavab: 3S"
+     }
+    ],
+    [
+     {
+      "id": "java-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 1;\n        int y = x++;\n        y += x--;\n        System.out.println(x + \" \" + y);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "1 3",
+       "1 2",
+       "2 3",
+       "1 4",
+       "0 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "x++ əvvəl köhnə dəyəri qaytarıb sonra artırır, ++x isə əvvəl artırır. Düzgün cavab: 1 3"
+     },
+     {
+      "id": "java-b-q2-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 8;\n        int y = x++;\n        y += x--;\n        System.out.println(x + \" \" + y);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "8 17",
+       "7 17",
+       "8 16",
+       "9 17",
+       "8 18"
+      ],
+      "correctIndex": 0,
+      "explanation": "x++ əvvəl köhnə dəyəri qaytarıb sonra artırır, ++x isə əvvəl artırır. Düzgün cavab: 8 17"
+     },
+     {
+      "id": "java-b-q2-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int t = 0;\n        for (int i = 0; i < 8; i += 2) {\n            t += i;\n        }\n        System.out.println(t);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "4",
+       "12",
+       "13",
+       "20",
+       "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "java-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        char c = 'a';\n        c += 1;\n        int n = c - 'a';\n        System.out.println(c + \" \" + n);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "b 2",
+       "b 1",
+       "b -1",
+       "b 0",
+       "b 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: b 1"
+     },
+     {
+      "id": "java-b-q2-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int n = 35, k = 0;\n        while (n > 0) {\n            n /= 3;\n            k++;\n        }\n        System.out.println(k);\n    }\n}",
+      "lang": "java",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "java-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(\"S\" + (6 + 8));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "S 14",
+       "S14",
+       "S68",
+       "14S",
+       "68S"
+      ],
+      "correctIndex": 1,
+      "explanation": "«+» soldan sağa işləyir: sətirlə rastlaşandan sonra birləşdirmə olur. Düzgün cavab: S14"
+     },
+     {
+      "id": "java-b-q2-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int v = 3;\n        String s = \"\";\n        switch (v) {\n            case 1: s += \"a\";\n            case 2: s += \"b\"; break;\n            case 3: s += \"c\";\n            default: s += \"d\";\n        }\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "c",
+       "b",
+       "a",
+       "cd",
+       "d"
+      ],
+      "correctIndex": 3,
+      "explanation": "break olmayan case-dən sonra icra növbəti case-ə keçir (fall-through). Düzgün cavab: cd"
+     },
+     {
+      "id": "java-b-q2-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[] a = {14, 22, 26, 16, 2};\n        System.out.println(a[4] + a[3] + a.length);\n    }\n}",
+      "lang": "java",
+      "answer": "23",
+      "explanation": "Düzgün cavab: 23"
+     },
+     {
+      "id": "java-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Java mənbə faylı (.java) nəyə kompilyasiya olunur?",
+      "options": [
+       "bayt-koda (.class)",
+       "birbaşa maşın koduna (.exe)",
+       ".jar mətninə",
+       "HTML faylına",
+       "JavaScript koduna"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: bayt-koda (.class)"
+     },
+     {
+      "id": "java-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"kitab\";\n        System.out.println(s.toUpperCase().indexOf(\"B\"));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "3",
+       "5",
+       "-1",
+       "4",
+       "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "substring(a, b) a indeksini daxil edir, b-ni daxil etmir. Düzgün cavab: 4"
+     },
+     {
+      "id": "java-b-q2-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 26;\n        int b = 5;\n        System.out.println(a / b + 9);\n    }\n}",
+      "lang": "java",
+      "answer": "14",
+      "explanation": "İki int-in bölünməsi tam ədəd verir, kəsr hissə atılır. Düzgün cavab: 14"
+     },
+     {
+      "id": "java-b-q2-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «7» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int c = 0;\n        for (int i = 0; i ___ 7; i++) {\n            c++;\n        }\n        System.out.println(c);\n    }\n}",
+      "lang": "java",
+      "options": [
+       ">=",
+       "==",
+       ">",
+       "<=",
+       "<"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "java-b-q2-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int t = 0;\n        for (int i = 0; i < 11; i += 1) {\n            t += i;\n        }\n        System.out.println(t);\n    }\n}",
+      "lang": "java",
+      "answer": "55",
+      "explanation": "Düzgün cavab: 55"
+     },
+     {
+      "id": "java-b-q2-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        double d = 3.99;\n        int n = (int) d;\n        char ch = (char) 87;\n        System.out.println(n + \" \" + ch);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "3 87",
+       "2 W",
+       "3 X",
+       "3 W",
+       "4 W"
+      ],
+      "correctIndex": 3,
+      "explanation": "(int) çevrilməsi kəsr hissəni sıfıra doğru atır. Düzgün cavab: 3 W"
+     },
+     {
+      "id": "java-b-q2-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 29;\n        int b = 5;\n        System.out.println(a / b + 4);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "28",
+       "8",
+       "149",
+       "3",
+       "9"
+      ],
+      "correctIndex": 4,
+      "explanation": "İki int-in bölünməsi tam ədəd verir, kəsr hissə atılır. Düzgün cavab: 9"
+     },
+     {
+      "id": "java-b-q2-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «96» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 16, b = 6;\n        System.out.println(a ___ b);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "-",
+       "/",
+       "*",
+       "+",
+       "%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "java-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        char c = 'd';\n        c += 1;\n        int n = c - 'a';\n        System.out.println(c + \" \" + n);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "e 4",
+       "e 2",
+       "e 3",
+       "e 6",
+       "e 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: e 4"
+     },
+     {
+      "id": "java-b-q2-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 4;\n        x += 9;\n        x *= 2;\n        x %= 7;\n        System.out.println(x);\n    }\n}",
+      "lang": "java",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "java-b-q2-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 10;\n        if (x > 7) {\n            System.out.println(\"A\");\n        } else if (x > 4) {\n            System.out.println(\"B\");\n        } else if (x == 4) {\n            System.out.println(\"C\");\n        } else {\n            System.out.println(\"D\");\n        }\n    }\n}",
+      "lang": "java",
+      "options": [
+       "A",
+       "C",
+       "AB",
+       "B",
+       "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "java-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 25;\n        double x = a / 5;\n        double y = a / 5.0;\n        System.out.println(x + \" \" + y);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "5.0 6.0",
+       "6.0 5.0",
+       "5 5",
+       "5.1 5.0",
+       "5.0 5.0"
+      ],
+      "correctIndex": 4,
+      "explanation": "a / 2 əvvəlcə tam bölünür, sonra double-a çevrilir; a / 2.0 isə həqiqi bölmədir. Düzgün cavab: 5.0 5.0"
+     }
+    ],
+    [
+     {
+      "id": "java-b-q3-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 8;\n        x += 7;\n        x *= 2;\n        x %= 7;\n        System.out.println(x);\n    }\n}",
+      "lang": "java",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "java-b-q3-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 25;\n        int b = 8;\n        System.out.println(a * b + 5);\n    }\n}",
+      "lang": "java",
+      "answer": "205",
+      "explanation": "İki int-in bölünməsi tam ədəd verir, kəsr hissə atılır. Düzgün cavab: 205"
+     },
+     {
+      "id": "java-b-q3-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 16;\n        int b = 5;\n        System.out.println(a * b + 1);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "2",
+       "4",
+       "81",
+       "96",
+       "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "İki int-in bölünməsi tam ədəd verir, kəsr hissə atılır. Düzgün cavab: 81"
+     },
+     {
+      "id": "java-b-q3-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 2;\n        if (x > 14) {\n            System.out.println(\"A\");\n        } else if (x > 2) {\n            System.out.println(\"B\");\n        } else if (x == 2) {\n            System.out.println(\"C\");\n        } else {\n            System.out.println(\"D\");\n        }\n    }\n}",
+      "lang": "java",
+      "options": [
+       "A",
+       "D",
+       "C",
+       "B",
+       "AB"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: C"
+     },
+     {
+      "id": "java-b-q3-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int t = 0;\n        for (int i = 0; i < 11; i += 2) {\n            t += i;\n        }\n        System.out.println(t);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "6",
+       "30",
+       "25",
+       "31",
+       "29"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 30"
+     },
+     {
+      "id": "java-b-q3-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"java\";\n        System.out.println(s.toUpperCase().indexOf(\"V\"));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "1",
+       "4",
+       "2",
+       "-1",
+       "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "substring(a, b) a indeksini daxil edir, b-ni daxil etmir. Düzgün cavab: 2"
+     },
+     {
+      "id": "java-b-q3-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int v = 2;\n        String s = \"\";\n        switch (v) {\n            case 1: s += \"a\";\n            case 2: s += \"b\"; break;\n            case 3: s += \"c\";\n            default: s += \"d\";\n        }\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "a",
+       "b",
+       "ab",
+       "d",
+       "c"
+      ],
+      "correctIndex": 1,
+      "explanation": "break olmayan case-dən sonra icra növbəti case-ə keçir (fall-through). Düzgün cavab: b"
+     },
+     {
+      "id": "java-b-q3-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 30;\n        double x = a / 2;\n        double y = a / 2.0;\n        System.out.println(x + \" \" + y);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "15 15",
+       "16.0 15.0",
+       "15.0 15.0",
+       "15.1 15.0",
+       "15.0 16.0"
+      ],
+      "correctIndex": 2,
+      "explanation": "a / 2 əvvəlcə tam bölünür, sonra double-a çevrilir; a / 2.0 isə həqiqi bölmədir. Düzgün cavab: 15.0 15.0"
+     },
+     {
+      "id": "java-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «4» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int c = 0;\n        for (int i = 0; i ___ 4; i++) {\n            c++;\n        }\n        System.out.println(c);\n    }\n}",
+      "lang": "java",
+      "options": [
+       ">",
+       ">=",
+       "==",
+       "<",
+       "<="
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "java-b-q3-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 1;\n        x += x++ * 2;\n        System.out.println(x);\n    }\n}",
+      "lang": "java",
+      "answer": "3",
+      "explanation": "x++ əvvəl köhnə dəyəri qaytarıb sonra artırır, ++x isə əvvəl artırır. Düzgün cavab: 3"
+     },
+     {
+      "id": "java-b-q3-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int t = 0;\n        for (int i = 1; i < 10; i += 1) {\n            t += i;\n        }\n        System.out.println(t);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "55",
+       "45",
+       "9",
+       "44",
+       "46"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 45"
+     },
+     {
+      "id": "java-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        char c = 'a';\n        c += 2;\n        int n = c - 'a';\n        System.out.println(c + \" \" + n);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "c 2",
+       "c 3",
+       "c 0",
+       "c 1",
+       "c 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: c 2"
+     },
+     {
+      "id": "java-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "char tipinin dəyəri hansı dırnaqlarla yazılır?",
+      "options": [
+       "dırnaqsız: a",
+       "backtick: `a`",
+       "cüt dırnaq: \"a\"",
+       "tək dırnaq: 'a'",
+       "mötərizə: (a)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: tək dırnaq: 'a'"
+     },
+     {
+      "id": "java-b-q3-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int n = 74, k = 0;\n        while (n > 0) {\n            n /= 2;\n            k++;\n        }\n        System.out.println(k);\n    }\n}",
+      "lang": "java",
+      "answer": "7",
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "java-b-q3-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(8 + 6 + \"S\");\n    }\n}",
+      "lang": "java",
+      "options": [
+       "S 14",
+       "S14",
+       "86S",
+       "14S",
+       "S86"
+      ],
+      "correctIndex": 3,
+      "explanation": "«+» soldan sağa işləyir: sətirlə rastlaşandan sonra birləşdirmə olur. Düzgün cavab: 14S"
+     },
+     {
+      "id": "java-b-q3-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(8 + 8 + \"S\");\n    }\n}",
+      "lang": "java",
+      "options": [
+       "S 16",
+       "88S",
+       "16S",
+       "S88",
+       "S16"
+      ],
+      "correctIndex": 2,
+      "explanation": "«+» soldan sağa işləyir: sətirlə rastlaşandan sonra birləşdirmə olur. Düzgün cavab: 16S"
+     },
+     {
+      "id": "java-b-q3-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[] a = {15, 6, 18, 26, 2};\n        System.out.println(a[3] + a[3] + a.length);\n    }\n}",
+      "lang": "java",
+      "answer": "57",
+      "explanation": "Düzgün cavab: 57"
+     },
+     {
+      "id": "java-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «0» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 14, b = 7;\n        System.out.println(a ___ b);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "-",
+       "%",
+       "+",
+       "/",
+       "*"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "java-b-q3-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 4;\n        int y = x++;\n        y += x--;\n        System.out.println(x + \" \" + y);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "5 9",
+       "3 9",
+       "4 8",
+       "4 10",
+       "4 9"
+      ],
+      "correctIndex": 4,
+      "explanation": "x++ əvvəl köhnə dəyəri qaytarıb sonra artırır, ++x isə əvvəl artırır. Düzgün cavab: 4 9"
+     },
+     {
+      "id": "java-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        double d = -2.7;\n        int n = (int) d;\n        char ch = (char) 86;\n        System.out.println(n + \" \" + ch);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "-1 V",
+       "-2 W",
+       "-2 86",
+       "-3 V",
+       "-2 V"
+      ],
+      "correctIndex": 4,
+      "explanation": "(int) çevrilməsi kəsr hissəni sıfıra doğru atır. Düzgün cavab: -2 V"
+     }
+    ],
+    [
+     {
+      "id": "java-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 17;\n        double x = a / 2;\n        double y = a / 2.0;\n        System.out.println(x + \" \" + y);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "8.5 8.5",
+       "9.0 8.5",
+       "8 8",
+       "8.0 8.0",
+       "8.0 8.5"
+      ],
+      "correctIndex": 4,
+      "explanation": "a / 2 əvvəlcə tam bölünür, sonra double-a çevrilir; a / 2.0 isə həqiqi bölmədir. Düzgün cavab: 8.0 8.5"
+     },
+     {
+      "id": "java-b-q4-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı dövr şərti sonda yoxlayır?",
+      "options": [
+       "for-each",
+       "do-while",
+       "for",
+       "while",
+       "switch"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: do-while"
+     },
+     {
+      "id": "java-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 28;\n        int b = 4;\n        System.out.println(a % b + 9);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "33",
+       "121",
+       "9",
+       "2",
+       "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "İki int-in bölünməsi tam ədəd verir, kəsr hissə atılır. Düzgün cavab: 9"
+     },
+     {
+      "id": "java-b-q4-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"telefon\";\n        System.out.println(s.toUpperCase().indexOf(\"F\"));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "6",
+       "5",
+       "4",
+       "-1",
+       "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "substring(a, b) a indeksini daxil edir, b-ni daxil etmir. Düzgün cavab: 4"
+     },
+     {
+      "id": "java-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        double d = 3.99;\n        int n = (int) d;\n        char ch = (char) 66;\n        System.out.println(n + \" \" + ch);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "3 C",
+       "3 B",
+       "4 B",
+       "3 66",
+       "2 B"
+      ],
+      "correctIndex": 1,
+      "explanation": "(int) çevrilməsi kəsr hissəni sıfıra doğru atır. Düzgün cavab: 3 B"
+     },
+     {
+      "id": "java-b-q4-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int v = 4;\n        String s = \"\";\n        switch (v) {\n            case 1: s += \"a\";\n            case 2: s += \"b\"; break;\n            case 3: s += \"c\";\n            default: s += \"d\";\n        }\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "b",
+       "d",
+       "a",
+       "c",
+       "ab"
+      ],
+      "correctIndex": 1,
+      "explanation": "break olmayan case-dən sonra icra növbəti case-ə keçir (fall-through). Düzgün cavab: d"
+     },
+     {
+      "id": "java-b-q4-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «8» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int c = 0;\n        for (int i = 0; i ___ 8; i++) {\n            c++;\n        }\n        System.out.println(c);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "==",
+       ">=",
+       "<=",
+       "<",
+       ">"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "java-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 3;\n        int y = x++;\n        y += x--;\n        System.out.println(x + \" \" + y);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "4 7",
+       "2 7",
+       "3 8",
+       "3 6",
+       "3 7"
+      ],
+      "correctIndex": 4,
+      "explanation": "x++ əvvəl köhnə dəyəri qaytarıb sonra artırır, ++x isə əvvəl artırır. Düzgün cavab: 3 7"
+     },
+     {
+      "id": "java-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(8 + 5 + \"S\");\n    }\n}",
+      "lang": "java",
+      "options": [
+       "S13",
+       "13S",
+       "85S",
+       "S 13",
+       "S85"
+      ],
+      "correctIndex": 1,
+      "explanation": "«+» soldan sağa işləyir: sətirlə rastlaşandan sonra birləşdirmə olur. Düzgün cavab: 13S"
+     },
+     {
+      "id": "java-b-q4-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 14;\n        if (x > 14) {\n            System.out.println(\"A\");\n        } else if (x > 6) {\n            System.out.println(\"B\");\n        } else if (x == 6) {\n            System.out.println(\"C\");\n        } else {\n            System.out.println(\"D\");\n        }\n    }\n}",
+      "lang": "java",
+      "options": [
+       "D",
+       "A",
+       "AB",
+       "B",
+       "C"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: B"
+     },
+     {
+      "id": "java-b-q4-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "double tipli dəyişənin defolt (sahə kimi) dəyəri nədir?",
+      "options": [
+       "0",
+       "undefined",
+       "null",
+       "NaN",
+       "0.0"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 0.0"
+     },
+     {
+      "id": "java-b-q4-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int n = 20, k = 0;\n        while (n > 0) {\n            n /= 3;\n            k++;\n        }\n        System.out.println(k);\n    }\n}",
+      "lang": "java",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "java-b-q4-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 3;\n        x += x++ * 2;\n        System.out.println(x);\n    }\n}",
+      "lang": "java",
+      "answer": "9",
+      "explanation": "x++ əvvəl köhnə dəyəri qaytarıb sonra artırır, ++x isə əvvəl artırır. Düzgün cavab: 9"
+     },
+     {
+      "id": "java-b-q4-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 28;\n        double x = a / 2;\n        double y = a / 2.0;\n        System.out.println(x + \" \" + y);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "15.0 14.0",
+       "14.0 15.0",
+       "14.1 14.0",
+       "14 14",
+       "14.0 14.0"
+      ],
+      "correctIndex": 4,
+      "explanation": "a / 2 əvvəlcə tam bölünür, sonra double-a çevrilir; a / 2.0 isə həqiqi bölmədir. Düzgün cavab: 14.0 14.0"
+     },
+     {
+      "id": "java-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        char c = 'e';\n        c += 1;\n        int n = c - 'a';\n        System.out.println(c + \" \" + n);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "f 3",
+       "f 5",
+       "f 4",
+       "f 6",
+       "f 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: f 5"
+     },
+     {
+      "id": "java-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int t = 0;\n        for (int i = 1; i < 11; i += 3) {\n            t += i;\n        }\n        System.out.println(t);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "22",
+       "15",
+       "23",
+       "4",
+       "21"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 22"
+     },
+     {
+      "id": "java-b-q4-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 18;\n        int b = 7;\n        System.out.println(a % b + 2);\n    }\n}",
+      "lang": "java",
+      "answer": "6",
+      "explanation": "İki int-in bölünməsi tam ədəd verir, kəsr hissə atılır. Düzgün cavab: 6"
+     },
+     {
+      "id": "java-b-q4-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[] a = {16, 4, 21, 26, 15};\n        System.out.println(a[2] + a[4] + a.length);\n    }\n}",
+      "lang": "java",
+      "answer": "41",
+      "explanation": "Düzgün cavab: 41"
+     },
+     {
+      "id": "java-b-q4-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «133» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 19, b = 7;\n        System.out.println(a ___ b);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "%",
+       "-",
+       "+",
+       "/",
+       "*"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "java-b-q4-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int t = 0;\n        for (int i = 1; i < 9; i += 1) {\n            t += i;\n        }\n        System.out.println(t);\n    }\n}",
+      "lang": "java",
+      "answer": "36",
+      "explanation": "Düzgün cavab: 36"
+     }
+    ],
+    [
+     {
+      "id": "java-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        char c = 'b';\n        c += 3;\n        int n = c - 'a';\n        System.out.println(c + \" \" + n);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "e 4",
+       "e 5",
+       "e 2",
+       "e 6",
+       "e 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: e 4"
+     },
+     {
+      "id": "java-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(\"S\" + (2 + 1));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "S3",
+       "S21",
+       "S 3",
+       "3S",
+       "21S"
+      ],
+      "correctIndex": 0,
+      "explanation": "«+» soldan sağa işləyir: sətirlə rastlaşandan sonra birləşdirmə olur. Düzgün cavab: S3"
+     },
+     {
+      "id": "java-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 18;\n        if (x > 12) {\n            System.out.println(\"A\");\n        } else if (x > 3) {\n            System.out.println(\"B\");\n        } else if (x == 3) {\n            System.out.println(\"C\");\n        } else {\n            System.out.println(\"D\");\n        }\n    }\n}",
+      "lang": "java",
+      "options": [
+       "C",
+       "AB",
+       "D",
+       "A",
+       "B"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "java-b-q5-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[] a = {8, 25, 6, 24, 2};\n        System.out.println(a[3] + a[0] + a.length);\n    }\n}",
+      "lang": "java",
+      "answer": "37",
+      "explanation": "Düzgün cavab: 37"
+     },
+     {
+      "id": "java-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «33» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 11, b = 3;\n        System.out.println(a ___ b);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "%",
+       "/",
+       "+",
+       "*",
+       "-"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "java-b-q5-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «80» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 20, b = 4;\n        System.out.println(a ___ b);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "+",
+       "-",
+       "*",
+       "%",
+       "/"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "java-b-q5-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 37;\n        int b = 2;\n        System.out.println(a / b + 6);\n    }\n}",
+      "lang": "java",
+      "answer": "24",
+      "explanation": "İki int-in bölünməsi tam ədəd verir, kəsr hissə atılır. Düzgün cavab: 24"
+     },
+     {
+      "id": "java-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Java-da tam ədəd üçün əsas primitiv tip hansıdır?",
+      "options": [
+       "number",
+       "int",
+       "num",
+       "Integer",
+       "integer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: int"
+     },
+     {
+      "id": "java-b-q5-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «9» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int c = 0;\n        for (int i = 0; i ___ 9; i++) {\n            c++;\n        }\n        System.out.println(c);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "==",
+       "<",
+       ">=",
+       "<=",
+       ">"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "java-b-q5-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"telefon\";\n        System.out.println(s.length() + \" \" + s.charAt(1));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "9 e",
+       "8 e",
+       "7 l",
+       "7 e",
+       "6 e"
+      ],
+      "correctIndex": 3,
+      "explanation": "substring(a, b) a indeksini daxil edir, b-ni daxil etmir. Düzgün cavab: 7 e"
+     },
+     {
+      "id": "java-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"baki\";\n        System.out.println(s.toUpperCase().indexOf(\"I\"));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "2",
+       "4",
+       "-1",
+       "5",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "substring(a, b) a indeksini daxil edir, b-ni daxil etmir. Düzgün cavab: 3"
+     },
+     {
+      "id": "java-b-q5-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 38;\n        int b = 2;\n        System.out.println(a % b + 2);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "2",
+       "3",
+       "21",
+       "38",
+       "78"
+      ],
+      "correctIndex": 0,
+      "explanation": "İki int-in bölünməsi tam ədəd verir, kəsr hissə atılır. Düzgün cavab: 2"
+     },
+     {
+      "id": "java-b-q5-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 9;\n        int y = x++;\n        y += x--;\n        System.out.println(x + \" \" + y);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "8 19",
+       "9 20",
+       "9 18",
+       "9 19",
+       "10 19"
+      ],
+      "correctIndex": 3,
+      "explanation": "x++ əvvəl köhnə dəyəri qaytarıb sonra artırır, ++x isə əvvəl artırır. Düzgün cavab: 9 19"
+     },
+     {
+      "id": "java-b-q5-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        double d = 9.01;\n        int n = (int) d;\n        char ch = (char) 66;\n        System.out.println(n + \" \" + ch);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "9 C",
+       "8 B",
+       "9 B",
+       "10 B",
+       "9 66"
+      ],
+      "correctIndex": 2,
+      "explanation": "(int) çevrilməsi kəsr hissəni sıfıra doğru atır. Düzgün cavab: 9 B"
+     },
+     {
+      "id": "java-b-q5-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int t = 0;\n        for (int i = 1; i < 9; i += 3) {\n            t += i;\n        }\n        System.out.println(t);\n    }\n}",
+      "lang": "java",
+      "answer": "12",
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "java-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 17;\n        int b = 7;\n        System.out.println(a % b + 5);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "7",
+       "8",
+       "15",
+       "5",
+       "124"
+      ],
+      "correctIndex": 1,
+      "explanation": "İki int-in bölünməsi tam ədəd verir, kəsr hissə atılır. Düzgün cavab: 8"
+     },
+     {
+      "id": "java-b-q5-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 8;\n        x += x++ * 2;\n        System.out.println(x);\n    }\n}",
+      "lang": "java",
+      "answer": "24",
+      "explanation": "x++ əvvəl köhnə dəyəri qaytarıb sonra artırır, ++x isə əvvəl artırır. Düzgün cavab: 24"
+     },
+     {
+      "id": "java-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 25;\n        double x = a / 2;\n        double y = a / 2.0;\n        System.out.println(x + \" \" + y);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "13.0 12.5",
+       "12.0 12.5",
+       "12.5 12.5",
+       "12 12",
+       "12.0 12.0"
+      ],
+      "correctIndex": 1,
+      "explanation": "a / 2 əvvəlcə tam bölünür, sonra double-a çevrilir; a / 2.0 isə həqiqi bölmədir. Düzgün cavab: 12.0 12.5"
+     },
+     {
+      "id": "java-b-q5-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int t = 0;\n        for (int i = 1; i < 6; i += 1) {\n            t += i;\n        }\n        System.out.println(t);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "16",
+       "14",
+       "5",
+       "21",
+       "15"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "java-b-q5-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = 7;\n        x += 4;\n        x *= 3;\n        x %= 7;\n        System.out.println(x);\n    }\n}",
+      "lang": "java",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "java-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = new ArrayList<>(List.of(11, 1, 26, 7));\n        a.add(1, 41);\n        a.remove(Integer.valueOf(26));\n        a.remove(0);\n        System.out.println(a);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "[1, 7, 41]",
+       "[41, 1, 7]",
+       "[41, 2, 7]",
+       "[42, 1, 7]",
+       "[41, 26, 7]"
+      ],
+      "correctIndex": 1,
+      "explanation": "remove(int) indeksə görə, remove(Object) isə dəyərə görə silir. Düzgün cavab: [41, 1, 7]"
+     },
+     {
+      "id": "java-i-q1-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = new ArrayList<>(List.of(19, 3, 25, 26));\n        a.add(1, 49);\n        a.remove(Integer.valueOf(25));\n        a.remove(0);\n        System.out.println(a);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "[49, 25, 26]",
+       "[50, 3, 26]",
+       "[49, 4, 26]",
+       "[49, 3, 26]",
+       "[3, 26, 49]"
+      ],
+      "correctIndex": 3,
+      "explanation": "remove(int) indeksə görə, remove(Object) isə dəyərə görə silir. Düzgün cavab: [49, 3, 26]"
+     },
+     {
+      "id": "java-i-q1-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Animal {\n    int legs = 8;\n    String sound() { return \"...\"; }\n    String info() { return sound() + legs; }\n}\n\nclass Dog extends Animal {\n    int legs = 4;\n    String sound() { return \"Hav\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Animal x = new Dog();\n        System.out.println(x.info() + \" \" + x.legs);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "Hav4 4",
+       "Hav8 8",
+       "...8 8",
+       "...4 4",
+       "Hav8 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Metodlar dinamik (obyektin real tipinə görə), sahələr isə statik (dəyişənin tipinə görə) seçilir. Düzgün cavab: Hav8 8"
+     },
+     {
+      "id": "java-i-q1-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = new ArrayList<>(List.of(15, 13, 9, 20));\n        a.add(1, 46);\n        a.remove(Integer.valueOf(9));\n        a.remove(0);\n        System.out.println(a);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "[46, 9, 20]",
+       "[47, 13, 20]",
+       "[13, 20, 46]",
+       "[46, 14, 20]",
+       "[46, 13, 20]"
+      ],
+      "correctIndex": 4,
+      "explanation": "remove(int) indeksə görə, remove(Object) isə dəyərə görə silir. Düzgün cavab: [46, 13, 20]"
+     },
+     {
+      "id": "java-i-q1-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "abstract sinif haqqında hansı doğrudur?",
+      "options": [
+       "sahələri ola bilməz",
+       "bütün metodları abstrakt olmalıdır",
+       "konstruktoru ola bilməz",
+       "ondan birbaşa obyekt yaratmaq olmaz",
+       "interface ilə eynidir"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: ondan birbaşa obyekt yaratmaq olmaz"
+     },
+     {
+      "id": "java-i-q1-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = new ArrayList<>(List.of(2, 5, 23, 18));\n        a.add(1, 34);\n        a.remove(Integer.valueOf(23));\n        a.remove(0);\n        System.out.println(a);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "[35, 5, 18]",
+       "[34, 5, 18]",
+       "[5, 18, 34]",
+       "[34, 23, 18]",
+       "[34, 6, 18]"
+      ],
+      "correctIndex": 1,
+      "explanation": "remove(int) indeksə görə, remove(Object) isə dəyərə görə silir. Düzgün cavab: [34, 5, 18]"
+     },
+     {
+      "id": "java-i-q1-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"kitab\");\n        sb.deleteCharAt(3).append(\"!\");\n        System.out.println(sb);\n    }\n}",
+      "lang": "java",
+      "answer": "kitb!",
+      "explanation": "Düzgün cavab: kitb!"
+     },
+     {
+      "id": "java-i-q1-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int c = 0;\n        for (int i = 0; i < 3; i++) {\n            for (int j = i; j < 3; j++) {\n                c++;\n            }\n        }\n        System.out.println(c);\n    }\n}",
+      "lang": "java",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "java-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Animal {\n    int legs = 1;\n    String sound() { return \"...\"; }\n    String info() { return sound() + legs; }\n}\n\nclass Dog extends Animal {\n    int legs = 2;\n    String sound() { return \"Hav\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Animal x = new Dog();\n        System.out.println(x.info() + \" \" + x.legs);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "Hav1 2",
+       "Hav2 2",
+       "Hav1 1",
+       "...2 2",
+       "...1 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Metodlar dinamik (obyektin real tipinə görə), sahələr isə statik (dəyişənin tipinə görə) seçilir. Düzgün cavab: Hav1 1"
+     },
+     {
+      "id": "java-i-q1-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «DATA SCIENCE» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"Data SCIENCE\";\n        System.out.println(s.___);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "toLowerCase()",
+       "isEmpty()",
+       "trim()",
+       "toUpperCase()",
+       "length()"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: toUpperCase()"
+     },
+     {
+      "id": "java-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = new ArrayList<>(List.of(1, 5, 29, 22));\n        a.add(1, 57);\n        a.remove(Integer.valueOf(29));\n        a.remove(0);\n        System.out.println(a);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "[57, 29, 22]",
+       "[57, 5, 22]",
+       "[57, 6, 22]",
+       "[58, 5, 22]",
+       "[5, 22, 57]"
+      ],
+      "correctIndex": 1,
+      "explanation": "remove(int) indeksə görə, remove(Object) isə dəyərə görə silir. Düzgün cavab: [57, 5, 22]"
+     },
+     {
+      "id": "java-i-q1-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int c = 0;\n        for (int i = 0; i < 5; i++) {\n            for (int j = i; j < 5; j++) {\n                c++;\n            }\n        }\n        System.out.println(c);\n    }\n}",
+      "lang": "java",
+      "answer": "15",
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "java-i-q1-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"java\");\n        sb.deleteCharAt(1).append(\"!\");\n        System.out.println(sb);\n    }\n}",
+      "lang": "java",
+      "answer": "jva!",
+      "explanation": "Düzgün cavab: jva!"
+     },
+     {
+      "id": "java-i-q1-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «HELLO WORLD» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"Hello World\";\n        System.out.println(s.___);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "length()",
+       "toUpperCase()",
+       "trim()",
+       "isEmpty()",
+       "toLowerCase()"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: toUpperCase()"
+     },
+     {
+      "id": "java-i-q1-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Animal {\n    int legs = 4;\n    String sound() { return \"...\"; }\n    String info() { return sound() + legs; }\n}\n\nclass Dog extends Animal {\n    int legs = 7;\n    String sound() { return \"Hav\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Animal x = new Dog();\n        System.out.println(x.info() + \" \" + x.legs);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "Hav4 4",
+       "Hav7 7",
+       "...7 7",
+       "Hav4 7",
+       "...4 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Metodlar dinamik (obyektin real tipinə görə), sahələr isə statik (dəyişənin tipinə görə) seçilir. Düzgün cavab: Hav4 4"
+     },
+     {
+      "id": "java-i-q1-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[][] m = new int[3][3];\n        for (int i = 0; i < 3; i++)\n            for (int j = 0; j < 3; j++)\n                m[i][j] = i * j;\n        int s = 0;\n        for (int i = 0; i < 3; i++) s += m[i][3 - 1 - i];\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "answer": "1",
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "java-i-q1-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = new ArrayList<>(List.of(26, 17, 2, 8));\n        a.add(1, 45);\n        a.remove(Integer.valueOf(2));\n        a.remove(0);\n        System.out.println(a);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "[46, 17, 8]",
+       "[45, 2, 8]",
+       "[17, 8, 45]",
+       "[45, 17, 8]",
+       "[45, 18, 8]"
+      ],
+      "correctIndex": 3,
+      "explanation": "remove(int) indeksə görə, remove(Object) isə dəyərə görə silir. Düzgün cavab: [45, 17, 8]"
+     },
+     {
+      "id": "java-i-q1-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Animal {\n    int legs = 7;\n    String sound() { return \"...\"; }\n    String info() { return sound() + legs; }\n}\n\nclass Dog extends Animal {\n    int legs = 5;\n    String sound() { return \"Hav\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Animal x = new Dog();\n        System.out.println(x.info() + \" \" + x.legs);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "...5 5",
+       "Hav7 7",
+       "Hav5 5",
+       "...7 7",
+       "Hav7 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Metodlar dinamik (obyektin real tipinə görə), sahələr isə statik (dəyişənin tipinə görə) seçilir. Düzgün cavab: Hav7 7"
+     },
+     {
+      "id": "java-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 5, b = 5;\n        boolean ok = (b != 0 && a / b > 0) || a == b;\n        System.out.println(ok + \" \" + (ok ? a + b : a - b));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "false false",
+       "true 0",
+       "false 0",
+       "true 10",
+       "true true"
+      ],
+      "correctIndex": 3,
+      "explanation": "&& qısa dövrəlidir: sol tərəf false olsa, sağ tərəf hesablanmır (sıfıra bölmə baş vermir). Düzgün cavab: true 10"
+     },
+     {
+      "id": "java-i-q1-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Animal {\n    int legs = 3;\n    String sound() { return \"...\"; }\n    String info() { return sound() + legs; }\n}\n\nclass Dog extends Animal {\n    int legs = 9;\n    String sound() { return \"Hav\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Animal x = new Dog();\n        System.out.println(x.info() + \" \" + x.legs);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "...3 3",
+       "Hav3 3",
+       "Hav3 9",
+       "...9 9",
+       "Hav9 9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Metodlar dinamik (obyektin real tipinə görə), sahələr isə statik (dəyişənin tipinə görə) seçilir. Düzgün cavab: Hav3 3"
+     }
+    ],
+    [
+     {
+      "id": "java-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"proqram\");\n        sb.reverse().append(7).insert(0, \"#\");\n        System.out.println(sb.toString() + \" \" + sb.length());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "#marqorp7 8",
+       "#marqorp7 9",
+       "#marqorp7 10",
+       "#marqorp8 9",
+       "#marqorp6 9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: #marqorp7 9"
+     },
+     {
+      "id": "java-i-q2-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"alqoritmika\";\n        int c = 0;\n        for (char ch : s.toCharArray()) {\n            if (\"aeiou\".indexOf(ch) >= 0) c++;\n        }\n        System.out.println(c * 10 + s.length());\n    }\n}",
+      "lang": "java",
+      "answer": "61",
+      "explanation": "Düzgün cavab: 61"
+     },
+     {
+      "id": "java-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"kompyuter\");\n        sb.reverse().append(9).insert(0, \"#\");\n        System.out.println(sb.toString() + \" \" + sb.length());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "#retuypmok9 12",
+       "#retuypmok9 11",
+       "#retuypmok8 11",
+       "#retuypmok10 11",
+       "#retuypmok9 10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: #retuypmok9 11"
+     },
+     {
+      "id": "java-i-q2-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"istanbul\");\n        sb.deleteCharAt(2).append(\"!\");\n        System.out.println(sb);\n    }\n}",
+      "lang": "java",
+      "answer": "isanbul!",
+      "explanation": "Düzgün cavab: isanbul!"
+     },
+     {
+      "id": "java-i-q2-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[] arr = {4, 8, 6};\n        String s = \"\";\n        try {\n            s += \"T\";\n            int v = arr[5] / 0;\n            s += v;\n        } catch (ArithmeticException e) {\n            s += \"A\";\n        } catch (ArrayIndexOutOfBoundsException e) {\n            s += \"I\";\n        } finally {\n            s += \"F\";\n        }\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "TIF",
+       "T4F",
+       "TAF",
+       "TF",
+       "AF"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: TIF"
+     },
+     {
+      "id": "java-i-q2-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[] arr = {4, 8, 6};\n        String s = \"\";\n        try {\n            s += \"T\";\n            int v = arr[1] / 0;\n            s += v;\n        } catch (ArithmeticException e) {\n            s += \"A\";\n        } catch (ArrayIndexOutOfBoundsException e) {\n            s += \"I\";\n        } finally {\n            s += \"F\";\n        }\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "AF",
+       "TF",
+       "T4F",
+       "TIF",
+       "TAF"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: TAF"
+     },
+     {
+      "id": "java-i-q2-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Animal {\n    int legs = 2;\n    String sound() { return \"...\"; }\n    String info() { return sound() + legs; }\n}\n\nclass Dog extends Animal {\n    int legs = 7;\n    String sound() { return \"Hav\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Animal x = new Dog();\n        System.out.println(x.info() + \" \" + x.legs);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "Hav2 2",
+       "Hav2 7",
+       "...7 7",
+       "Hav7 7",
+       "...2 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Metodlar dinamik (obyektin real tipinə görə), sahələr isə statik (dəyişənin tipinə görə) seçilir. Düzgün cavab: Hav2 2"
+     },
+     {
+      "id": "java-i-q2-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"server\");\n        sb.reverse().append(6).insert(0, \"#\");\n        System.out.println(sb.toString() + \" \" + sb.length());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "#revres6 8",
+       "#revres6 9",
+       "#revres5 8",
+       "#revres6 7",
+       "#revres7 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: #revres6 8"
+     },
+     {
+      "id": "java-i-q2-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C {\n    static int count = 0;\n    int id;\n    C() {\n        count++;\n        id = count * 5;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        C x = new C();\n        C y = new C();\n        System.out.println(x.id + \" \" + y.id + \" \" + C.count);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "5 11 2",
+       "4 10 2",
+       "5 10 2",
+       "5 10 3",
+       "6 10 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5 10 2"
+     },
+     {
+      "id": "java-i-q2-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"kompyuterlesme\";\n        int c = 0;\n        for (char ch : s.toCharArray()) {\n            if (\"aeiou\".indexOf(ch) >= 0) c++;\n        }\n        System.out.println(c * 10 + s.length());\n    }\n}",
+      "lang": "java",
+      "answer": "64",
+      "explanation": "Düzgün cavab: 64"
+     },
+     {
+      "id": "java-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "this açar sözü nəyə istinad edir?",
+      "options": [
+       "valideyn sinfə",
+       "statik sahələrə",
+       "cari obyektə",
+       "sinfin özünə (obyektə yox)",
+       "main metoduna"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: cari obyektə"
+     },
+     {
+      "id": "java-i-q2-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"istanbul\");\n        sb.reverse().append(8).insert(0, \"#\");\n        System.out.println(sb.toString() + \" \" + sb.length());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "#lubnatsi9 10",
+       "#lubnatsi8 11",
+       "#lubnatsi8 9",
+       "#lubnatsi7 10",
+       "#lubnatsi8 10"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: #lubnatsi8 10"
+     },
+     {
+      "id": "java-i-q2-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Map<Character, Integer> m = new HashMap<>();\n        for (char c : \"lallala\".toCharArray()) {\n            m.put(c, m.getOrDefault(c, 0) + 1);\n        }\n        System.out.println(m.size() + \" \" + Collections.max(m.values()));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "2 3",
+       "3 4",
+       "2 4",
+       "1 4",
+       "2 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 2 4"
+     },
+     {
+      "id": "java-i-q2-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int n = 34, steps = 0;\n        while (n != 1) {\n            n = (n % 2 == 0) ? n / 2 : 3 * n + 1;\n            steps++;\n        }\n        System.out.println(steps);\n    }\n}",
+      "lang": "java",
+      "answer": "13",
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "java-i-q2-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "private sahəyə harada birbaşa müraciət etmək olar?",
+      "options": [
+       "yalnız həmin sinfin içində",
+       "alt siniflərdə",
+       "eyni paketdəki istənilən sinifdə",
+       "hər yerdə",
+       "yalnız main metodunda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: yalnız həmin sinfin içində"
+     },
+     {
+      "id": "java-i-q2-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"kompyuter\");\n        sb.deleteCharAt(3).append(\"!\");\n        System.out.println(sb);\n    }\n}",
+      "lang": "java",
+      "answer": "komyuter!",
+      "explanation": "Düzgün cavab: komyuter!"
+     },
+     {
+      "id": "java-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Checked exception-ı metod necə idarə etməlidir?",
+      "options": [
+       "try-catch ilə tutmalı və ya throws ilə elan etməlidir",
+       "main-də tutulmalıdır",
+       "System.exit çağırmalıdır",
+       "yalnız finally yazmalıdır",
+       "heç nə etməyə ehtiyac yoxdur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: try-catch ilə tutmalı və ya throws ilə elan etməlidir"
+     },
+     {
+      "id": "java-i-q2-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[] arr = {4, 8, 6};\n        String s = \"\";\n        try {\n            s += \"T\";\n            int v = arr[1] / 2;\n            s += v;\n        } catch (ArithmeticException e) {\n            s += \"A\";\n        } catch (ArrayIndexOutOfBoundsException e) {\n            s += \"I\";\n        } finally {\n            s += \"F\";\n        }\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "T4F",
+       "TIF",
+       "TAF",
+       "TF",
+       "AF"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: T4F"
+     },
+     {
+      "id": "java-i-q2-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[] arr = {4, 8, 6};\n        String s = \"\";\n        try {\n            s += \"T\";\n            int v = arr[5] / 2;\n            s += v;\n        } catch (ArithmeticException e) {\n            s += \"A\";\n        } catch (ArrayIndexOutOfBoundsException e) {\n            s += \"I\";\n        } finally {\n            s += \"F\";\n        }\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "AF",
+       "TF",
+       "T4F",
+       "TAF",
+       "TIF"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: TIF"
+     },
+     {
+      "id": "java-i-q2-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"telefon\");\n        sb.reverse().append(7).insert(0, \"#\");\n        System.out.println(sb.toString() + \" \" + sb.length());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "#nofelet7 10",
+       "#nofelet8 9",
+       "#nofelet7 9",
+       "#nofelet7 8",
+       "#nofelet6 9"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: #nofelet7 9"
+     }
+    ],
+    [
+     {
+      "id": "java-i-q3-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Metodun eyni adla, fərqli parametrlərlə təkrar təyin olunması necə adlanır?",
+      "options": [
+       "overriding",
+       "casting",
+       "encapsulation",
+       "inheritance",
+       "overloading"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: overloading"
+     },
+     {
+      "id": "java-i-q3-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 4, b = 3;\n        boolean ok = (b != 0 && a / b > 0) || a == b;\n        System.out.println(ok + \" \" + (ok ? a + b : a - b));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "true true",
+       "false 0",
+       "true 0",
+       "true 7",
+       "false false"
+      ],
+      "correctIndex": 3,
+      "explanation": "&& qısa dövrəlidir: sol tərəf false olsa, sağ tərəf hesablanmır (sıfıra bölmə baş vermir). Düzgün cavab: true 7"
+     },
+     {
+      "id": "java-i-q3-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"informatika\";\n        int c = 0;\n        for (char ch : s.toCharArray()) {\n            if (\"aeiou\".indexOf(ch) >= 0) c++;\n        }\n        System.out.println(c * 10 + s.length());\n    }\n}",
+      "lang": "java",
+      "answer": "61",
+      "explanation": "Düzgün cavab: 61"
+     },
+     {
+      "id": "java-i-q3-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 1, b = 1;\n        boolean ok = (b != 0 && a / b > 0) || a == b;\n        System.out.println(ok + \" \" + (ok ? a + b : a - b));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "false 0",
+       "true true",
+       "true 2",
+       "true 0",
+       "false false"
+      ],
+      "correctIndex": 2,
+      "explanation": "&& qısa dövrəlidir: sol tərəf false olsa, sağ tərəf hesablanmır (sıfıra bölmə baş vermir). Düzgün cavab: true 2"
+     },
+     {
+      "id": "java-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 2, b = 0;\n        boolean ok = (b != 0 && a / b > 0) || a == b;\n        System.out.println(ok + \" \" + (ok ? a + b : a - b));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "false 0",
+       "true 0",
+       "false false",
+       "true true",
+       "false 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "&& qısa dövrəlidir: sol tərəf false olsa, sağ tərəf hesablanmır (sıfıra bölmə baş vermir). Düzgün cavab: false 2"
+     },
+     {
+      "id": "java-i-q3-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «java code» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"java Code\";\n        System.out.println(s.___);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "isEmpty()",
+       "toLowerCase()",
+       "trim()",
+       "length()",
+       "toUpperCase()"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: toLowerCase()"
+     },
+     {
+      "id": "java-i-q3-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int n = 40, steps = 0;\n        while (n != 1) {\n            n = (n % 2 == 0) ? n / 2 : 3 * n + 1;\n            steps++;\n        }\n        System.out.println(steps);\n    }\n}",
+      "lang": "java",
+      "answer": "8",
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "java-i-q3-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 3, b = 0;\n        boolean ok = (b != 0 && a / b > 0) || a == b;\n        System.out.println(ok + \" \" + (ok ? a + b : a - b));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "true true",
+       "false 0",
+       "false 3",
+       "true 0",
+       "false false"
+      ],
+      "correctIndex": 2,
+      "explanation": "&& qısa dövrəlidir: sol tərəf false olsa, sağ tərəf hesablanmır (sıfıra bölmə baş vermir). Düzgün cavab: false 3"
+     },
+     {
+      "id": "java-i-q3-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «data science» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"Data SCIENCE\";\n        System.out.println(s.___);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "trim()",
+       "isEmpty()",
+       "length()",
+       "toUpperCase()",
+       "toLowerCase()"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: toLowerCase()"
+     },
+     {
+      "id": "java-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = new ArrayList<>(List.of(1, 16, 20, 5));\n        a.add(1, 54);\n        a.remove(Integer.valueOf(20));\n        a.remove(0);\n        System.out.println(a);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "[54, 16, 5]",
+       "[54, 20, 5]",
+       "[55, 16, 5]",
+       "[54, 17, 5]",
+       "[16, 5, 54]"
+      ],
+      "correctIndex": 0,
+      "explanation": "remove(int) indeksə görə, remove(Object) isə dəyərə görə silir. Düzgün cavab: [54, 16, 5]"
+     },
+     {
+      "id": "java-i-q3-11",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[] a = {8, 37, 28, 36, 6, 15};\n        int best = 0;\n        for (int i = 1; i < a.length; i++) {\n            if (a[i] > a[best]) best = i;\n        }\n        System.out.println(best * 100 + a[best]);\n    }\n}",
+      "lang": "java",
+      "answer": "137",
+      "explanation": "Düzgün cavab: 137"
+     },
+     {
+      "id": "java-i-q3-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"universitet\";\n        int c = 0;\n        for (char ch : s.toCharArray()) {\n            if (\"aeiou\".indexOf(ch) >= 0) c++;\n        }\n        System.out.println(c * 10 + s.length());\n    }\n}",
+      "lang": "java",
+      "answer": "61",
+      "explanation": "Düzgün cavab: 61"
+     },
+     {
+      "id": "java-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 3, b = 4;\n        boolean ok = (b != 0 && a / b > 0) || a == b;\n        System.out.println(ok + \" \" + (ok ? a + b : a - b));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "true 0",
+       "true true",
+       "false false",
+       "false 0",
+       "false -1"
+      ],
+      "correctIndex": 4,
+      "explanation": "&& qısa dövrəlidir: sol tərəf false olsa, sağ tərəf hesablanmır (sıfıra bölmə baş vermir). Düzgün cavab: false -1"
+     },
+     {
+      "id": "java-i-q3-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «hello world» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"Hello World\";\n        System.out.println(s.___);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "toLowerCase()",
+       "isEmpty()",
+       "toUpperCase()",
+       "length()",
+       "trim()"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: toLowerCase()"
+     },
+     {
+      "id": "java-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Animal {\n    int legs = 8;\n    String sound() { return \"...\"; }\n    String info() { return sound() + legs; }\n}\n\nclass Dog extends Animal {\n    int legs = 7;\n    String sound() { return \"Hav\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Animal x = new Dog();\n        System.out.println(x.info() + \" \" + x.legs);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "Hav8 8",
+       "...7 7",
+       "Hav7 7",
+       "...8 8",
+       "Hav8 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Metodlar dinamik (obyektin real tipinə görə), sahələr isə statik (dəyişənin tipinə görə) seçilir. Düzgün cavab: Hav8 8"
+     },
+     {
+      "id": "java-i-q3-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Animal {\n    int legs = 2;\n    String sound() { return \"...\"; }\n    String info() { return sound() + legs; }\n}\n\nclass Dog extends Animal {\n    int legs = 5;\n    String sound() { return \"Hav\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Animal x = new Dog();\n        System.out.println(x.info() + \" \" + x.legs);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "Hav5 5",
+       "...2 2",
+       "...5 5",
+       "Hav2 2",
+       "Hav2 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Metodlar dinamik (obyektin real tipinə görə), sahələr isə statik (dəyişənin tipinə görə) seçilir. Düzgün cavab: Hav2 2"
+     },
+     {
+      "id": "java-i-q3-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"baki\");\n        sb.reverse().append(4).insert(0, \"#\");\n        System.out.println(sb.toString() + \" \" + sb.length());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "#ikab5 6",
+       "#ikab4 5",
+       "#ikab4 7",
+       "#ikab4 6",
+       "#ikab3 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: #ikab4 6"
+     },
+     {
+      "id": "java-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «9» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"java Code\";\n        System.out.println(s.___);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "trim()",
+       "toLowerCase()",
+       "length()",
+       "toUpperCase()",
+       "isEmpty()"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: length()"
+     },
+     {
+      "id": "java-i-q3-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[][] m = new int[4][4];\n        for (int i = 0; i < 4; i++)\n            for (int j = 0; j < 4; j++)\n                m[i][j] = i * j;\n        int s = 0;\n        for (int i = 0; i < 4; i++) s += m[i][4 - 1 - i];\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "java-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Animal {\n    int legs = 1;\n    String sound() { return \"...\"; }\n    String info() { return sound() + legs; }\n}\n\nclass Dog extends Animal {\n    int legs = 1;\n    String sound() { return \"Hav\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Animal x = new Dog();\n        System.out.println(x.info() + \" \" + x.legs);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "Hav0 1",
+       "Hav1 1",
+       "...1 1",
+       "Hav2 1",
+       "Hav1 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Metodlar dinamik (obyektin real tipinə görə), sahələr isə statik (dəyişənin tipinə görə) seçilir. Düzgün cavab: Hav1 1"
+     }
+    ],
+    [
+     {
+      "id": "java-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Map<Character, Integer> m = new HashMap<>();\n        for (char c : \"abracadabra\".toCharArray()) {\n            m.put(c, m.getOrDefault(c, 0) + 1);\n        }\n        System.out.println(m.size() + \" \" + Collections.max(m.values()));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "5 5",
+       "4 5",
+       "5 4",
+       "5 6",
+       "6 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5 5"
+     },
+     {
+      "id": "java-i-q4-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Map<Character, Integer> m = new HashMap<>();\n        for (char c : \"programming\".toCharArray()) {\n            m.put(c, m.getOrDefault(c, 0) + 1);\n        }\n        System.out.println(m.size() + \" \" + Collections.max(m.values()));\n    }\n}",
+      "lang": "java",
+      "answer": "8 2",
+      "explanation": "Düzgün cavab: 8 2"
+     },
+     {
+      "id": "java-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"alma\");\n        sb.reverse().append(4).insert(0, \"#\");\n        System.out.println(sb.toString() + \" \" + sb.length());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "#amla3 6",
+       "#amla4 5",
+       "#amla5 6",
+       "#amla4 7",
+       "#amla4 6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: #amla4 6"
+     },
+     {
+      "id": "java-i-q4-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Map<Character, Integer> m = new HashMap<>();\n        for (char c : \"kakadu\".toCharArray()) {\n            m.put(c, m.getOrDefault(c, 0) + 1);\n        }\n        System.out.println(m.size() + \" \" + Collections.max(m.values()));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "4 2",
+       "5 2",
+       "4 1",
+       "3 2",
+       "4 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4 2"
+     },
+     {
+      "id": "java-i-q4-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «11» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"Hello World\";\n        System.out.println(s.___);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "isEmpty()",
+       "length()",
+       "trim()",
+       "toUpperCase()",
+       "toLowerCase()"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: length()"
+     },
+     {
+      "id": "java-i-q4-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int n = 17, steps = 0;\n        while (n != 1) {\n            n = (n % 2 == 0) ? n / 2 : 3 * n + 1;\n            steps++;\n        }\n        System.out.println(steps);\n    }\n}",
+      "lang": "java",
+      "answer": "12",
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "java-i-q4-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C {\n    static int count = 0;\n    int id;\n    C() {\n        count++;\n        id = count * 3;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        C x = new C();\n        C y = new C();\n        System.out.println(x.id + \" \" + y.id + \" \" + C.count);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "3 6 3",
+       "3 7 2",
+       "4 6 2",
+       "2 6 2",
+       "3 6 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 3 6 2"
+     },
+     {
+      "id": "java-i-q4-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int n = 30, steps = 0;\n        while (n != 1) {\n            n = (n % 2 == 0) ? n / 2 : 3 * n + 1;\n            steps++;\n        }\n        System.out.println(steps);\n    }\n}",
+      "lang": "java",
+      "answer": "18",
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "java-i-q4-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Map<Character, Integer> m = new HashMap<>();\n        for (char c : \"banana\".toCharArray()) {\n            m.put(c, m.getOrDefault(c, 0) + 1);\n        }\n        System.out.println(m.size() + \" \" + Collections.max(m.values()));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "3 2",
+       "3 3",
+       "3 4",
+       "2 3",
+       "4 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 3 3"
+     },
+     {
+      "id": "java-i-q4-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C {\n    static int count = 0;\n    int id;\n    C() {\n        count++;\n        id = count * 4;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        C x = new C();\n        C y = new C();\n        System.out.println(x.id + \" \" + y.id + \" \" + C.count);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "5 8 2",
+       "3 8 2",
+       "4 8 2",
+       "4 9 2",
+       "4 8 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4 8 2"
+     },
+     {
+      "id": "java-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Animal {\n    int legs = 9;\n    String sound() { return \"...\"; }\n    String info() { return sound() + legs; }\n}\n\nclass Dog extends Animal {\n    int legs = 6;\n    String sound() { return \"Hav\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Animal x = new Dog();\n        System.out.println(x.info() + \" \" + x.legs);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "...9 9",
+       "Hav9 6",
+       "...6 6",
+       "Hav9 9",
+       "Hav6 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Metodlar dinamik (obyektin real tipinə görə), sahələr isə statik (dəyişənin tipinə görə) seçilir. Düzgün cavab: Hav9 9"
+     },
+     {
+      "id": "java-i-q4-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int n = 24, steps = 0;\n        while (n != 1) {\n            n = (n % 2 == 0) ? n / 2 : 3 * n + 1;\n            steps++;\n        }\n        System.out.println(steps);\n    }\n}",
+      "lang": "java",
+      "answer": "10",
+      "explanation": "Düzgün cavab: 10"
+     },
+     {
+      "id": "java-i-q4-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Map<Character, Integer> m = new HashMap<>();\n        for (char c : \"mississippi\".toCharArray()) {\n            m.put(c, m.getOrDefault(c, 0) + 1);\n        }\n        System.out.println(m.size() + \" \" + Collections.max(m.values()));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "4 5",
+       "4 4",
+       "3 4",
+       "4 3",
+       "5 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4 4"
+     },
+     {
+      "id": "java-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C {\n    static int count = 0;\n    int id;\n    C() {\n        count++;\n        id = count * 2;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        C x = new C();\n        C y = new C();\n        System.out.println(x.id + \" \" + y.id + \" \" + C.count);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "1 4 2",
+       "2 5 2",
+       "3 4 2",
+       "2 4 3",
+       "2 4 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 2 4 2"
+     },
+     {
+      "id": "java-i-q4-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 4, b = 5;\n        boolean ok = (b != 0 && a / b > 0) || a == b;\n        System.out.println(ok + \" \" + (ok ? a + b : a - b));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "true 0",
+       "false 0",
+       "true true",
+       "false -1",
+       "false false"
+      ],
+      "correctIndex": 3,
+      "explanation": "&& qısa dövrəlidir: sol tərəf false olsa, sağ tərəf hesablanmır (sıfıra bölmə baş vermir). Düzgün cavab: false -1"
+     },
+     {
+      "id": "java-i-q4-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = new ArrayList<>(List.of(23, 19, 17, 27));\n        a.add(1, 38);\n        a.remove(Integer.valueOf(17));\n        a.remove(0);\n        System.out.println(a);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "[38, 19, 27]",
+       "[39, 19, 27]",
+       "[38, 20, 27]",
+       "[38, 17, 27]",
+       "[19, 27, 38]"
+      ],
+      "correctIndex": 0,
+      "explanation": "remove(int) indeksə görə, remove(Object) isə dəyərə görə silir. Düzgün cavab: [38, 19, 27]"
+     },
+     {
+      "id": "java-i-q4-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"java\");\n        sb.reverse().append(4).insert(0, \"#\");\n        System.out.println(sb.toString() + \" \" + sb.length());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "#avaj5 6",
+       "#avaj4 6",
+       "#avaj4 5",
+       "#avaj4 7",
+       "#avaj3 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: #avaj4 6"
+     },
+     {
+      "id": "java-i-q4-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"dunya\");\n        sb.reverse().append(5).insert(0, \"#\");\n        System.out.println(sb.toString() + \" \" + sb.length());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "#aynud5 6",
+       "#aynud5 7",
+       "#aynud5 8",
+       "#aynud6 7",
+       "#aynud4 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: #aynud5 7"
+     },
+     {
+      "id": "java-i-q4-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C {\n    static int count = 0;\n    int id;\n    C() {\n        count++;\n        id = count * 1;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        C x = new C();\n        C y = new C();\n        System.out.println(x.id + \" \" + y.id + \" \" + C.count);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "2 2 2",
+       "1 3 2",
+       "1 2 3",
+       "0 2 2",
+       "1 2 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 1 2 2"
+     },
+     {
+      "id": "java-i-q4-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[] a = {3, 11, 12, 36, 10, 28};\n        int s = 0;\n        for (int i = 0; i < a.length; i++) {\n            if (a[i] % 2 == 0) s += a[i];\n            else s -= i;\n        }\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "answer": "85",
+      "explanation": "Düzgün cavab: 85"
+     }
+    ],
+    [
+     {
+      "id": "java-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Alt sinifdə valideyn metodunun eyni imza ilə yenidən yazılması necə adlanır?",
+      "options": [
+       "overriding",
+       "boxing",
+       "hiding fields",
+       "overloading",
+       "shadowing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: overriding"
+     },
+     {
+      "id": "java-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 2, b = 5;\n        boolean ok = (b != 0 && a / b > 0) || a == b;\n        System.out.println(ok + \" \" + (ok ? a + b : a - b));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "false 0",
+       "true 0",
+       "false -3",
+       "true true",
+       "false false"
+      ],
+      "correctIndex": 2,
+      "explanation": "&& qısa dövrəlidir: sol tərəf false olsa, sağ tərəf hesablanmır (sıfıra bölmə baş vermir). Düzgün cavab: false -3"
+     },
+     {
+      "id": "java-i-q5-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı açar söz alt sinfin metodu override etməsini qadağan edir?",
+      "options": [
+       "abstract",
+       "private",
+       "sealed-only",
+       "static",
+       "final"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: final"
+     },
+     {
+      "id": "java-i-q5-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Autoboxing nədir?",
+      "options": [
+       "kodun paketlənməsi",
+       "massivin genişlənməsi",
+       "obyektin avtomatik silinməsi",
+       "primitiv tipin avtomatik uyğun sarğı (wrapper) sinfinə çevrilməsi",
+       "sinfin avtomatik yaradılması"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: primitiv tipin avtomatik uyğun sarğı (wrapper) sinfinə çevrilməsi"
+     },
+     {
+      "id": "java-i-q5-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[] a = {11, 15, 20, 19, 21, 2};\n        int best = 0;\n        for (int i = 1; i < a.length; i++) {\n            if (a[i] > a[best]) best = i;\n        }\n        System.out.println(best * 100 + a[best]);\n    }\n}",
+      "lang": "java",
+      "answer": "421",
+      "explanation": "Düzgün cavab: 421"
+     },
+     {
+      "id": "java-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"kitab\");\n        sb.reverse().append(5).insert(0, \"#\");\n        System.out.println(sb.toString() + \" \" + sb.length());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "#batik5 7",
+       "#batik4 7",
+       "#batik5 8",
+       "#batik5 6",
+       "#batik6 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: #batik5 7"
+     },
+     {
+      "id": "java-i-q5-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[] a = {6, 33, 27, 38, 5, 2};\n        int s = 0;\n        for (int i = 0; i < a.length; i++) {\n            if (a[i] % 2 == 0) s += a[i];\n            else s -= i;\n        }\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "answer": "39",
+      "explanation": "Düzgün cavab: 39"
+     },
+     {
+      "id": "java-i-q5-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int[] a = {30, 21, 33, 7, 31, 34};\n        int best = 0;\n        for (int i = 1; i < a.length; i++) {\n            if (a[i] > a[best]) best = i;\n        }\n        System.out.println(best * 100 + a[best]);\n    }\n}",
+      "lang": "java",
+      "answer": "534",
+      "explanation": "Düzgün cavab: 534"
+     },
+     {
+      "id": "java-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s1 = \"java\";\n        String s2 = new String(\"java\");\n        System.out.println(s1.equals(s2) + \" \" + s1.equalsIgnoreCase(s2) + \" \" + (s2 == \"java\"));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "false false false",
+       "false true true",
+       "true true true",
+       "true true false",
+       "false true false"
+      ],
+      "correctIndex": 3,
+      "explanation": "== obyekt istinadlarını, equals isə məzmunu müqayisə edir. Düzgün cavab: true true false"
+     },
+     {
+      "id": "java-i-q5-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int c = 0;\n        for (int i = 0; i < 4; i++) {\n            for (int j = i; j < 4; j++) {\n                c++;\n            }\n        }\n        System.out.println(c);\n    }\n}",
+      "lang": "java",
+      "answer": "10",
+      "explanation": "Düzgün cavab: 10"
+     },
+     {
+      "id": "java-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = new ArrayList<>(List.of(2, 3, 26, 5));\n        a.add(1, 47);\n        a.remove(Integer.valueOf(26));\n        a.remove(0);\n        System.out.println(a);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "[47, 3, 5]",
+       "[47, 4, 5]",
+       "[48, 3, 5]",
+       "[3, 5, 47]",
+       "[47, 26, 5]"
+      ],
+      "correctIndex": 0,
+      "explanation": "remove(int) indeksə görə, remove(Object) isə dəyərə görə silir. Düzgün cavab: [47, 3, 5]"
+     },
+     {
+      "id": "java-i-q5-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı kolleksiya təkrarlanan elementlərə icazə vermir?",
+      "options": [
+       "LinkedList",
+       "HashSet",
+       "ArrayList",
+       "Vector",
+       "Stack"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: HashSet"
+     },
+     {
+      "id": "java-i-q5-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 0, b = 1;\n        boolean ok = (b != 0 && a / b > 0) || a == b;\n        System.out.println(ok + \" \" + (ok ? a + b : a - b));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "false -1",
+       "false false",
+       "false 0",
+       "true true",
+       "true 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "&& qısa dövrəlidir: sol tərəf false olsa, sağ tərəf hesablanmır (sıfıra bölmə baş vermir). Düzgün cavab: false -1"
+     },
+     {
+      "id": "java-i-q5-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «12» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s = \"Data SCIENCE\";\n        System.out.println(s.___);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "toUpperCase()",
+       "trim()",
+       "toLowerCase()",
+       "isEmpty()",
+       "length()"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: length()"
+     },
+     {
+      "id": "java-i-q5-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = new ArrayList<>(List.of(10, 8, 23, 14));\n        a.add(1, 30);\n        a.remove(Integer.valueOf(23));\n        a.remove(0);\n        System.out.println(a);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "[30, 23, 14]",
+       "[31, 8, 14]",
+       "[8, 14, 30]",
+       "[30, 8, 14]",
+       "[30, 9, 14]"
+      ],
+      "correctIndex": 3,
+      "explanation": "remove(int) indeksə görə, remove(Object) isə dəyərə görə silir. Düzgün cavab: [30, 8, 14]"
+     },
+     {
+      "id": "java-i-q5-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "ArrayList ilə massiv (array) arasındakı əsas fərq nədir?",
+      "options": [
+       "ArrayList-in ölçüsü dinamik dəyişir",
+       "fərq yoxdur",
+       "massiv obyekt saxlaya bilməz",
+       "massivin ölçüsü avtomatik artır",
+       "ArrayList primitiv int saxlayır"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: ArrayList-in ölçüsü dinamik dəyişir"
+     },
+     {
+      "id": "java-i-q5-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int a = 0, b = 3;\n        boolean ok = (b != 0 && a / b > 0) || a == b;\n        System.out.println(ok + \" \" + (ok ? a + b : a - b));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "true 0",
+       "false false",
+       "true true",
+       "false -3",
+       "false 0"
+      ],
+      "correctIndex": 3,
+      "explanation": "&& qısa dövrəlidir: sol tərəf false olsa, sağ tərəf hesablanmır (sıfıra bölmə baş vermir). Düzgün cavab: false -3"
+     },
+     {
+      "id": "java-i-q5-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s1 = \"JAVA\";\n        String s2 = new String(\"java\");\n        System.out.println(s1.equals(s2) + \" \" + s1.equalsIgnoreCase(s2) + \" \" + (s2 == \"java\"));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "true true true",
+       "false false false",
+       "false true false",
+       "false true true",
+       "true true false"
+      ],
+      "correctIndex": 2,
+      "explanation": "== obyekt istinadlarını, equals isə məzmunu müqayisə edir. Düzgün cavab: false true false"
+     },
+     {
+      "id": "java-i-q5-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        StringBuilder sb = new StringBuilder(\"alma\");\n        sb.deleteCharAt(3).append(\"!\");\n        System.out.println(sb);\n    }\n}",
+      "lang": "java",
+      "answer": "alm!",
+      "explanation": "Düzgün cavab: alm!"
+     },
+     {
+      "id": "java-i-q5-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        String s1 = \"Java\";\n        String s2 = new String(\"java\");\n        System.out.println(s1.equals(s2) + \" \" + s1.equalsIgnoreCase(s2) + \" \" + (s2 == \"java\"));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "true true false",
+       "false false false",
+       "false true false",
+       "false true true",
+       "true true true"
+      ],
+      "correctIndex": 2,
+      "explanation": "== obyekt istinadlarını, equals isə məzmunu müqayisə edir. Düzgün cavab: false true false"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "java-a-q1-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f() {\n        int x = 2;\n        try {\n            return x;\n        } finally {\n            x += 10;\n        }\n    }\n    static int g() {\n        try {\n            return 2;\n        } finally {\n            return 3;\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f() + \" \" + g());\n    }\n}",
+      "lang": "java",
+      "answer": "2 3",
+      "explanation": "return dəyəri finally-dən əvvəl yadda saxlanılır; finally-dəki return isə onu əvəz edir. Düzgün cavab: 2 3"
+     },
+     {
+      "id": "java-a-q1-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f(int n) {\n        return n == 0 ? 0 : n % 10 + f(n / 10);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(2984));\n    }\n}",
+      "lang": "java",
+      "answer": "23",
+      "explanation": "Düzgün cavab: 23"
+     },
+     {
+      "id": "java-a-q1-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(45 >> 1);\n    }\n}",
+      "lang": "java",
+      "answer": "22",
+      "explanation": "Düzgün cavab: 22"
+     },
+     {
+      "id": "java-a-q1-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(10, 5, 9, 18, 13, 3);\n        int s = a.stream().filter(x -> x % 2 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "424 3",
+      "explanation": "Düzgün cavab: 424 3"
+     },
+     {
+      "id": "java-a-q1-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(-51 >>> 2);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "1073741812",
+       "1073741810",
+       "1073741811",
+       "1073741809",
+       "1073741813"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 1073741811"
+     },
+     {
+      "id": "java-a-q1-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class A {\n    static { System.out.print(\"S\"); }\n    { System.out.print(\"I\"); }\n    A() { System.out.print(\"C\"); }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new A();\n        new A();\n        new A();\n        System.out.println();\n    }\n}",
+      "lang": "java",
+      "options": [
+       "SICICICIC",
+       "SICSICSIC",
+       "SICICIC",
+       "SCICICI",
+       "ICICICS"
+      ],
+      "correctIndex": 2,
+      "explanation": "Statik blok sinif yüklənəndə bir dəfə, nümunə bloku isə hər obyekt yaradılanda konstruktordan əvvəl işləyir. Düzgün cavab: SICICIC"
+     },
+     {
+      "id": "java-a-q1-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(22 >> 2);\n    }\n}",
+      "lang": "java",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "java-a-q1-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(8, 11, 4, 16, 1, 18);\n        int s = a.stream().filter(x -> x % 3 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "324 2",
+       "325 3",
+       "324 4",
+       "323 3",
+       "324 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 324 3"
+     },
+     {
+      "id": "java-a-q1-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(5 ^ 13);\n    }\n}",
+      "lang": "java",
+      "answer": "8",
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "java-a-q1-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f() {\n        int x = 6;\n        try {\n            return x;\n        } finally {\n            x += 10;\n        }\n    }\n    static int g() {\n        try {\n            return 6;\n        } finally {\n            return 7;\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f() + \" \" + g());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "6 7",
+       "5 7",
+       "6 8",
+       "7 7",
+       "6 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "return dəyəri finally-dən əvvəl yadda saxlanılır; finally-dəki return isə onu əvəz edir. Düzgün cavab: 6 7"
+     },
+     {
+      "id": "java-a-q1-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(13 >> 3);\n    }\n}",
+      "lang": "java",
+      "answer": "1",
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "java-a-q1-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f() {\n        int x = 9;\n        try {\n            return x;\n        } finally {\n            x += 10;\n        }\n    }\n    static int g() {\n        try {\n            return 9;\n        } finally {\n            return 10;\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f() + \" \" + g());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "8 10",
+       "10 10",
+       "9 9",
+       "9 11",
+       "9 10"
+      ],
+      "correctIndex": 4,
+      "explanation": "return dəyəri finally-dən əvvəl yadda saxlanılır; finally-dəki return isə onu əvəz edir. Düzgün cavab: 9 10"
+     },
+     {
+      "id": "java-a-q1-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static void change(int[] arr, int x, StringBuilder sb, String s) {\n        arr[0] = 99;\n        x = 99;\n        sb.append(\"!\");\n        s = s + \"!\";\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {6};\n        int x = 6;\n        StringBuilder sb = new StringBuilder(\"a\");\n        String s = \"a\";\n        change(arr, x, sb, s);\n        System.out.println(arr[0] + \" \" + x + \" \" + sb + \" \" + s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "99 99 a! a!",
+       "6 6 a a",
+       "99 99 a a",
+       "99 6 a! a",
+       "99 6 a a"
+      ],
+      "correctIndex": 3,
+      "explanation": "Java dəyərlə ötürür: obyektə istinad kopyalanır, ona görə obyektin içi dəyişə bilər, dəyişənin özü isə yox. Düzgün cavab: 99 6 a! a"
+     },
+     {
+      "id": "java-a-q1-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        Integer x = 128, y = 128;\n        System.out.println((x == y) + \" \" + x.equals(y));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "true",
+       "true false",
+       "false false",
+       "true true",
+       "false true"
+      ],
+      "correctIndex": 4,
+      "explanation": "Integer -128..127 aralığında keşlənir; bu aralıqdan kənarda == fərqli obyektləri müqayisə edir. Düzgün cavab: false true"
+     },
+     {
+      "id": "java-a-q1-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(7, 1, 12, 8, 13, 17);\n        int s = a.stream().filter(x -> x % 2 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "208 3",
+      "explanation": "Düzgün cavab: 208 3"
+     },
+     {
+      "id": "java-a-q1-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(6 & 11);\n    }\n}",
+      "lang": "java",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "java-a-q1-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(11, 19, 1, 2, 12, 9);\n        int s = a.stream().filter(x -> x % 3 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "225 3",
+      "explanation": "Düzgün cavab: 225 3"
+     },
+     {
+      "id": "java-a-q1-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f(int n) {\n        if (n <= 1) return n;\n        return f(n - 1) + f(n - 2);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(6));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "9",
+       "7",
+       "8",
+       "6",
+       "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "java-a-q1-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «Child+Base» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "class Base {\n    String who() { return \"Base\"; }\n}\n\nclass Child extends Base {\n    String who() { return \"Child+\" + ___.who(); }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        System.out.println(new Child().who());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "parent",
+       "this",
+       "Base",
+       "base",
+       "super"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: super"
+     },
+     {
+      "id": "java-a-q1-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface Shape {\n    double area();\n    default String describe() { return \"S\" + (int) area(); }\n}\n\nclass Sq implements Shape {\n    int s;\n    Sq(int s) { this.s = s; }\n    public double area() { return s * s; }\n}\n\nclass Ci implements Shape {\n    public double area() { return 3.5; }\n    public String describe() { return \"C\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Shape[] a = {new Sq(7), new Ci()};\n        String s = \"\";\n        for (Shape x : a) s += x.describe();\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "S49C",
+       "S48C",
+       "S50C",
+       "S47C",
+       "S51C"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: S49C"
+     }
+    ],
+    [
+     {
+      "id": "java-a-q2-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f(int n) {\n        return n == 0 ? 0 : n % 10 + f(n / 10);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(70346));\n    }\n}",
+      "lang": "java",
+      "answer": "20",
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "java-a-q2-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Optional<T> sinfinin əsas məqsədi nədir?",
+      "options": [
+       "kolleksiyaları sıralamaq",
+       "thread-ləri idarə etmək",
+       "primitivləri sarımaq",
+       "istisnaları tutmaq",
+       "dəyərin olmaya biləcəyini açıq ifadə edib null xətalarını azaltmaq"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: dəyərin olmaya biləcəyini açıq ifadə edib null xətalarını azaltmaq"
+     },
+     {
+      "id": "java-a-q2-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(1, 18, 10, 11, 12, 3);\n        int s = a.stream().filter(x -> x % 2 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "568 4",
+      "explanation": "Düzgün cavab: 568 4"
+     },
+     {
+      "id": "java-a-q2-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «6» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "public class Main {\n    static int f(int n) {\n        return n <= 1 ? 1 : n * f(n - 1);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(___) % 7);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "0",
+       "4",
+       "2",
+       "3",
+       "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "java-a-q2-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(2, 15, 17, 1, 5, 4);\n        int s = a.stream().filter(x -> x % 3 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "225 4",
+      "explanation": "Düzgün cavab: 225 4"
+     },
+     {
+      "id": "java-a-q2-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «2» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "public class Main {\n    static int f(int n) {\n        return n <= 1 ? 1 : n * f(n - 1);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(___) % 7);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "2",
+       "1",
+       "4",
+       "0",
+       "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "java-a-q2-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(35 >> 3);\n    }\n}",
+      "lang": "java",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "java-a-q2-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(19, 14, 7, 2, 16, 1);\n        int s = a.stream().filter(x -> x % 2 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "456 2",
+       "456 3",
+       "457 3",
+       "455 3",
+       "456 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 456 3"
+     },
+     {
+      "id": "java-a-q2-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f(int n) {\n        return n == 0 ? 0 : n % 10 + f(n / 10);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(27792));\n    }\n}",
+      "lang": "java",
+      "answer": "27",
+      "explanation": "Düzgün cavab: 27"
+     },
+     {
+      "id": "java-a-q2-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f() {\n        int x = 4;\n        try {\n            return x;\n        } finally {\n            x += 10;\n        }\n    }\n    static int g() {\n        try {\n            return 4;\n        } finally {\n            return 5;\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f() + \" \" + g());\n    }\n}",
+      "lang": "java",
+      "answer": "4 5",
+      "explanation": "return dəyəri finally-dən əvvəl yadda saxlanılır; finally-dəki return isə onu əvəz edir. Düzgün cavab: 4 5"
+     },
+     {
+      "id": "java-a-q2-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(10 >> 3);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "0",
+       "2",
+       "-1",
+       "1",
+       "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "java-a-q2-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(50 | 11);\n    }\n}",
+      "lang": "java",
+      "answer": "59",
+      "explanation": "Düzgün cavab: 59"
+     },
+     {
+      "id": "java-a-q2-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f() {\n        int x = 5;\n        try {\n            return x;\n        } finally {\n            x += 10;\n        }\n    }\n    static int g() {\n        try {\n            return 5;\n        } finally {\n            return 6;\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f() + \" \" + g());\n    }\n}",
+      "lang": "java",
+      "answer": "5 6",
+      "explanation": "return dəyəri finally-dən əvvəl yadda saxlanılır; finally-dəki return isə onu əvəz edir. Düzgün cavab: 5 6"
+     },
+     {
+      "id": "java-a-q2-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static void change(int[] arr, int x, StringBuilder sb, String s) {\n        arr[0] = 99;\n        x = 99;\n        sb.append(\"!\");\n        s = s + \"!\";\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {1};\n        int x = 1;\n        StringBuilder sb = new StringBuilder(\"a\");\n        String s = \"a\";\n        change(arr, x, sb, s);\n        System.out.println(arr[0] + \" \" + x + \" \" + sb + \" \" + s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "99 99 a a",
+       "99 1 a! a",
+       "99 1 a a",
+       "1 1 a a",
+       "99 99 a! a!"
+      ],
+      "correctIndex": 1,
+      "explanation": "Java dəyərlə ötürür: obyektə istinad kopyalanır, ona görə obyektin içi dəyişə bilər, dəyişənin özü isə yox. Düzgün cavab: 99 1 a! a"
+     },
+     {
+      "id": "java-a-q2-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(9, 19, 1, 3, 5, 11);\n        int s = a.stream().filter(x -> x % 3 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "90 4",
+      "explanation": "Düzgün cavab: 90 4"
+     },
+     {
+      "id": "java-a-q2-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        Integer x = 100, y = 100;\n        System.out.println((x == y) + \" \" + x.equals(y));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "true false",
+       "true true",
+       "false false",
+       "true",
+       "false true"
+      ],
+      "correctIndex": 1,
+      "explanation": "Integer -128..127 aralığında keşlənir; bu aralıqdan kənarda == fərqli obyektləri müqayisə edir. Düzgün cavab: true true"
+     },
+     {
+      "id": "java-a-q2-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface Shape {\n    double area();\n    default String describe() { return \"S\" + (int) area(); }\n}\n\nclass Sq implements Shape {\n    int s;\n    Sq(int s) { this.s = s; }\n    public double area() { return s * s; }\n}\n\nclass Ci implements Shape {\n    public double area() { return 3.5; }\n    public String describe() { return \"C\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Shape[] a = {new Sq(2), new Ci()};\n        String s = \"\";\n        for (Shape x : a) s += x.describe();\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "S4C",
+       "S5C",
+       "S6C",
+       "S2C",
+       "S3C"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: S4C"
+     },
+     {
+      "id": "java-a-q2-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(12, 14, 1, 17, 11, 16);\n        int s = a.stream().filter(x -> x % 3 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "143 3",
+       "145 3",
+       "144 4",
+       "144 3",
+       "144 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 144 3"
+     },
+     {
+      "id": "java-a-q2-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(19 | 9);\n    }\n}",
+      "lang": "java",
+      "answer": "27",
+      "explanation": "Düzgün cavab: 27"
+     },
+     {
+      "id": "java-a-q2-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<String> a = new ArrayList<>(List.of(\"plum\", \"apple\", \"kiwi\", \"banana\"));\n        a.sort(Comparator.comparing(String::length).thenComparing(Comparator.reverseOrder()));\n        System.out.println(a.get(0) + \" \" + a.get(a.size() - 1));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "banana kiwi",
+       "apple plum",
+       "plum apple",
+       "plum banana",
+       "kiwi banana"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: plum banana"
+     }
+    ],
+    [
+     {
+      "id": "java-a-q3-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class A {\n    A() { System.out.print(\"A\"); }\n    A(int x) { this(); System.out.print(\"a\" + x); }\n}\n\nclass B extends A {\n    B() { super(5); System.out.print(\"B\"); }\n    B(int x) { System.out.print(\"b\" + x); }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new B();\n        System.out.println();\n    }\n}",
+      "lang": "java",
+      "options": [
+       "Aa5B",
+       "Aa7B",
+       "Aa3B",
+       "Aa4B",
+       "Aa6B"
+      ],
+      "correctIndex": 0,
+      "explanation": "Konstruktor açıq super(...) çağırmırsa, valideynin parametrsiz konstruktoru avtomatik çağırılır. Düzgün cavab: Aa5B"
+     },
+     {
+      "id": "java-a-q3-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(19 ^ 5);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "20",
+       "24",
+       "21",
+       "22",
+       "23"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 22"
+     },
+     {
+      "id": "java-a-q3-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface Shape {\n    double area();\n    default String describe() { return \"S\" + (int) area(); }\n}\n\nclass Sq implements Shape {\n    int s;\n    Sq(int s) { this.s = s; }\n    public double area() { return s * s; }\n}\n\nclass Ci implements Shape {\n    public double area() { return 3.5; }\n    public String describe() { return \"C\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Shape[] a = {new Sq(3), new Ci()};\n        String s = \"\";\n        for (Shape x : a) s += x.describe();\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "S9C",
+       "S8C",
+       "S10C",
+       "S7C",
+       "S11C"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: S9C"
+     },
+     {
+      "id": "java-a-q3-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(1, 4, 19, 2, 6, 18);\n        int s = a.stream().filter(x -> x % 2 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "380 4",
+      "explanation": "Düzgün cavab: 380 4"
+     },
+     {
+      "id": "java-a-q3-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<String> a = new ArrayList<>(List.of(\"kiwi\", \"plum\", \"apple\", \"date\"));\n        a.sort(Comparator.comparing(String::length).thenComparing(Comparator.reverseOrder()));\n        System.out.println(a.get(0) + \" \" + a.get(a.size() - 1));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "kiwi apple",
+       "apple date",
+       "date apple",
+       "plum apple",
+       "apple plum"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: plum apple"
+     },
+     {
+      "id": "java-a-q3-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(8, 12, 2, 10, 17, 19);\n        int s = a.stream().filter(x -> x % 3 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "144 4",
+      "explanation": "Düzgün cavab: 144 4"
+     },
+     {
+      "id": "java-a-q3-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(28 ^ 2);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "31",
+       "28",
+       "30",
+       "32",
+       "29"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 30"
+     },
+     {
+      "id": "java-a-q3-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<String> a = new ArrayList<>(List.of(\"banana\", \"cherry\", \"apple\", \"fig\"));\n        a.sort(Comparator.comparing(String::length).thenComparing(Comparator.reverseOrder()));\n        System.out.println(a.get(0) + \" \" + a.get(a.size() - 1));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "fig apple",
+       "fig banana",
+       "fig cherry",
+       "apple fig",
+       "banana fig"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: fig banana"
+     },
+     {
+      "id": "java-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(60 & 9);\n    }\n}",
+      "lang": "java",
+      "answer": "8",
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "java-a-q3-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(15 & 9);\n    }\n}",
+      "lang": "java",
+      "answer": "9",
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "java-a-q3-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        int x = Integer.MAX_VALUE;\n        x++;\n        System.out.println(x == Integer.MIN_VALUE);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "false",
+       "200",
+       "true",
+       "-56",
+       "127"
+      ],
+      "correctIndex": 2,
+      "explanation": "int 32 bitlikdir; Integer.MAX_VALUE + 1 əvvəlcə int kimi hesablanıb daşır (overflow). Düzgün cavab: true"
+     },
+     {
+      "id": "java-a-q3-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(3, 4, 9, 10, 8, 1);\n        int s = a.stream().filter(x -> x % 2 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "180 4",
+      "explanation": "Düzgün cavab: 180 4"
+     },
+     {
+      "id": "java-a-q3-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(42 >> 2);\n    }\n}",
+      "lang": "java",
+      "answer": "10",
+      "explanation": "Düzgün cavab: 10"
+     },
+     {
+      "id": "java-a-q3-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f(int n) {\n        return n == 0 ? 0 : n % 10 + f(n / 10);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(81890));\n    }\n}",
+      "lang": "java",
+      "answer": "26",
+      "explanation": "Düzgün cavab: 26"
+     },
+     {
+      "id": "java-a-q3-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class A {\n    static { System.out.print(\"S\"); }\n    { System.out.print(\"I\"); }\n    A() { System.out.print(\"C\"); }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new A();\n        new A();\n        System.out.println();\n    }\n}",
+      "lang": "java",
+      "options": [
+       "SCICI",
+       "SICSIC",
+       "SICICIC",
+       "ICICS",
+       "SICIC"
+      ],
+      "correctIndex": 4,
+      "explanation": "Statik blok sinif yüklənəndə bir dəfə, nümunə bloku isə hər obyekt yaradılanda konstruktordan əvvəl işləyir. Düzgün cavab: SICIC"
+     },
+     {
+      "id": "java-a-q3-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface Shape {\n    double area();\n    default String describe() { return \"S\" + (int) area(); }\n}\n\nclass Sq implements Shape {\n    int s;\n    Sq(int s) { this.s = s; }\n    public double area() { return s * s; }\n}\n\nclass Ci implements Shape {\n    public double area() { return 3.5; }\n    public String describe() { return \"C\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Shape[] a = {new Sq(5), new Ci()};\n        String s = \"\";\n        for (Shape x : a) s += x.describe();\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "answer": "S25C",
+      "explanation": "Düzgün cavab: S25C"
+     },
+     {
+      "id": "java-a-q3-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(14, 8, 10, 13, 3, 7);\n        int s = a.stream().filter(x -> x % 3 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "9 4",
+      "explanation": "Düzgün cavab: 9 4"
+     },
+     {
+      "id": "java-a-q3-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "String obyektləri niyə dəyişməzdir (immutable)?",
+      "options": [
+       "yaddaşa qənaət etmədikləri üçün",
+       "dəyişmək texniki cəhətdən mümkün olmadığı üçün",
+       "final sahələri olmadığı üçün",
+       "təhlükəsizlik, keşləmə və thread-təhlükəsizliyi üçün",
+       "yalnız ASCII saxladıqları üçün"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: təhlükəsizlik, keşləmə və thread-təhlükəsizliyi üçün"
+     },
+     {
+      "id": "java-a-q3-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface Shape {\n    double area();\n    default String describe() { return \"S\" + (int) area(); }\n}\n\nclass Sq implements Shape {\n    int s;\n    Sq(int s) { this.s = s; }\n    public double area() { return s * s; }\n}\n\nclass Ci implements Shape {\n    public double area() { return 3.5; }\n    public String describe() { return \"C\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Shape[] a = {new Sq(8), new Ci()};\n        String s = \"\";\n        for (Shape x : a) s += x.describe();\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "S64C",
+       "S65C",
+       "S63C",
+       "S66C",
+       "S62C"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: S64C"
+     },
+     {
+      "id": "java-a-q3-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f(int n) {\n        return n == 0 ? 0 : n % 10 + f(n / 10);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(32198));\n    }\n}",
+      "lang": "java",
+      "answer": "23",
+      "explanation": "Düzgün cavab: 23"
+     }
+    ],
+    [
+     {
+      "id": "java-a-q4-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Stream API-də ara (intermediate) əməliyyat hansıdır?",
+      "options": [
+       "collect()",
+       "forEach()",
+       "count()",
+       "reduce()",
+       "filter()"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: filter()"
+     },
+     {
+      "id": "java-a-q4-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(24 & 5);\n    }\n}",
+      "lang": "java",
+      "answer": "0",
+      "explanation": "Düzgün cavab: 0"
+     },
+     {
+      "id": "java-a-q4-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(6, 15, 18, 5, 8, 7);\n        int s = a.stream().filter(x -> x % 3 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "585 4",
+      "explanation": "Düzgün cavab: 585 4"
+     },
+     {
+      "id": "java-a-q4-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f() {\n        int x = 8;\n        try {\n            return x;\n        } finally {\n            x += 10;\n        }\n    }\n    static int g() {\n        try {\n            return 8;\n        } finally {\n            return 9;\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f() + \" \" + g());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "8 10",
+       "7 9",
+       "8 8",
+       "9 9",
+       "8 9"
+      ],
+      "correctIndex": 4,
+      "explanation": "return dəyəri finally-dən əvvəl yadda saxlanılır; finally-dəki return isə onu əvəz edir. Düzgün cavab: 8 9"
+     },
+     {
+      "id": "java-a-q4-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(16, 12, 6, 8, 13, 17);\n        int s = a.stream().filter(x -> x % 2 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "500 3",
+      "explanation": "Düzgün cavab: 500 3"
+     },
+     {
+      "id": "java-a-q4-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f(int n) {\n        if (n <= 1) return n;\n        return f(n - 1) + f(n - 2);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(5));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "4",
+       "7",
+       "5",
+       "6",
+       "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "java-a-q4-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(43 << 1);\n    }\n}",
+      "lang": "java",
+      "answer": "86",
+      "explanation": "Düzgün cavab: 86"
+     },
+     {
+      "id": "java-a-q4-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(5, 4, 14, 10, 1, 8);\n        int s = a.stream().filter(x -> x % 3 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "0 3",
+       "-1 4",
+       "1 4",
+       "0 4",
+       "0 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 0 4"
+     },
+     {
+      "id": "java-a-q4-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        Integer x = 1000, y = 1000;\n        System.out.println((x == y) + \" \" + x.equals(y));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "true true",
+       "true false",
+       "true",
+       "false false",
+       "false true"
+      ],
+      "correctIndex": 4,
+      "explanation": "Integer -128..127 aralığında keşlənir; bu aralıqdan kənarda == fərqli obyektləri müqayisə edir. Düzgün cavab: false true"
+     },
+     {
+      "id": "java-a-q4-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f(int n) {\n        return n == 0 ? 0 : n % 10 + f(n / 10);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(67095));\n    }\n}",
+      "lang": "java",
+      "answer": "27",
+      "explanation": "Düzgün cavab: 27"
+     },
+     {
+      "id": "java-a-q4-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f() {\n        int x = 1;\n        try {\n            return x;\n        } finally {\n            x += 10;\n        }\n    }\n    static int g() {\n        try {\n            return 1;\n        } finally {\n            return 2;\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f() + \" \" + g());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "1 3",
+       "1 1",
+       "2 2",
+       "1 2",
+       "0 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "return dəyəri finally-dən əvvəl yadda saxlanılır; finally-dəki return isə onu əvəz edir. Düzgün cavab: 1 2"
+     },
+     {
+      "id": "java-a-q4-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f(int n) {\n        return n == 0 ? 0 : n % 10 + f(n / 10);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(42005));\n    }\n}",
+      "lang": "java",
+      "answer": "11",
+      "explanation": "Düzgün cavab: 11"
+     },
+     {
+      "id": "java-a-q4-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        Integer x = 127, y = 127;\n        System.out.println((x == y) + \" \" + x.equals(y));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "false true",
+       "true true",
+       "true false",
+       "false false",
+       "true"
+      ],
+      "correctIndex": 1,
+      "explanation": "Integer -128..127 aralığında keşlənir; bu aralıqdan kənarda == fərqli obyektləri müqayisə edir. Düzgün cavab: true true"
+     },
+     {
+      "id": "java-a-q4-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f(int n) {\n        if (n <= 1) return n;\n        return f(n - 1) + f(n - 2);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(9));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "36",
+       "35",
+       "32",
+       "34",
+       "33"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 34"
+     },
+     {
+      "id": "java-a-q4-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "volatile açar sözü nəyi təmin edir?",
+      "options": [
+       "atomar artırmanı (x++)",
+       "thread-lərin sıralanmasını",
+       "dəyişənin dəyişikliklərinin bütün thread-lərə görünməsini",
+       "dəyişənin silinməməsini",
+       "dəyişənin sabit olmasını"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: dəyişənin dəyişikliklərinin bütün thread-lərə görünməsini"
+     },
+     {
+      "id": "java-a-q4-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(8 >> 2);\n    }\n}",
+      "lang": "java",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "java-a-q4-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(36 ^ 4);\n    }\n}",
+      "lang": "java",
+      "answer": "32",
+      "explanation": "Düzgün cavab: 32"
+     },
+     {
+      "id": "java-a-q4-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(10, 16, 14, 12, 19, 7);\n        int s = a.stream().filter(x -> x % 3 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "144 4",
+      "explanation": "Düzgün cavab: 144 4"
+     },
+     {
+      "id": "java-a-q4-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(16, 10, 11, 5, 9, 8);\n        int s = a.stream().filter(x -> x % 2 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "420 4",
+      "explanation": "Düzgün cavab: 420 4"
+     },
+     {
+      "id": "java-a-q4-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class A {\n    A() { System.out.print(\"A\"); }\n    A(int x) { this(); System.out.print(\"a\" + x); }\n}\n\nclass B extends A {\n    B() { super(5); System.out.print(\"B\"); }\n    B(int x) { System.out.print(\"b\" + x); }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        new B(3);\n        System.out.println();\n    }\n}",
+      "lang": "java",
+      "options": [
+       "Ab5",
+       "Ab1",
+       "Ab4",
+       "Ab3",
+       "Ab2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Konstruktor açıq super(...) çağırmırsa, valideynin parametrsiz konstruktoru avtomatik çağırılır. Düzgün cavab: Ab3"
+     }
+    ],
+    [
+     {
+      "id": "java-a-q5-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(38 << 3);\n    }\n}",
+      "lang": "java",
+      "answer": "304",
+      "explanation": "Düzgün cavab: 304"
+     },
+     {
+      "id": "java-a-q5-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        byte b = (byte) 200;\n        System.out.println(b);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "false",
+       "127",
+       "200",
+       "-56",
+       "true"
+      ],
+      "correctIndex": 3,
+      "explanation": "int 32 bitlikdir; Integer.MAX_VALUE + 1 əvvəlcə int kimi hesablanıb daşır (overflow). Düzgün cavab: -56"
+     },
+     {
+      "id": "java-a-q5-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f() {\n        int x = 7;\n        try {\n            return x;\n        } finally {\n            x += 10;\n        }\n    }\n    static int g() {\n        try {\n            return 7;\n        } finally {\n            return 8;\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f() + \" \" + g());\n    }\n}",
+      "lang": "java",
+      "answer": "7 8",
+      "explanation": "return dəyəri finally-dən əvvəl yadda saxlanılır; finally-dəki return isə onu əvəz edir. Düzgün cavab: 7 8"
+     },
+     {
+      "id": "java-a-q5-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(18, 14, 1, 6, 5, 2);\n        int s = a.stream().filter(x -> x % 2 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "560 5",
+      "explanation": "Düzgün cavab: 560 5"
+     },
+     {
+      "id": "java-a-q5-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static void change(int[] arr, int x, StringBuilder sb, String s) {\n        arr[0] = 99;\n        x = 99;\n        sb.append(\"!\");\n        s = s + \"!\";\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {9};\n        int x = 9;\n        StringBuilder sb = new StringBuilder(\"a\");\n        String s = \"a\";\n        change(arr, x, sb, s);\n        System.out.println(arr[0] + \" \" + x + \" \" + sb + \" \" + s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "99 9 a a",
+       "99 99 a! a!",
+       "9 9 a a",
+       "99 99 a a",
+       "99 9 a! a"
+      ],
+      "correctIndex": 4,
+      "explanation": "Java dəyərlə ötürür: obyektə istinad kopyalanır, ona görə obyektin içi dəyişə bilər, dəyişənin özü isə yox. Düzgün cavab: 99 9 a! a"
+     },
+     {
+      "id": "java-a-q5-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(6, 1, 10, 17, 15, 18);\n        int s = a.stream().filter(x -> x % 3 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "585 4",
+      "explanation": "Düzgün cavab: 585 4"
+     },
+     {
+      "id": "java-a-q5-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f() {\n        int x = 3;\n        try {\n            return x;\n        } finally {\n            x += 10;\n        }\n    }\n    static int g() {\n        try {\n            return 3;\n        } finally {\n            return 4;\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f() + \" \" + g());\n    }\n}",
+      "lang": "java",
+      "options": [
+       "4 4",
+       "3 5",
+       "2 4",
+       "3 4",
+       "3 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "return dəyəri finally-dən əvvəl yadda saxlanılır; finally-dəki return isə onu əvəz edir. Düzgün cavab: 3 4"
+     },
+     {
+      "id": "java-a-q5-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface Shape {\n    double area();\n    default String describe() { return \"S\" + (int) area(); }\n}\n\nclass Sq implements Shape {\n    int s;\n    Sq(int s) { this.s = s; }\n    public double area() { return s * s; }\n}\n\nclass Ci implements Shape {\n    public double area() { return 3.5; }\n    public String describe() { return \"C\"; }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Shape[] a = {new Sq(6), new Ci()};\n        String s = \"\";\n        for (Shape x : a) s += x.describe();\n        System.out.println(s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "S36C",
+       "S38C",
+       "S35C",
+       "S37C",
+       "S34C"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: S36C"
+     },
+     {
+      "id": "java-a-q5-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<String> a = new ArrayList<>(List.of(\"kiwi\", \"cherry\", \"plum\", \"date\"));\n        a.sort(Comparator.comparing(String::length).thenComparing(Comparator.reverseOrder()));\n        System.out.println(a.get(0) + \" \" + a.get(a.size() - 1));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "cherry plum",
+       "date cherry",
+       "cherry date",
+       "kiwi cherry",
+       "plum cherry"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: plum cherry"
+     },
+     {
+      "id": "java-a-q5-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f(int n) {\n        return n == 0 ? 0 : n % 10 + f(n / 10);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(41335));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "16",
+       "14",
+       "18",
+       "15",
+       "17"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 16"
+     },
+     {
+      "id": "java-a-q5-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «3» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "public class Main {\n    static int f(int n) {\n        return n <= 1 ? 1 : n * f(n - 1);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(___) % 7);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "3",
+       "2",
+       "4",
+       "0",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "java-a-q5-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static int f(int n) {\n        return n == 0 ? 0 : n % 10 + f(n / 10);\n    }\n\n    public static void main(String[] args) {\n        System.out.println(f(89781));\n    }\n}",
+      "lang": "java",
+      "answer": "33",
+      "explanation": "Düzgün cavab: 33"
+     },
+     {
+      "id": "java-a-q5-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<String> a = new ArrayList<>(List.of(\"fig\", \"cherry\", \"plum\", \"banana\"));\n        a.sort(Comparator.comparing(String::length).thenComparing(Comparator.reverseOrder()));\n        System.out.println(a.get(0) + \" \" + a.get(a.size() - 1));\n    }\n}",
+      "lang": "java",
+      "options": [
+       "fig banana",
+       "plum banana",
+       "fig cherry",
+       "cherry fig",
+       "banana plum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: fig banana"
+     },
+     {
+      "id": "java-a-q5-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(9, 15, 17, 12, 1, 8);\n        int s = a.stream().filter(x -> x % 2 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "208 5",
+      "explanation": "Düzgün cavab: 208 5"
+     },
+     {
+      "id": "java-a-q5-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(13 << 2);\n    }\n}",
+      "lang": "java",
+      "answer": "52",
+      "explanation": "Düzgün cavab: 52"
+     },
+     {
+      "id": "java-a-q5-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import java.util.*;\nimport java.util.stream.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Integer> a = List.of(19, 12, 9, 17, 5, 1);\n        int s = a.stream().filter(x -> x % 3 == 0).mapToInt(x -> x * x).sum();\n        long c = a.stream().map(x -> x % 5).distinct().count();\n        System.out.println(s + \" \" + c);\n    }\n}",
+      "lang": "java",
+      "answer": "225 4",
+      "explanation": "Düzgün cavab: 225 4"
+     },
+     {
+      "id": "java-a-q5-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    static void change(int[] arr, int x, StringBuilder sb, String s) {\n        arr[0] = 99;\n        x = 99;\n        sb.append(\"!\");\n        s = s + \"!\";\n    }\n\n    public static void main(String[] args) {\n        int[] arr = {3};\n        int x = 3;\n        StringBuilder sb = new StringBuilder(\"a\");\n        String s = \"a\";\n        change(arr, x, sb, s);\n        System.out.println(arr[0] + \" \" + x + \" \" + sb + \" \" + s);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "3 3 a a",
+       "99 99 a a",
+       "99 99 a! a!",
+       "99 3 a a",
+       "99 3 a! a"
+      ],
+      "correctIndex": 4,
+      "explanation": "Java dəyərlə ötürür: obyektə istinad kopyalanır, ona görə obyektin içi dəyişə bilər, dəyişənin özü isə yox. Düzgün cavab: 99 3 a! a"
+     },
+     {
+      "id": "java-a-q5-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(13 >> 2);\n    }\n}",
+      "lang": "java",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "java-a-q5-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(-21 >>> 2);\n    }\n}",
+      "lang": "java",
+      "options": [
+       "1073741820",
+       "1073741817",
+       "1073741816",
+       "1073741819",
+       "1073741818"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 1073741818"
+     },
+     {
+      "id": "java-a-q5-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(-33 >>> 3);\n    }\n}",
+      "lang": "java",
+      "answer": "536870907",
+      "explanation": "Düzgün cavab: 536870907"
+     }
+    ]
+   ]
+  }
+ ]
+}

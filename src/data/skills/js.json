@@ -1,0 +1,4422 @@
+{
+ "track": "js",
+ "name": "JavaScript",
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "js-b-q1-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let a = 32;\nlet b = 5;\nconsole.log(a * b + 3);",
+      "lang": "js",
+      "answer": "163",
+      "explanation": "Düzgün cavab: 163"
+     },
+     {
+      "id": "js-b-q1-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(9 + 4 + \"9\");",
+      "lang": "js",
+      "options": [
+       "22",
+       "14",
+       "139",
+       "949",
+       "913"
+      ],
+      "correctIndex": 2,
+      "explanation": "«+» sətirlə rast gələndə birləşdirir; «-», «*» isə sətri ədədə çevirir. Düzgün cavab: 139"
+     },
+     {
+      "id": "js-b-q1-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"proqram\";\nconsole.log(s.repeat(3).length);",
+      "lang": "js",
+      "answer": "21",
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "js-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(1 == \"1.0\", 1 === 1.0);",
+      "lang": "js",
+      "options": [
+       "false true",
+       "false false",
+       "true false",
+       "true",
+       "true true"
+      ],
+      "correctIndex": 4,
+      "explanation": "== tipləri çevirib müqayisə edir, === isə tipləri də yoxlayır. Düzgün cavab: true true"
+     },
+     {
+      "id": "js-b-q1-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let x = 9;\nx += 5;\nx *= 2;\nx--;\nconsole.log(x);",
+      "lang": "js",
+      "answer": "27",
+      "explanation": "Düzgün cavab: 27"
+     },
+     {
+      "id": "js-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"baki\";\nconsole.log(s.indexOf(\"i\"), s.includes(\"K\"));",
+      "lang": "js",
+      "options": [
+       "3 false",
+       "4 false",
+       "5 false",
+       "3 true",
+       "2 false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 false"
+     },
+     {
+      "id": "js-b-q1-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"baki\";\nconsole.log(s.length, s[0]);",
+      "lang": "js",
+      "answer": "4 b",
+      "explanation": "Düzgün cavab: 4 b"
+     },
+     {
+      "id": "js-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «9» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "let c = 0;\nfor (let i = 0; i ___ 9; i++) {\n  c++;\n}\nconsole.log(c);",
+      "lang": "js",
+      "options": [
+       "<",
+       "<=",
+       "===",
+       ">",
+       ">="
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "js-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t = 0;\nfor (let i = 3; i < 9; i += 3) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "js",
+      "options": [
+       "10",
+       "9",
+       "2",
+       "11",
+       "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "js-b-q1-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = 7, b = 13;\nconst m = a > b ? a - b : b - a;\nconsole.log(m % 2 === 0 ? \"cüt\" : \"tək\", m);",
+      "lang": "js",
+      "options": [
+       "cüt 20",
+       "tək 20",
+       "cüt 6",
+       "tək 6",
+       "cüt -6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: cüt 6"
+     },
+     {
+      "id": "js-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x = 5;\nif (x > 13) {\n  console.log(\"A\");\n} else if (x > 12) {\n  console.log(\"B\");\n} else if (x === 12) {\n  console.log(\"C\");\n} else {\n  console.log(\"D\");\n}",
+      "lang": "js",
+      "options": [
+       "D",
+       "AB",
+       "B",
+       "A",
+       "C"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: D"
+     },
+     {
+      "id": "js-b-q1-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «1» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = 13, b = 3;\nconsole.log(a ___ b);",
+      "lang": "js",
+      "options": [
+       "*",
+       "**",
+       "-",
+       "+",
+       "%"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "js-b-q1-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let a = 26;\nlet b = 3;\nconsole.log(a * b + 8);",
+      "lang": "js",
+      "options": [
+       "286",
+       "31",
+       "16.666666666666664",
+       "86",
+       "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 86"
+     },
+     {
+      "id": "js-b-q1-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let a = 27;\nlet b = 5;\nconsole.log(a * b + 2);",
+      "lang": "js",
+      "options": [
+       "137",
+       "189",
+       "4",
+       "24",
+       "7.4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 137"
+     },
+     {
+      "id": "js-b-q1-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [3, 6, 23, 20];\na.push(46);\na.shift();\nconsole.log(a.length, a[0]);",
+      "lang": "js",
+      "options": [
+       "4 3",
+       "5 6",
+       "4 7",
+       "4 6",
+       "5 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 4 6"
+     },
+     {
+      "id": "js-b-q1-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Sətri tam ədədə çevirən funksiya hansıdır?",
+      "options": [
+       "Integer()",
+       "int()",
+       "parseInt()",
+       "toInt()",
+       "parseNumber()"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: parseInt()"
+     },
+     {
+      "id": "js-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(typeof null, typeof \"42\");",
+      "lang": "js",
+      "options": [
+       "array boolean",
+       "NaN number",
+       "undefined boolean",
+       "null array",
+       "object string"
+      ],
+      "correctIndex": 4,
+      "explanation": "typeof null «object», typeof [] də «object» qaytarır. Düzgün cavab: object string"
+     },
+     {
+      "id": "js-b-q1-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t = 0;\nfor (let i = 0; i < 12; i += 2) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "js",
+      "answer": "30",
+      "explanation": "Düzgün cavab: 30"
+     },
+     {
+      "id": "js-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(Boolean(\"0\"), !![], !\"\");",
+      "lang": "js",
+      "options": [
+       "false false false",
+       "true true false",
+       "false true false",
+       "true true true",
+       "true false true"
+      ],
+      "correctIndex": 3,
+      "explanation": "Yalançı (falsy) dəyərlər: false, 0, \"\", null, undefined, NaN. Qalanları, o cümlədən \"0\" və [] doğrudur (truthy). Düzgün cavab: true true true"
+     },
+     {
+      "id": "js-b-q1-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x = 15;\nif (x > 13) {\n  console.log(\"A\");\n} else if (x > 11) {\n  console.log(\"B\");\n} else if (x === 11) {\n  console.log(\"C\");\n} else {\n  console.log(\"D\");\n}",
+      "lang": "js",
+      "options": [
+       "A",
+       "D",
+       "AB",
+       "B",
+       "C"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: A"
+     }
+    ],
+    [
+     {
+      "id": "js-b-q2-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(\"4\" + 9 + 3);",
+      "lang": "js",
+      "answer": "493",
+      "explanation": "«+» sətirlə rast gələndə birləşdirir; «-», «*» isə sətri ədədə çevirir. Düzgün cavab: 493"
+     },
+     {
+      "id": "js-b-q2-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x = 17;\nif (x > 13) {\n  console.log(\"A\");\n} else if (x > 9) {\n  console.log(\"B\");\n} else if (x === 9) {\n  console.log(\"C\");\n} else {\n  console.log(\"D\");\n}",
+      "lang": "js",
+      "options": [
+       "D",
+       "C",
+       "AB",
+       "B",
+       "A"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "js-b-q2-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «8» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "let c = 0;\nfor (let i = 0; i ___ 8; i++) {\n  c++;\n}\nconsole.log(c);",
+      "lang": "js",
+      "options": [
+       ">=",
+       "<=",
+       ">",
+       "===",
+       "<"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "js-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t = 0;\nfor (let i = 2; i < 6; i += 2) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "js",
+      "options": [
+       "7",
+       "2",
+       "8",
+       "6",
+       "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "js-b-q2-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(typeof null, typeof {});",
+      "lang": "js",
+      "options": [
+       "object object",
+       "NaN number",
+       "boolean function",
+       "function array",
+       "number array"
+      ],
+      "correctIndex": 0,
+      "explanation": "typeof null «object», typeof [] də «object» qaytarır. Düzgün cavab: object object"
+     },
+     {
+      "id": "js-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [24, 26, 25, 28];\na.push(44);\na.shift();\nconsole.log(a.length, a[0]);",
+      "lang": "js",
+      "options": [
+       "4 26",
+       "4 27",
+       "5 24",
+       "5 26",
+       "4 24"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4 26"
+     },
+     {
+      "id": "js-b-q2-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(null == undefined, null === undefined);",
+      "lang": "js",
+      "options": [
+       "false false",
+       "true",
+       "false true",
+       "true true",
+       "true false"
+      ],
+      "correctIndex": 4,
+      "explanation": "== tipləri çevirib müqayisə edir, === isə tipləri də yoxlayır. Düzgün cavab: true false"
+     },
+     {
+      "id": "js-b-q2-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(Boolean(\"false\"), !!NaN, !null);",
+      "lang": "js",
+      "options": [
+       "false true false",
+       "true true true",
+       "true false true",
+       "true true false",
+       "false false false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yalançı (falsy) dəyərlər: false, 0, \"\", null, undefined, NaN. Qalanları, o cümlədən \"0\" və [] doğrudur (truthy). Düzgün cavab: true false true"
+     },
+     {
+      "id": "js-b-q2-09",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"server\";\nconsole.log(s.indexOf(\"r\"), s.includes(\"V\"));",
+      "lang": "js",
+      "answer": "2 false",
+      "explanation": "Düzgün cavab: 2 false"
+     },
+     {
+      "id": "js-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(\"2\" - 4 + 6);",
+      "lang": "js",
+      "options": [
+       "4",
+       "246",
+       "66",
+       "210",
+       "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "«+» sətirlə rast gələndə birləşdirir; «-», «*» isə sətri ədədə çevirir. Düzgün cavab: 4"
+     },
+     {
+      "id": "js-b-q2-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t = 0;\nfor (let i = 0; i < 10; i += 3) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "js",
+      "options": [
+       "17",
+       "12",
+       "18",
+       "19",
+       "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "js-b-q2-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t = 0;\nfor (let i = 3; i < 6; i += 2) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "js",
+      "answer": "8",
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "js-b-q2-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı operator həm dəyəri, həm də tipi müqayisə edir?",
+      "options": [
+       "==",
+       "=",
+       "=>",
+       "===",
+       "!="
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: ==="
+     },
+     {
+      "id": "js-b-q2-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let a = 22;\nlet b = 2;\nconsole.log(a % b + 8);",
+      "lang": "js",
+      "options": [
+       "28",
+       "2",
+       "19",
+       "52",
+       "8"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "js-b-q2-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [18, 13, 19, 11];\nconsole.log(a.slice(1, 3), a.length);",
+      "lang": "js",
+      "options": [
+       "[ 18, 13, 19 ] 4",
+       "[ 13, 19 ] 2",
+       "[ 13, 19 ] 4",
+       "[ 13, 19, 11 ] 4",
+       "[ 14, 19 ] 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: [ 13, 19 ] 4"
+     },
+     {
+      "id": "js-b-q2-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let x = 2;\nx += 7;\nx *= 5;\nx--;\nconsole.log(x);",
+      "lang": "js",
+      "answer": "44",
+      "explanation": "Düzgün cavab: 44"
+     },
+     {
+      "id": "js-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"brauzer\";\nconsole.log(s.length, s[2]);",
+      "lang": "js",
+      "options": [
+       "8 a",
+       "6 a",
+       "7 a",
+       "7 u",
+       "8 r"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 7 a"
+     },
+     {
+      "id": "js-b-q2-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «57» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = 19, b = 3;\nconsole.log(a ___ b);",
+      "lang": "js",
+      "options": [
+       "-",
+       "+",
+       "*",
+       "**",
+       "%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "js-b-q2-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let a = 28;\nlet b = 3;\nconsole.log(a * b + 8);",
+      "lang": "js",
+      "answer": "92",
+      "explanation": "Düzgün cavab: 92"
+     },
+     {
+      "id": "js-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = 12, b = 6;\nconst m = a > b ? a - b : b - a;\nconsole.log(m % 2 === 0 ? \"cüt\" : \"tək\", m);",
+      "lang": "js",
+      "options": [
+       "tək 18",
+       "cüt 6",
+       "tək 6",
+       "cüt 18",
+       "tək -6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: cüt 6"
+     }
+    ],
+    [
+     {
+      "id": "js-b-q3-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(\"6\" - 3 + 5);",
+      "lang": "js",
+      "options": [
+       "8",
+       "14",
+       "68",
+       "95",
+       "635"
+      ],
+      "correctIndex": 0,
+      "explanation": "«+» sətirlə rast gələndə birləşdirir; «-», «*» isə sətri ədədə çevirir. Düzgün cavab: 8"
+     },
+     {
+      "id": "js-b-q3-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"alma\";\nconsole.log(s.indexOf(\"a\"), s.includes(\"A\"));",
+      "lang": "js",
+      "options": [
+       "3 true",
+       "-1 false",
+       "0 false",
+       "3 false",
+       "1 false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 0 false"
+     },
+     {
+      "id": "js-b-q3-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "HTML səhifəsinə JavaScript faylı hansı teqlə qoşulur?",
+      "options": [
+       "<script src=\"app.js\"></script>",
+       "<js src=\"app.js\">",
+       "<import src=\"app.js\">",
+       "<code src=\"app.js\">",
+       "<link src=\"app.js\">"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: <script src=\"app.js\"></script>"
+     },
+     {
+      "id": "js-b-q3-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let x = 7;\nx += 8;\nx *= 5;\nx--;\nconsole.log(x);",
+      "lang": "js",
+      "answer": "74",
+      "explanation": "Düzgün cavab: 74"
+     },
+     {
+      "id": "js-b-q3-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(\"3\" * \"9\" + \"6\");",
+      "lang": "js",
+      "answer": "276",
+      "explanation": "«+» sətirlə rast gələndə birləşdirir; «-», «*» isə sətri ədədə çevirir. Düzgün cavab: 276"
+     },
+     {
+      "id": "js-b-q3-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(5 == \"5\", 5 === \"5\");",
+      "lang": "js",
+      "options": [
+       "true true",
+       "true false",
+       "false false",
+       "true",
+       "false true"
+      ],
+      "correctIndex": 1,
+      "explanation": "== tipləri çevirib müqayisə edir, === isə tipləri də yoxlayır. Düzgün cavab: true false"
+     },
+     {
+      "id": "js-b-q3-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Massivin elementlərinin sayını hansı xassə verir?",
+      "options": [
+       "length",
+       "length()",
+       "len",
+       "count",
+       "size"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: length"
+     },
+     {
+      "id": "js-b-q3-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let a = 7;\nlet b = 6;\nconsole.log(a % b + 5);",
+      "lang": "js",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "js-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "let c = 0;\nfor (let i = 0; i ___ 5; i++) {\n  c++;\n}\nconsole.log(c);",
+      "lang": "js",
+      "options": [
+       "<=",
+       "===",
+       ">",
+       "<",
+       ">="
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "js-b-q3-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «28» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = 25, b = 3;\nconsole.log(a ___ b);",
+      "lang": "js",
+      "options": [
+       "**",
+       "*",
+       "-",
+       "%",
+       "+"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "js-b-q3-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = 19, b = 3;\nconst m = a > b ? a - b : b - a;\nconsole.log(m % 2 === 0 ? \"cüt\" : \"tək\", m);",
+      "lang": "js",
+      "options": [
+       "cüt 16",
+       "tək 16",
+       "cüt 22",
+       "tək 22",
+       "tək -16"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: cüt 16"
+     },
+     {
+      "id": "js-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(typeof undefined, typeof {});",
+      "lang": "js",
+      "options": [
+       "float null",
+       "object undefined",
+       "number object",
+       "undefined object",
+       "array array"
+      ],
+      "correctIndex": 3,
+      "explanation": "typeof null «object», typeof [] də «object» qaytarır. Düzgün cavab: undefined object"
+     },
+     {
+      "id": "js-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [9, 7, 3, 29];\nconsole.log(a.slice(1, 3), a.length);",
+      "lang": "js",
+      "options": [
+       "[ 7, 3 ] 2",
+       "[ 8, 3 ] 4",
+       "[ 7, 3, 29 ] 4",
+       "[ 9, 7, 3 ] 4",
+       "[ 7, 3 ] 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: [ 7, 3 ] 4"
+     },
+     {
+      "id": "js-b-q3-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let a = 9;\nlet b = 4;\nconsole.log(a - b + 6);",
+      "lang": "js",
+      "options": [
+       "7",
+       "8.25",
+       "11",
+       "42",
+       "-1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 11"
+     },
+     {
+      "id": "js-b-q3-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x = 24;\nif (x > 16) {\n  console.log(\"A\");\n} else if (x > 7) {\n  console.log(\"B\");\n} else if (x === 7) {\n  console.log(\"C\");\n} else {\n  console.log(\"D\");\n}",
+      "lang": "js",
+      "options": [
+       "C",
+       "AB",
+       "B",
+       "D",
+       "A"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "js-b-q3-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(7 + 1 + \"2\");",
+      "lang": "js",
+      "options": [
+       "712",
+       "8",
+       "82",
+       "73",
+       "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "«+» sətirlə rast gələndə birləşdirir; «-», «*» isə sətri ədədə çevirir. Düzgün cavab: 82"
+     },
+     {
+      "id": "js-b-q3-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"kitab\";\nconsole.log(s.repeat(3).length);",
+      "lang": "js",
+      "answer": "15",
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "js-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t = 0;\nfor (let i = 0; i < 11; i += 1) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "js",
+      "options": [
+       "56",
+       "55",
+       "11",
+       "66",
+       "54"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 55"
+     },
+     {
+      "id": "js-b-q3-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"kompyuter\";\nconsole.log(s.length, s[2]);",
+      "lang": "js",
+      "answer": "9 m",
+      "explanation": "Düzgün cavab: 9 m"
+     },
+     {
+      "id": "js-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(Boolean(-1), !!{}, !null);",
+      "lang": "js",
+      "options": [
+       "true false true",
+       "false true false",
+       "false false false",
+       "true true false",
+       "true true true"
+      ],
+      "correctIndex": 4,
+      "explanation": "Yalançı (falsy) dəyərlər: false, 0, \"\", null, undefined, NaN. Qalanları, o cümlədən \"0\" və [] doğrudur (truthy). Düzgün cavab: true true true"
+     }
+    ],
+    [
+     {
+      "id": "js-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «6» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "let c = 0;\nfor (let i = 0; i ___ 6; i++) {\n  c++;\n}\nconsole.log(c);",
+      "lang": "js",
+      "options": [
+       "<",
+       ">",
+       ">=",
+       "===",
+       "<="
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "js-b-q4-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t = 0;\nfor (let i = 1; i < 6; i += 1) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "js",
+      "options": [
+       "21",
+       "5",
+       "14",
+       "15",
+       "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "js-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let a = 40;\nlet b = 9;\nconsole.log(a % b + 1);",
+      "lang": "js",
+      "options": [
+       "5.444444444444445",
+       "0",
+       "5",
+       "361",
+       "32"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "js-b-q4-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"brauzer\";\nconsole.log(s.toUpperCase().slice(-4));",
+      "lang": "js",
+      "answer": "UZER",
+      "explanation": "Düzgün cavab: UZER"
+     },
+     {
+      "id": "js-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [22, 21, 20, 23];\na.unshift(34);\nconsole.log(a.indexOf(21), a.length);",
+      "lang": "js",
+      "options": [
+       "1 4",
+       "1 5",
+       "3 5",
+       "2 4",
+       "2 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 2 5"
+     },
+     {
+      "id": "js-b-q4-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı dəyər «yalançı» (falsy) deyil?",
+      "options": [
+       "\"0\"",
+       "0",
+       "null",
+       "\"\"",
+       "NaN"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: \"0\""
+     },
+     {
+      "id": "js-b-q4-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(\"5\" + 5 + 5);",
+      "lang": "js",
+      "answer": "555",
+      "explanation": "«+» sətirlə rast gələndə birləşdirir; «-», «*» isə sətri ədədə çevirir. Düzgün cavab: 555"
+     },
+     {
+      "id": "js-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"alma\";\nconsole.log(s.length, s[1]);",
+      "lang": "js",
+      "options": [
+       "4 m",
+       "4 l",
+       "3 l",
+       "5 a",
+       "5 l"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4 l"
+     },
+     {
+      "id": "js-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(5 + 1 + \"2\");",
+      "lang": "js",
+      "options": [
+       "6",
+       "8",
+       "512",
+       "62",
+       "53"
+      ],
+      "correctIndex": 3,
+      "explanation": "«+» sətirlə rast gələndə birləşdirir; «-», «*» isə sətri ədədə çevirir. Düzgün cavab: 62"
+     },
+     {
+      "id": "js-b-q4-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x = -5;\nif (x > 6) {\n  console.log(\"A\");\n} else if (x > 2) {\n  console.log(\"B\");\n} else if (x === 2) {\n  console.log(\"C\");\n} else {\n  console.log(\"D\");\n}",
+      "lang": "js",
+      "options": [
+       "A",
+       "D",
+       "AB",
+       "B",
+       "C"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: D"
+     },
+     {
+      "id": "js-b-q4-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(Boolean(\"false\"), !!0, !\"0\");",
+      "lang": "js",
+      "options": [
+       "false false false",
+       "false true false",
+       "true false false",
+       "true false true",
+       "true true true"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yalançı (falsy) dəyərlər: false, 0, \"\", null, undefined, NaN. Qalanları, o cümlədən \"0\" və [] doğrudur (truthy). Düzgün cavab: true false false"
+     },
+     {
+      "id": "js-b-q4-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t = 0;\nfor (let i = 0; i < 6; i += 1) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "js",
+      "answer": "15",
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "js-b-q4-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let a = 7;\nlet b = 9;\nconsole.log(a - b + 8);",
+      "lang": "js",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "js-b-q4-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(\"\" == 0, \"\" === 0);",
+      "lang": "js",
+      "options": [
+       "true true",
+       "false true",
+       "false false",
+       "true false",
+       "true"
+      ],
+      "correctIndex": 3,
+      "explanation": "== tipləri çevirib müqayisə edir, === isə tipləri də yoxlayır. Düzgün cavab: true false"
+     },
+     {
+      "id": "js-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «4» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "let c = 0;\nfor (let i = 0; i ___ 4; i++) {\n  c++;\n}\nconsole.log(c);",
+      "lang": "js",
+      "options": [
+       "<",
+       ">",
+       "<=",
+       "===",
+       ">="
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "js-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"dunya\";\nconsole.log(s.indexOf(\"n\"), s.includes(\"U\"));",
+      "lang": "js",
+      "options": [
+       "2 false",
+       "4 false",
+       "1 false",
+       "2 true",
+       "3 false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 2 false"
+     },
+     {
+      "id": "js-b-q4-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"brauzer\";\nconsole.log(s.repeat(3).length);",
+      "lang": "js",
+      "answer": "21",
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "js-b-q4-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «23» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = 20, b = 3;\nconsole.log(a ___ b);",
+      "lang": "js",
+      "options": [
+       "+",
+       "-",
+       "*",
+       "%",
+       "**"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "js-b-q4-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(typeof null, typeof true);",
+      "lang": "js",
+      "options": [
+       "string array",
+       "undefined number",
+       "array NaN",
+       "object boolean",
+       "array function"
+      ],
+      "correctIndex": 3,
+      "explanation": "typeof null «object», typeof [] də «object» qaytarır. Düzgün cavab: object boolean"
+     },
+     {
+      "id": "js-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = 9, b = 6;\nconst m = a > b ? a - b : b - a;\nconsole.log(m % 2 === 0 ? \"cüt\" : \"tək\", m);",
+      "lang": "js",
+      "options": [
+       "cüt 3",
+       "tək -3",
+       "tək 3",
+       "cüt 15",
+       "tək 15"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: tək 3"
+     }
+    ],
+    [
+     {
+      "id": "js-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(typeof [1, 2], typeof NaN);",
+      "lang": "js",
+      "options": [
+       "float array",
+       "object number",
+       "null NaN",
+       "number boolean",
+       "null float"
+      ],
+      "correctIndex": 1,
+      "explanation": "typeof null «object», typeof [] də «object» qaytarır. Düzgün cavab: object number"
+     },
+     {
+      "id": "js-b-q5-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(\"1\" * \"4\" + \"4\");",
+      "lang": "js",
+      "answer": "44",
+      "explanation": "«+» sətirlə rast gələndə birləşdirir; «-», «*» isə sətri ədədə çevirir. Düzgün cavab: 44"
+     },
+     {
+      "id": "js-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t = 0;\nfor (let i = 0; i < 10; i += 1) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "js",
+      "options": [
+       "55",
+       "45",
+       "44",
+       "10",
+       "46"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 45"
+     },
+     {
+      "id": "js-b-q5-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let x = 8;\nx += 7;\nx *= 5;\nx--;\nconsole.log(x);",
+      "lang": "js",
+      "answer": "74",
+      "explanation": "Düzgün cavab: 74"
+     },
+     {
+      "id": "js-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = 1, b = 3;\nconst m = a > b ? a - b : b - a;\nconsole.log(m % 2 === 0 ? \"cüt\" : \"tək\", m);",
+      "lang": "js",
+      "options": [
+       "cüt -2",
+       "cüt 2",
+       "tək 2",
+       "cüt 4",
+       "tək 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: cüt 2"
+     },
+     {
+      "id": "js-b-q5-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(0 == false, 0 === false);",
+      "lang": "js",
+      "options": [
+       "false false",
+       "true true",
+       "true",
+       "false true",
+       "true false"
+      ],
+      "correctIndex": 4,
+      "explanation": "== tipləri çevirib müqayisə edir, === isə tipləri də yoxlayır. Düzgün cavab: true false"
+     },
+     {
+      "id": "js-b-q5-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(Boolean(\"false\"), !!null, !0);",
+      "lang": "js",
+      "options": [
+       "true true false",
+       "true true true",
+       "true false true",
+       "false true false",
+       "false false false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yalançı (falsy) dəyərlər: false, 0, \"\", null, undefined, NaN. Qalanları, o cümlədən \"0\" və [] doğrudur (truthy). Düzgün cavab: true false true"
+     },
+     {
+      "id": "js-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «1000000» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = 10, b = 6;\nconsole.log(a ___ b);",
+      "lang": "js",
+      "options": [
+       "-",
+       "+",
+       "%",
+       "*",
+       "**"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: **"
+     },
+     {
+      "id": "js-b-q5-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [22, 12, 19, 13];\na.push(39);\na.shift();\nconsole.log(a.length, a[0]);",
+      "lang": "js",
+      "options": [
+       "4 22",
+       "5 22",
+       "5 12",
+       "4 12",
+       "4 13"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 4 12"
+     },
+     {
+      "id": "js-b-q5-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «16» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = 23, b = 7;\nconsole.log(a ___ b);",
+      "lang": "js",
+      "options": [
+       "**",
+       "*",
+       "-",
+       "+",
+       "%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: -"
+     },
+     {
+      "id": "js-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x = 3;\nif (x > 12) {\n  console.log(\"A\");\n} else if (x > 9) {\n  console.log(\"B\");\n} else if (x === 9) {\n  console.log(\"C\");\n} else {\n  console.log(\"D\");\n}",
+      "lang": "js",
+      "options": [
+       "B",
+       "D",
+       "AB",
+       "C",
+       "A"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: D"
+     },
+     {
+      "id": "js-b-q5-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = 3, b = 10;\nconst m = a > b ? a - b : b - a;\nconsole.log(m % 2 === 0 ? \"cüt\" : \"tək\", m);",
+      "lang": "js",
+      "options": [
+       "cüt -7",
+       "tək 7",
+       "cüt 13",
+       "cüt 7",
+       "tək 13"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: tək 7"
+     },
+     {
+      "id": "js-b-q5-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t = 0;\nfor (let i = 2; i < 11; i += 3) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "js",
+      "answer": "15",
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "js-b-q5-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let a = 9;\nlet b = 7;\nconsole.log(a % b + 7);",
+      "lang": "js",
+      "answer": "9",
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "js-b-q5-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «7» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "let c = 0;\nfor (let i = 0; i ___ 7; i++) {\n  c++;\n}\nconsole.log(c);",
+      "lang": "js",
+      "options": [
+       ">=",
+       "===",
+       "<=",
+       "<",
+       ">"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "js-b-q5-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"telefon\";\nconsole.log(s.repeat(2).length);",
+      "lang": "js",
+      "answer": "14",
+      "explanation": "Düzgün cavab: 14"
+     },
+     {
+      "id": "js-b-q5-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(6 + 7 + \"9\");",
+      "lang": "js",
+      "options": [
+       "22",
+       "139",
+       "616",
+       "679",
+       "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "«+» sətirlə rast gələndə birləşdirir; «-», «*» isə sətri ədədə çevirir. Düzgün cavab: 139"
+     },
+     {
+      "id": "js-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "JavaScript-də dəyişməyən (yenidən təyin olunmayan) dəyişən hansı açar sözlə elan olunur?",
+      "options": [
+       "var",
+       "let",
+       "static",
+       "final",
+       "const"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: const"
+     },
+     {
+      "id": "js-b-q5-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s = \"server\";\nconsole.log(s.length, s[0]);",
+      "lang": "js",
+      "options": [
+       "6 e",
+       "7 e",
+       "7 s",
+       "5 s",
+       "6 s"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 6 s"
+     },
+     {
+      "id": "js-b-q5-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let a = 40;\nlet b = 3;\nconsole.log(a % b + 1);",
+      "lang": "js",
+      "options": [
+       "0",
+       "14.333333333333334",
+       "38",
+       "2",
+       "121"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 2"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "js-i-q1-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function counter(start) {\n  let c = start;\n  return () => { c += 3; return c; };\n}\nconst f = counter(5);\nconst g = counter(5);\nf(); f();\nconsole.log(f(), g());",
+      "lang": "js",
+      "answer": "14 8",
+      "explanation": "Hər counter çağırışı öz ayrıca c dəyişənini yaradır. Düzgün cavab: 14 8"
+     },
+     {
+      "id": "js-i-q1-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [4, 1, 10, 3, 5, 2];\nconst r = a.filter(x => x % 3 === 0).map(x => x * 2);\nconsole.log(r);",
+      "lang": "js",
+      "options": [
+       "[ 6 ]",
+       "[ 3 ]",
+       "[ 8, 2, 20, 10, 4 ]",
+       "[ 5 ]",
+       "[ 7 ]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: [ 6 ]"
+     },
+     {
+      "id": "js-i-q1-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function counter(start) {\n  let c = start;\n  return () => { c += 4; return c; };\n}\nconst f = counter(3);\nconst g = counter(3);\nf(); f();\nconsole.log(f(), g());",
+      "lang": "js",
+      "answer": "15 7",
+      "explanation": "Hər counter çağırışı öz ayrıca c dəyişənini yaradır. Düzgün cavab: 15 7"
+     },
+     {
+      "id": "js-i-q1-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const fs = [];\nfor (let i = 0; i < 4; i++) {\n  fs.push(() => i);\n}\nconsole.log(fs.map(f => f()));",
+      "lang": "js",
+      "options": [
+       "[ 0, 1, 2, 3 ]",
+       "[ 4, 4, 4, 4 ]",
+       "[ 0, 2, 2, 3 ]",
+       "[ 1, 1, 2, 3 ]",
+       "[ 0, 1, 3, 3 ]"
+      ],
+      "correctIndex": 0,
+      "explanation": "var funksiya səviyyəli bir dəyişəndir; let isə hər iterasiya üçün yeni bağlama yaradır. Düzgün cavab: [ 0, 1, 2, 3 ]"
+     },
+     {
+      "id": "js-i-q1-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function counter(start) {\n  let c = start;\n  return () => { c += 4; return c; };\n}\nconst f = counter(2);\nconst g = counter(2);\nf(); f();\nconsole.log(f(), g());",
+      "lang": "js",
+      "options": [
+       "14 6",
+       "10 6",
+       "14 2",
+       "15 6",
+       "14 18"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər counter çağırışı öz ayrıca c dəyişənini yaradır. Düzgün cavab: 14 6"
+     },
+     {
+      "id": "js-i-q1-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [8, 11, 7, 4, 14, 6];\nconst r = a.filter(x => x % 3 === 0).map(x => x * 2);\nconsole.log(r);",
+      "lang": "js",
+      "options": [
+       "[ 13 ]",
+       "[ 11 ]",
+       "[ 6 ]",
+       "[ 12 ]",
+       "[ 16, 22, 14, 8, 28 ]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: [ 12 ]"
+     },
+     {
+      "id": "js-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [4, 14, 5, 8, 6, 13];\nconst r = a.filter(x => x % 2 === 0).map(x => x * 2);\nconsole.log(r);",
+      "lang": "js",
+      "options": [
+       "[ 10, 26 ]",
+       "[ 8, 28, 10, 16, 12, 26 ]",
+       "[ 9, 28, 16, 12 ]",
+       "[ 4, 14, 8, 6 ]",
+       "[ 8, 28, 16, 12 ]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: [ 8, 28, 16, 12 ]"
+     },
+     {
+      "id": "js-i-q1-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function counter(start) {\n  let c = start;\n  return () => { c += 3; return c; };\n}\nconst f = counter(4);\nconst g = counter(4);\nf(); f();\nconsole.log(f(), g());",
+      "lang": "js",
+      "options": [
+       "10 7",
+       "13 7",
+       "13 4",
+       "13 16",
+       "14 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər counter çağırışı öz ayrıca c dəyişənini yaradır. Düzgün cavab: 13 7"
+     },
+     {
+      "id": "js-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function counter(start) {\n  let c = start;\n  return () => { c += 2; return c; };\n}\nconst f = counter(2);\nconst g = counter(2);\nf(); f();\nconsole.log(f(), g());",
+      "lang": "js",
+      "options": [
+       "6 4",
+       "8 10",
+       "9 4",
+       "8 4",
+       "8 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər counter çağırışı öz ayrıca c dəyişənini yaradır. Düzgün cavab: 8 4"
+     },
+     {
+      "id": "js-i-q1-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const fs = [];\nfor (var i = 0; i < 3; i++) {\n  fs.push(() => i);\n}\nconsole.log(fs.map(f => f()));",
+      "lang": "js",
+      "options": [
+       "[ 3, 3, 4 ]",
+       "[ 0, 1, 2 ]",
+       "[ 4, 3, 3 ]",
+       "[ 3, 3, 3 ]",
+       "[ 3, 4, 3 ]"
+      ],
+      "correctIndex": 3,
+      "explanation": "var funksiya səviyyəli bir dəyişəndir; let isə hər iterasiya üçün yeni bağlama yaradır. Düzgün cavab: [ 3, 3, 3 ]"
+     },
+     {
+      "id": "js-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const fs = [];\nfor (var i = 0; i < 5; i++) {\n  fs.push(() => i);\n}\nconsole.log(fs.map(f => f()));",
+      "lang": "js",
+      "options": [
+       "[ 0, 1, 2, 3, 4 ]",
+       "[ 5, 5, 6, 5, 5 ]",
+       "[ 5, 6, 5, 5, 5 ]",
+       "[ 5, 5, 5, 5, 5 ]",
+       "[ 6, 5, 5, 5, 5 ]"
+      ],
+      "correctIndex": 3,
+      "explanation": "var funksiya səviyyəli bir dəyişəndir; let isə hər iterasiya üçün yeni bağlama yaradır. Düzgün cavab: [ 5, 5, 5, 5, 5 ]"
+     },
+     {
+      "id": "js-i-q1-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const fs = [];\nfor (let i = 0; i < 5; i++) {\n  fs.push(() => i);\n}\nconsole.log(fs.map(f => f()));",
+      "lang": "js",
+      "options": [
+       "[ 0, 1, 2, 3, 4 ]",
+       "[ 1, 1, 2, 3, 4 ]",
+       "[ 0, 2, 2, 3, 4 ]",
+       "[ 0, 1, 3, 3, 4 ]",
+       "[ 5, 5, 5, 5, 5 ]"
+      ],
+      "correctIndex": 0,
+      "explanation": "var funksiya səviyyəli bir dəyişəndir; let isə hər iterasiya üçün yeni bağlama yaradır. Düzgün cavab: [ 0, 1, 2, 3, 4 ]"
+     },
+     {
+      "id": "js-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [12, 10, 5, 9, 6, 2];\nconst r = a.filter(x => x % 3 === 0).map(x => x * 2);\nconsole.log(r);",
+      "lang": "js",
+      "options": [
+       "[ 24, 18, 12 ]",
+       "[ 25, 18, 12 ]",
+       "[ 12, 9, 6 ]",
+       "[ 20, 10, 4 ]",
+       "[ 24, 19, 12 ]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: [ 24, 18, 12 ]"
+     },
+     {
+      "id": "js-i-q1-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function counter(start) {\n  let c = start;\n  return () => { c += 4; return c; };\n}\nconst f = counter(1);\nconst g = counter(1);\nf(); f();\nconsole.log(f(), g());",
+      "lang": "js",
+      "options": [
+       "13 1",
+       "9 5",
+       "13 17",
+       "14 5",
+       "13 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər counter çağırışı öz ayrıca c dəyişənini yaradır. Düzgün cavab: 13 5"
+     },
+     {
+      "id": "js-i-q1-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function counter(start) {\n  let c = start;\n  return () => { c += 3; return c; };\n}\nconst f = counter(2);\nconst g = counter(2);\nf(); f();\nconsole.log(f(), g());",
+      "lang": "js",
+      "answer": "11 5",
+      "explanation": "Hər counter çağırışı öz ayrıca c dəyişənini yaradır. Düzgün cavab: 11 5"
+     },
+     {
+      "id": "js-i-q1-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function counter(start) {\n  let c = start;\n  return () => { c += 4; return c; };\n}\nconst f = counter(0);\nconst g = counter(0);\nf(); f();\nconsole.log(f(), g());",
+      "lang": "js",
+      "answer": "12 4",
+      "explanation": "Hər counter çağırışı öz ayrıca c dəyişənini yaradır. Düzgün cavab: 12 4"
+     },
+     {
+      "id": "js-i-q1-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [7, 8, 9, 6, 5, 10];\nconst r = a.filter(x => x % 3 === 0).map(x => x * 2);\nconsole.log(r);",
+      "lang": "js",
+      "options": [
+       "[ 19, 12 ]",
+       "[ 18, 12 ]",
+       "[ 9, 6 ]",
+       "[ 14, 16, 10, 20 ]",
+       "[ 18, 13 ]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [ 18, 12 ]"
+     },
+     {
+      "id": "js-i-q1-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function counter(start) {\n  let c = start;\n  return () => { c += 3; return c; };\n}\nconst f = counter(0);\nconst g = counter(0);\nf(); f();\nconsole.log(f(), g());",
+      "lang": "js",
+      "options": [
+       "9 0",
+       "9 12",
+       "10 3",
+       "6 3",
+       "9 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər counter çağırışı öz ayrıca c dəyişənini yaradır. Düzgün cavab: 9 3"
+     },
+     {
+      "id": "js-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const fs = [];\nfor (var i = 0; i < 4; i++) {\n  fs.push(() => i);\n}\nconsole.log(fs.map(f => f()));",
+      "lang": "js",
+      "options": [
+       "[ 0, 1, 2, 3 ]",
+       "[ 4, 4, 4, 4 ]",
+       "[ 4, 4, 5, 4 ]",
+       "[ 5, 4, 4, 4 ]",
+       "[ 4, 5, 4, 4 ]"
+      ],
+      "correctIndex": 1,
+      "explanation": "var funksiya səviyyəli bir dəyişəndir; let isə hər iterasiya üçün yeni bağlama yaradır. Düzgün cavab: [ 4, 4, 4, 4 ]"
+     },
+     {
+      "id": "js-i-q1-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function counter(start) {\n  let c = start;\n  return () => { c += 4; return c; };\n}\nconst f = counter(5);\nconst g = counter(5);\nf(); f();\nconsole.log(f(), g());",
+      "lang": "js",
+      "answer": "17 9",
+      "explanation": "Hər counter çağırışı öz ayrıca c dəyişənini yaradır. Düzgün cavab: 17 9"
+     }
+    ],
+    [
+     {
+      "id": "js-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const [a, , b, ...rest] = [2, 14, 8, 4];\nconsole.log(a, b, rest.length);",
+      "lang": "js",
+      "options": [
+       "3 8 1",
+       "2 8 2",
+       "2 8 1",
+       "14 8 1",
+       "2 14 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 2 8 1"
+     },
+     {
+      "id": "js-i-q2-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = undefined;\nconst b = 0;\nconsole.log(a ?? 7, b || 7);",
+      "lang": "js",
+      "options": [
+       "7 7",
+       "8 7",
+       "7 6",
+       "7 8",
+       "6 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "?? yalnız null/undefined üçün, || isə bütün yalançı dəyərlər üçün ikinci tərəfi qaytarır. Düzgün cavab: 7 7"
+     },
+     {
+      "id": "js-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const user = { name: \"Sevda\", age: 13 };\nconst { name, city = \"Bakı\", age: a } = user;\nconsole.log(name, city, a);",
+      "lang": "js",
+      "options": [
+       "Sevda undefined 13",
+       "Sevda Bakı 14",
+       "Sevda Bakı 13",
+       "Sevda Bakı 12",
+       "Sevda Bakı undefined"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: Sevda Bakı 13"
+     },
+     {
+      "id": "js-i-q2-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const parts = \"x::y::z\".split(\"::\");\nconsole.log(parts.length, parts.join(\"|\"));",
+      "lang": "js",
+      "options": [
+       "1 x|y|z",
+       "5 x|y|z",
+       "2 x|y|z",
+       "3 x|y|z",
+       "4 x|y|z"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3 x|y|z"
+     },
+     {
+      "id": "js-i-q2-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const parts = \"one two  three\".split(\" \");\nconsole.log(parts.length, parts.join(\"|\"));",
+      "lang": "js",
+      "options": [
+       "3 one|two||three",
+       "4 one|two||three",
+       "2 one|two||three",
+       "6 one|two||three",
+       "5 one|two||three"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4 one|two||three"
+     },
+     {
+      "id": "js-i-q2-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = 0;\nconst b = null;\nconsole.log(a ?? 7, b || 7);",
+      "lang": "js",
+      "options": [
+       "-1 7",
+       "1 7",
+       "0 8",
+       "0 7",
+       "0 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "?? yalnız null/undefined üçün, || isə bütün yalançı dəyərlər üçün ikinci tərəfi qaytarır. Düzgün cavab: 0 7"
+     },
+     {
+      "id": "js-i-q2-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [1, 2, 4, 5];\nconsole.log(a.reduce((s, x, i) => s + x * i, 0));",
+      "lang": "js",
+      "answer": "25",
+      "explanation": "Düzgün cavab: 25"
+     },
+     {
+      "id": "js-i-q2-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const [a, , b, ...rest] = [17, 13, 19, 6];\nconsole.log(a, b, rest.length);",
+      "lang": "js",
+      "options": [
+       "17 13 2",
+       "17 19 2",
+       "18 19 1",
+       "13 19 1",
+       "17 19 1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 17 19 1"
+     },
+     {
+      "id": "js-i-q2-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = 5;\nconst b = false;\nconsole.log(a ?? 7, b || 7);",
+      "lang": "js",
+      "options": [
+       "5 8",
+       "4 7",
+       "5 6",
+       "5 7",
+       "6 7"
+      ],
+      "correctIndex": 3,
+      "explanation": "?? yalnız null/undefined üçün, || isə bütün yalançı dəyərlər üçün ikinci tərəfi qaytarır. Düzgün cavab: 5 7"
+     },
+     {
+      "id": "js-i-q2-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [6, 8, 9, 7];\nconsole.log(a.reduce((s, x, i) => s + x * i, 0));",
+      "lang": "js",
+      "answer": "47",
+      "explanation": "Düzgün cavab: 47"
+     },
+     {
+      "id": "js-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [12, 2, 9, 100, 1];\na.sort((x, y) => y - x);\nconsole.log(a[0], a[a.length - 1]);",
+      "lang": "js",
+      "options": [
+       "100 2",
+       "1 9",
+       "1 100",
+       "100 1",
+       "101 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 100 1"
+     },
+     {
+      "id": "js-i-q2-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const parts = \"10,20,30,40\".split(\",\");\nconsole.log(parts.length, parts.join(\"|\"));",
+      "lang": "js",
+      "options": [
+       "4 10|20|31|40",
+       "4 11|20|30|40",
+       "4 10|20|30|40",
+       "4 10|21|30|40",
+       "5 10|20|30|40"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4 10|20|30|40"
+     },
+     {
+      "id": "js-i-q2-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = 0;\nconst b = undefined;\nconsole.log(a ?? 7, b || 7);",
+      "lang": "js",
+      "options": [
+       "1 7",
+       "0 8",
+       "-1 7",
+       "0 6",
+       "0 7"
+      ],
+      "correctIndex": 4,
+      "explanation": "?? yalnız null/undefined üçün, || isə bütün yalançı dəyərlər üçün ikinci tərəfi qaytarır. Düzgün cavab: 0 7"
+     },
+     {
+      "id": "js-i-q2-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [3, 8, 1, 2];\nconsole.log(a.reduce((s, x, i) => s + x * i, 0));",
+      "lang": "js",
+      "answer": "16",
+      "explanation": "Düzgün cavab: 16"
+     },
+     {
+      "id": "js-i-q2-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = null;\nconst b = false;\nconsole.log(a ?? 7, b || 7);",
+      "lang": "js",
+      "options": [
+       "8 7",
+       "6 7",
+       "7 8",
+       "7 6",
+       "7 7"
+      ],
+      "correctIndex": 4,
+      "explanation": "?? yalnız null/undefined üçün, || isə bütün yalançı dəyərlər üçün ikinci tərəfi qaytarır. Düzgün cavab: 7 7"
+     },
+     {
+      "id": "js-i-q2-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const [a, , b, ...rest] = [8, 18, 13, 7];\nconsole.log(a, b, rest.length);",
+      "lang": "js",
+      "options": [
+       "9 13 1",
+       "18 13 1",
+       "8 18 2",
+       "8 13 2",
+       "8 13 1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 8 13 1"
+     },
+     {
+      "id": "js-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const user = { name: \"Ali\", age: 1 };\nconst { name, city = \"Bakı\", age: a } = user;\nconsole.log(name, city, a);",
+      "lang": "js",
+      "options": [
+       "Ali Bakı 1",
+       "Ali Bakı 2",
+       "Ali Bakı undefined",
+       "Ali undefined 1",
+       "Ali Bakı 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Ali Bakı 1"
+     },
+     {
+      "id": "js-i-q2-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [1, 9, 5, 2];\nconsole.log(a.reduce((s, x, i) => s + x * i, 0));",
+      "lang": "js",
+      "answer": "25",
+      "explanation": "Düzgün cavab: 25"
+     },
+     {
+      "id": "js-i-q2-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const parts = \"a-b-c-d\".split(\"-\");\nconsole.log(parts.length, parts.join(\"|\"));",
+      "lang": "js",
+      "options": [
+       "5 a|b|c|d",
+       "6 a|b|c|d",
+       "2 a|b|c|d",
+       "3 a|b|c|d",
+       "4 a|b|c|d"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 4 a|b|c|d"
+     },
+     {
+      "id": "js-i-q2-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [8, 6, 5, 1];\nconsole.log(a.reduce((s, x, i) => s + x * i, 0));",
+      "lang": "js",
+      "answer": "19",
+      "explanation": "Düzgün cavab: 19"
+     }
+    ],
+    [
+     {
+      "id": "js-i-q3-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [9, 10, 2, 1, 100];\na.sort((x, y) => y - x);\nconsole.log(a[0], a[a.length - 1]);",
+      "lang": "js",
+      "options": [
+       "100 1",
+       "101 1",
+       "1 100",
+       "1 9",
+       "100 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 100 1"
+     },
+     {
+      "id": "js-i-q3-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [1, 5, 3, 100, 2];\na.sort((x, y) => y - x);\nconsole.log(a[0], a[a.length - 1]);",
+      "lang": "js",
+      "options": [
+       "100 2",
+       "101 1",
+       "1 5",
+       "100 1",
+       "1 100"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 100 1"
+     },
+     {
+      "id": "js-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «[ 11, 12, 14, 3, 6 ]» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = [6, 3, 14, 12, 11];\nconsole.log(a.___);",
+      "lang": "js",
+      "options": [
+       "concat([0])",
+       "reverse()",
+       "filter(x => x > 10)",
+       "slice(1, 3)",
+       "map(x => x * 2)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: reverse()"
+     },
+     {
+      "id": "js-i-q3-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «[ 22, 10, 34, 2, 26 ]» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = [11, 5, 17, 1, 13];\nconsole.log(a.___);",
+      "lang": "js",
+      "options": [
+       "filter(x => x > 10)",
+       "reverse()",
+       "map(x => x * 2)",
+       "slice(1, 3)",
+       "concat([0])"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: map(x => x * 2)"
+     },
+     {
+      "id": "js-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { x: 6, y: 6 };\nconst p = { ...o, y: 12, z: 36 };\nconsole.log(Object.keys(p).length, p.y, o.y);",
+      "lang": "js",
+      "options": [
+       "3 13 6",
+       "3 6 6",
+       "3 12 6",
+       "3 12 12",
+       "4 12 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3 12 6"
+     },
+     {
+      "id": "js-i-q3-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «[ 6, 13, 4, 5, 19, 0 ]» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = [6, 13, 4, 5, 19];\nconsole.log(a.___);",
+      "lang": "js",
+      "options": [
+       "filter(x => x > 10)",
+       "reverse()",
+       "slice(1, 3)",
+       "concat([0])",
+       "map(x => x * 2)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: concat([0])"
+     },
+     {
+      "id": "js-i-q3-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { x: 4, y: 7 };\nconst p = { ...o, y: 11, z: 28 };\nconsole.log(Object.keys(p).length, p.y, o.y);",
+      "lang": "js",
+      "options": [
+       "3 12 7",
+       "3 11 7",
+       "3 11 11",
+       "3 7 7",
+       "4 11 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 3 11 7"
+     },
+     {
+      "id": "js-i-q3-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { x: 4, y: 6 };\nconst p = { ...o, y: 10, z: 24 };\nconsole.log(Object.keys(p).length, p.y, o.y);",
+      "lang": "js",
+      "options": [
+       "4 10 6",
+       "3 10 6",
+       "3 11 6",
+       "3 10 10",
+       "3 6 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 3 10 6"
+     },
+     {
+      "id": "js-i-q3-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [9, 12, 2, 10, 5];\na.sort((x, y) => y - x);\nconsole.log(a[0], a[a.length - 1]);",
+      "lang": "js",
+      "options": [
+       "13 2",
+       "12 3",
+       "2 12",
+       "12 2",
+       "10 9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 12 2"
+     },
+     {
+      "id": "js-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [5, 3, 2];\nconst b = [...a, ...[1, 8], ...a.slice(1)];\nconsole.log(b.length, Math.max(...b));",
+      "lang": "js",
+      "options": [
+       "8 8",
+       "7 8",
+       "6 8",
+       "7 7",
+       "7 9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 7 8"
+     },
+     {
+      "id": "js-i-q3-11",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { x: 1, y: 8 };\nconst p = { ...o, y: 9, z: 8 };\nconsole.log(Object.keys(p).length, p.y, o.y);",
+      "lang": "js",
+      "answer": "3 9 8",
+      "explanation": "Düzgün cavab: 3 9 8"
+     },
+     {
+      "id": "js-i-q3-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «[ 20, 32, 8, 34, 30 ]» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = [10, 16, 4, 17, 15];\nconsole.log(a.___);",
+      "lang": "js",
+      "options": [
+       "map(x => x * 2)",
+       "concat([0])",
+       "filter(x => x > 10)",
+       "reverse()",
+       "slice(1, 3)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: map(x => x * 2)"
+     },
+     {
+      "id": "js-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { x: 7, y: 5 };\nconst p = { ...o, y: 12, z: 35 };\nconsole.log(Object.keys(p).length, p.y, o.y);",
+      "lang": "js",
+      "options": [
+       "3 5 5",
+       "4 12 5",
+       "3 12 5",
+       "3 13 5",
+       "3 12 12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3 12 5"
+     },
+     {
+      "id": "js-i-q3-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [2, 9, 5, 1, 25];\na.sort((x, y) => y - x);\nconsole.log(a[0], a[a.length - 1]);",
+      "lang": "js",
+      "options": [
+       "1 25",
+       "25 2",
+       "1 9",
+       "26 1",
+       "25 1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 25 1"
+     },
+     {
+      "id": "js-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { x: 6, y: 3 };\nconst p = { ...o, y: 9, z: 18 };\nconsole.log(Object.keys(p).length, p.y, o.y);",
+      "lang": "js",
+      "options": [
+       "3 9 9",
+       "3 10 3",
+       "3 9 3",
+       "4 9 3",
+       "3 3 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3 9 3"
+     },
+     {
+      "id": "js-i-q3-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { x: 3, y: 6 };\nconst p = { ...o, y: 9, z: 18 };\nconsole.log(Object.keys(p).length, p.y, o.y);",
+      "lang": "js",
+      "answer": "3 9 6",
+      "explanation": "Düzgün cavab: 3 9 6"
+     },
+     {
+      "id": "js-i-q3-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «[ 10, 1 ]» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = [15, 10, 1, 18, 12];\nconsole.log(a.___);",
+      "lang": "js",
+      "options": [
+       "reverse()",
+       "slice(1, 3)",
+       "map(x => x * 2)",
+       "filter(x => x > 10)",
+       "concat([0])"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: slice(1, 3)"
+     },
+     {
+      "id": "js-i-q3-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { x: 4, y: 4 };\nconst p = { ...o, y: 8, z: 16 };\nconsole.log(Object.keys(p).length, p.y, o.y);",
+      "lang": "js",
+      "answer": "3 8 4",
+      "explanation": "Düzgün cavab: 3 8 4"
+     },
+     {
+      "id": "js-i-q3-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { x: 1, y: 9 };\nconst p = { ...o, y: 10, z: 9 };\nconsole.log(Object.keys(p).length, p.y, o.y);",
+      "lang": "js",
+      "answer": "3 10 9",
+      "explanation": "Düzgün cavab: 3 10 9"
+     },
+     {
+      "id": "js-i-q3-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { x: 2, y: 5 };\nconst p = { ...o, y: 7, z: 10 };\nconsole.log(Object.keys(p).length, p.y, o.y);",
+      "lang": "js",
+      "answer": "3 7 5",
+      "explanation": "Düzgün cavab: 3 7 5"
+     }
+    ],
+    [
+     {
+      "id": "js-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(parseInt(\"3.75kg\"), Number(\"3.75kg\"));",
+      "lang": "js",
+      "options": [
+       "4 NaN",
+       "2 NaN",
+       "1 NaN",
+       "3 NaN",
+       "5 NaN"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3 NaN"
+     },
+     {
+      "id": "js-i-q4-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [8, 2, 3, 4, 1];\nconsole.log(a.reduce((acc, x) => acc * x, 1));",
+      "lang": "js",
+      "answer": "192",
+      "explanation": "Düzgün cavab: 192"
+     },
+     {
+      "id": "js-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(typeof x, typeof f);\nvar x = 1;\nfunction f() { return x; }",
+      "lang": "js",
+      "options": [
+       "number function",
+       "undefined undefined",
+       "undefined object",
+       "undefined function",
+       "number undefined"
+      ],
+      "correctIndex": 3,
+      "explanation": "var elanı yuxarı qaldırılır (dəyəri yox), funksiya elanı isə tam qaldırılır. Düzgün cavab: undefined function"
+     },
+     {
+      "id": "js-i-q4-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [7, 5, 8];\nconst b = [...a, ...[1, 8], ...a.slice(1)];\nconsole.log(b.length, Math.max(...b));",
+      "lang": "js",
+      "options": [
+       "7 9",
+       "7 8",
+       "8 8",
+       "6 8",
+       "7 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 7 8"
+     },
+     {
+      "id": "js-i-q4-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [4, 7, 5];\nconst b = [...a, ...[1, 2], ...a.slice(1)];\nconsole.log(b.length, Math.max(...b));",
+      "lang": "js",
+      "options": [
+       "7 7",
+       "6 7",
+       "7 8",
+       "7 6",
+       "8 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 7 7"
+     },
+     {
+      "id": "js-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [7, 2, 5];\nconst b = [...a, ...[5, 4], ...a.slice(1)];\nconsole.log(b.length, Math.max(...b));",
+      "lang": "js",
+      "options": [
+       "7 7",
+       "7 6",
+       "8 7",
+       "7 8",
+       "6 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 7 7"
+     },
+     {
+      "id": "js-i-q4-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [6, 7, 1];\nconst b = [...a, ...[4, 8], ...a.slice(1)];\nconsole.log(b.length, Math.max(...b));",
+      "lang": "js",
+      "options": [
+       "7 8",
+       "7 7",
+       "6 8",
+       "7 9",
+       "8 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 7 8"
+     },
+     {
+      "id": "js-i-q4-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [4, 3, 8, 9, 1];\nconsole.log(a.reduce((acc, x) => acc * x, 1));",
+      "lang": "js",
+      "answer": "864",
+      "explanation": "Düzgün cavab: 864"
+     },
+     {
+      "id": "js-i-q4-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(parseInt(\"12abc34\"), Number(\"12abc34\"));",
+      "lang": "js",
+      "options": [
+       "12 NaN",
+       "13 NaN",
+       "14 NaN",
+       "11 NaN",
+       "10 NaN"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 12 NaN"
+     },
+     {
+      "id": "js-i-q4-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [4, 9, 2, 7, 1];\nconsole.log(a.reduce((acc, x) => acc + x, 1));",
+      "lang": "js",
+      "answer": "24",
+      "explanation": "Düzgün cavab: 24"
+     },
+     {
+      "id": "js-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(parseInt(\"  17 \"), Number(\"  17 \"));",
+      "lang": "js",
+      "options": [
+       "17 17",
+       "17 18",
+       "18 17",
+       "17 16",
+       "16 17"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 17 17"
+     },
+     {
+      "id": "js-i-q4-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(typeof x, typeof f);\nvar x = 9;\nfunction f() { return x; }",
+      "lang": "js",
+      "options": [
+       "undefined function",
+       "undefined object",
+       "number undefined",
+       "number function",
+       "undefined undefined"
+      ],
+      "correctIndex": 0,
+      "explanation": "var elanı yuxarı qaldırılır (dəyəri yox), funksiya elanı isə tam qaldırılır. Düzgün cavab: undefined function"
+     },
+     {
+      "id": "js-i-q4-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(parseInt(\"0x1A\"), Number(\"0x1A\"));",
+      "lang": "js",
+      "options": [
+       "26 27",
+       "25 26",
+       "26 25",
+       "27 26",
+       "26 26"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 26 26"
+     },
+     {
+      "id": "js-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(typeof x, typeof f);\nvar x = 6;\nfunction f() { return x; }",
+      "lang": "js",
+      "options": [
+       "undefined function",
+       "undefined undefined",
+       "number function",
+       "number undefined",
+       "undefined object"
+      ],
+      "correctIndex": 0,
+      "explanation": "var elanı yuxarı qaldırılır (dəyəri yox), funksiya elanı isə tam qaldırılır. Düzgün cavab: undefined function"
+     },
+     {
+      "id": "js-i-q4-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [3, 7, 5, 1, 8];\nconsole.log(a.reduce((acc, x) => acc + x, 1));",
+      "lang": "js",
+      "answer": "25",
+      "explanation": "Düzgün cavab: 25"
+     },
+     {
+      "id": "js-i-q4-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(typeof x, typeof f);\nvar x = 7;\nfunction f() { return x; }",
+      "lang": "js",
+      "options": [
+       "undefined object",
+       "undefined function",
+       "number function",
+       "undefined undefined",
+       "number undefined"
+      ],
+      "correctIndex": 1,
+      "explanation": "var elanı yuxarı qaldırılır (dəyəri yox), funksiya elanı isə tam qaldırılır. Düzgün cavab: undefined function"
+     },
+     {
+      "id": "js-i-q4-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [9, 2, 1, 7, 5];\nconsole.log(a.reduce((acc, x) => acc + x, 10));",
+      "lang": "js",
+      "answer": "34",
+      "explanation": "Düzgün cavab: 34"
+     },
+     {
+      "id": "js-i-q4-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(parseInt(\"42px\"), Number(\"42px\"));",
+      "lang": "js",
+      "options": [
+       "42 NaN",
+       "44 NaN",
+       "41 NaN",
+       "40 NaN",
+       "43 NaN"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 42 NaN"
+     },
+     {
+      "id": "js-i-q4-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(typeof x, typeof f);\nvar x = 4;\nfunction f() { return x; }",
+      "lang": "js",
+      "options": [
+       "number undefined",
+       "undefined function",
+       "undefined undefined",
+       "number function",
+       "undefined object"
+      ],
+      "correctIndex": 1,
+      "explanation": "var elanı yuxarı qaldırılır (dəyəri yox), funksiya elanı isə tam qaldırılır. Düzgün cavab: undefined function"
+     },
+     {
+      "id": "js-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const n = \"Kamran\", a = 9, b = 3;\nconsole.log(`${n}: ${a + b}${a}`);",
+      "lang": "js",
+      "options": [
+       "Kamran: 129",
+       "Kamran: 939",
+       "Kamran: 21",
+       "n: 129",
+       "${n}: ${a + b}${a}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Kamran: 129"
+     }
+    ],
+    [
+     {
+      "id": "js-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const n = \"Murad\", a = 9, b = 4;\nconsole.log(`${n}: ${a + b}${a}`);",
+      "lang": "js",
+      "options": [
+       "Murad: 22",
+       "n: 139",
+       "${n}: ${a + b}${a}",
+       "Murad: 949",
+       "Murad: 139"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: Murad: 139"
+     },
+     {
+      "id": "js-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const n = \"Murad\", a = 9, b = 7;\nconsole.log(`${n}: ${a + b}${a}`);",
+      "lang": "js",
+      "options": [
+       "n: 169",
+       "Murad: 979",
+       "Murad: 25",
+       "Murad: 169",
+       "${n}: ${a + b}${a}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: Murad: 169"
+     },
+     {
+      "id": "js-i-q5-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Obyekti JSON sətrinə çevirən funksiya hansıdır?",
+      "options": [
+       "JSON.toString()",
+       "JSON.parse()",
+       "Object.json()",
+       "JSON.stringify()",
+       "JSON.encode()"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: JSON.stringify()"
+     },
+     {
+      "id": "js-i-q5-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const n = \"Kamran\", a = 4, b = 4;\nconsole.log(`${n}: ${a + b}${a}`);",
+      "lang": "js",
+      "options": [
+       "Kamran: 444",
+       "Kamran: 12",
+       "Kamran: 84",
+       "${n}: ${a + b}${a}",
+       "n: 84"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: Kamran: 84"
+     },
+     {
+      "id": "js-i-q5-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [7, 6, 5];\nconst b = [...a, ...[1, 6], ...a.slice(1)];\nconsole.log(b.length, Math.max(...b));",
+      "lang": "js",
+      "answer": "7 7",
+      "explanation": "Düzgün cavab: 7 7"
+     },
+     {
+      "id": "js-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Obyekti dəyişməz (yeni xassə əlavə olunmayan, mövcudlar dəyişməyən) edən metod hansıdır?",
+      "options": [
+       "Object.freeze()",
+       "Object.seal()",
+       "Object.const()",
+       "Object.final()",
+       "Object.lock()"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Object.freeze()"
+     },
+     {
+      "id": "js-i-q5-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [6, 3, 5, 1, 7];\nconsole.log(a.reduce((acc, x) => acc + x, 1));",
+      "lang": "js",
+      "options": [
+       "23",
+       "24",
+       "17",
+       "22",
+       "25"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 23"
+     },
+     {
+      "id": "js-i-q5-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function counter(start) {\n  let c = start;\n  return () => { c += 2; return c; };\n}\nconst f = counter(0);\nconst g = counter(0);\nf(); f();\nconsole.log(f(), g());",
+      "lang": "js",
+      "options": [
+       "6 2",
+       "4 2",
+       "6 8",
+       "7 2",
+       "6 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər counter çağırışı öz ayrıca c dəyişənini yaradır. Düzgün cavab: 6 2"
+     },
+     {
+      "id": "js-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [1, 2, 5, 4, 9];\nconsole.log(a.reduce((acc, x) => acc + x, 1));",
+      "lang": "js",
+      "options": [
+       "22",
+       "23",
+       "20",
+       "24",
+       "21"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 22"
+     },
+     {
+      "id": "js-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı ifadə massiv olub-olmadığını düzgün yoxlayır?",
+      "options": [
+       "typeof x === \"array\"",
+       "typeof x === \"object\"",
+       "x.isArray()",
+       "Array.isArray(x)",
+       "x instanceof Object"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: Array.isArray(x)"
+     },
+     {
+      "id": "js-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [2, 7, 4, 3, 9];\nconsole.log(a.reduce((acc, x) => acc * x, 1));",
+      "lang": "js",
+      "options": [
+       "1512",
+       "756",
+       "1514",
+       "1511",
+       "1513"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 1512"
+     },
+     {
+      "id": "js-i-q5-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [6, 4, 3];\nconst b = [...a, ...[6, 1], ...a.slice(1)];\nconsole.log(b.length, Math.max(...b));",
+      "lang": "js",
+      "answer": "7 6",
+      "explanation": "Düzgün cavab: 7 6"
+     },
+     {
+      "id": "js-i-q5-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "try...catch blokunda xətadan asılı olmayaraq həmişə işləyən blok hansıdır?",
+      "options": [
+       "default",
+       "always",
+       "else",
+       "end",
+       "finally"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: finally"
+     },
+     {
+      "id": "js-i-q5-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [6, 4, 7, 3, 9];\nconsole.log(a.reduce((acc, x) => acc * x, 1));",
+      "lang": "js",
+      "options": [
+       "4535",
+       "4537",
+       "4538",
+       "756",
+       "4536"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 4536"
+     },
+     {
+      "id": "js-i-q5-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [3, 6, 4, 7, 8];\nconsole.log(a.reduce((acc, x) => acc + x, 1));",
+      "lang": "js",
+      "options": [
+       "30",
+       "28",
+       "29",
+       "31",
+       "26"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 29"
+     },
+     {
+      "id": "js-i-q5-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Template literal (şablon sətri) hansı simvolla yazılır?",
+      "options": [
+       "' (tək dırnaq)",
+       "\" (cüt dırnaq)",
+       "$ simvolu",
+       "# simvolu",
+       "` (backtick)"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: ` (backtick)"
+     },
+     {
+      "id": "js-i-q5-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [4, 1, 3];\nconst b = [...a, ...[6, 8], ...a.slice(1)];\nconsole.log(b.length, Math.max(...b));",
+      "lang": "js",
+      "answer": "7 8",
+      "explanation": "Düzgün cavab: 7 8"
+     },
+     {
+      "id": "js-i-q5-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [6, 3, 1];\nconst b = [...a, ...[5, 7], ...a.slice(1)];\nconsole.log(b.length, Math.max(...b));",
+      "lang": "js",
+      "answer": "7 7",
+      "explanation": "Düzgün cavab: 7 7"
+     },
+     {
+      "id": "js-i-q5-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [3, 2, 1];\nconst b = [...a, ...[8, 6], ...a.slice(1)];\nconsole.log(b.length, Math.max(...b));",
+      "lang": "js",
+      "answer": "7 8",
+      "explanation": "Düzgün cavab: 7 8"
+     },
+     {
+      "id": "js-i-q5-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const n = \"Ali\", a = 7, b = 6;\nconsole.log(`${n}: ${a + b}${a}`);",
+      "lang": "js",
+      "options": [
+       "Ali: 137",
+       "n: 137",
+       "Ali: 767",
+       "Ali: 20",
+       "${n}: ${a + b}${a}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Ali: 137"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "js-a-q1-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { a: 3, b: undefined, c: [1, null], d: () => 1 };\nconsole.log(JSON.stringify(o));",
+      "lang": "js",
+      "options": [
+       "{\"a\":2,\"c\":[1,null]}",
+       "{\"a\":3,\"c\":[0,null]}",
+       "{\"a\":3,\"c\":[2,null]}",
+       "{\"a\":3,\"c\":[1,null]}",
+       "{\"a\":4,\"c\":[1,null]}"
+      ],
+      "correctIndex": 3,
+      "explanation": "JSON.stringify undefined və funksiya dəyərli xassələri buraxır. Düzgün cavab: {\"a\":3,\"c\":[1,null]}"
+     },
+     {
+      "id": "js-a-q1-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [3, 4, 5, 1, 3, 1, 2];\nconst s = new Set(a);\nconst m = new Map();\nfor (const x of a) m.set(x, (m.get(x) || 0) + 1);\nconsole.log(s.size, Math.max(...m.values()));",
+      "lang": "js",
+      "answer": "5 2",
+      "explanation": "Düzgün cavab: 5 2"
+     },
+     {
+      "id": "js-a-q1-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(3, 7, 8), f(3), f.length);",
+      "lang": "js",
+      "options": [
+       "12 13 1",
+       "11 13 1",
+       "11 14 1",
+       "11 13 2",
+       "10 13 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 11 13 1"
+     },
+     {
+      "id": "js-a-q1-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Symbol tipinin əsas xüsusiyyəti nədir?",
+      "options": [
+       "sətrin qısa formasıdır",
+       "yalnız massivlərdə işləyir",
+       "JSON-a avtomatik daxil olur",
+       "ədədləri saxlayır",
+       "hər yaradılan Symbol unikaldır"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: hər yaradılan Symbol unikaldır"
+     },
+     {
+      "id": "js-a-q1-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [5, 1, 2, 1, 5, 3, 2];\nconst s = new Set(a);\nconst m = new Map();\nfor (const x of a) m.set(x, (m.get(x) || 0) + 1);\nconsole.log(s.size, Math.max(...m.values()));",
+      "lang": "js",
+      "answer": "4 2",
+      "explanation": "Düzgün cavab: 4 2"
+     },
+     {
+      "id": "js-a-q1-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(1, 2), f(1), f.length);",
+      "lang": "js",
+      "answer": "3 11 1",
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 3 11 1"
+     },
+     {
+      "id": "js-a-q1-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(n) {\n  return n === 0 ? 0 : (n % 10) + f(Math.floor(n / 10));\n}\nconsole.log(f(33694));",
+      "lang": "js",
+      "answer": "25",
+      "explanation": "Düzgün cavab: 25"
+     },
+     {
+      "id": "js-a-q1-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(1, 6, 2, 8), f(1), f.length);",
+      "lang": "js",
+      "answer": "9 11 1",
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 9 11 1"
+     },
+     {
+      "id": "js-a-q1-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [3, 5, 2, 2, 3, 4, 5];\nconst s = new Set(a);\nconst m = new Map();\nfor (const x of a) m.set(x, (m.get(x) || 0) + 1);\nconsole.log(s.size, Math.max(...m.values()));",
+      "lang": "js",
+      "answer": "4 2",
+      "explanation": "Düzgün cavab: 4 2"
+     },
+     {
+      "id": "js-a-q1-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(n) {\n  return n === 0 ? 0 : (n % 10) + f(Math.floor(n / 10));\n}\nconsole.log(f(58738));",
+      "lang": "js",
+      "answer": "31",
+      "explanation": "Düzgün cavab: 31"
+     },
+     {
+      "id": "js-a-q1-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = {\n  v: 5,\n  f() { return this.v; },\n  g() { return [1, 2].map(x => x + this.v); },\n};\nconst h = o.f;\nconsole.log(o.f(), o.g(), typeof h);",
+      "lang": "js",
+      "options": [
+       "5 [ 1, 2 ] function",
+       "5 [ NaN, NaN ] function",
+       "undefined [ 6, 7 ] function",
+       "5 [ 6, 7 ] undefined",
+       "5 [ 6, 7 ] function"
+      ],
+      "correctIndex": 4,
+      "explanation": "Ox funksiyası öz this-ini yaratmır, əhatə edən metodun this-ini istifadə edir. Düzgün cavab: 5 [ 6, 7 ] function"
+     },
+     {
+      "id": "js-a-q1-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class A {\n  constructor() { this.v = 3; }\n  get() { return this.v; }\n}\nclass B extends A {\n  constructor() { super(); this.v += 8; }\n  get() { return super.get() * 2; }\n}\nconst x = new B();\nconsole.log(x.get(), x instanceof A);",
+      "lang": "js",
+      "options": [
+       "19 true",
+       "6 true",
+       "22 true",
+       "22 false",
+       "11 true"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 22 true"
+     },
+     {
+      "id": "js-a-q1-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let c = 0;\nouter: for (let i = 0; i < 4; i++) {\n  for (let j = 0; j < 4; j++) {\n    if (j === i) continue outer;\n    if (i + j > 4) break outer;\n    c++;\n  }\n}\nconsole.log(c);",
+      "lang": "js",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "js-a-q1-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let c = 0;\nouter: for (let i = 0; i < 5; i++) {\n  for (let j = 0; j < 5; j++) {\n    if (j === i) continue outer;\n    if (i + j > 5) break outer;\n    c++;\n  }\n}\nconsole.log(c);",
+      "lang": "js",
+      "answer": "8",
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "js-a-q1-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { a: 8, b: undefined, c: [1, null], d: () => 1 };\nconsole.log(JSON.stringify(o));",
+      "lang": "js",
+      "options": [
+       "{\"a\":8,\"c\":[2,null]}",
+       "{\"a\":7,\"c\":[1,null]}",
+       "{\"a\":9,\"c\":[1,null]}",
+       "{\"a\":8,\"c\":[0,null]}",
+       "{\"a\":8,\"c\":[1,null]}"
+      ],
+      "correctIndex": 4,
+      "explanation": "JSON.stringify undefined və funksiya dəyərli xassələri buraxır. Düzgün cavab: {\"a\":8,\"c\":[1,null]}"
+     },
+     {
+      "id": "js-a-q1-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = {\n  v: 9,\n  f() { return this.v; },\n  g() { return [1, 2].map(x => x + this.v); },\n};\nconst h = o.f;\nconsole.log(o.f(), o.g(), typeof h);",
+      "lang": "js",
+      "options": [
+       "9 [ 10, 11 ] undefined",
+       "9 [ NaN, NaN ] function",
+       "9 [ 10, 11 ] function",
+       "undefined [ 10, 11 ] function",
+       "9 [ 1, 2 ] function"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ox funksiyası öz this-ini yaratmır, əhatə edən metodun this-ini istifadə edir. Düzgün cavab: 9 [ 10, 11 ] function"
+     },
+     {
+      "id": "js-a-q1-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = {\n  v: 1,\n  f() { return this.v; },\n  g() { return [1, 2].map(x => x + this.v); },\n};\nconst h = o.f;\nconsole.log(o.f(), o.g(), typeof h);",
+      "lang": "js",
+      "options": [
+       "undefined [ 2, 3 ] function",
+       "1 [ NaN, NaN ] function",
+       "1 [ 2, 3 ] undefined",
+       "1 [ 1, 2 ] function",
+       "1 [ 2, 3 ] function"
+      ],
+      "correctIndex": 4,
+      "explanation": "Ox funksiyası öz this-ini yaratmır, əhatə edən metodun this-ini istifadə edir. Düzgün cavab: 1 [ 2, 3 ] function"
+     },
+     {
+      "id": "js-a-q1-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Event loop-da Promise callback-ləri hansı növbəyə düşür?",
+      "options": [
+       "mikro tapşırıqlar (microtask) növbəsinə",
+       "render növbəsinə",
+       "heç bir növbəyə",
+       "yaddaş yığınına (heap)",
+       "makro tapşırıqlar növbəsinə"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: mikro tapşırıqlar (microtask) növbəsinə"
+     },
+     {
+      "id": "js-a-q1-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(4, 8, 1), f(4), f.length);",
+      "lang": "js",
+      "answer": "13 14 1",
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 13 14 1"
+     },
+     {
+      "id": "js-a-q1-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(5, 7, 4, 2), f(5), f.length);",
+      "lang": "js",
+      "options": [
+       "14 15 1",
+       "14 16 1",
+       "15 15 1",
+       "13 15 1",
+       "14 15 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 14 15 1"
+     }
+    ],
+    [
+     {
+      "id": "js-a-q2-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «0» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = [18, 15, 19, 16, 9];\nconsole.log(a.___);",
+      "lang": "js",
+      "options": [
+       "every(x => x > 0)",
+       "includes(7)",
+       "findIndex(x => x > 10)",
+       "some(x => x > 15)",
+       "find(x => x > 10)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: findIndex(x => x > 10)"
+     },
+     {
+      "id": "js-a-q2-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(n) {\n  return n === 0 ? 0 : (n % 10) + f(Math.floor(n / 10));\n}\nconsole.log(f(34305));",
+      "lang": "js",
+      "answer": "15",
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "js-a-q2-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function counter(start) {\n  let c = start;\n  return () => { c += 2; return c; };\n}\nconst f = counter(1);\nconst g = counter(1);\nf(); f();\nconsole.log(f(), g());",
+      "lang": "js",
+      "answer": "7 3",
+      "explanation": "Hər counter çağırışı öz ayrıca c dəyişənini yaradır. Düzgün cavab: 7 3"
+     },
+     {
+      "id": "js-a-q2-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(n) {\n  return n === 0 ? 0 : (n % 10) + f(Math.floor(n / 10));\n}\nconsole.log(f(89740));",
+      "lang": "js",
+      "answer": "28",
+      "explanation": "Düzgün cavab: 28"
+     },
+     {
+      "id": "js-a-q2-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(3, 4, 5, 6), f(3), f.length);",
+      "lang": "js",
+      "options": [
+       "10 13 1",
+       "9 14 1",
+       "9 13 1",
+       "9 13 2",
+       "8 13 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 9 13 1"
+     },
+     {
+      "id": "js-a-q2-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "fn.call(obj, a, b) və fn.apply(obj, [a, b]) arasındakı fərq nədir?",
+      "options": [
+       "arqumentlərin ötürülmə formasında",
+       "call yalnız ox funksiyaları üçündür",
+       "call this-i dəyişmir",
+       "fərq yoxdur, ikisi də bind kimidir",
+       "apply funksiyanı qaytarır, çağırmır"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: arqumentlərin ötürülmə formasında"
+     },
+     {
+      "id": "js-a-q2-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(s) {\n  return s.length <= 1 ? s : f(s.slice(1)) + s[0];\n}\nconsole.log(f(\"alma\"));",
+      "lang": "js",
+      "answer": "amla",
+      "explanation": "Düzgün cavab: amla"
+     },
+     {
+      "id": "js-a-q2-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { a: { b: 4 } };\nconsole.log(o?.a?.b, o?.x?.b, o.x?.b ?? \"yox\");",
+      "lang": "js",
+      "options": [
+       "6 undefined yox",
+       "5 undefined yox",
+       "4 undefined yox",
+       "2 undefined yox",
+       "3 undefined yox"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4 undefined yox"
+     },
+     {
+      "id": "js-a-q2-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "\"use strict\" rejimində elan olunmamış dəyişənə dəyər mənimsətmək nəyə səbəb olur?",
+      "options": [
+       "qlobal dəyişən yaranır",
+       "undefined qaytarılır",
+       "ReferenceError",
+       "xəbərdarlıq çap olunur",
+       "heç nə"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: ReferenceError"
+     },
+     {
+      "id": "js-a-q2-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(2, 8), f(2), f.length);",
+      "lang": "js",
+      "answer": "10 12 1",
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 10 12 1"
+     },
+     {
+      "id": "js-a-q2-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(s) {\n  return s.length <= 1 ? s : f(s.slice(1)) + s[0];\n}\nconsole.log(f(\"kompyuter\"));",
+      "lang": "js",
+      "answer": "retuypmok",
+      "explanation": "Düzgün cavab: retuypmok"
+     },
+     {
+      "id": "js-a-q2-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C {\n  static count = 0;\n  constructor() {\n    C.count++;\n    this.id = C.count * 5;\n  }\n}\nconst x = new C(), y = new C();\nconsole.log(x.id, y.id, C.count);",
+      "lang": "js",
+      "answer": "5 10 2",
+      "explanation": "Düzgün cavab: 5 10 2"
+     },
+     {
+      "id": "js-a-q2-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(2, 3), f(2), f.length);",
+      "lang": "js",
+      "options": [
+       "6 12 1",
+       "4 12 1",
+       "5 13 1",
+       "5 12 2",
+       "5 12 1"
+      ],
+      "correctIndex": 4,
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 5 12 1"
+     },
+     {
+      "id": "js-a-q2-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log([1, 2, 3] + [4, 5]);",
+      "lang": "js",
+      "options": [
+       "1,2,34,5",
+       "1,3,34,5",
+       "1,2,35,5",
+       "1,2,34,6",
+       "2,2,34,5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 1,2,34,5"
+     },
+     {
+      "id": "js-a-q2-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [4, 3, 5];\nconst b = a;\nconst c = [...a];\nb.push(0);\nc.push(9);\nconsole.log(a.length, b.length, c.length, a === b, a === c);",
+      "lang": "js",
+      "options": [
+       "5 4 4 true false",
+       "4 4 5 true false",
+       "4 4 4 true false",
+       "3 4 4 true false",
+       "4 5 4 true false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4 4 4 true false"
+     },
+     {
+      "id": "js-a-q2-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { a: { b: 8 } };\nconsole.log(o?.a?.b, o?.x?.b, o.x?.b ?? \"yox\");",
+      "lang": "js",
+      "options": [
+       "6 undefined yox",
+       "10 undefined yox",
+       "9 undefined yox",
+       "8 undefined yox",
+       "7 undefined yox"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 8 undefined yox"
+     },
+     {
+      "id": "js-a-q2-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C {\n  static count = 0;\n  constructor() {\n    C.count++;\n    this.id = C.count * 3;\n  }\n}\nconst x = new C(), y = new C();\nconsole.log(x.id, y.id, C.count);",
+      "lang": "js",
+      "answer": "3 6 2",
+      "explanation": "Düzgün cavab: 3 6 2"
+     },
+     {
+      "id": "js-a-q2-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(5, 8, 4, 6), f(5), f.length);",
+      "lang": "js",
+      "options": [
+       "15 15 1",
+       "15 15 2",
+       "15 16 1",
+       "14 15 1",
+       "16 15 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 15 15 1"
+     },
+     {
+      "id": "js-a-q2-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [4, 2, 4, 4, 5, 5, 5];\nconst s = new Set(a);\nconst m = new Map();\nfor (const x of a) m.set(x, (m.get(x) || 0) + 1);\nconsole.log(s.size, Math.max(...m.values()));",
+      "lang": "js",
+      "answer": "3 3",
+      "explanation": "Düzgün cavab: 3 3"
+     },
+     {
+      "id": "js-a-q2-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [1, 4, 4, 4, 4, 4, 5];\nconst s = new Set(a);\nconst m = new Map();\nfor (const x of a) m.set(x, (m.get(x) || 0) + 1);\nconsole.log(s.size, Math.max(...m.values()));",
+      "lang": "js",
+      "answer": "3 5",
+      "explanation": "Düzgün cavab: 3 5"
+     }
+    ],
+    [
+     {
+      "id": "js-a-q3-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C {\n  static count = 0;\n  constructor() {\n    C.count++;\n    this.id = C.count * 2;\n  }\n}\nconst x = new C(), y = new C();\nconsole.log(x.id, y.id, C.count);",
+      "lang": "js",
+      "answer": "2 4 2",
+      "explanation": "Düzgün cavab: 2 4 2"
+     },
+     {
+      "id": "js-a-q3-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(0.1 * 3, 0.3 === 0.1 * 3);",
+      "lang": "js",
+      "options": [
+       "-1.30000000000000004 false",
+       "0.30000000000000003 false",
+       "0.30000000000000005 false",
+       "0.30000000000000004 false",
+       "1.30000000000000004 false"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 0.30000000000000004 false"
+     },
+     {
+      "id": "js-a-q3-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = {\n  v: 4,\n  f() { return this.v; },\n  g() { return [1, 2].map(x => x + this.v); },\n};\nconst h = o.f;\nconsole.log(o.f(), o.g(), typeof h);",
+      "lang": "js",
+      "options": [
+       "4 [ 1, 2 ] function",
+       "undefined [ 5, 6 ] function",
+       "4 [ 5, 6 ] undefined",
+       "4 [ 5, 6 ] function",
+       "4 [ NaN, NaN ] function"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ox funksiyası öz this-ini yaratmır, əhatə edən metodun this-ini istifadə edir. Düzgün cavab: 4 [ 5, 6 ] function"
+     },
+     {
+      "id": "js-a-q3-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { a: 1, b: undefined, c: [1, null], d: () => 1 };\nconsole.log(JSON.stringify(o));",
+      "lang": "js",
+      "options": [
+       "{\"a\":2,\"c\":[1,null]}",
+       "{\"a\":1,\"c\":[2,null]}",
+       "{\"a\":1,\"c\":[0,null]}",
+       "{\"a\":0,\"c\":[1,null]}",
+       "{\"a\":1,\"c\":[1,null]}"
+      ],
+      "correctIndex": 4,
+      "explanation": "JSON.stringify undefined və funksiya dəyərli xassələri buraxır. Düzgün cavab: {\"a\":1,\"c\":[1,null]}"
+     },
+     {
+      "id": "js-a-q3-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [4, 5, 1, 5, 4, 1, 2];\nconst s = new Set(a);\nconst m = new Map();\nfor (const x of a) m.set(x, (m.get(x) || 0) + 1);\nconsole.log(s.size, Math.max(...m.values()));",
+      "lang": "js",
+      "answer": "4 2",
+      "explanation": "Düzgün cavab: 4 2"
+     },
+     {
+      "id": "js-a-q3-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { a: { b: 2 } };\nconsole.log(o?.a?.b, o?.x?.b, o.x?.b ?? \"yox\");",
+      "lang": "js",
+      "options": [
+       "4 undefined yox",
+       "0 undefined yox",
+       "1 undefined yox",
+       "3 undefined yox",
+       "2 undefined yox"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 2 undefined yox"
+     },
+     {
+      "id": "js-a-q3-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «0» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = [12, 19, 17, 3, 16];\nconsole.log(a.___);",
+      "lang": "js",
+      "options": [
+       "find(x => x > 10)",
+       "some(x => x > 15)",
+       "every(x => x > 0)",
+       "includes(7)",
+       "findIndex(x => x > 10)"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: findIndex(x => x > 10)"
+     },
+     {
+      "id": "js-a-q3-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(4, 2, 6), f(4), f.length);",
+      "lang": "js",
+      "answer": "7 14 1",
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 7 14 1"
+     },
+     {
+      "id": "js-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(n) {\n  return n === 0 ? 0 : (n % 10) + f(Math.floor(n / 10));\n}\nconsole.log(f(25929));",
+      "lang": "js",
+      "answer": "27",
+      "explanation": "Düzgün cavab: 27"
+     },
+     {
+      "id": "js-a-q3-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(5, 4, 7), f(5), f.length);",
+      "lang": "js",
+      "answer": "10 15 1",
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 10 15 1"
+     },
+     {
+      "id": "js-a-q3-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(3, 2), f(3), f.length);",
+      "lang": "js",
+      "answer": "5 13 1",
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 5 13 1"
+     },
+     {
+      "id": "js-a-q3-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class A {\n  constructor() { this.v = 3; }\n  get() { return this.v; }\n}\nclass B extends A {\n  constructor() { super(); this.v += 2; }\n  get() { return super.get() * 2; }\n}\nconst x = new B();\nconsole.log(x.get(), x instanceof A);",
+      "lang": "js",
+      "options": [
+       "7 true",
+       "5 true",
+       "6 true",
+       "10 false",
+       "10 true"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 10 true"
+     },
+     {
+      "id": "js-a-q3-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class A {\n  constructor() { this.v = 5; }\n  get() { return this.v; }\n}\nclass B extends A {\n  constructor() { super(); this.v += 8; }\n  get() { return super.get() * 2; }\n}\nconst x = new B();\nconsole.log(x.get(), x instanceof A);",
+      "lang": "js",
+      "options": [
+       "10 true",
+       "26 false",
+       "21 true",
+       "13 true",
+       "26 true"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 26 true"
+     },
+     {
+      "id": "js-a-q3-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "console.log(0.1 + 0.2 === 0.3, (0.1 + 0.2).toFixed(2));",
+      "lang": "js",
+      "options": [
+       "false 0.30",
+       "false 0.31",
+       "false 0.29",
+       "false 1.30",
+       "false -1.30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: false 0.30"
+     },
+     {
+      "id": "js-a-q3-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { a: { b: 1 } };\nconsole.log(o?.a?.b, o?.x?.b, o.x?.b ?? \"yox\");",
+      "lang": "js",
+      "options": [
+       "2 undefined yox",
+       "0 undefined yox",
+       "1 undefined yox",
+       "3 undefined yox",
+       "-1 undefined yox"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 1 undefined yox"
+     },
+     {
+      "id": "js-a-q3-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqramın çıxışı «3» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "function f(n) {\n  return n <= 1 ? 1 : n * f(n - 1);\n}\nconsole.log(f(___) % 7);",
+      "lang": "js",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "js-a-q3-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [3, 1, 4, 4, 1, 1, 5];\nconst s = new Set(a);\nconst m = new Map();\nfor (const x of a) m.set(x, (m.get(x) || 0) + 1);\nconsole.log(s.size, Math.max(...m.values()));",
+      "lang": "js",
+      "answer": "4 3",
+      "explanation": "Düzgün cavab: 4 3"
+     },
+     {
+      "id": "js-a-q3-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [5, 3, 1, 2, 3, 5, 1];\nconst s = new Set(a);\nconst m = new Map();\nfor (const x of a) m.set(x, (m.get(x) || 0) + 1);\nconsole.log(s.size, Math.max(...m.values()));",
+      "lang": "js",
+      "answer": "4 2",
+      "explanation": "Düzgün cavab: 4 2"
+     },
+     {
+      "id": "js-a-q3-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «0» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = [19, 1, 14, 12, 18];\nconsole.log(a.___);",
+      "lang": "js",
+      "options": [
+       "every(x => x > 0)",
+       "some(x => x > 15)",
+       "find(x => x > 10)",
+       "includes(7)",
+       "findIndex(x => x > 10)"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: findIndex(x => x > 10)"
+     },
+     {
+      "id": "js-a-q3-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [4, 2, 1, 4, 5, 5, 2];\nconst s = new Set(a);\nconst m = new Map();\nfor (const x of a) m.set(x, (m.get(x) || 0) + 1);\nconsole.log(s.size, Math.max(...m.values()));",
+      "lang": "js",
+      "answer": "4 2",
+      "explanation": "Düzgün cavab: 4 2"
+     }
+    ],
+    [
+     {
+      "id": "js-a-q4-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C {\n  static count = 0;\n  constructor() {\n    C.count++;\n    this.id = C.count * 4;\n  }\n}\nconst x = new C(), y = new C();\nconsole.log(x.id, y.id, C.count);",
+      "lang": "js",
+      "answer": "4 8 2",
+      "explanation": "Düzgün cavab: 4 8 2"
+     },
+     {
+      "id": "js-a-q4-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(s) {\n  return s.length <= 1 ? s : f(s.slice(1)) + s[0];\n}\nconsole.log(f(\"javascript\"));",
+      "lang": "js",
+      "answer": "tpircsavaj",
+      "explanation": "Düzgün cavab: tpircsavaj"
+     },
+     {
+      "id": "js-a-q4-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «16» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = [16, 5, 12, 13, 14];\nconsole.log(a.___);",
+      "lang": "js",
+      "options": [
+       "some(x => x > 15)",
+       "find(x => x > 10)",
+       "includes(7)",
+       "findIndex(x => x > 10)",
+       "every(x => x > 0)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: find(x => x > 10)"
+     },
+     {
+      "id": "js-a-q4-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(6, 7, 2), f(6), f.length);",
+      "lang": "js",
+      "options": [
+       "13 16 1",
+       "14 16 1",
+       "14 17 1",
+       "14 16 2",
+       "15 16 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 14 16 1"
+     },
+     {
+      "id": "js-a-q4-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function* gen(n) {\n  for (let i = 0; i < n; i++) {\n    if (i % 2) yield i * i;\n  }\n}\nconst g = gen(7);\ng.next();\nconsole.log([...g]);",
+      "lang": "js",
+      "options": [
+       "[ 10, 25 ]",
+       "[ 9, 26 ]",
+       "[ 8, 25 ]",
+       "[ 9, 24 ]",
+       "[ 9, 25 ]"
+      ],
+      "correctIndex": 4,
+      "explanation": "next() ilk dəyəri istehlak edir. Düzgün cavab: [ 9, 25 ]"
+     },
+     {
+      "id": "js-a-q4-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(4, 2), f(4), f.length);",
+      "lang": "js",
+      "answer": "6 14 1",
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 6 14 1"
+     },
+     {
+      "id": "js-a-q4-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(5, 3, 4), f(5), f.length);",
+      "lang": "js",
+      "answer": "9 15 1",
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 9 15 1"
+     },
+     {
+      "id": "js-a-q4-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let c = 0;\nouter: for (let i = 0; i < 3; i++) {\n  for (let j = 0; j < 3; j++) {\n    if (j === i) continue outer;\n    if (i + j > 3) break outer;\n    c++;\n  }\n}\nconsole.log(c);",
+      "lang": "js",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "js-a-q4-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function* gen(n) {\n  for (let i = 0; i < n; i++) {\n    if (i % 2) yield i * i;\n  }\n}\nconst g = gen(4);\ng.next();\nconsole.log([...g]);",
+      "lang": "js",
+      "options": [
+       "[ 10 ]",
+       "[ 7 ]",
+       "[ 11 ]",
+       "[ 8 ]",
+       "[ 9 ]"
+      ],
+      "correctIndex": 4,
+      "explanation": "next() ilk dəyəri istehlak edir. Düzgün cavab: [ 9 ]"
+     },
+     {
+      "id": "js-a-q4-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function counter(start) {\n  let c = start;\n  return () => { c += 3; return c; };\n}\nconst f = counter(1);\nconst g = counter(1);\nf(); f();\nconsole.log(f(), g());",
+      "lang": "js",
+      "answer": "10 4",
+      "explanation": "Hər counter çağırışı öz ayrıca c dəyişənini yaradır. Düzgün cavab: 10 4"
+     },
+     {
+      "id": "js-a-q4-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(1, 8, 5, 2), f(1), f.length);",
+      "lang": "js",
+      "answer": "11 11 1",
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 11 11 1"
+     },
+     {
+      "id": "js-a-q4-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [4, 3, 2, 3, 1, 4, 4];\nconst s = new Set(a);\nconst m = new Map();\nfor (const x of a) m.set(x, (m.get(x) || 0) + 1);\nconsole.log(s.size, Math.max(...m.values()));",
+      "lang": "js",
+      "answer": "4 3",
+      "explanation": "Düzgün cavab: 4 3"
+     },
+     {
+      "id": "js-a-q4-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «12» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = [10, 9, 12, 8, 4];\nconsole.log(a.___);",
+      "lang": "js",
+      "options": [
+       "every(x => x > 0)",
+       "find(x => x > 10)",
+       "some(x => x > 15)",
+       "includes(7)",
+       "findIndex(x => x > 10)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: find(x => x > 10)"
+     },
+     {
+      "id": "js-a-q4-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "fn.bind(obj) nə qaytarır?",
+      "options": [
+       "undefined",
+       "obj-i",
+       "funksiyanın nəticəsini",
+       "this-i obj-ə bağlanmış yeni funksiya",
+       "Promise"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: this-i obj-ə bağlanmış yeni funksiya"
+     },
+     {
+      "id": "js-a-q4-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class A {\n  constructor() { this.v = 4; }\n  get() { return this.v; }\n}\nclass B extends A {\n  constructor() { super(); this.v += 4; }\n  get() { return super.get() * 2; }\n}\nconst x = new B();\nconsole.log(x.get(), x instanceof A);",
+      "lang": "js",
+      "options": [
+       "16 true",
+       "16 false",
+       "17 true",
+       "8 true",
+       "12 true"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 16 true"
+     },
+     {
+      "id": "js-a-q4-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [2, 7, 8];\nconst b = a;\nconst c = [...a];\nb.push(0);\nc.push(9);\nconsole.log(a.length, b.length, c.length, a === b, a === c);",
+      "lang": "js",
+      "options": [
+       "5 4 4 true false",
+       "4 4 4 true false",
+       "4 4 5 true false",
+       "3 4 4 true false",
+       "4 5 4 true false"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4 4 4 true false"
+     },
+     {
+      "id": "js-a-q4-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [5, 3, 4];\nconst b = a;\nconst c = [...a];\nb.push(0);\nc.push(9);\nconsole.log(a.length, b.length, c.length, a === b, a === c);",
+      "lang": "js",
+      "options": [
+       "4 4 5 true false",
+       "4 4 4 true false",
+       "5 4 4 true false",
+       "4 5 4 true false",
+       "3 4 4 true false"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4 4 4 true false"
+     },
+     {
+      "id": "js-a-q4-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class C {\n  static count = 0;\n  constructor() {\n    C.count++;\n    this.id = C.count * 1;\n  }\n}\nconst x = new C(), y = new C();\nconsole.log(x.id, y.id, C.count);",
+      "lang": "js",
+      "answer": "1 2 2",
+      "explanation": "Düzgün cavab: 1 2 2"
+     },
+     {
+      "id": "js-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class A {\n  constructor() { this.v = 2; }\n  get() { return this.v; }\n}\nclass B extends A {\n  constructor() { super(); this.v += 8; }\n  get() { return super.get() * 2; }\n}\nconst x = new B();\nconsole.log(x.get(), x instanceof A);",
+      "lang": "js",
+      "options": [
+       "20 false",
+       "10 true",
+       "4 true",
+       "18 true",
+       "20 true"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 20 true"
+     },
+     {
+      "id": "js-a-q4-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(n) {\n  return n === 0 ? 0 : (n % 10) + f(Math.floor(n / 10));\n}\nconsole.log(f(55157));",
+      "lang": "js",
+      "answer": "23",
+      "explanation": "Düzgün cavab: 23"
+     }
+    ],
+    [
+     {
+      "id": "js-a-q5-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(n) {\n  return n === 0 ? 0 : (n % 10) + f(Math.floor(n / 10));\n}\nconsole.log(f(8019));",
+      "lang": "js",
+      "answer": "18",
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "js-a-q5-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqramın çıxışı «2» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "function f(n) {\n  return n <= 1 ? 1 : n * f(n - 1);\n}\nconsole.log(f(___) % 7);",
+      "lang": "js",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "js-a-q5-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(n) {\n  return n === 0 ? 0 : (n % 10) + f(Math.floor(n / 10));\n}\nconsole.log(f(23618));",
+      "lang": "js",
+      "answer": "20",
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "js-a-q5-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function* gen(n) {\n  for (let i = 0; i < n; i++) {\n    if (i % 2) yield i * i;\n  }\n}\nconst g = gen(5);\ng.next();\nconsole.log([...g]);",
+      "lang": "js",
+      "options": [
+       "[ 10 ]",
+       "[ 8 ]",
+       "[ 7 ]",
+       "[ 9 ]",
+       "[ 11 ]"
+      ],
+      "correctIndex": 3,
+      "explanation": "next() ilk dəyəri istehlak edir. Düzgün cavab: [ 9 ]"
+     },
+     {
+      "id": "js-a-q5-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(3, 5, 8, 7), f(3), f.length);",
+      "lang": "js",
+      "answer": "10 13 1",
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 10 13 1"
+     },
+     {
+      "id": "js-a-q5-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [5, 8, 3];\nconst b = a;\nconst c = [...a];\nb.push(0);\nc.push(9);\nconsole.log(a.length, b.length, c.length, a === b, a === c);",
+      "lang": "js",
+      "options": [
+       "5 4 4 true false",
+       "4 4 4 true false",
+       "4 4 5 true false",
+       "4 5 4 true false",
+       "3 4 4 true false"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4 4 4 true false"
+     },
+     {
+      "id": "js-a-q5-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { a: { b: 9 } };\nconsole.log(o?.a?.b, o?.x?.b, o.x?.b ?? \"yox\");",
+      "lang": "js",
+      "options": [
+       "8 undefined yox",
+       "9 undefined yox",
+       "10 undefined yox",
+       "11 undefined yox",
+       "7 undefined yox"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 9 undefined yox"
+     },
+     {
+      "id": "js-a-q5-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const fs = [];\nfor (let i = 0; i < 3; i++) {\n  fs.push(() => i);\n}\nconsole.log(fs.map(f => f()));",
+      "lang": "js",
+      "options": [
+       "[ 3, 3, 3 ]",
+       "[ 0, 2, 2 ]",
+       "[ 1, 1, 2 ]",
+       "[ 0, 1, 3 ]",
+       "[ 0, 1, 2 ]"
+      ],
+      "correctIndex": 4,
+      "explanation": "var funksiya səviyyəli bir dəyişəndir; let isə hər iterasiya üçün yeni bağlama yaradır. Düzgün cavab: [ 0, 1, 2 ]"
+     },
+     {
+      "id": "js-a-q5-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { a: 2, b: undefined, c: [1, null], d: () => 1 };\nconsole.log(JSON.stringify(o));",
+      "lang": "js",
+      "options": [
+       "{\"a\":2,\"c\":[2,null]}",
+       "{\"a\":3,\"c\":[1,null]}",
+       "{\"a\":1,\"c\":[1,null]}",
+       "{\"a\":2,\"c\":[1,null]}",
+       "{\"a\":2,\"c\":[0,null]}"
+      ],
+      "correctIndex": 3,
+      "explanation": "JSON.stringify undefined və funksiya dəyərli xassələri buraxır. Düzgün cavab: {\"a\":2,\"c\":[1,null]}"
+     },
+     {
+      "id": "js-a-q5-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = {\n  v: 2,\n  f() { return this.v; },\n  g() { return [1, 2].map(x => x + this.v); },\n};\nconst h = o.f;\nconsole.log(o.f(), o.g(), typeof h);",
+      "lang": "js",
+      "options": [
+       "2 [ NaN, NaN ] function",
+       "2 [ 3, 4 ] function",
+       "undefined [ 3, 4 ] function",
+       "2 [ 1, 2 ] function",
+       "2 [ 3, 4 ] undefined"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ox funksiyası öz this-ini yaratmır, əhatə edən metodun this-ini istifadə edir. Düzgün cavab: 2 [ 3, 4 ] function"
+     },
+     {
+      "id": "js-a-q5-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «12» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a = [5, 12, 18, 14, 16];\nconsole.log(a.___);",
+      "lang": "js",
+      "options": [
+       "find(x => x > 10)",
+       "includes(7)",
+       "findIndex(x => x > 10)",
+       "some(x => x > 15)",
+       "every(x => x > 0)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: find(x => x > 10)"
+     },
+     {
+      "id": "js-a-q5-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [1, 2, 2, 5, 5, 2, 1];\nconst s = new Set(a);\nconst m = new Map();\nfor (const x of a) m.set(x, (m.get(x) || 0) + 1);\nconsole.log(s.size, Math.max(...m.values()));",
+      "lang": "js",
+      "answer": "3 3",
+      "explanation": "Düzgün cavab: 3 3"
+     },
+     {
+      "id": "js-a-q5-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [2, 4, 1, 2, 4, 3, 1];\nconst s = new Set(a);\nconst m = new Map();\nfor (const x of a) m.set(x, (m.get(x) || 0) + 1);\nconsole.log(s.size, Math.max(...m.values()));",
+      "lang": "js",
+      "answer": "4 2",
+      "explanation": "Düzgün cavab: 4 2"
+     },
+     {
+      "id": "js-a-q5-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(n) {\n  return n === 0 ? 0 : (n % 10) + f(Math.floor(n / 10));\n}\nconsole.log(f(93165));",
+      "lang": "js",
+      "answer": "24",
+      "explanation": "Düzgün cavab: 24"
+     },
+     {
+      "id": "js-a-q5-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(7, 4, 2, 5), f(7), f.length);",
+      "lang": "js",
+      "answer": "13 17 1",
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 13 17 1"
+     },
+     {
+      "id": "js-a-q5-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(a, b = 10, ...rest) {\n  return a + b + rest.length;\n}\nconsole.log(f(5, 6, 8), f(5), f.length);",
+      "lang": "js",
+      "answer": "12 15 1",
+      "explanation": "f.length yalnız defolt dəyəri olmayan, rest olmayan parametrləri sayır. Düzgün cavab: 12 15 1"
+     },
+     {
+      "id": "js-a-q5-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function* gen(n) {\n  for (let i = 0; i < n; i++) {\n    if (i % 2) yield i * i;\n  }\n}\nconst g = gen(6);\ng.next();\nconsole.log([...g]);",
+      "lang": "js",
+      "options": [
+       "[ 9, 25 ]",
+       "[ 9, 26 ]",
+       "[ 8, 25 ]",
+       "[ 9, 24 ]",
+       "[ 10, 25 ]"
+      ],
+      "correctIndex": 0,
+      "explanation": "next() ilk dəyəri istehlak edir. Düzgün cavab: [ 9, 25 ]"
+     },
+     {
+      "id": "js-a-q5-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(s) {\n  return s.length <= 1 ? s : f(s.slice(1)) + s[0];\n}\nconsole.log(f(\"proqram\"));",
+      "lang": "js",
+      "answer": "marqorp",
+      "explanation": "Düzgün cavab: marqorp"
+     },
+     {
+      "id": "js-a-q5-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a = [5, 1, 2];\nconst b = a;\nconst c = [...a];\nb.push(0);\nc.push(9);\nconsole.log(a.length, b.length, c.length, a === b, a === c);",
+      "lang": "js",
+      "options": [
+       "4 4 5 true false",
+       "4 4 4 true false",
+       "5 4 4 true false",
+       "3 4 4 true false",
+       "4 5 4 true false"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4 4 4 true false"
+     },
+     {
+      "id": "js-a-q5-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const o = { a: 7, b: undefined, c: [1, null], d: () => 1 };\nconsole.log(JSON.stringify(o));",
+      "lang": "js",
+      "options": [
+       "{\"a\":7,\"c\":[2,null]}",
+       "{\"a\":8,\"c\":[1,null]}",
+       "{\"a\":7,\"c\":[1,null]}",
+       "{\"a\":6,\"c\":[1,null]}",
+       "{\"a\":7,\"c\":[0,null]}"
+      ],
+      "correctIndex": 2,
+      "explanation": "JSON.stringify undefined və funksiya dəyərli xassələri buraxır. Düzgün cavab: {\"a\":7,\"c\":[1,null]}"
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3912 @@
+{
+ "track": "analytic",
+ "name": "Analitik düşünmə",
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "analytic-b-q1-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Şagirdin 4 testdən aldığı ballar: 62, 94, 68, 93. Növbəti testdən neçə bal alsa, 5 testin orta balı 72 olar?",
+      "answer": "43",
+      "explanation": "Lazım olan cəm 72·5 = 360; indiki cəm 317; fərq 43. Düzgün cavab: 43"
+     },
+     {
+      "id": "analytic-b-q1-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Leyla və Anar 360 manatı 3:6 nisbətində bölüşdülər. Leyla neçə manat aldı?",
+      "options": [
+       "160",
+       "240",
+       "180",
+       "80",
+       "120"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bir hissə 360 / (3+6) = 40; Leyla: 3·40 = 120. Düzgün cavab: 120"
+     },
+     {
+      "id": "analytic-b-q1-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Cədvələ görə 4 ayda cəmi neçə məhsul satılıb?",
+      "code": "Ay       | Satış (ədəd)\nFevral   | 43\nAprel    | 32\nMay      | 89\nMart     | 48",
+      "lang": null,
+      "options": [
+       "212",
+       "213",
+       "210",
+       "214",
+       "211"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün ayların satışları toplanır. Düzgün cavab: 212"
+     },
+     {
+      "id": "analytic-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dərs 10:15-da başlayıb 15:00-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "options": [
+       "285",
+       "345",
+       "225",
+       "280",
+       "295"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 285"
+     },
+     {
+      "id": "analytic-b-q1-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elvin və Aysel 112 manatı 3:5 nisbətində bölüşdülər. Elvin neçə manat aldı?",
+      "options": [
+       "28",
+       "70",
+       "107",
+       "42",
+       "56"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bir hissə 112 / (3+5) = 14; Elvin: 3·14 = 42. Düzgün cavab: 42"
+     },
+     {
+      "id": "analytic-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dərs 10:20-da başlayıb 12:05-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "options": [
+       "45",
+       "165",
+       "105",
+       "100",
+       "115"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 105"
+     },
+     {
+      "id": "analytic-b-q1-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Avtomobil 100 km yolu 2.5 saata getdi. Orta sürəti neçə km/saatdır?",
+      "answer": "40",
+      "explanation": "Sürət = yol / zaman = 100 / 2.5 = 40. Düzgün cavab: 40"
+     },
+     {
+      "id": "analytic-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Cədvələ görə 4 ayda cəmi neçə məhsul satılıb?",
+      "code": "Ay       | Satış (ədəd)\nMay      | 44\nFevral   | 73\nAprel    | 30\nMart     | 28",
+      "lang": null,
+      "options": [
+       "174",
+       "176",
+       "177",
+       "173",
+       "175"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün ayların satışları toplanır. Düzgün cavab: 175"
+     },
+     {
+      "id": "analytic-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "660 ədədinin 15%-i neçədir?",
+      "options": [
+       "99",
+       "561",
+       "114",
+       "759",
+       "990"
+      ],
+      "correctIndex": 0,
+      "explanation": "660 · 15 / 100 = 99. Düzgün cavab: 99"
+     },
+     {
+      "id": "analytic-b-q1-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elvin və Nigar 55 manatı 3:2 nisbətində bölüşdülər. Elvin neçə manat aldı?",
+      "answer": "33",
+      "explanation": "Bir hissə 55 / (3+2) = 11; Elvin: 3·11 = 33. Düzgün cavab: 33"
+     },
+     {
+      "id": "analytic-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "5 şagirdin balları: 59, 63, 59, 91, 88. Orta bal neçədir?",
+      "options": [
+       "63",
+       "72",
+       "32",
+       "73",
+       "71"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cəm 360, say 5: 360 / 5 = 72. Düzgün cavab: 72"
+     },
+     {
+      "id": "analytic-b-q1-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Cədvələ görə 4 ayda cəmi neçə məhsul satılıb?",
+      "code": "Ay       | Satış (ədəd)\nMart     | 20\nYanvar   | 45\nMay      | 46\nFevral   | 37",
+      "lang": null,
+      "answer": "148",
+      "explanation": "Bütün ayların satışları toplanır. Düzgün cavab: 148"
+     },
+     {
+      "id": "analytic-b-q1-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bir lent 10 hissəyə bölünür, hər kəsik 1 dəqiqə çəkir. Bütün kəsiklər neçə dəqiqə çəkər?",
+      "options": [
+       "9",
+       "20",
+       "5",
+       "10",
+       "11"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "analytic-b-q1-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Avtomobil 90 km yolu 1.5 saata getdi. Orta sürəti neçə km/saatdır?",
+      "options": [
+       "180",
+       "90",
+       "50",
+       "70",
+       "60"
+      ],
+      "correctIndex": 4,
+      "explanation": "Sürət = yol / zaman = 90 / 1.5 = 60. Düzgün cavab: 60"
+     },
+     {
+      "id": "analytic-b-q1-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ən çox satış olan ayla ən az satış olan ay arasındakı fərq neçədir?",
+      "code": "Ay       | Satış (ədəd)\nAprel    | 30\nFevral   | 96\nMay      | 22\nYanvar   | 98",
+      "lang": null,
+      "options": [
+       "75",
+       "77",
+       "78",
+       "76",
+       "74"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ən böyük və ən kiçik dəyərin fərqi. Düzgün cavab: 76"
+     },
+     {
+      "id": "analytic-b-q1-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Şagirdin 5 testdən aldığı ballar: 79, 86, 78, 70, 75. Növbəti testdən neçə bal alsa, 6 testin orta balı 76 olar?",
+      "options": [
+       "76",
+       "75",
+       "73",
+       "68",
+       "63"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lazım olan cəm 76·6 = 456; indiki cəm 388; fərq 68. Düzgün cavab: 68"
+     },
+     {
+      "id": "analytic-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Məhsulun qiyməti 190 manatdan 228 manata qalxdı. Qiymət neçə faiz artıb?",
+      "options": [
+       "20",
+       "38",
+       "25",
+       "40",
+       "30"
+      ],
+      "correctIndex": 0,
+      "explanation": "(228 − 190) / 190 · 100 = 20%. Düzgün cavab: 20"
+     },
+     {
+      "id": "analytic-b-q1-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Şagirdin 4 testdən aldığı ballar: 98, 97, 58, 73. Növbəti testdən neçə bal alsa, 5 testin orta balı 72 olar?",
+      "options": [
+       "41",
+       "39",
+       "72",
+       "29",
+       "34"
+      ],
+      "correctIndex": 4,
+      "explanation": "Lazım olan cəm 72·5 = 360; indiki cəm 326; fərq 34. Düzgün cavab: 34"
+     },
+     {
+      "id": "analytic-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Avtomobil 100 km yolu 2 saata getdi. Orta sürəti neçə km/saatdır?",
+      "options": [
+       "60",
+       "200",
+       "40",
+       "50",
+       "100"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sürət = yol / zaman = 100 / 2 = 50. Düzgün cavab: 50"
+     },
+     {
+      "id": "analytic-b-q1-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Dərs 11:00-da başlayıb 13:25-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "answer": "145",
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 145"
+     }
+    ],
+    [
+     {
+      "id": "analytic-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dərs 07:05-da başlayıb 08:50-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "options": [
+       "165",
+       "115",
+       "45",
+       "105",
+       "100"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 105"
+     },
+     {
+      "id": "analytic-b-q2-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elvin və Murad 60 manatı 1:2 nisbətində bölüşdülər. Elvin neçə manat aldı?",
+      "options": [
+       "40",
+       "58",
+       "20",
+       "0",
+       "30"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bir hissə 60 / (1+2) = 20; Elvin: 1·20 = 20. Düzgün cavab: 20"
+     },
+     {
+      "id": "analytic-b-q2-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dərs 11:55-da başlayıb 16:20-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "options": [
+       "205",
+       "325",
+       "260",
+       "275",
+       "265"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 265"
+     },
+     {
+      "id": "analytic-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "6 şagirdin balları: 77, 55, 84, 100, 58, 76. Orta bal neçədir?",
+      "options": [
+       "75",
+       "77",
+       "74",
+       "76",
+       "45"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cəm 450, say 6: 450 / 6 = 75. Düzgün cavab: 75"
+     },
+     {
+      "id": "analytic-b-q2-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Məhsulun qiyməti 120 manatdan 150 manata qalxdı. Qiymət neçə faiz artıb?",
+      "answer": "25",
+      "explanation": "(150 − 120) / 120 · 100 = 25%. Düzgün cavab: 25"
+     },
+     {
+      "id": "analytic-b-q2-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Avtomobil 175 km yolu 2.5 saata getdi. Orta sürəti neçə km/saatdır?",
+      "answer": "70",
+      "explanation": "Sürət = yol / zaman = 175 / 2.5 = 70. Düzgün cavab: 70"
+     },
+     {
+      "id": "analytic-b-q2-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "240 ədədinin 30%-i neçədir?",
+      "options": [
+       "312",
+       "720",
+       "102",
+       "72",
+       "168"
+      ],
+      "correctIndex": 3,
+      "explanation": "240 · 30 / 100 = 72. Düzgün cavab: 72"
+     },
+     {
+      "id": "analytic-b-q2-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Avtomobil 80 km/saat sürətlə 1.5 saat hərəkət etdi. Neçə km yol getdi?",
+      "options": [
+       "160",
+       "200",
+       "120",
+       "110",
+       "130"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yol = sürət × zaman = 80 · 1.5 = 120 km. Düzgün cavab: 120"
+     },
+     {
+      "id": "analytic-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Cədvələ görə 4 ayda cəmi neçə məhsul satılıb?",
+      "code": "Ay       | Satış (ədəd)\nAprel    | 38\nFevral   | 56\nİyun     | 98\nYanvar   | 40",
+      "lang": null,
+      "options": [
+       "234",
+       "232",
+       "230",
+       "231",
+       "233"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bütün ayların satışları toplanır. Düzgün cavab: 232"
+     },
+     {
+      "id": "analytic-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Qiyməti 120 manat olan məhsula 15% endirim edildi. Yeni qiymət neçə manatdır?",
+      "options": [
+       "112",
+       "102",
+       "18",
+       "138",
+       "105"
+      ],
+      "correctIndex": 1,
+      "explanation": "120 · (100 − 15) / 100 = 102. Düzgün cavab: 102"
+     },
+     {
+      "id": "analytic-b-q2-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıl üç natural ədədin cəmi 48-dir. Ən böyüyü neçədir?",
+      "options": [
+       "15",
+       "16",
+       "17",
+       "18",
+       "19"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 17"
+     },
+     {
+      "id": "analytic-b-q2-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Leyla və Kamran 224 manatı 1:7 nisbətində bölüşdülər. Leyla neçə manat aldı?",
+      "options": [
+       "112",
+       "56",
+       "0",
+       "28",
+       "196"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bir hissə 224 / (1+7) = 28; Leyla: 1·28 = 28. Düzgün cavab: 28"
+     },
+     {
+      "id": "analytic-b-q2-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dərs 11:20-da başlayıb 13:45-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "options": [
+       "85",
+       "145",
+       "140",
+       "205",
+       "155"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 145"
+     },
+     {
+      "id": "analytic-b-q2-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Şagirdin 6 testdən aldığı ballar: 55, 70, 100, 85, 96, 57. Növbəti testdən neçə bal alsa, 7 testin orta balı 78 olar?",
+      "answer": "83",
+      "explanation": "Lazım olan cəm 78·7 = 546; indiki cəm 463; fərq 83. Düzgün cavab: 83"
+     },
+     {
+      "id": "analytic-b-q2-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Ən çox satış olan ayla ən az satış olan ay arasındakı fərq neçədir?",
+      "code": "Ay       | Satış (ədəd)\nFevral   | 47\nMay      | 33\nYanvar   | 76\nİyun     | 71",
+      "lang": null,
+      "answer": "43",
+      "explanation": "Ən böyük və ən kiçik dəyərin fərqi. Düzgün cavab: 43"
+     },
+     {
+      "id": "analytic-b-q2-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Şagirdin 6 testdən aldığı ballar: 77, 93, 98, 67, 62, 51. Növbəti testdən neçə bal alsa, 7 testin orta balı 75 olar?",
+      "options": [
+       "77",
+       "75",
+       "72",
+       "84",
+       "82"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lazım olan cəm 75·7 = 525; indiki cəm 448; fərq 77. Düzgün cavab: 77"
+     },
+     {
+      "id": "analytic-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Avtomobil 50 km/saat sürətlə 1.5 saat hərəkət etdi. Neçə km yol getdi?",
+      "options": [
+       "125",
+       "100",
+       "75",
+       "85",
+       "65"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yol = sürət × zaman = 50 · 1.5 = 75 km. Düzgün cavab: 75"
+     },
+     {
+      "id": "analytic-b-q2-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Dərs 07:10-da başlayıb 07:45-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "answer": "35",
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 35"
+     },
+     {
+      "id": "analytic-b-q2-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ən çox satış olan ayla ən az satış olan ay arasındakı fərq neçədir?",
+      "code": "Ay       | Satış (ədəd)\nAprel    | 21\nMart     | 41\nMay      | 29\nYanvar   | 71",
+      "lang": null,
+      "options": [
+       "52",
+       "51",
+       "49",
+       "48",
+       "50"
+      ],
+      "correctIndex": 4,
+      "explanation": "Ən böyük və ən kiçik dəyərin fərqi. Düzgün cavab: 50"
+     },
+     {
+      "id": "analytic-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bir kitabın qiyməti 12 manatdır. 50 manatla ən çox neçə kitab almaq olar?",
+      "options": [
+       "4",
+       "5",
+       "6",
+       "4.17",
+       "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4"
+     }
+    ],
+    [
+     {
+      "id": "analytic-b-q3-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "640 ədədinin 20%-i neçədir?",
+      "options": [
+       "148",
+       "512",
+       "768",
+       "1280",
+       "128"
+      ],
+      "correctIndex": 4,
+      "explanation": "640 · 20 / 100 = 128. Düzgün cavab: 128"
+     },
+     {
+      "id": "analytic-b-q3-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Qiyməti 160 manat olan məhsula 25% endirim edildi. Yeni qiymət neçə manatdır?",
+      "options": [
+       "130",
+       "135",
+       "200",
+       "40",
+       "120"
+      ],
+      "correctIndex": 4,
+      "explanation": "160 · (100 − 25) / 100 = 120. Düzgün cavab: 120"
+     },
+     {
+      "id": "analytic-b-q3-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Cədvələ görə 4 ayda cəmi neçə məhsul satılıb?",
+      "code": "Ay       | Satış (ədəd)\nAprel    | 24\nFevral   | 50\nMart     | 91\nYanvar   | 82",
+      "lang": null,
+      "options": [
+       "249",
+       "247",
+       "245",
+       "246",
+       "248"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bütün ayların satışları toplanır. Düzgün cavab: 247"
+     },
+     {
+      "id": "analytic-b-q3-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Nigar və Aysel 152 manatı 3:5 nisbətində bölüşdülər. Nigar neçə manat aldı?",
+      "options": [
+       "57",
+       "38",
+       "147",
+       "76",
+       "95"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bir hissə 152 / (3+5) = 19; Nigar: 3·19 = 57. Düzgün cavab: 57"
+     },
+     {
+      "id": "analytic-b-q3-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "320 ədədinin 30%-i neçədir?",
+      "answer": "96",
+      "explanation": "320 · 30 / 100 = 96. Düzgün cavab: 96"
+     },
+     {
+      "id": "analytic-b-q3-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Avtomobil 210 km yolu 3 saata getdi. Orta sürəti neçə km/saatdır?",
+      "options": [
+       "60",
+       "80",
+       "70",
+       "210",
+       "420"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sürət = yol / zaman = 210 / 3 = 70. Düzgün cavab: 70"
+     },
+     {
+      "id": "analytic-b-q3-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "6 şagirdin balları: 64, 83, 100, 50, 51, 66. Orta bal neçədir?",
+      "answer": "69",
+      "explanation": "Cəm 414, say 6: 414 / 6 = 69. Düzgün cavab: 69"
+     },
+     {
+      "id": "analytic-b-q3-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Dərs 07:15-da başlayıb 10:15-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "answer": "180",
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 180"
+     },
+     {
+      "id": "analytic-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Avtomobil 50 km/saat sürətlə 0.5 saat hərəkət etdi. Neçə km yol getdi?",
+      "options": [
+       "25",
+       "15",
+       "35",
+       "100",
+       "75"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yol = sürət × zaman = 50 · 0.5 = 25 km. Düzgün cavab: 25"
+     },
+     {
+      "id": "analytic-b-q3-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Şagirdin 5 testdən aldığı ballar: 90, 94, 84, 77, 62. Növbəti testdən neçə bal alsa, 6 testin orta balı 71 olar?",
+      "options": [
+       "26",
+       "71",
+       "24",
+       "19",
+       "14"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lazım olan cəm 71·6 = 426; indiki cəm 407; fərq 19. Düzgün cavab: 19"
+     },
+     {
+      "id": "analytic-b-q3-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Murad və Nigar 312 manatı 1:7 nisbətində bölüşdülər. Murad neçə manat aldı?",
+      "options": [
+       "156",
+       "78",
+       "0",
+       "273",
+       "39"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bir hissə 312 / (1+7) = 39; Murad: 1·39 = 39. Düzgün cavab: 39"
+     },
+     {
+      "id": "analytic-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "5 şagirdin balları: 86, 87, 65, 58, 59. Orta bal neçədir?",
+      "options": [
+       "70",
+       "71",
+       "72",
+       "65",
+       "29"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cəm 355, say 5: 355 / 5 = 71. Düzgün cavab: 71"
+     },
+     {
+      "id": "analytic-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dərs 07:00-da başlayıb 10:55-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "options": [
+       "175",
+       "245",
+       "295",
+       "235",
+       "230"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 235"
+     },
+     {
+      "id": "analytic-b-q3-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bir otaqda 4 künc var, hər küncdə 1 pişik oturub, hər pişiyin qarşısında 3 pişik var. Otaqda neçə pişik var?",
+      "options": [
+       "3",
+       "8",
+       "4",
+       "12",
+       "16"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "analytic-b-q3-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Kamran və Nigar 126 manatı 2:4 nisbətində bölüşdülər. Kamran neçə manat aldı?",
+      "answer": "42",
+      "explanation": "Bir hissə 126 / (2+4) = 21; Kamran: 2·21 = 42. Düzgün cavab: 42"
+     },
+     {
+      "id": "analytic-b-q3-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Cədvələ görə 4 ayda cəmi neçə məhsul satılıb?",
+      "code": "Ay       | Satış (ədəd)\nYanvar   | 20\nMart     | 28\nAprel    | 38\nİyun     | 52",
+      "lang": null,
+      "options": [
+       "136",
+       "137",
+       "138",
+       "140",
+       "139"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bütün ayların satışları toplanır. Düzgün cavab: 138"
+     },
+     {
+      "id": "analytic-b-q3-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dərs 08:35-da başlayıb 12:10-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "options": [
+       "275",
+       "210",
+       "155",
+       "215",
+       "225"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 215"
+     },
+     {
+      "id": "analytic-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Məhsulun qiyməti 80 manatdan 120 manata qalxdı. Qiymət neçə faiz artıb?",
+      "options": [
+       "100",
+       "55",
+       "60",
+       "50",
+       "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "(120 − 80) / 80 · 100 = 50%. Düzgün cavab: 50"
+     },
+     {
+      "id": "analytic-b-q3-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Ən çox satış olan ayla ən az satış olan ay arasındakı fərq neçədir?",
+      "code": "Ay       | Satış (ədəd)\nYanvar   | 31\nİyun     | 96\nFevral   | 81\nAprel    | 91",
+      "lang": null,
+      "answer": "65",
+      "explanation": "Ən böyük və ən kiçik dəyərin fərqi. Düzgün cavab: 65"
+     },
+     {
+      "id": "analytic-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Şagirdin 4 testdən aldığı ballar: 68, 52, 95, 96. Növbəti testdən neçə bal alsa, 5 testin orta balı 77 olar?",
+      "options": [
+       "69",
+       "81",
+       "74",
+       "77",
+       "79"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lazım olan cəm 77·5 = 385; indiki cəm 311; fərq 74. Düzgün cavab: 74"
+     }
+    ],
+    [
+     {
+      "id": "analytic-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Leyla və Elvin 40 manatı 4:1 nisbətində bölüşdülər. Leyla neçə manat aldı?",
+      "options": [
+       "20",
+       "40",
+       "24",
+       "8",
+       "32"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bir hissə 40 / (4+1) = 8; Leyla: 4·8 = 32. Düzgün cavab: 32"
+     },
+     {
+      "id": "analytic-b-q4-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Avtomobil 40 km/saat sürətlə 20 km yol getdi. Yol neçə dəqiqə çəkdi?",
+      "answer": "30",
+      "explanation": "Zaman = 20 / 40 saat = 30 dəqiqə. Düzgün cavab: 30"
+     },
+     {
+      "id": "analytic-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Məhsulun qiyməti 170 manatdan 204 manata qalxdı. Qiymət neçə faiz artıb?",
+      "options": [
+       "30",
+       "20",
+       "25",
+       "40",
+       "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "(204 − 170) / 170 · 100 = 20%. Düzgün cavab: 20"
+     },
+     {
+      "id": "analytic-b-q4-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Aysel və Sevda 224 manatı 5:3 nisbətində bölüşdülər. Aysel neçə manat aldı?",
+      "options": [
+       "140",
+       "221",
+       "168",
+       "112",
+       "84"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bir hissə 224 / (5+3) = 28; Aysel: 5·28 = 140. Düzgün cavab: 140"
+     },
+     {
+      "id": "analytic-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Nigar və Elvin 54 manatı 2:1 nisbətində bölüşdülər. Nigar neçə manat aldı?",
+      "options": [
+       "27",
+       "18",
+       "54",
+       "36",
+       "53"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bir hissə 54 / (2+1) = 18; Nigar: 2·18 = 36. Düzgün cavab: 36"
+     },
+     {
+      "id": "analytic-b-q4-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "500 ədədinin 10%-i neçədir?",
+      "options": [
+       "550",
+       "50",
+       "60",
+       "450",
+       "500"
+      ],
+      "correctIndex": 1,
+      "explanation": "500 · 10 / 100 = 50. Düzgün cavab: 50"
+     },
+     {
+      "id": "analytic-b-q4-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dərs 10:20-da başlayıb 13:20-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "options": [
+       "180",
+       "190",
+       "240",
+       "175",
+       "120"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 180"
+     },
+     {
+      "id": "analytic-b-q4-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elvin və Leyla 300 manatı 4:6 nisbətində bölüşdülər. Elvin neçə manat aldı?",
+      "answer": "120",
+      "explanation": "Bir hissə 300 / (4+6) = 30; Elvin: 4·30 = 120. Düzgün cavab: 120"
+     },
+     {
+      "id": "analytic-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dərs 10:00-da başlayıb 12:00-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "options": [
+       "120",
+       "115",
+       "130",
+       "180",
+       "60"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 120"
+     },
+     {
+      "id": "analytic-b-q4-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Şagirdin 6 testdən aldığı ballar: 86, 100, 79, 69, 86, 57. Növbəti testdən neçə bal alsa, 7 testin orta balı 75 olar?",
+      "answer": "48",
+      "explanation": "Lazım olan cəm 75·7 = 525; indiki cəm 477; fərq 48. Düzgün cavab: 48"
+     },
+     {
+      "id": "analytic-b-q4-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Şagirdin 5 testdən aldığı ballar: 69, 76, 67, 55, 75. Növbəti testdən neçə bal alsa, 6 testin orta balı 72 olar?",
+      "options": [
+       "72",
+       "85",
+       "95",
+       "97",
+       "90"
+      ],
+      "correctIndex": 4,
+      "explanation": "Lazım olan cəm 72·6 = 432; indiki cəm 342; fərq 90. Düzgün cavab: 90"
+     },
+     {
+      "id": "analytic-b-q4-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Avtomobil 70 km/saat sürətlə 35 km yol getdi. Yol neçə dəqiqə çəkdi?",
+      "options": [
+       "15",
+       "35",
+       "60",
+       "40",
+       "30"
+      ],
+      "correctIndex": 4,
+      "explanation": "Zaman = 35 / 70 saat = 30 dəqiqə. Düzgün cavab: 30"
+     },
+     {
+      "id": "analytic-b-q4-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "480 ədədinin 25%-i neçədir?",
+      "answer": "120",
+      "explanation": "480 · 25 / 100 = 120. Düzgün cavab: 120"
+     },
+     {
+      "id": "analytic-b-q4-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Cədvələ görə 4 ayda cəmi neçə məhsul satılıb?",
+      "code": "Ay       | Satış (ədəd)\nMay      | 60\nFevral   | 65\nMart     | 81\nİyun     | 33",
+      "lang": null,
+      "options": [
+       "241",
+       "238",
+       "237",
+       "240",
+       "239"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün ayların satışları toplanır. Düzgün cavab: 239"
+     },
+     {
+      "id": "analytic-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "1000 ədədinin 30%-i neçədir?",
+      "options": [
+       "300",
+       "700",
+       "330",
+       "3000",
+       "1300"
+      ],
+      "correctIndex": 0,
+      "explanation": "1000 · 30 / 100 = 300. Düzgün cavab: 300"
+     },
+     {
+      "id": "analytic-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Şagirdin 6 testdən aldığı ballar: 99, 62, 93, 63, 61, 79. Növbəti testdən neçə bal alsa, 7 testin orta balı 70 olar?",
+      "options": [
+       "33",
+       "70",
+       "40",
+       "38",
+       "28"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lazım olan cəm 70·7 = 490; indiki cəm 457; fərq 33. Düzgün cavab: 33"
+     },
+     {
+      "id": "analytic-b-q4-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Avtomobil 80 km/saat sürətlə 200 km yol getdi. Yol neçə dəqiqə çəkdi?",
+      "options": [
+       "135",
+       "160",
+       "180",
+       "200",
+       "150"
+      ],
+      "correctIndex": 4,
+      "explanation": "Zaman = 200 / 80 saat = 150 dəqiqə. Düzgün cavab: 150"
+     },
+     {
+      "id": "analytic-b-q4-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Dərs 09:35-da başlayıb 12:25-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "answer": "170",
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 170"
+     },
+     {
+      "id": "analytic-b-q4-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Pilləkənin hər pilləsi 20 sm-dir. 1-ci mərtəbədən 4-cü mərtəbəyə qalxmaq üçün 60 pillə lazımdır. 1-ci mərtəbədən 7-ci mərtəbəyə neçə pillə var?",
+      "options": [
+       "100",
+       "105",
+       "140",
+       "90",
+       "120"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 120"
+     },
+     {
+      "id": "analytic-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ən çox satış olan ayla ən az satış olan ay arasındakı fərq neçədir?",
+      "code": "Ay       | Satış (ədəd)\nYanvar   | 83\nMart     | 43\nAprel    | 51\nİyun     | 39",
+      "lang": null,
+      "options": [
+       "42",
+       "44",
+       "43",
+       "45",
+       "46"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ən böyük və ən kiçik dəyərin fərqi. Düzgün cavab: 44"
+     }
+    ],
+    [
+     {
+      "id": "analytic-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "4 şagirdin balları: 58, 66, 76, 84. Orta bal neçədir?",
+      "options": [
+       "71",
+       "72",
+       "70",
+       "76",
+       "26"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cəm 284, say 4: 284 / 4 = 71. Düzgün cavab: 71"
+     },
+     {
+      "id": "analytic-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dərs 12:55-da başlayıb 17:30-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "options": [
+       "270",
+       "285",
+       "335",
+       "215",
+       "275"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 275"
+     },
+     {
+      "id": "analytic-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kamran və Aysel 210 manatı 6:4 nisbətində bölüşdülər. Kamran neçə manat aldı?",
+      "options": [
+       "147",
+       "84",
+       "105",
+       "206",
+       "126"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bir hissə 210 / (6+4) = 21; Kamran: 6·21 = 126. Düzgün cavab: 126"
+     },
+     {
+      "id": "analytic-b-q5-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Avtomobil 70 km/saat sürətlə 175 km yol getdi. Yol neçə dəqiqə çəkdi?",
+      "options": [
+       "180",
+       "135",
+       "175",
+       "160",
+       "150"
+      ],
+      "correctIndex": 4,
+      "explanation": "Zaman = 175 / 70 saat = 150 dəqiqə. Düzgün cavab: 150"
+     },
+     {
+      "id": "analytic-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Murad və Kamran 270 manatı 2:7 nisbətində bölüşdülər. Murad neçə manat aldı?",
+      "options": [
+       "135",
+       "90",
+       "60",
+       "30",
+       "210"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bir hissə 270 / (2+7) = 30; Murad: 2·30 = 60. Düzgün cavab: 60"
+     },
+     {
+      "id": "analytic-b-q5-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ən çox satış olan ayla ən az satış olan ay arasındakı fərq neçədir?",
+      "code": "Ay       | Satış (ədəd)\nFevral   | 47\nAprel    | 33\nMay      | 78\nİyun     | 41",
+      "lang": null,
+      "options": [
+       "45",
+       "47",
+       "44",
+       "43",
+       "46"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ən böyük və ən kiçik dəyərin fərqi. Düzgün cavab: 45"
+     },
+     {
+      "id": "analytic-b-q5-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "5 şagirdin balları: 99, 57, 61, 73, 75. Orta bal neçədir?",
+      "options": [
+       "42",
+       "72",
+       "73",
+       "75",
+       "74"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cəm 365, say 5: 365 / 5 = 73. Düzgün cavab: 73"
+     },
+     {
+      "id": "analytic-b-q5-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Qiyməti 400 manat olan məhsula 30% endirim edildi. Yeni qiymət neçə manatdır?",
+      "answer": "280",
+      "explanation": "400 · (100 − 30) / 100 = 280. Düzgün cavab: 280"
+     },
+     {
+      "id": "analytic-b-q5-09",
+      "level": "beginner",
+      "type": "open",
+      "text": "Avtomobil 50 km/saat sürətlə 150 km yol getdi. Yol neçə dəqiqə çəkdi?",
+      "answer": "180",
+      "explanation": "Zaman = 150 / 50 saat = 180 dəqiqə. Düzgün cavab: 180"
+     },
+     {
+      "id": "analytic-b-q5-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bir ailədə 3 uşaq var. Hər uşaq digərlərinə bir hədiyyə verdi. Cəmi neçə hədiyyə verildi?",
+      "options": [
+       "4",
+       "5",
+       "9",
+       "3",
+       "6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "analytic-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Avtomobil 135 km yolu 1.5 saata getdi. Orta sürəti neçə km/saatdır?",
+      "options": [
+       "270",
+       "100",
+       "90",
+       "135",
+       "80"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sürət = yol / zaman = 135 / 1.5 = 90. Düzgün cavab: 90"
+     },
+     {
+      "id": "analytic-b-q5-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Avtomobil 60 km yolu 1.5 saata getdi. Orta sürəti neçə km/saatdır?",
+      "options": [
+       "40",
+       "120",
+       "50",
+       "60",
+       "30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sürət = yol / zaman = 60 / 1.5 = 40. Düzgün cavab: 40"
+     },
+     {
+      "id": "analytic-b-q5-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Murad və Kamran 242 manatı 7:4 nisbətində bölüşdülər. Murad neçə manat aldı?",
+      "options": [
+       "176",
+       "154",
+       "88",
+       "121",
+       "132"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bir hissə 242 / (7+4) = 22; Murad: 7·22 = 154. Düzgün cavab: 154"
+     },
+     {
+      "id": "analytic-b-q5-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ən çox satış olan ayla ən az satış olan ay arasındakı fərq neçədir?",
+      "code": "Ay       | Satış (ədəd)\nMay      | 45\nYanvar   | 69\nAprel    | 36\nMart     | 39",
+      "lang": null,
+      "options": [
+       "31",
+       "33",
+       "35",
+       "32",
+       "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ən böyük və ən kiçik dəyərin fərqi. Düzgün cavab: 33"
+     },
+     {
+      "id": "analytic-b-q5-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dərs 11:00-da başlayıb 15:30-da bitdi. Dərs neçə dəqiqə davam etdi?",
+      "options": [
+       "270",
+       "330",
+       "265",
+       "280",
+       "210"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bitmə və başlama vaxtlarını dəqiqəyə çevirib fərqini tapın. Düzgün cavab: 270"
+     },
+     {
+      "id": "analytic-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Məhsulun qiyməti 140 manatdan 168 manata qalxdı. Qiymət neçə faiz artıb?",
+      "options": [
+       "25",
+       "28",
+       "20",
+       "30",
+       "40"
+      ],
+      "correctIndex": 2,
+      "explanation": "(168 − 140) / 140 · 100 = 20%. Düzgün cavab: 20"
+     },
+     {
+      "id": "analytic-b-q5-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "760 ədədinin 40%-i neçədir?",
+      "options": [
+       "3040",
+       "304",
+       "456",
+       "1064",
+       "344"
+      ],
+      "correctIndex": 1,
+      "explanation": "760 · 40 / 100 = 304. Düzgün cavab: 304"
+     },
+     {
+      "id": "analytic-b-q5-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elvin və Murad 456 manatı 5:7 nisbətində bölüşdülər. Elvin neçə manat aldı?",
+      "answer": "190",
+      "explanation": "Bir hissə 456 / (5+7) = 38; Elvin: 5·38 = 190. Düzgün cavab: 190"
+     },
+     {
+      "id": "analytic-b-q5-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Cədvələ görə 4 ayda cəmi neçə məhsul satılıb?",
+      "code": "Ay       | Satış (ədəd)\nYanvar   | 54\nFevral   | 95\nMart     | 81\nİyun     | 59",
+      "lang": null,
+      "answer": "289",
+      "explanation": "Bütün ayların satışları toplanır. Düzgün cavab: 289"
+     },
+     {
+      "id": "analytic-b-q5-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Şagirdin 5 testdən aldığı ballar: 71, 65, 87, 95, 90. Növbəti testdən neçə bal alsa, 6 testin orta balı 70 olar?",
+      "answer": "12",
+      "explanation": "Lazım olan cəm 70·6 = 420; indiki cəm 408; fərq 12. Düzgün cavab: 12"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "analytic-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sinifdə 35 şagird var. 19 nəfər şahmat, 15 nəfər futbol oynayır, 2 nəfər hər ikisini oynayır. Neçə nəfər heç birini oynamır?",
+      "options": [
+       "4",
+       "16",
+       "3",
+       "5",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Daxilolma–xaricolma: |A ∪ B| = |A| + |B| − |A ∩ B|. Düzgün cavab: 3"
+     },
+     {
+      "id": "analytic-i-q1-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ardıcıl 5 tək ədədin cəmi 75-dir. Ən kiçiyi neçədir?",
+      "options": [
+       "15",
+       "11",
+       "9",
+       "13",
+       "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 11"
+     },
+     {
+      "id": "analytic-i-q1-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Martdan Aprelə gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 80\nFevral   | 64\nMart     | 80\nAprel    | 96",
+      "lang": null,
+      "answer": "20",
+      "explanation": "(96 − 80) / 80 · 100 = 20%. Düzgün cavab: 20"
+     },
+     {
+      "id": "analytic-i-q1-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Martdan Aprelə gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 60\nFevral   | 75\nMart     | 60\nAprel    | 72",
+      "lang": null,
+      "options": [
+       "20",
+       "25",
+       "-20",
+       "15",
+       "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "(72 − 60) / 60 · 100 = 20%. Düzgün cavab: 20"
+     },
+     {
+      "id": "analytic-i-q1-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Saat 5:40-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "options": [
+       "70",
+       "85",
+       "75",
+       "290",
+       "90"
+      ],
+      "correctIndex": 0,
+      "explanation": "Saat əqrəbi: 30·5 + 0.5·40; dəqiqə əqrəbi: 6·40; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 70"
+     },
+     {
+      "id": "analytic-i-q1-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "9 nəfərdən 2 nəfərlik komanda neçə üsulla seçilə bilər?",
+      "options": [
+       "18",
+       "45",
+       "72",
+       "36",
+       "81"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sıra vacibdirsə — yerləşdirmə (n!/(n−k)!), vacib deyilsə — kombinasiya (C(n, k)). Düzgün cavab: 36"
+     },
+     {
+      "id": "analytic-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Atanın yaşı oğlunun yaşından 4 dəfə çoxdur. 10 ildən sonra atanın yaşı oğlunun yaşından 2 dəfə çox olacaq. Oğul indi neçə yaşındadır?",
+      "options": [
+       "5",
+       "20",
+       "15",
+       "7",
+       "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "x·4 + 10 = 2·(x + 10) → x = 5. Düzgün cavab: 5"
+     },
+     {
+      "id": "analytic-i-q1-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "20%-li 300 q duz məhlulu ilə 70%-li 200 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "options": [
+       "35",
+       "45",
+       "42",
+       "40",
+       "90"
+      ],
+      "correctIndex": 3,
+      "explanation": "Duzun kütləsi: 300·20% + 200·70% = 200 q; ümumi kütlə 500 q. Düzgün cavab: 40"
+     },
+     {
+      "id": "analytic-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Məhsulun qiyməti əvvəlcə 20% artırıldı, sonra yeni qiymət 50% endirildi. Son qiymət ilkin qiymətdən neçə faiz fərqlənir? (artımı + ilə, azalmanı − ilə yazın)",
+      "options": [
+       "+40%",
+       "0%",
+       "−10%",
+       "−30%",
+       "−40%"
+      ],
+      "correctIndex": 4,
+      "explanation": "(1 + 20/100)·(1 − 50/100) = 3/5 → −40%. Düzgün cavab: −40%"
+     },
+     {
+      "id": "analytic-i-q1-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Fevraldan Marta gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 160\nFevral   | 128\nMart     | 160\nAprel    | 176",
+      "lang": null,
+      "answer": "25",
+      "explanation": "(160 − 128) / 128 · 100 = 25%. Düzgün cavab: 25"
+     },
+     {
+      "id": "analytic-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Atanın yaşı oğlunun yaşından 3 dəfə çoxdur. 15 ildən sonra atanın yaşı oğlunun yaşından 2 dəfə çox olacaq. Oğul indi neçə yaşındadır?",
+      "options": [
+       "45",
+       "17",
+       "15",
+       "13",
+       "30"
+      ],
+      "correctIndex": 2,
+      "explanation": "x·3 + 15 = 2·(x + 15) → x = 15. Düzgün cavab: 15"
+     },
+     {
+      "id": "analytic-i-q1-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Nigar bir işi 15 saata, Leyla isə 3 saata görür. Birlikdə işləsələr, işi neçə dəqiqəyə bitirərlər?",
+      "options": [
+       "150",
+       "720",
+       "540",
+       "138",
+       "180"
+      ],
+      "correctIndex": 0,
+      "explanation": "Birgə məhsuldarlıq 1/15 + 1/3 = 2/5; zaman = 5/2 saat = 150 dəqiqə. Düzgün cavab: 150"
+     },
+     {
+      "id": "analytic-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sinifdə 49 şagird var. 11 nəfər şahmat, 27 nəfər futbol oynayır, 17 nəfər heç birini oynamır. Neçə nəfər hər ikisini oynayır?",
+      "options": [
+       "23",
+       "32",
+       "7",
+       "6",
+       "-11"
+      ],
+      "correctIndex": 3,
+      "explanation": "Daxilolma–xaricolma: |A ∪ B| = |A| + |B| − |A ∩ B|. Düzgün cavab: 6"
+     },
+     {
+      "id": "analytic-i-q1-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Fevraldan Marta gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 80\nFevral   | 72\nMart     | 108\nAprel    | 135",
+      "lang": null,
+      "answer": "50",
+      "explanation": "(108 − 72) / 72 · 100 = 50%. Düzgün cavab: 50"
+     },
+     {
+      "id": "analytic-i-q1-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Yanvardan Fevrala gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 160\nFevral   | 128\nMart     | 160\nAprel    | 176",
+      "lang": null,
+      "answer": "-20",
+      "explanation": "(128 − 160) / 160 · 100 = -20%. Düzgün cavab: -20"
+     },
+     {
+      "id": "analytic-i-q1-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Fevraldan Marta gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 40\nFevral   | 44\nMart     | 55\nAprel    | 44",
+      "lang": null,
+      "answer": "25",
+      "explanation": "(55 − 44) / 44 · 100 = 25%. Düzgün cavab: 25"
+     },
+     {
+      "id": "analytic-i-q1-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Atanın yaşı oğlunun yaşından 3 dəfə çoxdur. 11 ildən sonra atanın yaşı oğlunun yaşından 2 dəfə çox olacaq. Oğul indi neçə yaşındadır?",
+      "options": [
+       "22",
+       "11",
+       "33",
+       "13",
+       "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "x·3 + 11 = 2·(x + 11) → x = 11. Düzgün cavab: 11"
+     },
+     {
+      "id": "analytic-i-q1-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Saat 3:50-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "options": [
+       "180",
+       "185",
+       "150",
+       "190",
+       "175"
+      ],
+      "correctIndex": 4,
+      "explanation": "Saat əqrəbi: 30·3 + 0.5·50; dəqiqə əqrəbi: 6·50; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 175"
+     },
+     {
+      "id": "analytic-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "30%-li 100 q duz məhlulu ilə 60%-li 500 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "options": [
+       "55",
+       "60",
+       "90",
+       "45",
+       "50"
+      ],
+      "correctIndex": 0,
+      "explanation": "Duzun kütləsi: 100·30% + 500·60% = 330 q; ümumi kütlə 600 q. Düzgün cavab: 55"
+     },
+     {
+      "id": "analytic-i-q1-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Yanvardan Fevrala gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 200\nFevral   | 180\nMart     | 162\nAprel    | 243",
+      "lang": null,
+      "options": [
+       "-15",
+       "10",
+       "-5",
+       "-10",
+       "-20"
+      ],
+      "correctIndex": 3,
+      "explanation": "(180 − 200) / 200 · 100 = -10%. Düzgün cavab: -10"
+     }
+    ],
+    [
+     {
+      "id": "analytic-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Saat 4:40-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "options": [
+       "120",
+       "115",
+       "100",
+       "260",
+       "105"
+      ],
+      "correctIndex": 2,
+      "explanation": "Saat əqrəbi: 30·4 + 0.5·40; dəqiqə əqrəbi: 6·40; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 100"
+     },
+     {
+      "id": "analytic-i-q2-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "30%-li 300 q duz məhlulu ilə 80%-li 200 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "answer": "50",
+      "explanation": "Duzun kütləsi: 300·30% + 200·80% = 250 q; ümumi kütlə 500 q. Düzgün cavab: 50"
+     },
+     {
+      "id": "analytic-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "30%-li 300 q duz məhlulu ilə 60%-li 300 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "options": [
+       "45",
+       "50",
+       "47",
+       "90",
+       "40"
+      ],
+      "correctIndex": 0,
+      "explanation": "Duzun kütləsi: 300·30% + 300·60% = 270 q; ümumi kütlə 600 q. Düzgün cavab: 45"
+     },
+     {
+      "id": "analytic-i-q2-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Topun və çubuğun birlikdə qiyməti 1.10 manatdır. Çubuq topdan 1 manat bahadır. Top neçə qəpikdir?",
+      "options": [
+       "50",
+       "15",
+       "1",
+       "5",
+       "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "analytic-i-q2-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Saat 9:20-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "options": [
+       "200",
+       "160",
+       "150",
+       "165",
+       "175"
+      ],
+      "correctIndex": 1,
+      "explanation": "Saat əqrəbi: 30·9 + 0.5·20; dəqiqə əqrəbi: 6·20; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 160"
+     },
+     {
+      "id": "analytic-i-q2-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sevda bir işi 3 saata, Aysel isə 12 saata görür. Birlikdə işləsələr, işi neçə dəqiqəyə bitirərlər?",
+      "options": [
+       "144",
+       "174",
+       "132",
+       "450",
+       "540"
+      ],
+      "correctIndex": 0,
+      "explanation": "Birgə məhsuldarlıq 1/3 + 1/12 = 5/12; zaman = 12/5 saat = 144 dəqiqə. Düzgün cavab: 144"
+     },
+     {
+      "id": "analytic-i-q2-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Nigar bir işi 3 saata, Aysel isə 15 saata görür. Birlikdə işləsələr, işi neçə dəqiqəyə bitirərlər?",
+      "options": [
+       "150",
+       "138",
+       "180",
+       "720",
+       "540"
+      ],
+      "correctIndex": 0,
+      "explanation": "Birgə məhsuldarlıq 1/3 + 1/15 = 2/5; zaman = 5/2 saat = 150 dəqiqə. Düzgün cavab: 150"
+     },
+     {
+      "id": "analytic-i-q2-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Yanvardan Fevrala gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 100\nFevral   | 90\nMart     | 72\nAprel    | 108",
+      "lang": null,
+      "options": [
+       "-10",
+       "10",
+       "-5",
+       "-20",
+       "-15"
+      ],
+      "correctIndex": 0,
+      "explanation": "(90 − 100) / 100 · 100 = -10%. Düzgün cavab: -10"
+     },
+     {
+      "id": "analytic-i-q2-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Atanın yaşı oğlunun yaşından 3 dəfə çoxdur. 6 ildən sonra atanın yaşı oğlunun yaşından 2 dəfə çox olacaq. Oğul indi neçə yaşındadır?",
+      "options": [
+       "18",
+       "6",
+       "4",
+       "12",
+       "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "x·3 + 6 = 2·(x + 6) → x = 6. Düzgün cavab: 6"
+     },
+     {
+      "id": "analytic-i-q2-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "30%-li 200 q duz məhlulu ilə 60%-li 200 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "answer": "45",
+      "explanation": "Duzun kütləsi: 200·30% + 200·60% = 180 q; ümumi kütlə 400 q. Düzgün cavab: 45"
+     },
+     {
+      "id": "analytic-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "7 nəfərdən sədr, müavin (2 fərqli vəzifə) neçə üsulla seçilə bilər?",
+      "options": [
+       "21",
+       "49",
+       "5040",
+       "42",
+       "14"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sıra vacibdirsə — yerləşdirmə (n!/(n−k)!), vacib deyilsə — kombinasiya (C(n, k)). Düzgün cavab: 42"
+     },
+     {
+      "id": "analytic-i-q2-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Məhsulun qiyməti əvvəlcə 20% artırıldı, sonra yeni qiymət 40% endirildi. Son qiymət ilkin qiymətdən neçə faiz fərqlənir? (artımı + ilə, azalmanı − ilə yazın)",
+      "options": [
+       "−8%",
+       "+28%",
+       "0%",
+       "−20%",
+       "−28%"
+      ],
+      "correctIndex": 4,
+      "explanation": "(1 + 20/100)·(1 − 40/100) = 18/25 → −28%. Düzgün cavab: −28%"
+     },
+     {
+      "id": "analytic-i-q2-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Saat 1:30-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "options": [
+       "125",
+       "140",
+       "135",
+       "150",
+       "225"
+      ],
+      "correctIndex": 2,
+      "explanation": "Saat əqrəbi: 30·1 + 0.5·30; dəqiqə əqrəbi: 6·30; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 135"
+     },
+     {
+      "id": "analytic-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "6 nəfərdən sədr, müavin (2 fərqli vəzifə) neçə üsulla seçilə bilər?",
+      "options": [
+       "36",
+       "30",
+       "15",
+       "12",
+       "720"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sıra vacibdirsə — yerləşdirmə (n!/(n−k)!), vacib deyilsə — kombinasiya (C(n, k)). Düzgün cavab: 30"
+     },
+     {
+      "id": "analytic-i-q2-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "40%-li 300 q duz məhlulu ilə 60%-li 100 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "answer": "45",
+      "explanation": "Duzun kütləsi: 300·40% + 100·60% = 180 q; ümumi kütlə 400 q. Düzgün cavab: 45"
+     },
+     {
+      "id": "analytic-i-q2-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "20%-li 400 q duz məhlulu ilə 80%-li 100 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "options": [
+       "50",
+       "100",
+       "27",
+       "32",
+       "37"
+      ],
+      "correctIndex": 3,
+      "explanation": "Duzun kütləsi: 400·20% + 100·80% = 160 q; ümumi kütlə 500 q. Düzgün cavab: 32"
+     },
+     {
+      "id": "analytic-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Məhsulun qiyməti əvvəlcə 20% artırıldı, sonra yeni qiymət 25% endirildi. Son qiymət ilkin qiymətdən neçə faiz fərqlənir? (artımı + ilə, azalmanı − ilə yazın)",
+      "options": [
+       "+10%",
+       "−10%",
+       "+20%",
+       "0%",
+       "−5%"
+      ],
+      "correctIndex": 1,
+      "explanation": "(1 + 20/100)·(1 − 25/100) = 9/10 → −10%. Düzgün cavab: −10%"
+     },
+     {
+      "id": "analytic-i-q2-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "40%-li 200 q duz məhlulu ilə 70%-li 200 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "answer": "55",
+      "explanation": "Duzun kütləsi: 200·40% + 200·70% = 220 q; ümumi kütlə 400 q. Düzgün cavab: 55"
+     },
+     {
+      "id": "analytic-i-q2-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sinifdə 48 şagird var. 36 nəfər şahmat, 42 nəfər futbol oynayır, 5 nəfər heç birini oynamır. Neçə nəfər hər ikisini oynayır?",
+      "options": [
+       "30",
+       "35",
+       "36",
+       "40",
+       "43"
+      ],
+      "correctIndex": 1,
+      "explanation": "Daxilolma–xaricolma: |A ∪ B| = |A| + |B| − |A ∩ B|. Düzgün cavab: 35"
+     },
+     {
+      "id": "analytic-i-q2-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "20%-li 300 q duz məhlulu ilə 50%-li 300 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "answer": "35",
+      "explanation": "Duzun kütləsi: 300·20% + 300·50% = 210 q; ümumi kütlə 600 q. Düzgün cavab: 35"
+     }
+    ],
+    [
+     {
+      "id": "analytic-i-q3-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Məhsulun qiyməti əvvəlcə 10% artırıldı, sonra yeni qiymət 20% endirildi. Son qiymət ilkin qiymətdən neçə faiz fərqlənir? (artımı + ilə, azalmanı − ilə yazın)",
+      "options": [
+       "0%",
+       "+12%",
+       "−12%",
+       "−10%",
+       "−2%"
+      ],
+      "correctIndex": 2,
+      "explanation": "(1 + 10/100)·(1 − 20/100) = 22/25 → −12%. Düzgün cavab: −12%"
+     },
+     {
+      "id": "analytic-i-q3-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Yanvardan Fevrala gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 200\nFevral   | 300\nMart     | 330\nAprel    | 264",
+      "lang": null,
+      "options": [
+       "50",
+       "-50",
+       "100",
+       "55",
+       "45"
+      ],
+      "correctIndex": 0,
+      "explanation": "(300 − 200) / 200 · 100 = 50%. Düzgün cavab: 50"
+     },
+     {
+      "id": "analytic-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "8 nəfərdən sədr, müavin (2 fərqli vəzifə) neçə üsulla seçilə bilər?",
+      "options": [
+       "56",
+       "64",
+       "40320",
+       "16",
+       "28"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sıra vacibdirsə — yerləşdirmə (n!/(n−k)!), vacib deyilsə — kombinasiya (C(n, k)). Düzgün cavab: 56"
+     },
+     {
+      "id": "analytic-i-q3-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "40%-li 300 q duz məhlulu ilə 80%-li 200 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "options": [
+       "120",
+       "61",
+       "51",
+       "56",
+       "60"
+      ],
+      "correctIndex": 3,
+      "explanation": "Duzun kütləsi: 300·40% + 200·80% = 280 q; ümumi kütlə 500 q. Düzgün cavab: 56"
+     },
+     {
+      "id": "analytic-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Atanın yaşı oğlunun yaşından 3 dəfə çoxdur. 10 ildən sonra atanın yaşı oğlunun yaşından 2 dəfə çox olacaq. Oğul indi neçə yaşındadır?",
+      "options": [
+       "30",
+       "10",
+       "20",
+       "12",
+       "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "x·3 + 10 = 2·(x + 10) → x = 10. Düzgün cavab: 10"
+     },
+     {
+      "id": "analytic-i-q3-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Atanın yaşı oğlunun yaşından 4 dəfə çoxdur. 4 ildən sonra atanın yaşı oğlunun yaşından 3 dəfə çox olacaq. Oğul indi neçə yaşındadır?",
+      "options": [
+       "24",
+       "8",
+       "12",
+       "32",
+       "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "x·4 + 4 = 3·(x + 4) → x = 8. Düzgün cavab: 8"
+     },
+     {
+      "id": "analytic-i-q3-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Məhsulun qiyməti əvvəlcə 20% artırıldı, sonra yeni qiymət 10% endirildi. Son qiymət ilkin qiymətdən neçə faiz fərqlənir? (yalnız ədədi yazın; azalma olarsa − işarəsi ilə, % yazmadan)",
+      "answer": "8",
+      "explanation": "(1 + 20/100)·(1 − 10/100) = 27/25 → +8%. Düzgün cavab: 8"
+     },
+     {
+      "id": "analytic-i-q3-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Məhsulun qiyməti əvvəlcə 50% artırıldı, sonra yeni qiymət 10% endirildi. Son qiymət ilkin qiymətdən neçə faiz fərqlənir? (artımı + ilə, azalmanı − ilə yazın)",
+      "options": [
+       "+40%",
+       "−5%",
+       "−35%",
+       "0%",
+       "+35%"
+      ],
+      "correctIndex": 4,
+      "explanation": "(1 + 50/100)·(1 − 10/100) = 27/20 → +35%. Düzgün cavab: +35%"
+     },
+     {
+      "id": "analytic-i-q3-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sinifdə 52 şagird var. 19 nəfər şahmat, 36 nəfər futbol oynayır, 11 nəfər hər ikisini oynayır. Neçə nəfər heç birini oynamır?",
+      "options": [
+       "41",
+       "33",
+       "3",
+       "8",
+       "19"
+      ],
+      "correctIndex": 3,
+      "explanation": "Daxilolma–xaricolma: |A ∪ B| = |A| + |B| − |A ∩ B|. Düzgün cavab: 8"
+     },
+     {
+      "id": "analytic-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "8 nəfərdən 3 nəfərlik komanda neçə üsulla seçilə bilər?",
+      "options": [
+       "56",
+       "336",
+       "64",
+       "512",
+       "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sıra vacibdirsə — yerləşdirmə (n!/(n−k)!), vacib deyilsə — kombinasiya (C(n, k)). Düzgün cavab: 56"
+     },
+     {
+      "id": "analytic-i-q3-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sinifdə 31 şagird var. 10 nəfər şahmat, 22 nəfər futbol oynayır, 8 nəfər hər ikisini oynayır. Neçə nəfər heç birini oynamır?",
+      "options": [
+       "7",
+       "1",
+       "15",
+       "21",
+       "23"
+      ],
+      "correctIndex": 0,
+      "explanation": "Daxilolma–xaricolma: |A ∪ B| = |A| + |B| − |A ∩ B|. Düzgün cavab: 7"
+     },
+     {
+      "id": "analytic-i-q3-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Saat 1:10-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "options": [
+       "40",
+       "335",
+       "15",
+       "25",
+       "30"
+      ],
+      "correctIndex": 3,
+      "explanation": "Saat əqrəbi: 30·1 + 0.5·10; dəqiqə əqrəbi: 6·10; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 25"
+     },
+     {
+      "id": "analytic-i-q3-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Məhsulun qiyməti əvvəlcə 10% artırıldı, sonra yeni qiymət 50% endirildi. Son qiymət ilkin qiymətdən neçə faiz fərqlənir? (yalnız ədədi yazın; azalma olarsa − işarəsi ilə, % yazmadan)",
+      "answer": "-45",
+      "explanation": "(1 + 10/100)·(1 − 50/100) = 11/20 → −45%. Düzgün cavab: -45"
+     },
+     {
+      "id": "analytic-i-q3-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Məhsulun qiyməti əvvəlcə 30% artırıldı, sonra yeni qiymət 40% endirildi. Son qiymət ilkin qiymətdən neçə faiz fərqlənir? (yalnız ədədi yazın; azalma olarsa − işarəsi ilə, % yazmadan)",
+      "answer": "-22",
+      "explanation": "(1 + 30/100)·(1 − 40/100) = 39/50 → −22%. Düzgün cavab: -22"
+     },
+     {
+      "id": "analytic-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Anar bir işi 12 saata, Kamran isə 6 saata görür. Birlikdə işləsələr, işi neçə dəqiqəyə bitirərlər?",
+      "options": [
+       "540",
+       "228",
+       "240",
+       "360",
+       "270"
+      ],
+      "correctIndex": 2,
+      "explanation": "Birgə məhsuldarlıq 1/12 + 1/6 = 1/4; zaman = 4 saat = 240 dəqiqə. Düzgün cavab: 240"
+     },
+     {
+      "id": "analytic-i-q3-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Məhsulun qiyməti əvvəlcə 30% artırıldı, sonra yeni qiymət 10% endirildi. Son qiymət ilkin qiymətdən neçə faiz fərqlənir? (yalnız ədədi yazın; azalma olarsa − işarəsi ilə, % yazmadan)",
+      "answer": "17",
+      "explanation": "(1 + 30/100)·(1 − 10/100) = 117/100 → +17%. Düzgün cavab: 17"
+     },
+     {
+      "id": "analytic-i-q3-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "6 nəfər bir sırada neçə müxtəlif üsulla dayana bilər?",
+      "options": [
+       "120",
+       "720",
+       "64",
+       "30",
+       "36"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sıra vacibdirsə — yerləşdirmə (n!/(n−k)!), vacib deyilsə — kombinasiya (C(n, k)). Düzgün cavab: 720"
+     },
+     {
+      "id": "analytic-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bir velosipedçi yolun yarısını 10 km/saat, qalan yarısını 30 km/saat sürətlə getdi. Orta sürəti neçə km/saatdır?",
+      "options": [
+       "25",
+       "12",
+       "20",
+       "18",
+       "15"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "analytic-i-q3-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Fevraldan Marta gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 200\nFevral   | 300\nMart     | 330\nAprel    | 495",
+      "lang": null,
+      "options": [
+       "10",
+       "15",
+       "-10",
+       "5",
+       "30"
+      ],
+      "correctIndex": 0,
+      "explanation": "(330 − 300) / 300 · 100 = 10%. Düzgün cavab: 10"
+     },
+     {
+      "id": "analytic-i-q3-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Məhsulun qiyməti əvvəlcə 20% artırıldı, sonra yeni qiymət 50% endirildi. Son qiymət ilkin qiymətdən neçə faiz fərqlənir? (yalnız ədədi yazın; azalma olarsa − işarəsi ilə, % yazmadan)",
+      "answer": "-40",
+      "explanation": "(1 + 20/100)·(1 − 50/100) = 3/5 → −40%. Düzgün cavab: -40"
+     }
+    ],
+    [
+     {
+      "id": "analytic-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Leyla bir işi 10 saata, Murad isə 5 saata görür. Birlikdə işləsələr, işi neçə dəqiqəyə bitirərlər?",
+      "options": [
+       "200",
+       "230",
+       "188",
+       "300",
+       "450"
+      ],
+      "correctIndex": 0,
+      "explanation": "Birgə məhsuldarlıq 1/10 + 1/5 = 3/10; zaman = 10/3 saat = 200 dəqiqə. Düzgün cavab: 200"
+     },
+     {
+      "id": "analytic-i-q4-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Fevraldan Marta gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 80\nFevral   | 100\nMart     | 120\nAprel    | 96",
+      "lang": null,
+      "options": [
+       "-20",
+       "15",
+       "40",
+       "20",
+       "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "(120 − 100) / 100 · 100 = 20%. Düzgün cavab: 20"
+     },
+     {
+      "id": "analytic-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "5 nəfər bir sırada neçə müxtəlif üsulla dayana bilər?",
+      "options": [
+       "20",
+       "24",
+       "25",
+       "120",
+       "32"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sıra vacibdirsə — yerləşdirmə (n!/(n−k)!), vacib deyilsə — kombinasiya (C(n, k)). Düzgün cavab: 120"
+     },
+     {
+      "id": "analytic-i-q4-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Yanvardan Fevrala gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 200\nFevral   | 250\nMart     | 200\nAprel    | 160",
+      "lang": null,
+      "options": [
+       "25",
+       "50",
+       "30",
+       "20",
+       "-25"
+      ],
+      "correctIndex": 0,
+      "explanation": "(250 − 200) / 200 · 100 = 25%. Düzgün cavab: 25"
+     },
+     {
+      "id": "analytic-i-q4-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Atanın yaşı oğlunun yaşından 4 dəfə çoxdur. 7 ildən sonra atanın yaşı oğlunun yaşından 3 dəfə çox olacaq. Oğul indi neçə yaşındadır?",
+      "options": [
+       "56",
+       "21",
+       "42",
+       "16",
+       "14"
+      ],
+      "correctIndex": 4,
+      "explanation": "x·4 + 7 = 3·(x + 7) → x = 14. Düzgün cavab: 14"
+     },
+     {
+      "id": "analytic-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "30%-li 400 q duz məhlulu ilə 60%-li 200 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "options": [
+       "35",
+       "90",
+       "45",
+       "40",
+       "42"
+      ],
+      "correctIndex": 3,
+      "explanation": "Duzun kütləsi: 400·30% + 200·60% = 240 q; ümumi kütlə 600 q. Düzgün cavab: 40"
+     },
+     {
+      "id": "analytic-i-q4-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Sinifdə 56 şagird var. 29 nəfər şahmat, 10 nəfər futbol oynayır, 4 nəfər hər ikisini oynayır. Neçə nəfər heç birini oynamır?",
+      "answer": "21",
+      "explanation": "Daxilolma–xaricolma: |A ∪ B| = |A| + |B| − |A ∩ B|. Düzgün cavab: 21"
+     },
+     {
+      "id": "analytic-i-q4-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Martdan Aprelə gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 120\nFevral   | 150\nMart     | 180\nAprel    | 198",
+      "lang": null,
+      "options": [
+       "5",
+       "18",
+       "10",
+       "15",
+       "-10"
+      ],
+      "correctIndex": 2,
+      "explanation": "(198 − 180) / 180 · 100 = 10%. Düzgün cavab: 10"
+     },
+     {
+      "id": "analytic-i-q4-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sevda bir işi 3 saata, Kamran isə 15 saata görür. Birlikdə işləsələr, işi neçə dəqiqəyə bitirərlər?",
+      "options": [
+       "540",
+       "150",
+       "720",
+       "138",
+       "180"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birgə məhsuldarlıq 1/3 + 1/15 = 2/5; zaman = 5/2 saat = 150 dəqiqə. Düzgün cavab: 150"
+     },
+     {
+      "id": "analytic-i-q4-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Saat 11:20-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "options": [
+       "140",
+       "220",
+       "145",
+       "155",
+       "150"
+      ],
+      "correctIndex": 0,
+      "explanation": "Saat əqrəbi: 30·11 + 0.5·20; dəqiqə əqrəbi: 6·20; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 140"
+     },
+     {
+      "id": "analytic-i-q4-11",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Sinifdə 46 şagird var. 33 nəfər şahmat, 10 nəfər futbol oynayır, 12 nəfər heç birini oynamır. Neçə nəfər hər ikisini oynayır?",
+      "answer": "9",
+      "explanation": "Daxilolma–xaricolma: |A ∪ B| = |A| + |B| − |A ∩ B|. Düzgün cavab: 9"
+     },
+     {
+      "id": "analytic-i-q4-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sinifdə 48 şagird var. 31 nəfər şahmat, 21 nəfər futbol oynayır, 15 nəfər heç birini oynamır. Neçə nəfər hər ikisini oynayır?",
+      "options": [
+       "19",
+       "20",
+       "33",
+       "4",
+       "34"
+      ],
+      "correctIndex": 0,
+      "explanation": "Daxilolma–xaricolma: |A ∪ B| = |A| + |B| − |A ∩ B|. Düzgün cavab: 19"
+     },
+     {
+      "id": "analytic-i-q4-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Saat 11:30-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "options": [
+       "195",
+       "150",
+       "165",
+       "170",
+       "180"
+      ],
+      "correctIndex": 2,
+      "explanation": "Saat əqrəbi: 30·11 + 0.5·30; dəqiqə əqrəbi: 6·30; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 165"
+     },
+     {
+      "id": "analytic-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "10%-li 400 q duz məhlulu ilə 70%-li 200 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "options": [
+       "80",
+       "35",
+       "40",
+       "30",
+       "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "Duzun kütləsi: 400·10% + 200·70% = 180 q; ümumi kütlə 600 q. Düzgün cavab: 30"
+     },
+     {
+      "id": "analytic-i-q4-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Məhsulun qiyməti əvvəlcə 30% artırıldı, sonra yeni qiymət 40% endirildi. Son qiymət ilkin qiymətdən neçə faiz fərqlənir? (artımı + ilə, azalmanı − ilə yazın)",
+      "options": [
+       "−10%",
+       "0%",
+       "−22%",
+       "+22%",
+       "−12%"
+      ],
+      "correctIndex": 2,
+      "explanation": "(1 + 30/100)·(1 − 40/100) = 39/50 → −22%. Düzgün cavab: −22%"
+     },
+     {
+      "id": "analytic-i-q4-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Sinifdə 36 şagird var. 30 nəfər şahmat, 28 nəfər futbol oynayır, 0 nəfər heç birini oynamır. Neçə nəfər hər ikisini oynayır?",
+      "answer": "22",
+      "explanation": "Daxilolma–xaricolma: |A ∪ B| = |A| + |B| − |A ∩ B|. Düzgün cavab: 22"
+     },
+     {
+      "id": "analytic-i-q4-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Sinifdə 39 şagird var. 16 nəfər şahmat, 18 nəfər futbol oynayır, 13 nəfər heç birini oynamır. Neçə nəfər hər ikisini oynayır?",
+      "answer": "8",
+      "explanation": "Daxilolma–xaricolma: |A ∪ B| = |A| + |B| − |A ∩ B|. Düzgün cavab: 8"
+     },
+     {
+      "id": "analytic-i-q4-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Sinifdə 40 şagird var. 26 nəfər şahmat, 10 nəfər futbol oynayır, 1 nəfər hər ikisini oynayır. Neçə nəfər heç birini oynamır?",
+      "answer": "5",
+      "explanation": "Daxilolma–xaricolma: |A ∪ B| = |A| + |B| − |A ∩ B|. Düzgün cavab: 5"
+     },
+     {
+      "id": "analytic-i-q4-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sinifdə 57 şagird var. 47 nəfər şahmat, 48 nəfər futbol oynayır, 42 nəfər hər ikisini oynayır. Neçə nəfər heç birini oynamır?",
+      "options": [
+       "10",
+       "38",
+       "46",
+       "4",
+       "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "Daxilolma–xaricolma: |A ∪ B| = |A| + |B| − |A ∩ B|. Düzgün cavab: 4"
+     },
+     {
+      "id": "analytic-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "8 komanda dairəvi sistemdə (hər komanda hər biri ilə bir dəfə) oyun keçirir. Cəmi neçə oyun olacaq?",
+      "options": [
+       "64",
+       "36",
+       "16",
+       "28",
+       "56"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 28"
+     }
+    ],
+    [
+     {
+      "id": "analytic-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Gölməçədəki suzanbaqların sahəsi hər gün iki dəfə artır və 30 gündə bütün gölü örtür. Gölün yarısı neçənci gündə örtülmüşdü?",
+      "options": [
+       "29",
+       "15",
+       "16",
+       "20",
+       "28"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 29"
+     },
+     {
+      "id": "analytic-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sinifdə 44 şagird var. 15 nəfər şahmat, 39 nəfər futbol oynayır, 2 nəfər heç birini oynamır. Neçə nəfər hər ikisini oynayır?",
+      "options": [
+       "10",
+       "13",
+       "14",
+       "42",
+       "12"
+      ],
+      "correctIndex": 4,
+      "explanation": "Daxilolma–xaricolma: |A ∪ B| = |A| + |B| − |A ∩ B|. Düzgün cavab: 12"
+     },
+     {
+      "id": "analytic-i-q5-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bir məhsul 20% endirimlə 80 manata satılır. Endirimdən əvvəl qiyməti neçə manat idi?",
+      "options": [
+       "120",
+       "96",
+       "84",
+       "100",
+       "64"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 100"
+     },
+     {
+      "id": "analytic-i-q5-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "20%-li 200 q duz məhlulu ilə 60%-li 200 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "options": [
+       "35",
+       "80",
+       "45",
+       "42",
+       "40"
+      ],
+      "correctIndex": 4,
+      "explanation": "Duzun kütləsi: 200·20% + 200·60% = 160 q; ümumi kütlə 400 q. Düzgün cavab: 40"
+     },
+     {
+      "id": "analytic-i-q5-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "7 nəfərdən 3 nəfərlik komanda neçə üsulla seçilə bilər?",
+      "options": [
+       "343",
+       "21",
+       "210",
+       "35",
+       "42"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sıra vacibdirsə — yerləşdirmə (n!/(n−k)!), vacib deyilsə — kombinasiya (C(n, k)). Düzgün cavab: 35"
+     },
+     {
+      "id": "analytic-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Saat 5:00-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "options": [
+       "155",
+       "165",
+       "150",
+       "210",
+       "140"
+      ],
+      "correctIndex": 2,
+      "explanation": "Saat əqrəbi: 30·5 + 0.5·0; dəqiqə əqrəbi: 6·0; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 150"
+     },
+     {
+      "id": "analytic-i-q5-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Anar bir işi 10 saata, Sevda isə 2 saata görür. Birlikdə işləsələr, işi neçə dəqiqəyə bitirərlər?",
+      "options": [
+       "480",
+       "360",
+       "130",
+       "100",
+       "88"
+      ],
+      "correctIndex": 3,
+      "explanation": "Birgə məhsuldarlıq 1/10 + 1/2 = 3/5; zaman = 5/3 saat = 100 dəqiqə. Düzgün cavab: 100"
+     },
+     {
+      "id": "analytic-i-q5-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Məhsulun qiyməti əvvəlcə 30% artırıldı, sonra yeni qiymət 20% endirildi. Son qiymət ilkin qiymətdən neçə faiz fərqlənir? (artımı + ilə, azalmanı − ilə yazın)",
+      "options": [
+       "+4%",
+       "−6%",
+       "0%",
+       "−4%",
+       "+10%"
+      ],
+      "correctIndex": 0,
+      "explanation": "(1 + 30/100)·(1 − 20/100) = 26/25 → +4%. Düzgün cavab: +4%"
+     },
+     {
+      "id": "analytic-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Məhsulun qiyməti əvvəlcə 30% artırıldı, sonra yeni qiymət 10% endirildi. Son qiymət ilkin qiymətdən neçə faiz fərqlənir? (artımı + ilə, azalmanı − ilə yazın)",
+      "options": [
+       "+17%",
+       "+20%",
+       "−17%",
+       "−3%",
+       "0%"
+      ],
+      "correctIndex": 0,
+      "explanation": "(1 + 30/100)·(1 − 10/100) = 117/100 → +17%. Düzgün cavab: +17%"
+     },
+     {
+      "id": "analytic-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "6 nəfərdən 2 nəfərlik komanda neçə üsulla seçilə bilər?",
+      "options": [
+       "36",
+       "12",
+       "30",
+       "21",
+       "15"
+      ],
+      "correctIndex": 4,
+      "explanation": "Sıra vacibdirsə — yerləşdirmə (n!/(n−k)!), vacib deyilsə — kombinasiya (C(n, k)). Düzgün cavab: 15"
+     },
+     {
+      "id": "analytic-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "20%-li 200 q duz məhlulu ilə 70%-li 300 q duz məhlulu qarışdırıldı. Alınan məhlulun qatılığı neçə faizdir? (% yazmadan)",
+      "options": [
+       "45",
+       "55",
+       "52",
+       "50",
+       "90"
+      ],
+      "correctIndex": 3,
+      "explanation": "Duzun kütləsi: 200·20% + 300·70% = 250 q; ümumi kütlə 500 q. Düzgün cavab: 50"
+     },
+     {
+      "id": "analytic-i-q5-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Elvin bir işi 2 saata, Aysel isə 3 saata görür. Birlikdə işləsələr, işi neçə dəqiqəyə bitirərlər?",
+      "answer": "72",
+      "explanation": "Birgə məhsuldarlıq 1/2 + 1/3 = 5/6; zaman = 6/5 saat = 72 dəqiqə. Düzgün cavab: 72"
+     },
+     {
+      "id": "analytic-i-q5-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Nigar bir işi 5 saata, Elvin isə 20 saata görür. Birlikdə işləsələr, işi neçə dəqiqəyə bitirərlər?",
+      "answer": "240",
+      "explanation": "Birgə məhsuldarlıq 1/5 + 1/20 = 1/4; zaman = 4 saat = 240 dəqiqə. Düzgün cavab: 240"
+     },
+     {
+      "id": "analytic-i-q5-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Nigar bir işi 6 saata, Elvin isə 3 saata görür. Birlikdə işləsələr, işi neçə dəqiqəyə bitirərlər?",
+      "options": [
+       "180",
+       "120",
+       "150",
+       "270",
+       "108"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birgə məhsuldarlıq 1/6 + 1/3 = 1/2; zaman = 2 saat = 120 dəqiqə. Düzgün cavab: 120"
+     },
+     {
+      "id": "analytic-i-q5-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Atanın yaşı oğlunun yaşından 4 dəfə çoxdur. 3 ildən sonra atanın yaşı oğlunun yaşından 3 dəfə çox olacaq. Oğul indi neçə yaşındadır?",
+      "options": [
+       "18",
+       "8",
+       "24",
+       "6",
+       "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "x·4 + 3 = 3·(x + 3) → x = 6. Düzgün cavab: 6"
+     },
+     {
+      "id": "analytic-i-q5-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Aysel bir işi 15 saata, Elvin isə 5 saata görür. Birlikdə işləsələr, işi neçə dəqiqəyə bitirərlər?",
+      "answer": "225",
+      "explanation": "Birgə məhsuldarlıq 1/15 + 1/5 = 4/15; zaman = 15/4 saat = 225 dəqiqə. Düzgün cavab: 225"
+     },
+     {
+      "id": "analytic-i-q5-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Aysel bir işi 2 saata, Kamran isə 3 saata görür. Birlikdə işləsələr, işi neçə dəqiqəyə bitirərlər?",
+      "answer": "72",
+      "explanation": "Birgə məhsuldarlıq 1/2 + 1/3 = 5/6; zaman = 6/5 saat = 72 dəqiqə. Düzgün cavab: 72"
+     },
+     {
+      "id": "analytic-i-q5-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Yanvardan Fevrala gəlir neçə faiz dəyişib? (azalma olarsa − ilə yazın, % yazmadan)",
+      "code": "Ay       | Gəlir (min manat)\nYanvar   | 60\nFevral   | 90\nMart     | 135\nAprel    | 162",
+      "lang": null,
+      "options": [
+       "55",
+       "50",
+       "45",
+       "-50",
+       "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "(90 − 60) / 60 · 100 = 50%. Düzgün cavab: 50"
+     },
+     {
+      "id": "analytic-i-q5-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Elvin bir işi 20 saata, Aysel isə 4 saata görür. Birlikdə işləsələr, işi neçə dəqiqəyə bitirərlər?",
+      "answer": "200",
+      "explanation": "Birgə məhsuldarlıq 1/20 + 1/4 = 3/10; zaman = 10/3 saat = 200 dəqiqə. Düzgün cavab: 200"
+     },
+     {
+      "id": "analytic-i-q5-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Atanın yaşı oğlunun yaşından 4 dəfə çoxdur. 6 ildən sonra atanın yaşı oğlunun yaşından 3 dəfə çox olacaq. Oğul indi neçə yaşındadır?",
+      "options": [
+       "36",
+       "18",
+       "14",
+       "48",
+       "12"
+      ],
+      "correctIndex": 4,
+      "explanation": "x·4 + 6 = 3·(x + 6) → x = 12. Düzgün cavab: 12"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "analytic-a-q1-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bir işi 6 fəhlə 10 günə görür. İşə 4 gün sonra əlavə 4 fəhlə qoşulsa (hamının məhsuldarlığı eynidir), iş cəmi neçə günə bitər?",
+      "options": [
+       "8",
+       "9",
+       "7",
+       "6",
+       "7.6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 7.6"
+     },
+     {
+      "id": "analytic-a-q1-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bir avtobus dayanacaqdan hər 4 dəqiqədən, digəri hər 12 dəqiqədən bir yola düşür. Saat 08:04-da hər ikisi eyni vaxtda yola düşdü. Növbəti dəfə eyni vaxtda saat neçədə yola düşəcəklər?",
+      "options": [
+       "08:16",
+       "08:20",
+       "08:26",
+       "08:52",
+       "08:28"
+      ],
+      "correctIndex": 0,
+      "explanation": "ƏKOB(4, 12) = 12 dəqiqə. Düzgün cavab: 08:16"
+     },
+     {
+      "id": "analytic-a-q1-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "34 tələbədən 21 nəfəri ingilis, 19 nəfəri alman, 18 nəfəri fransız dilini bilir. İngilis və alman dilini 9, ingilis və fransız dilini 11, alman və fransız dilini 13, hər üç dili isə 6 nəfər bilir. Bu üç dildən heç birini bilməyən neçə tələbə var?",
+      "options": [
+       "4",
+       "6",
+       "3",
+       "9",
+       "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "|A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Düzgün cavab: 3"
+     },
+     {
+      "id": "analytic-a-q1-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 5 qırmızı və 6 mavi kürə var. Baxmadan 2 kürə götürülür. Hər ikisinin qırmızı olması ehtimalı nədir? (sadə kəsr kimi, məsələn 3/10)",
+      "answer": "2/11",
+      "explanation": "C(5,2) / C(11,2) = 10/55. Düzgün cavab: 2/11"
+     },
+     {
+      "id": "analytic-a-q1-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bir avtobus dayanacaqdan hər 8 dəqiqədən, digəri hər 4 dəqiqədən bir yola düşür. Saat 08:06-da hər ikisi eyni vaxtda yola düşdü. Növbəti dəfə eyni vaxtda saat neçədə yola düşəcəklər?",
+      "options": [
+       "08:24",
+       "08:38",
+       "08:22",
+       "08:14",
+       "08:18"
+      ],
+      "correctIndex": 3,
+      "explanation": "ƏKOB(8, 4) = 8 dəqiqə. Düzgün cavab: 08:14"
+     },
+     {
+      "id": "analytic-a-q1-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "34 tələbədən 26 nəfəri ingilis, 19 nəfəri alman, 16 nəfəri fransız dilini bilir. İngilis və alman dilini 15, ingilis və fransız dilini 10, alman və fransız dilini 8, hər üç dili isə 6 nəfər bilir. Bu üç dildən heç birini bilməyən neçə tələbə var?",
+      "answer": "0",
+      "explanation": "|A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Düzgün cavab: 0"
+     },
+     {
+      "id": "analytic-a-q1-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bank əmanətinə hər il 20% mürəkkəb faiz hesablanır. 2000 manat 3 ildən sonra neçə manat olacaq?",
+      "options": [
+       "2880",
+       "3356",
+       "3200",
+       "3456",
+       "3856"
+      ],
+      "correctIndex": 3,
+      "explanation": "2000 · (1 + 20/100)^3 = 3456. Düzgün cavab: 3456"
+     },
+     {
+      "id": "analytic-a-q1-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 4 qırmızı və 6 mavi kürə var. Baxmadan 2 kürə götürülür. Hər ikisinin qırmızı olması ehtimalı nədir? (sadə kəsr kimi, məsələn 3/10)",
+      "answer": "2/15",
+      "explanation": "C(4,2) / C(10,2) = 6/45. Düzgün cavab: 2/15"
+     },
+     {
+      "id": "analytic-a-q1-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "İki zər atılır. Düşən xalların cəminin 4 olması ehtimalı nədir? (sadə kəsr kimi)",
+      "options": [
+       "1/6",
+       "1/9",
+       "1/12",
+       "1/10",
+       "1/11"
+      ],
+      "correctIndex": 2,
+      "explanation": "36 bərabər imkanlı nəticədən 3-i əlverişlidir. Düzgün cavab: 1/12"
+     },
+     {
+      "id": "analytic-a-q1-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Avtobus 50 km/saat sürətlə yola çıxdı. Yarım saat sonra eyni yerdən eyni istiqamətdə 60 km/saat sürətlə avtomobil çıxdı. Avtomobil avtobusa neçə dəqiqəyə çatacaq?",
+      "answer": "150",
+      "explanation": "Avtobusun önü 50·1/2 km; yaxınlaşma sürəti 10 km/saat. Düzgün cavab: 150"
+     },
+     {
+      "id": "analytic-a-q1-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Avtobus 50 km/saat sürətlə yola çıxdı. Bir saat sonra eyni yerdən eyni istiqamətdə 70 km/saat sürətlə avtomobil çıxdı. Avtomobil avtobusa neçə dəqiqəyə çatacaq?",
+      "answer": "150",
+      "explanation": "Avtobusun önü 50·1 km; yaxınlaşma sürəti 20 km/saat. Düzgün cavab: 150"
+     },
+     {
+      "id": "analytic-a-q1-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "5 oğlan və 2 qızdan 4 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "options": [
+       "20",
+       "30",
+       "31",
+       "35",
+       "40"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bütün seçimlər C(7,4) = 35; heç qız olmayanlar C(5,4) = 5; fərq 30. Düzgün cavab: 30"
+     },
+     {
+      "id": "analytic-a-q1-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Saat 7:30-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "answer": "45",
+      "explanation": "Saat əqrəbi: 30·7 + 0.5·30; dəqiqə əqrəbi: 6·30; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 45"
+     },
+     {
+      "id": "analytic-a-q1-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Saat 1:40-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "answer": "170",
+      "explanation": "Saat əqrəbi: 30·1 + 0.5·40; dəqiqə əqrəbi: 6·40; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 170"
+     },
+     {
+      "id": "analytic-a-q1-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Bank əmanətinə hər il 20% mürəkkəb faiz hesablanır. 8000 manat 2 ildən sonra neçə manat olacaq?",
+      "answer": "11520",
+      "explanation": "8000 · (1 + 20/100)^2 = 11520. Düzgün cavab: 11520"
+     },
+     {
+      "id": "analytic-a-q1-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "6 oğlan və 5 qızdan 4 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "options": [
+       "315",
+       "600",
+       "330",
+       "325",
+       "316"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün seçimlər C(11,4) = 330; heç qız olmayanlar C(6,4) = 15; fərq 315. Düzgün cavab: 315"
+     },
+     {
+      "id": "analytic-a-q1-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Avtobus 60 km/saat sürətlə yola çıxdı. Bir saat sonra eyni yerdən eyni istiqamətdə 70 km/saat sürətlə avtomobil çıxdı. Avtomobil avtobusa neçə dəqiqəyə çatacaq?",
+      "options": [
+       "180",
+       "720",
+       "360",
+       "380",
+       "390"
+      ],
+      "correctIndex": 2,
+      "explanation": "Avtobusun önü 60·1 km; yaxınlaşma sürəti 10 km/saat. Düzgün cavab: 360"
+     },
+     {
+      "id": "analytic-a-q1-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Mağazada dəftərlər paketlərlə satılır: 3 ədədlik paket — 7 manat, 10 ədədlik paket — 17 manat, 12 ədədlik paket — 20 manat. Ən azı 37 dəftər almaq üçün minimum neçə manat xərcləmək lazımdır?",
+      "answer": "64",
+      "explanation": "Bütün paket kombinasiyaları yoxlanır və ən azı tələb olunan sayı verən ən ucuz kombinasiya seçilir. Düzgün cavab: 64"
+     },
+     {
+      "id": "analytic-a-q1-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "6 oğlan və 2 qızdan 4 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "answer": "55",
+      "explanation": "Bütün seçimlər C(8,4) = 70; heç qız olmayanlar C(6,4) = 15; fərq 55. Düzgün cavab: 55"
+     },
+     {
+      "id": "analytic-a-q1-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Mağazada dəftərlər paketlərlə satılır: 3 ədədlik paket — 5 manat, 10 ədədlik paket — 20 manat, 12 ədədlik paket — 20 manat. Ən azı 27 dəftər almaq üçün minimum neçə manat xərcləmək lazımdır?",
+      "options": [
+       "47",
+       "45",
+       "46",
+       "50",
+       "44"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bütün paket kombinasiyaları yoxlanır və ən azı tələb olunan sayı verən ən ucuz kombinasiya seçilir. Düzgün cavab: 45"
+     }
+    ],
+    [
+     {
+      "id": "analytic-a-q2-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "34 tələbədən 18 nəfəri ingilis, 18 nəfəri alman, 15 nəfəri fransız dilini bilir. İngilis və alman dilini 13, ingilis və fransız dilini 6, alman və fransız dilini 6, hər üç dili isə 4 nəfər bilir. Bu üç dildən heç birini bilməyən neçə tələbə var?",
+      "answer": "4",
+      "explanation": "|A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Düzgün cavab: 4"
+     },
+     {
+      "id": "analytic-a-q2-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "4 oğlan və 4 qızdan 3 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "answer": "52",
+      "explanation": "Bütün seçimlər C(8,3) = 56; heç qız olmayanlar C(4,3) = 4; fərq 52. Düzgün cavab: 52"
+     },
+     {
+      "id": "analytic-a-q2-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bir şirkətin gəliri 3 il ərzində hər il 10% artıb. Ümumi artım neçə faizdir?",
+      "options": [
+       "31%",
+       "33%",
+       "13.31%",
+       "30%",
+       "33.1%"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 33.1%"
+     },
+     {
+      "id": "analytic-a-q2-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "32 tələbədən 13 nəfəri ingilis, 18 nəfəri alman, 17 nəfəri fransız dilini bilir. İngilis və alman dilini 6, ingilis və fransız dilini 6, alman və fransız dilini 6, hər üç dili isə 2 nəfər bilir. Bu üç dildən heç birini bilməyən neçə tələbə var?",
+      "answer": "0",
+      "explanation": "|A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Düzgün cavab: 0"
+     },
+     {
+      "id": "analytic-a-q2-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Saat 2:10-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "answer": "5",
+      "explanation": "Saat əqrəbi: 30·2 + 0.5·10; dəqiqə əqrəbi: 6·10; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 5"
+     },
+     {
+      "id": "analytic-a-q2-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "43 tələbədən 25 nəfəri ingilis, 16 nəfəri alman, 25 nəfəri fransız dilini bilir. İngilis və alman dilini 10, ingilis və fransız dilini 12, alman və fransız dilini 7, hər üç dili isə 3 nəfər bilir. Bu üç dildən heç birini bilməyən neçə tələbə var?",
+      "options": [
+       "3",
+       "6",
+       "4",
+       "9",
+       "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "|A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Düzgün cavab: 3"
+     },
+     {
+      "id": "analytic-a-q2-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Bank əmanətinə hər il 20% mürəkkəb faiz hesablanır. 1000 manat 3 ildən sonra neçə manat olacaq?",
+      "answer": "1728",
+      "explanation": "1000 · (1 + 20/100)^3 = 1728. Düzgün cavab: 1728"
+     },
+     {
+      "id": "analytic-a-q2-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "3 oğlan və 2 qızdan 4 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "answer": "5",
+      "explanation": "Bütün seçimlər C(5,4) = 5; heç qız olmayanlar C(3,4) = 0; fərq 5. Düzgün cavab: 5"
+     },
+     {
+      "id": "analytic-a-q2-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bank əmanətinə hər il 10% mürəkkəb faiz hesablanır. 8000 manat 2 ildən sonra neçə manat olacaq?",
+      "options": [
+       "9580",
+       "9680",
+       "8800",
+       "9600",
+       "10480"
+      ],
+      "correctIndex": 1,
+      "explanation": "8000 · (1 + 10/100)^2 = 9680. Düzgün cavab: 9680"
+     },
+     {
+      "id": "analytic-a-q2-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Avtobus 60 km/saat sürətlə yola çıxdı. İki saat sonra eyni yerdən eyni istiqamətdə 80 km/saat sürətlə avtomobil çıxdı. Avtomobil avtobusa neçə dəqiqəyə çatacaq?",
+      "answer": "360",
+      "explanation": "Avtobusun önü 60·2 km; yaxınlaşma sürəti 20 km/saat. Düzgün cavab: 360"
+     },
+     {
+      "id": "analytic-a-q2-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Mağazada dəftərlər paketlərlə satılır: 3 ədədlik paket — 8 manat, 5 ədədlik paket — 8 manat, 10 ədədlik paket — 16 manat. Ən azı 29 dəftər almaq üçün minimum neçə manat xərcləmək lazımdır?",
+      "answer": "48",
+      "explanation": "Bütün paket kombinasiyaları yoxlanır və ən azı tələb olunan sayı verən ən ucuz kombinasiya seçilir. Düzgün cavab: 48"
+     },
+     {
+      "id": "analytic-a-q2-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Mağazada dəftərlər paketlərlə satılır: 3 ədədlik paket — 6 manat, 10 ədədlik paket — 18 manat, 12 ədədlik paket — 24 manat. Ən azı 28 dəftər almaq üçün minimum neçə manat xərcləmək lazımdır?",
+      "answer": "54",
+      "explanation": "Bütün paket kombinasiyaları yoxlanır və ən azı tələb olunan sayı verən ən ucuz kombinasiya seçilir. Düzgün cavab: 54"
+     },
+     {
+      "id": "analytic-a-q2-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "31 tələbədən 13 nəfəri ingilis, 18 nəfəri alman, 17 nəfəri fransız dilini bilir. İngilis və alman dilini 6, ingilis və fransız dilini 8, alman və fransız dilini 10, hər üç dili isə 4 nəfər bilir. Bu üç dildən heç birini bilməyən neçə tələbə var?",
+      "options": [
+       "7",
+       "6",
+       "4",
+       "11",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "|A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Düzgün cavab: 3"
+     },
+     {
+      "id": "analytic-a-q2-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Mağazada dəftərlər paketlərlə satılır: 5 ədədlik paket — 12 manat, 10 ədədlik paket — 20 manat, 12 ədədlik paket — 26 manat. Ən azı 40 dəftər almaq üçün minimum neçə manat xərcləmək lazımdır?",
+      "options": [
+       "80",
+       "82",
+       "79",
+       "85",
+       "81"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün paket kombinasiyaları yoxlanır və ən azı tələb olunan sayı verən ən ucuz kombinasiya seçilir. Düzgün cavab: 80"
+     },
+     {
+      "id": "analytic-a-q2-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Qutuda 5 qırmızı və 5 mavi kürə var. Baxmadan 2 kürə götürülür. Hər ikisinin qırmızı olması ehtimalı nədir? (sadə kəsr kimi, məsələn 3/10)",
+      "options": [
+       "1/2",
+       "1/5",
+       "4/9",
+       "2/9",
+       "1/4"
+      ],
+      "correctIndex": 3,
+      "explanation": "C(5,2) / C(10,2) = 10/45. Düzgün cavab: 2/9"
+     },
+     {
+      "id": "analytic-a-q2-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "5 oğlan və 3 qızdan 4 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "options": [
+       "70",
+       "66",
+       "65",
+       "30",
+       "105"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bütün seçimlər C(8,4) = 70; heç qız olmayanlar C(5,4) = 5; fərq 65. Düzgün cavab: 65"
+     },
+     {
+      "id": "analytic-a-q2-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bank əmanətinə hər il 10% mürəkkəb faiz hesablanır. 10000 manat 2 ildən sonra neçə manat olacaq?",
+      "options": [
+       "13100",
+       "11000",
+       "12100",
+       "12200",
+       "12000"
+      ],
+      "correctIndex": 2,
+      "explanation": "10000 · (1 + 10/100)^2 = 12100. Düzgün cavab: 12100"
+     },
+     {
+      "id": "analytic-a-q2-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bir avtobus dayanacaqdan hər 4 dəqiqədən, digəri hər 6 dəqiqədən bir yola düşür. Saat 08:06-da hər ikisi eyni vaxtda yola düşdü. Növbəti dəfə eyni vaxtda saat neçədə yola düşəcəklər?",
+      "options": [
+       "08:18",
+       "08:30",
+       "08:12",
+       "08:16",
+       "08:28"
+      ],
+      "correctIndex": 0,
+      "explanation": "ƏKOB(4, 6) = 12 dəqiqə. Düzgün cavab: 08:18"
+     },
+     {
+      "id": "analytic-a-q2-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 3 qırmızı və 6 mavi kürə var. Baxmadan 2 kürə götürülür. Hər ikisinin qırmızı olması ehtimalı nədir? (sadə kəsr kimi, məsələn 3/10)",
+      "answer": "1/12",
+      "explanation": "C(3,2) / C(9,2) = 3/36. Düzgün cavab: 1/12"
+     },
+     {
+      "id": "analytic-a-q2-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Aralarındakı məsafə 420 km olan iki şəhərdən eyni vaxtda bir-birinə doğru iki avtomobil çıxdı: biri 50 km/saat, digəri 90 km/saat sürətlə. Neçə dəqiqədən sonra görüşəcəklər?",
+      "options": [
+       "210",
+       "180",
+       "90",
+       "630",
+       "195"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yaxınlaşma sürəti 140 km/saat; zaman 420/140 saat = 180 dəqiqə. Düzgün cavab: 180"
+     }
+    ],
+    [
+     {
+      "id": "analytic-a-q3-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Sinifdə 23 şagird var. Ən azı iki nəfərin ad gününün eyni gündə olması ehtimalı təxminən nə qədərdir?",
+      "options": [
+       "təxminən 6%",
+       "təxminən 99%",
+       "təxminən 1%",
+       "50%-dən bir qədər çox",
+       "təxminən 23%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 50%-dən bir qədər çox"
+     },
+     {
+      "id": "analytic-a-q3-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Avtobus 40 km/saat sürətlə yola çıxdı. Bir saat sonra eyni yerdən eyni istiqamətdə 90 km/saat sürətlə avtomobil çıxdı. Avtomobil avtobusa neçə dəqiqəyə çatacaq?",
+      "answer": "48",
+      "explanation": "Avtobusun önü 40·1 km; yaxınlaşma sürəti 50 km/saat. Düzgün cavab: 48"
+     },
+     {
+      "id": "analytic-a-q3-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Saat 6:10-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "answer": "125",
+      "explanation": "Saat əqrəbi: 30·6 + 0.5·10; dəqiqə əqrəbi: 6·10; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 125"
+     },
+     {
+      "id": "analytic-a-q3-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bir avtobus dayanacaqdan hər 9 dəqiqədən, digəri hər 10 dəqiqədən bir yola düşür. Saat 08:03-da hər ikisi eyni vaxtda yola düşdü. Növbəti dəfə eyni vaxtda saat neçədə yola düşəcəklər?",
+      "options": [
+       "09:33",
+       "11:03",
+       "09:43",
+       "08:22",
+       "08:13"
+      ],
+      "correctIndex": 0,
+      "explanation": "ƏKOB(9, 10) = 90 dəqiqə. Düzgün cavab: 09:33"
+     },
+     {
+      "id": "analytic-a-q3-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Bank əmanətinə hər il 20% mürəkkəb faiz hesablanır. 10000 manat 2 ildən sonra neçə manat olacaq?",
+      "answer": "14400",
+      "explanation": "10000 · (1 + 20/100)^2 = 14400. Düzgün cavab: 14400"
+     },
+     {
+      "id": "analytic-a-q3-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "5 oğlan və 4 qızdan 4 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "options": [
+       "122",
+       "125",
+       "121",
+       "224",
+       "126"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bütün seçimlər C(9,4) = 126; heç qız olmayanlar C(5,4) = 5; fərq 121. Düzgün cavab: 121"
+     },
+     {
+      "id": "analytic-a-q3-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Saat 9:50-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "answer": "5",
+      "explanation": "Saat əqrəbi: 30·9 + 0.5·50; dəqiqə əqrəbi: 6·50; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 5"
+     },
+     {
+      "id": "analytic-a-q3-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "5 oğlan və 3 qızdan 3 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "options": [
+       "47",
+       "56",
+       "46",
+       "55",
+       "63"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bütün seçimlər C(8,3) = 56; heç qız olmayanlar C(5,3) = 10; fərq 46. Düzgün cavab: 46"
+     },
+     {
+      "id": "analytic-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "İki zər atılır. Düşən xalların cəminin 6 olması ehtimalı nədir? (sadə kəsr kimi)",
+      "answer": "5/36",
+      "explanation": "36 bərabər imkanlı nəticədən 5-i əlverişlidir. Düzgün cavab: 5/36"
+     },
+     {
+      "id": "analytic-a-q3-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "42 tələbədən 24 nəfəri ingilis, 27 nəfəri alman, 24 nəfəri fransız dilini bilir. İngilis və alman dilini 18, ingilis və fransız dilini 10, alman və fransız dilini 16, hər üç dili isə 9 nəfər bilir. Bu üç dildən heç birini bilməyən neçə tələbə var?",
+      "options": [
+       "11",
+       "5",
+       "2",
+       "20",
+       "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "|A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Düzgün cavab: 2"
+     },
+     {
+      "id": "analytic-a-q3-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "5 oğlan və 5 qızdan 4 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "answer": "205",
+      "explanation": "Bütün seçimlər C(10,4) = 210; heç qız olmayanlar C(5,4) = 5; fərq 205. Düzgün cavab: 205"
+     },
+     {
+      "id": "analytic-a-q3-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bank əmanətinə hər il 50% mürəkkəb faiz hesablanır. 10000 manat 2 ildən sonra neçə manat olacaq?",
+      "options": [
+       "20000",
+       "22500",
+       "15000",
+       "27500",
+       "22400"
+      ],
+      "correctIndex": 1,
+      "explanation": "10000 · (1 + 50/100)^2 = 22500. Düzgün cavab: 22500"
+     },
+     {
+      "id": "analytic-a-q3-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "İki zər atılır. Düşən xalların cəminin 10 olması ehtimalı nədir? (sadə kəsr kimi)",
+      "options": [
+       "1/9",
+       "1/11",
+       "1/12",
+       "1/10",
+       "1/6"
+      ],
+      "correctIndex": 2,
+      "explanation": "36 bərabər imkanlı nəticədən 3-i əlverişlidir. Düzgün cavab: 1/12"
+     },
+     {
+      "id": "analytic-a-q3-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Mağazada dəftərlər paketlərlə satılır: 3 ədədlik paket — 7 manat, 5 ədədlik paket — 8 manat, 10 ədədlik paket — 16 manat. Ən azı 25 dəftər almaq üçün minimum neçə manat xərcləmək lazımdır?",
+      "options": [
+       "39",
+       "42",
+       "45",
+       "40",
+       "41"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün paket kombinasiyaları yoxlanır və ən azı tələb olunan sayı verən ən ucuz kombinasiya seçilir. Düzgün cavab: 40"
+     },
+     {
+      "id": "analytic-a-q3-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Bank əmanətinə hər il 50% mürəkkəb faiz hesablanır. 1000 manat 3 ildən sonra neçə manat olacaq?",
+      "answer": "3375",
+      "explanation": "1000 · (1 + 50/100)^3 = 3375. Düzgün cavab: 3375"
+     },
+     {
+      "id": "analytic-a-q3-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Mağazada dəftərlər paketlərlə satılır: 3 ədədlik paket — 7 manat, 5 ədədlik paket — 9 manat, 12 ədədlik paket — 24 manat. Ən azı 37 dəftər almaq üçün minimum neçə manat xərcləmək lazımdır?",
+      "answer": "69",
+      "explanation": "Bütün paket kombinasiyaları yoxlanır və ən azı tələb olunan sayı verən ən ucuz kombinasiya seçilir. Düzgün cavab: 69"
+     },
+     {
+      "id": "analytic-a-q3-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Avtobus 70 km/saat sürətlə yola çıxdı. Bir saat sonra eyni yerdən eyni istiqamətdə 80 km/saat sürətlə avtomobil çıxdı. Avtomobil avtobusa neçə dəqiqəyə çatacaq?",
+      "options": [
+       "420",
+       "840",
+       "28",
+       "210",
+       "450"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avtobusun önü 70·1 km; yaxınlaşma sürəti 10 km/saat. Düzgün cavab: 420"
+     },
+     {
+      "id": "analytic-a-q3-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Sikkə 4 dəfə atılır. Düz 2 dəfə gerb düşməsi ehtimalı nədir? (sadə kəsr kimi)",
+      "answer": "3/8",
+      "explanation": "C(4,2) / 2^4 = 6/16. Düzgün cavab: 3/8"
+     },
+     {
+      "id": "analytic-a-q3-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Aralarındakı məsafə 220 km olan iki şəhərdən eyni vaxtda bir-birinə doğru iki avtomobil çıxdı: biri 40 km/saat, digəri 70 km/saat sürətlə. Neçə dəqiqədən sonra görüşəcəklər?",
+      "options": [
+       "440",
+       "150",
+       "60",
+       "120",
+       "135"
+      ],
+      "correctIndex": 3,
+      "explanation": "Yaxınlaşma sürəti 110 km/saat; zaman 220/110 saat = 120 dəqiqə. Düzgün cavab: 120"
+     },
+     {
+      "id": "analytic-a-q3-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "35 tələbədən 17 nəfəri ingilis, 16 nəfəri alman, 24 nəfəri fransız dilini bilir. İngilis və alman dilini 4, ingilis və fransız dilini 10, alman və fransız dilini 10, hər üç dili isə 2 nəfər bilir. Bu üç dildən heç birini bilməyən neçə tələbə var?",
+      "answer": "0",
+      "explanation": "|A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Düzgün cavab: 0"
+     }
+    ],
+    [
+     {
+      "id": "analytic-a-q4-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Aralarındakı məsafə 120 km olan iki şəhərdən eyni vaxtda bir-birinə doğru iki avtomobil çıxdı: biri 70 km/saat, digəri 50 km/saat sürətlə. Neçə dəqiqədən sonra görüşəcəklər?",
+      "answer": "60",
+      "explanation": "Yaxınlaşma sürəti 120 km/saat; zaman 120/120 saat = 60 dəqiqə. Düzgün cavab: 60"
+     },
+     {
+      "id": "analytic-a-q4-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bank əmanətinə hər il 20% mürəkkəb faiz hesablanır. 5000 manat 2 ildən sonra neçə manat olacaq?",
+      "options": [
+       "7200",
+       "7100",
+       "7000",
+       "8200",
+       "6000"
+      ],
+      "correctIndex": 0,
+      "explanation": "5000 · (1 + 20/100)^2 = 7200. Düzgün cavab: 7200"
+     },
+     {
+      "id": "analytic-a-q4-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Ehtimalı 1/2 olan hadisə 3 dəfə müstəqil təkrarlanır. Ən azı bir dəfə baş verməsi ehtimalı nədir?",
+      "options": [
+       "7/8",
+       "3/8",
+       "1/2",
+       "3/4",
+       "1/8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 7/8"
+     },
+     {
+      "id": "analytic-a-q4-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Aralarındakı məsafə 240 km olan iki şəhərdən eyni vaxtda bir-birinə doğru iki avtomobil çıxdı: biri 80 km/saat, digəri 40 km/saat sürətlə. Neçə dəqiqədən sonra görüşəcəklər?",
+      "answer": "120",
+      "explanation": "Yaxınlaşma sürəti 120 km/saat; zaman 240/120 saat = 120 dəqiqə. Düzgün cavab: 120"
+     },
+     {
+      "id": "analytic-a-q4-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Sikkə 4 dəfə atılır. Düz 1 dəfə gerb düşməsi ehtimalı nədir? (sadə kəsr kimi)",
+      "answer": "1/4",
+      "explanation": "C(4,1) / 2^4 = 4/16. Düzgün cavab: 1/4"
+     },
+     {
+      "id": "analytic-a-q4-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "6 oğlan və 3 qızdan 4 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "answer": "111",
+      "explanation": "Bütün seçimlər C(9,4) = 126; heç qız olmayanlar C(6,4) = 15; fərq 111. Düzgün cavab: 111"
+     },
+     {
+      "id": "analytic-a-q4-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "35 tələbədən 16 nəfəri ingilis, 18 nəfəri alman, 22 nəfəri fransız dilini bilir. İngilis və alman dilini 7, ingilis və fransız dilini 12, alman və fransız dilini 13, hər üç dili isə 4 nəfər bilir. Bu üç dildən heç birini bilməyən neçə tələbə var?",
+      "answer": "7",
+      "explanation": "|A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Düzgün cavab: 7"
+     },
+     {
+      "id": "analytic-a-q4-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "39 tələbədən 24 nəfəri ingilis, 14 nəfəri alman, 24 nəfəri fransız dilini bilir. İngilis və alman dilini 11, ingilis və fransız dilini 15, alman və fransız dilini 11, hər üç dili isə 8 nəfər bilir. Bu üç dildən heç birini bilməyən neçə tələbə var?",
+      "options": [
+       "9",
+       "6",
+       "22",
+       "14",
+       "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "|A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Düzgün cavab: 6"
+     },
+     {
+      "id": "analytic-a-q4-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Saat 9:00-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "answer": "90",
+      "explanation": "Saat əqrəbi: 30·9 + 0.5·0; dəqiqə əqrəbi: 6·0; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 90"
+     },
+     {
+      "id": "analytic-a-q4-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Aralarındakı məsafə 50 km olan iki şəhərdən eyni vaxtda bir-birinə doğru iki avtomobil çıxdı: biri 60 km/saat, digəri 40 km/saat sürətlə. Neçə dəqiqədən sonra görüşəcəklər?",
+      "options": [
+       "60",
+       "150",
+       "15",
+       "45",
+       "30"
+      ],
+      "correctIndex": 4,
+      "explanation": "Yaxınlaşma sürəti 100 km/saat; zaman 50/100 saat = 30 dəqiqə. Düzgün cavab: 30"
+     },
+     {
+      "id": "analytic-a-q4-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Mağazada dəftərlər paketlərlə satılır: 3 ədədlik paket — 5 manat, 10 ədədlik paket — 22 manat, 12 ədədlik paket — 20 manat. Ən azı 38 dəftər almaq üçün minimum neçə manat xərcləmək lazımdır?",
+      "answer": "65",
+      "explanation": "Bütün paket kombinasiyaları yoxlanır və ən azı tələb olunan sayı verən ən ucuz kombinasiya seçilir. Düzgün cavab: 65"
+     },
+     {
+      "id": "analytic-a-q4-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Mağazada dəftərlər paketlərlə satılır: 3 ədədlik paket — 7 manat, 10 ədədlik paket — 21 manat, 12 ədədlik paket — 23 manat. Ən azı 31 dəftər almaq üçün minimum neçə manat xərcləmək lazımdır?",
+      "options": [
+       "69",
+       "65",
+       "66",
+       "67",
+       "64"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bütün paket kombinasiyaları yoxlanır və ən azı tələb olunan sayı verən ən ucuz kombinasiya seçilir. Düzgün cavab: 65"
+     },
+     {
+      "id": "analytic-a-q4-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "6 oğlan və 2 qızdan 3 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "answer": "36",
+      "explanation": "Bütün seçimlər C(8,3) = 56; heç qız olmayanlar C(6,3) = 20; fərq 36. Düzgün cavab: 36"
+     },
+     {
+      "id": "analytic-a-q4-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bir avtobus dayanacaqdan hər 6 dəqiqədən, digəri hər 9 dəqiqədən bir yola düşür. Saat 08:07-da hər ikisi eyni vaxtda yola düşdü. Növbəti dəfə eyni vaxtda saat neçədə yola düşəcəklər?",
+      "options": [
+       "08:43",
+       "09:01",
+       "08:25",
+       "08:16",
+       "08:22"
+      ],
+      "correctIndex": 2,
+      "explanation": "ƏKOB(6, 9) = 18 dəqiqə. Düzgün cavab: 08:25"
+     },
+     {
+      "id": "analytic-a-q4-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "38 tələbədən 24 nəfəri ingilis, 20 nəfəri alman, 19 nəfəri fransız dilini bilir. İngilis və alman dilini 10, ingilis və fransız dilini 12, alman və fransız dilini 12, hər üç dili isə 6 nəfər bilir. Bu üç dildən heç birini bilməyən neçə tələbə var?",
+      "answer": "3",
+      "explanation": "|A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Düzgün cavab: 3"
+     },
+     {
+      "id": "analytic-a-q4-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Bank əmanətinə hər il 20% mürəkkəb faiz hesablanır. 8000 manat 3 ildən sonra neçə manat olacaq?",
+      "answer": "13824",
+      "explanation": "8000 · (1 + 20/100)^3 = 13824. Düzgün cavab: 13824"
+     },
+     {
+      "id": "analytic-a-q4-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Mağazada dəftərlər paketlərlə satılır: 3 ədədlik paket — 8 manat, 5 ədədlik paket — 11 manat, 10 ədədlik paket — 22 manat. Ən azı 26 dəftər almaq üçün minimum neçə manat xərcləmək lazımdır?",
+      "options": [
+       "61",
+       "62",
+       "66",
+       "59",
+       "60"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün paket kombinasiyaları yoxlanır və ən azı tələb olunan sayı verən ən ucuz kombinasiya seçilir. Düzgün cavab: 60"
+     },
+     {
+      "id": "analytic-a-q4-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "3 oğlan və 5 qızdan 4 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "options": [
+       "71",
+       "65",
+       "70",
+       "175",
+       "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bütün seçimlər C(8,4) = 70; heç qız olmayanlar C(3,4) = 0; fərq 70. Düzgün cavab: 70"
+     },
+     {
+      "id": "analytic-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bank əmanətinə hər il 20% mürəkkəb faiz hesablanır. 2000 manat 2 ildən sonra neçə manat olacaq?",
+      "options": [
+       "3280",
+       "2800",
+       "2880",
+       "2780",
+       "2400"
+      ],
+      "correctIndex": 2,
+      "explanation": "2000 · (1 + 20/100)^2 = 2880. Düzgün cavab: 2880"
+     },
+     {
+      "id": "analytic-a-q4-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Sikkə 3 dəfə atılır. Düz 1 dəfə gerb düşməsi ehtimalı nədir? (sadə kəsr kimi)",
+      "options": [
+       "1/2",
+       "3/8",
+       "1/8",
+       "1/3",
+       "3/16"
+      ],
+      "correctIndex": 1,
+      "explanation": "C(3,1) / 2^3 = 3/8. Düzgün cavab: 3/8"
+     }
+    ],
+    [
+     {
+      "id": "analytic-a-q5-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bir testdə xəstəliyi olanların 99%-i müsbət nəticə alır, sağlamların 1%-i də müsbət alır. Əhalinin 1%-i xəstədir. Müsbət nəticə alan şəxsin həqiqətən xəstə olma ehtimalı nədir?",
+      "options": [
+       "99%",
+       "90%",
+       "1%",
+       "98%",
+       "50%"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 50%"
+     },
+     {
+      "id": "analytic-a-q5-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Bank əmanətinə hər il 50% mürəkkəb faiz hesablanır. 2000 manat 2 ildən sonra neçə manat olacaq?",
+      "answer": "4500",
+      "explanation": "2000 · (1 + 50/100)^2 = 4500. Düzgün cavab: 4500"
+     },
+     {
+      "id": "analytic-a-q5-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Aralarındakı məsafə 90 km olan iki şəhərdən eyni vaxtda bir-birinə doğru iki avtomobil çıxdı: biri 40 km/saat, digəri 50 km/saat sürətlə. Neçə dəqiqədən sonra görüşəcəklər?",
+      "answer": "60",
+      "explanation": "Yaxınlaşma sürəti 90 km/saat; zaman 90/90 saat = 60 dəqiqə. Düzgün cavab: 60"
+     },
+     {
+      "id": "analytic-a-q5-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Qutuda 6 qırmızı və 4 mavi kürə var. Baxmadan 2 kürə götürülür. Hər ikisinin qırmızı olması ehtimalı nədir? (sadə kəsr kimi, məsələn 3/10)",
+      "options": [
+       "3/10",
+       "9/25",
+       "7/15",
+       "3/5",
+       "1/3"
+      ],
+      "correctIndex": 4,
+      "explanation": "C(6,2) / C(10,2) = 15/45. Düzgün cavab: 1/3"
+     },
+     {
+      "id": "analytic-a-q5-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "37 tələbədən 16 nəfəri ingilis, 16 nəfəri alman, 17 nəfəri fransız dilini bilir. İngilis və alman dilini 3, ingilis və fransız dilini 6, alman və fransız dilini 8, hər üç dili isə 2 nəfər bilir. Bu üç dildən heç birini bilməyən neçə tələbə var?",
+      "answer": "3",
+      "explanation": "|A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Düzgün cavab: 3"
+     },
+     {
+      "id": "analytic-a-q5-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "29 tələbədən 22 nəfəri ingilis, 13 nəfəri alman, 12 nəfəri fransız dilini bilir. İngilis və alman dilini 11, ingilis və fransız dilini 10, alman və fransız dilini 6, hər üç dili isə 4 nəfər bilir. Bu üç dildən heç birini bilməyən neçə tələbə var?",
+      "options": [
+       "1",
+       "13",
+       "6",
+       "9",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "|A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Düzgün cavab: 5"
+     },
+     {
+      "id": "analytic-a-q5-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 2 qırmızı və 6 mavi kürə var. Baxmadan 2 kürə götürülür. Hər ikisinin qırmızı olması ehtimalı nədir? (sadə kəsr kimi, məsələn 3/10)",
+      "answer": "1/28",
+      "explanation": "C(2,2) / C(8,2) = 1/28. Düzgün cavab: 1/28"
+     },
+     {
+      "id": "analytic-a-q5-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Mağazada dəftərlər paketlərlə satılır: 3 ədədlik paket — 7 manat, 10 ədədlik paket — 18 manat, 12 ədədlik paket — 19 manat. Ən azı 33 dəftər almaq üçün minimum neçə manat xərcləmək lazımdır?",
+      "answer": "56",
+      "explanation": "Bütün paket kombinasiyaları yoxlanır və ən azı tələb olunan sayı verən ən ucuz kombinasiya seçilir. Düzgün cavab: 56"
+     },
+     {
+      "id": "analytic-a-q5-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Bank əmanətinə hər il 20% mürəkkəb faiz hesablanır. 5000 manat 3 ildən sonra neçə manat olacaq?",
+      "answer": "8640",
+      "explanation": "5000 · (1 + 20/100)^3 = 8640. Düzgün cavab: 8640"
+     },
+     {
+      "id": "analytic-a-q5-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Mağazada dəftərlər paketlərlə satılır: 3 ədədlik paket — 8 manat, 5 ədədlik paket — 12 manat, 12 ədədlik paket — 19 manat. Ən azı 32 dəftər almaq üçün minimum neçə manat xərcləmək lazımdır?",
+      "answer": "57",
+      "explanation": "Bütün paket kombinasiyaları yoxlanır və ən azı tələb olunan sayı verən ən ucuz kombinasiya seçilir. Düzgün cavab: 57"
+     },
+     {
+      "id": "analytic-a-q5-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Mağazada dəftərlər paketlərlə satılır: 5 ədədlik paket — 9 manat, 10 ədədlik paket — 15 manat, 12 ədədlik paket — 26 manat. Ən azı 36 dəftər almaq üçün minimum neçə manat xərcləmək lazımdır?",
+      "options": [
+       "59",
+       "61",
+       "65",
+       "62",
+       "60"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün paket kombinasiyaları yoxlanır və ən azı tələb olunan sayı verən ən ucuz kombinasiya seçilir. Düzgün cavab: 60"
+     },
+     {
+      "id": "analytic-a-q5-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "3 oğlan və 4 qızdan 4 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "options": [
+       "36",
+       "34",
+       "35",
+       "80",
+       "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bütün seçimlər C(7,4) = 35; heç qız olmayanlar C(3,4) = 0; fərq 35. Düzgün cavab: 35"
+     },
+     {
+      "id": "analytic-a-q5-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bank əmanətinə hər il 50% mürəkkəb faiz hesablanır. 5000 manat 3 ildən sonra neçə manat olacaq?",
+      "options": [
+       "11250",
+       "12500",
+       "16775",
+       "19375",
+       "16875"
+      ],
+      "correctIndex": 4,
+      "explanation": "5000 · (1 + 50/100)^3 = 16875. Düzgün cavab: 16875"
+     },
+     {
+      "id": "analytic-a-q5-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Saat 6:20-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "answer": "70",
+      "explanation": "Saat əqrəbi: 30·6 + 0.5·20; dəqiqə əqrəbi: 6·20; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 70"
+     },
+     {
+      "id": "analytic-a-q5-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "3 oğlan və 3 qızdan 4 nəfərlik komanda seçilir. Komandada ən azı bir qız olan neçə müxtəlif seçim var?",
+      "answer": "15",
+      "explanation": "Bütün seçimlər C(6,4) = 15; heç qız olmayanlar C(3,4) = 0; fərq 15. Düzgün cavab: 15"
+     },
+     {
+      "id": "analytic-a-q5-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Avtobus 40 km/saat sürətlə yola çıxdı. Yarım saat sonra eyni yerdən eyni istiqamətdə 50 km/saat sürətlə avtomobil çıxdı. Avtomobil avtobusa neçə dəqiqəyə çatacaq?",
+      "options": [
+       "60",
+       "150",
+       "140",
+       "120",
+       "240"
+      ],
+      "correctIndex": 3,
+      "explanation": "Avtobusun önü 40·1/2 km; yaxınlaşma sürəti 10 km/saat. Düzgün cavab: 120"
+     },
+     {
+      "id": "analytic-a-q5-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bir avtobus dayanacaqdan hər 4 dəqiqədən, digəri hər 6 dəqiqədən bir yola düşür. Saat 08:02-da hər ikisi eyni vaxtda yola düşdü. Növbəti dəfə eyni vaxtda saat neçədə yola düşəcəklər?",
+      "options": [
+       "08:24",
+       "08:14",
+       "08:12",
+       "08:26",
+       "08:08"
+      ],
+      "correctIndex": 1,
+      "explanation": "ƏKOB(4, 6) = 12 dəqiqə. Düzgün cavab: 08:14"
+     },
+     {
+      "id": "analytic-a-q5-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Aralarındakı məsafə 240 km olan iki şəhərdən eyni vaxtda bir-birinə doğru iki avtomobil çıxdı: biri 90 km/saat, digəri 70 km/saat sürətlə. Neçə dəqiqədən sonra görüşəcəklər?",
+      "options": [
+       "720",
+       "90",
+       "105",
+       "45",
+       "120"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yaxınlaşma sürəti 160 km/saat; zaman 240/160 saat = 90 dəqiqə. Düzgün cavab: 90"
+     },
+     {
+      "id": "analytic-a-q5-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Saat 7:00-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+      "answer": "150",
+      "explanation": "Saat əqrəbi: 30·7 + 0.5·0; dəqiqə əqrəbi: 6·0; fərqin modulu (180°-dən böyükdürsə, 360° − fərq). Düzgün cavab: 150"
+     },
+     {
+      "id": "analytic-a-q5-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Sikkə 5 dəfə atılır. Düz 2 dəfə gerb düşməsi ehtimalı nədir? (sadə kəsr kimi)",
+      "options": [
+       "1/2",
+       "2/5",
+       "5/32",
+       "1/32",
+       "5/16"
+      ],
+      "correctIndex": 4,
+      "explanation": "C(5,2) / 2^5 = 10/32. Düzgün cavab: 5/16"
+     }
+    ]
+   ]
+  }
+ ]
+}

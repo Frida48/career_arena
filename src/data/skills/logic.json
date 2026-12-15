@@ -1,0 +1,4036 @@
+{
+ "track": "logic",
+ "name": "Məntiq",
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "logic-b-q1-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində ((¬q) ∧ (¬p)) ifadəsi doğrudur (1)?",
+      "options": [
+       "1",
+       "0",
+       "3",
+       "2",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-b-q1-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əgər «p ∧ q» doğrudursa, hansı mütləq doğrudur?",
+      "options": [
+       "q yalandır",
+       "p ↔ ¬q doğrudur",
+       "p yalandır",
+       "p doğrudur",
+       "¬q doğrudur"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: p doğrudur"
+     },
+     {
+      "id": "logic-b-q1-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində (q ∨ (¬p)) ifadəsi doğrudur (1)?",
+      "answer": "3",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 3"
+     },
+     {
+      "id": "logic-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı ifadə həmişə doğrudur (tavtologiya)?",
+      "options": [
+       "p ∨ ¬p",
+       "p → ¬p",
+       "p ↔ ¬p",
+       "p ∧ q",
+       "p ∧ ¬p"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: p ∨ ¬p"
+     },
+     {
+      "id": "logic-b-q1-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nBahar: «Dilarə cəngavərdir.»\nDilarə: «Bahar ilə mən fərqli tipdənik.»",
+      "lang": null,
+      "answer": "0",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "«Bütün pişiklər heyvandır. Mırmır pişikdir.» Hansı nəticə doğrudur?",
+      "options": [
+       "Mırmır heyvandır.",
+       "Bəzi heyvanlar pişik deyil.",
+       "Mırmır pişik deyil.",
+       "Mırmır heyvan deyil.",
+       "Bütün heyvanlar pişikdir."
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Mırmır heyvandır."
+     },
+     {
+      "id": "logic-b-q1-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "«Bütün quşlar uçur» müddəasının inkarı hansıdır?",
+      "options": [
+       "Heç bir quş uçmur.",
+       "Bəzi quşlar uçur.",
+       "Quşlar uçmağı sevmir.",
+       "Ən azı bir quş uçmur.",
+       "Bütün quşlar uçmur."
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: Ən azı bir quş uçmur."
+     },
+     {
+      "id": "logic-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün çərşənbə axşamıdır. 36 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "bazar ertəsi",
+       "cümə axşamı",
+       "cümə",
+       "çərşənbə axşamı",
+       "çərşənbə"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: çərşənbə"
+     },
+     {
+      "id": "logic-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 26, 29, 32, 35, 38, ?",
+      "options": [
+       "43",
+       "40",
+       "42",
+       "41",
+       "39"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər hədd əvvəlkindən 3 vahid böyükdür. Düzgün cavab: 41"
+     },
+     {
+      "id": "logic-b-q1-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Qutuda qırmızı, mavi, yaşıl, sarı, qara rəngli çoxlu kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 2 eyni rəngli kürə olsun?",
+      "options": [
+       "5",
+       "8",
+       "4",
+       "7",
+       "6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Ən pis halda hər rəngdən 1 kürə götürülür (5·1); növbəti kürə mütləq 2-cini tamamlayır. Düzgün cavab: 6"
+     },
+     {
+      "id": "logic-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində ((¬p) ∨ (¬p)) ifadəsi doğrudur (1)?",
+      "options": [
+       "4",
+       "1",
+       "0",
+       "3",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-b-q1-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 16, 25, 34, 43, 52, ?",
+      "options": [
+       "63",
+       "61",
+       "60",
+       "62",
+       "59"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər hədd əvvəlkindən 9 vahid böyükdür. Düzgün cavab: 61"
+     },
+     {
+      "id": "logic-b-q1-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün bazardır. 13 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "çərşənbə axşamı",
+       "şənbə",
+       "bazar ertəsi",
+       "cümə axşamı",
+       "çərşənbə"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: şənbə"
+     },
+     {
+      "id": "logic-b-q1-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əgər «p ∨ q» yalandırsa, hansı mütləq doğrudur?",
+      "options": [
+       "ən azı biri doğrudur",
+       "q doğrudur",
+       "p ∧ q doğrudur",
+       "p doğrudur",
+       "həm p, həm də q yalandır"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: həm p, həm də q yalandır"
+     },
+     {
+      "id": "logic-b-q1-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Sona Anarın anasıdır, Anar isə Kamalın atasıdır. Sona Kamalın kimidir?",
+      "options": [
+       "xalası",
+       "bacısı",
+       "anası",
+       "bibisi",
+       "nənəsi"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: nənəsi"
+     },
+     {
+      "id": "logic-b-q1-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nCavid: «Ya mən, ya da Dilarə yalançıdır (ən azı biri).»\nDilarə: «Cavid ilə mən eyni tipdənik.»",
+      "lang": null,
+      "options": [
+       "yalnız Dilarə",
+       "heç kim",
+       "hamısı",
+       "yalnız Cavid",
+       "müəyyən etmək olmaz"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Cavid"
+     },
+     {
+      "id": "logic-b-q1-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nDilarə: «Aramızda düz bir cəngavər var.»\nCavid: «Aramızda düz bir cəngavər var.»",
+      "lang": null,
+      "answer": "0",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-b-q1-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 5, 10, 20, 40, 80, ?",
+      "answer": "160",
+      "explanation": "Hər hədd əvvəlkinin 2 mislidir. Düzgün cavab: 160"
+     },
+     {
+      "id": "logic-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "«Əgər A, onda B» müddəasının əksi (kontrapozisiyası) hansıdır?",
+      "options": [
+       "A və B.",
+       "Əgər B, onda A.",
+       "Əgər A deyilsə, onda B deyil.",
+       "Əgər B deyilsə, onda A deyil.",
+       "Əgər A, onda B deyil."
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: Əgər B deyilsə, onda A deyil."
+     },
+     {
+      "id": "logic-b-q1-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 11, 14, 12, 15, 13, ?",
+      "answer": "16",
+      "explanation": "Növbə ilə +3 və -2 əlavə olunur. Düzgün cavab: 16"
+     }
+    ],
+    [
+     {
+      "id": "logic-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün çərşənbə axşamıdır. 12 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "bazar ertəsi",
+       "çərşənbə axşamı",
+       "bazar",
+       "çərşənbə",
+       "cümə axşamı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: bazar"
+     },
+     {
+      "id": "logic-b-q2-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 16, 20, 17, 21, 18, ?",
+      "options": [
+       "24",
+       "21",
+       "23",
+       "20",
+       "22"
+      ],
+      "correctIndex": 4,
+      "explanation": "Növbə ilə +4 və -3 əlavə olunur. Düzgün cavab: 22"
+     },
+     {
+      "id": "logic-b-q2-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nBahar: «Aramızda düz bir cəngavər var.»\nCavid: «Bahar ilə mən fərqli tipdənik.»",
+      "lang": null,
+      "options": [
+       "yalnız Bahar",
+       "hamısı",
+       "heç kim",
+       "yalnız Cavid",
+       "müəyyən etmək olmaz"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: heç kim"
+     },
+     {
+      "id": "logic-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 29, 36, 43, 50, 57, ?",
+      "options": [
+       "63",
+       "62",
+       "65",
+       "66",
+       "64"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər hədd əvvəlkindən 7 vahid böyükdür. Düzgün cavab: 64"
+     },
+     {
+      "id": "logic-b-q2-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində ((¬q) ∨ (¬p)) ifadəsi doğrudur (1)?",
+      "answer": "3",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 3"
+     },
+     {
+      "id": "logic-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 22, 28, 34, 40, 46, ?",
+      "options": [
+       "53",
+       "54",
+       "51",
+       "50",
+       "52"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər hədd əvvəlkindən 6 vahid böyükdür. Düzgün cavab: 52"
+     },
+     {
+      "id": "logic-b-q2-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 2, 4, 8, 16, 32, ?",
+      "options": [
+       "66",
+       "62",
+       "63",
+       "64",
+       "65"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər hədd əvvəlkinin 2 mislidir. Düzgün cavab: 64"
+     },
+     {
+      "id": "logic-b-q2-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nBahar: «Aramızda ən azı bir yalançı var.»\nHəsən: «Bahar ilə mən eyni tipdənik.»",
+      "lang": null,
+      "answer": "1",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 2, 5, 9, 14, 20, ?",
+      "options": [
+       "27",
+       "25",
+       "26",
+       "28",
+       "29"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fərqlər 3, 4, 5, ... şəklində 1-1 artır. Düzgün cavab: 27"
+     },
+     {
+      "id": "logic-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 4, 8, 16, 32, 64, ?",
+      "options": [
+       "130",
+       "126",
+       "127",
+       "129",
+       "128"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər hədd əvvəlkinin 2 mislidir. Düzgün cavab: 128"
+     },
+     {
+      "id": "logic-b-q2-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində (p ∧ (¬q)) ifadəsi doğrudur (1)?",
+      "options": [
+       "3",
+       "0",
+       "4",
+       "1",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-b-q2-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 23, 26, 29, 32, 35, ?",
+      "options": [
+       "36",
+       "37",
+       "39",
+       "38",
+       "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər hədd əvvəlkindən 3 vahid böyükdür. Düzgün cavab: 38"
+     },
+     {
+      "id": "logic-b-q2-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 6, 12, 18, 24, 30, ?",
+      "options": [
+       "37",
+       "35",
+       "38",
+       "36",
+       "34"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər hədd əvvəlkindən 6 vahid böyükdür. Düzgün cavab: 36"
+     },
+     {
+      "id": "logic-b-q2-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nFidan: «Günel yalançıdır.»\nGünel: «Fidan ilə mən eyni tipdənik.»",
+      "lang": null,
+      "options": [
+       "yalnız Günel",
+       "müəyyən etmək olmaz",
+       "yalnız Fidan",
+       "heç kim",
+       "hamısı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Fidan"
+     },
+     {
+      "id": "logic-b-q2-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 10, 16, 22, 28, 34, ?",
+      "answer": "40",
+      "explanation": "Hər hədd əvvəlkindən 6 vahid böyükdür. Düzgün cavab: 40"
+     },
+     {
+      "id": "logic-b-q2-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nAnar: «Emil ilə mən fərqli tipdənik.»\nEmil: «Anar cəngavərdir.»",
+      "lang": null,
+      "answer": "0",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 16, 25, 36, 49, 64, ?",
+      "options": [
+       "80",
+       "82",
+       "79",
+       "81",
+       "83"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ardıcıl natural ədədlərin kvadratlarıdır. Düzgün cavab: 81"
+     },
+     {
+      "id": "logic-b-q2-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində (p ∧ q) ifadəsi doğrudur (1)?",
+      "options": [
+       "4",
+       "1",
+       "2",
+       "3",
+       "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-b-q2-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 8, 14, 20, 26, 32, ?",
+      "answer": "38",
+      "explanation": "Hər hədd əvvəlkindən 6 vahid böyükdür. Düzgün cavab: 38"
+     },
+     {
+      "id": "logic-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün cümədir. 48 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "cümə axşamı",
+       "bazar ertəsi",
+       "çərşənbə",
+       "çərşənbə axşamı",
+       "cümə"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: cümə axşamı"
+     }
+    ],
+    [
+     {
+      "id": "logic-b-q3-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün bazardır. 26 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "cümə",
+       "çərşənbə axşamı",
+       "çərşənbə",
+       "bazar ertəsi",
+       "cümə axşamı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: cümə"
+     },
+     {
+      "id": "logic-b-q3-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 17, 20, 23, 26, 29, ?",
+      "options": [
+       "30",
+       "31",
+       "34",
+       "32",
+       "33"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər hədd əvvəlkindən 3 vahid böyükdür. Düzgün cavab: 32"
+     },
+     {
+      "id": "logic-b-q3-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "5 maşın 5 dəqiqədə 5 detal hazırlayır. 100 maşın 100 detalı neçə dəqiqəyə hazırlayar?",
+      "options": [
+       "5",
+       "100",
+       "1",
+       "50",
+       "20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "logic-b-q3-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nFidan: «Aramızda düz bir cəngavər var.»\nDilarə: «Fidan cəngavərdir.»",
+      "lang": null,
+      "answer": "0",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-b-q3-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində ((¬q) ∧ p) ifadəsi doğrudur (1)?",
+      "options": [
+       "2",
+       "3",
+       "4",
+       "1",
+       "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-b-q3-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində ((¬p) ∧ (¬p)) ifadəsi doğrudur (1)?",
+      "options": [
+       "1",
+       "0",
+       "3",
+       "4",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-b-q3-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 12, 21, 30, 39, 48, ?",
+      "answer": "57",
+      "explanation": "Hər hədd əvvəlkindən 9 vahid böyükdür. Düzgün cavab: 57"
+     },
+     {
+      "id": "logic-b-q3-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində (q ∧ (¬q)) ifadəsi doğrudur (1)?",
+      "options": [
+       "3",
+       "1",
+       "0",
+       "2",
+       "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün bazar ertəsidir. 41 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "bazar",
+       "çərşənbə axşamı",
+       "çərşənbə",
+       "cümə axşamı",
+       "bazar ertəsi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: bazar"
+     },
+     {
+      "id": "logic-b-q3-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində (q ∧ q) ifadəsi doğrudur (1)?",
+      "options": [
+       "0",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-b-q3-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nCavid: «Bahar ilə mən fərqli tipdənik.»\nBahar: «Cavid ilə mən fərqli tipdənik.»",
+      "lang": null,
+      "options": [
+       "müəyyən etmək olmaz",
+       "yalnız Cavid",
+       "yalnız Bahar",
+       "hamısı",
+       "heç kim"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: heç kim"
+     },
+     {
+      "id": "logic-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün çərşənbədir. 48 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "çərşənbə axşamı",
+       "bazar ertəsi",
+       "cümə",
+       "cümə axşamı",
+       "çərşənbə"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: çərşənbə axşamı"
+     },
+     {
+      "id": "logic-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində (q ∧ (¬p)) ifadəsi doğrudur (1)?",
+      "options": [
+       "2",
+       "3",
+       "0",
+       "1",
+       "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-b-q3-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 30, 35, 40, 45, 50, ?",
+      "answer": "55",
+      "explanation": "Hər hədd əvvəlkindən 5 vahid böyükdür. Düzgün cavab: 55"
+     },
+     {
+      "id": "logic-b-q3-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nDilarə: «Fidan ilə mən fərqli tipdənik.»\nFidan: «Dilarə ilə mən fərqli tipdənik.»",
+      "lang": null,
+      "answer": "0",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-b-q3-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində (q ∧ p) ifadəsi doğrudur (1)?",
+      "options": [
+       "0",
+       "3",
+       "2",
+       "4",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-b-q3-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nFidan: «Bahar cəngavərdir.»\nBahar: «Aramızda düz bir cəngavər var.»",
+      "lang": null,
+      "options": [
+       "heç kim",
+       "yalnız Bahar",
+       "yalnız Fidan",
+       "müəyyən etmək olmaz",
+       "hamısı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: heç kim"
+     },
+     {
+      "id": "logic-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində (p ∧ p) ifadəsi doğrudur (1)?",
+      "options": [
+       "2",
+       "3",
+       "4",
+       "0",
+       "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-b-q3-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində (p ∨ p) ifadəsi doğrudur (1)?",
+      "options": [
+       "4",
+       "0",
+       "2",
+       "3",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-b-q3-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində (p ∨ q) ifadəsi doğrudur (1)?",
+      "answer": "3",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 3"
+     }
+    ],
+    [
+     {
+      "id": "logic-b-q4-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 8, 14, 12, 18, 16, ?",
+      "answer": "22",
+      "explanation": "Növbə ilə +6 və -2 əlavə olunur. Düzgün cavab: 22"
+     },
+     {
+      "id": "logic-b-q4-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün çərşənbə axşamıdır. 29 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "bazar ertəsi",
+       "cümə axşamı",
+       "çərşənbə axşamı",
+       "cümə",
+       "çərşənbə"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: çərşənbə"
+     },
+     {
+      "id": "logic-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün cümədir. 57 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "çərşənbə axşamı",
+       "şənbə",
+       "bazar ertəsi",
+       "çərşənbə",
+       "cümə axşamı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: şənbə"
+     },
+     {
+      "id": "logic-b-q4-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün çərşənbədir. 35 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "cümə",
+       "çərşənbə axşamı",
+       "çərşənbə",
+       "cümə axşamı",
+       "bazar ertəsi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: çərşənbə"
+     },
+     {
+      "id": "logic-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün şənbədir. 55 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "bazar ertəsi",
+       "cümə",
+       "çərşənbə axşamı",
+       "çərşənbə",
+       "cümə axşamı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: cümə"
+     },
+     {
+      "id": "logic-b-q4-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nBahar: «Cavid ilə mən eyni tipdənik.»\nCavid: «Bahar ilə mən fərqli tipdənik.»",
+      "lang": null,
+      "options": [
+       "yalnız Cavid",
+       "hamısı",
+       "yalnız Bahar",
+       "heç kim",
+       "müəyyən etmək olmaz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Cavid"
+     },
+     {
+      "id": "logic-b-q4-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün şənbədir. 38 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "cümə axşamı",
+       "çərşənbə",
+       "çərşənbə axşamı",
+       "cümə",
+       "bazar ertəsi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: çərşənbə axşamı"
+     },
+     {
+      "id": "logic-b-q4-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nFidan: «Günel ilə mən fərqli tipdənik.»\nGünel: «Fidan ilə mən eyni tipdənik.»",
+      "lang": null,
+      "answer": "1",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 29, 38, 47, 56, 65, ?",
+      "options": [
+       "75",
+       "74",
+       "73",
+       "76",
+       "72"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər hədd əvvəlkindən 9 vahid böyükdür. Düzgün cavab: 74"
+     },
+     {
+      "id": "logic-b-q4-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün cümədir. 38 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "çərşənbə axşamı",
+       "bazar ertəsi",
+       "cümə axşamı",
+       "cümə",
+       "çərşənbə"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: bazar ertəsi"
+     },
+     {
+      "id": "logic-b-q4-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nGünel: «Dilarə ilə mən eyni tipdənik.»\nDilarə: «Ya mən, ya da Günel yalançıdır (ən azı biri).»",
+      "lang": null,
+      "answer": "1",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-b-q4-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı ifadə həmişə yalandır (ziddiyyət)?",
+      "options": [
+       "¬(p ∧ ¬p)",
+       "p ∨ q",
+       "p → p",
+       "p ∨ ¬p",
+       "p ∧ ¬p"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: p ∧ ¬p"
+     },
+     {
+      "id": "logic-b-q4-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nEmil: «Anar ilə mən hər ikimiz cəngavərik.»\nAnar: «Emil yalançıdır.»",
+      "lang": null,
+      "options": [
+       "hamısı",
+       "yalnız Anar",
+       "yalnız Emil",
+       "heç kim",
+       "müəyyən etmək olmaz"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Anar"
+     },
+     {
+      "id": "logic-b-q4-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Qutuda qırmızı, mavi, yaşıl, sarı rəngli çoxlu kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 2 eyni rəngli kürə olsun?",
+      "options": [
+       "3",
+       "7",
+       "4",
+       "5",
+       "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ən pis halda hər rəngdən 1 kürə götürülür (4·1); növbəti kürə mütləq 2-cini tamamlayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "logic-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində ((¬p) ∧ (¬q)) ifadəsi doğrudur (1)?",
+      "options": [
+       "0",
+       "4",
+       "3",
+       "1",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün şənbədir. 31 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "çərşənbə axşamı",
+       "cümə axşamı",
+       "çərşənbə",
+       "bazar ertəsi",
+       "cümə"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: çərşənbə axşamı"
+     },
+     {
+      "id": "logic-b-q4-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün cümədir. 36 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "cümə axşamı",
+       "şənbə",
+       "çərşənbə axşamı",
+       "bazar ertəsi",
+       "çərşənbə"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: şənbə"
+     },
+     {
+      "id": "logic-b-q4-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nBahar: «Anar ilə mən hər ikimiz cəngavərik.»\nAnar: «Bahar ilə mən eyni tipdənik.»",
+      "lang": null,
+      "options": [
+       "yalnız Bahar",
+       "müəyyən etmək olmaz",
+       "heç kim",
+       "yalnız Anar",
+       "hamısı"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: hamısı"
+     },
+     {
+      "id": "logic-b-q4-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində (q ∨ p) ifadəsi doğrudur (1)?",
+      "answer": "3",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 3"
+     },
+     {
+      "id": "logic-b-q4-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 19, 22, 18, 21, 17, ?",
+      "answer": "20",
+      "explanation": "Növbə ilə +3 və -4 əlavə olunur. Düzgün cavab: 20"
+     }
+    ],
+    [
+     {
+      "id": "logic-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 1, 3, 9, 27, 81, ?",
+      "options": [
+       "242",
+       "245",
+       "241",
+       "244",
+       "243"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər hədd əvvəlkinin 3 mislidir. Düzgün cavab: 243"
+     },
+     {
+      "id": "logic-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nGünel: «Fidan ilə mən eyni tipdənik.»\nFidan: «Günel cəngavərdir.»",
+      "lang": null,
+      "options": [
+       "müəyyən etmək olmaz",
+       "yalnız Fidan",
+       "yalnız Günel",
+       "hamısı",
+       "heç kim"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: hamısı"
+     },
+     {
+      "id": "logic-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 6, 12, 9, 15, 12, ?",
+      "options": [
+       "20",
+       "18",
+       "19",
+       "16",
+       "17"
+      ],
+      "correctIndex": 1,
+      "explanation": "Növbə ilə +6 və -3 əlavə olunur. Düzgün cavab: 18"
+     },
+     {
+      "id": "logic-b-q5-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nDilarə: «Aramızda düz bir cəngavər var.»\nAnar: «Dilarə cəngavərdir.»",
+      "lang": null,
+      "options": [
+       "yalnız Anar",
+       "hamısı",
+       "müəyyən etmək olmaz",
+       "heç kim",
+       "yalnız Dilarə"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: heç kim"
+     },
+     {
+      "id": "logic-b-q5-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nHəsən: «Emil ilə mən fərqli tipdənik.»\nEmil: «Həsən cəngavərdir.»",
+      "lang": null,
+      "answer": "0",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-b-q5-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 3, 12, 21, 30, 39, ?",
+      "answer": "48",
+      "explanation": "Hər hədd əvvəlkindən 9 vahid böyükdür. Düzgün cavab: 48"
+     },
+     {
+      "id": "logic-b-q5-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu gün cümədir. 15 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "bazar ertəsi",
+       "çərşənbə",
+       "çərşənbə axşamı",
+       "şənbə",
+       "cümə axşamı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: şənbə"
+     },
+     {
+      "id": "logic-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nCavid: «Fidan cəngavərdir.»\nFidan: «Cavid ilə mən fərqli tipdənik.»",
+      "lang": null,
+      "options": [
+       "müəyyən etmək olmaz",
+       "heç kim",
+       "hamısı",
+       "yalnız Cavid",
+       "yalnız Fidan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: heç kim"
+     },
+     {
+      "id": "logic-b-q5-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nEmil: «Aramızda ən azı bir yalançı var.»\nGünel: «Emil ilə mən eyni tipdənik.»",
+      "lang": null,
+      "options": [
+       "müəyyən etmək olmaz",
+       "yalnız Günel",
+       "heç kim",
+       "hamısı",
+       "yalnız Emil"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Emil"
+     },
+     {
+      "id": "logic-b-q5-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nGünel: «Bahar ilə mən fərqli tipdənik.»\nBahar: «Günel ilə mən fərqli tipdənik.»",
+      "lang": null,
+      "answer": "0",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nEmil: «Həsən ilə mən fərqli tipdənik.»\nHəsən: «Emil cəngavərdir.»",
+      "lang": null,
+      "options": [
+       "hamısı",
+       "müəyyən etmək olmaz",
+       "yalnız Həsən",
+       "yalnız Emil",
+       "heç kim"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: heç kim"
+     },
+     {
+      "id": "logic-b-q5-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Qutuda qırmızı, mavi, yaşıl rəngli çoxlu kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 2 eyni rəngli kürə olsun?",
+      "options": [
+       "3",
+       "4",
+       "2",
+       "6",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ən pis halda hər rəngdən 1 kürə götürülür (3·1); növbəti kürə mütləq 2-cini tamamlayır. Düzgün cavab: 4"
+     },
+     {
+      "id": "logic-b-q5-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nFidan: «Aramızda düz bir cəngavər var.»\nCavid: «Aramızda düz bir cəngavər var.»",
+      "lang": null,
+      "options": [
+       "heç kim",
+       "hamısı",
+       "yalnız Cavid",
+       "yalnız Fidan",
+       "müəyyən etmək olmaz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: heç kim"
+     },
+     {
+      "id": "logic-b-q5-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nHəsən: «Fidan ilə mən eyni tipdənik.»\nFidan: «Həsən yalançıdır.»",
+      "lang": null,
+      "answer": "1",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-b-q5-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 9, 16, 25, 36, 49, ?",
+      "answer": "64",
+      "explanation": "Ardıcıl natural ədədlərin kvadratlarıdır. Düzgün cavab: 64"
+     },
+     {
+      "id": "logic-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "«Yağış yağırsa, yol yaş olur. Yol yaş deyil.» Hansı nəticə doğrudur?",
+      "options": [
+       "Yağış yağmır.",
+       "Yol qurudur, deməli yağış yağacaq.",
+       "Yağış yağır.",
+       "Heç nə demək olmaz.",
+       "Yol yaşdır."
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Yağış yağmır."
+     },
+     {
+      "id": "logic-b-q5-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 1, 4, 9, 16, 25, ?",
+      "options": [
+       "37",
+       "36",
+       "35",
+       "38",
+       "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ardıcıl natural ədədlərin kvadratlarıdır. Düzgün cavab: 36"
+     },
+     {
+      "id": "logic-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "p, q dəyişənlərinin bütün 4 mümkün dəyər dəstindən neçəsində (q ∨ q) ifadəsi doğrudur (1)?",
+      "options": [
+       "0",
+       "4",
+       "2",
+       "3",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-b-q5-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nHəsən: «Cavid yalançıdır.»\nCavid: «Aramızda düz bir cəngavər var.»",
+      "lang": null,
+      "options": [
+       "hamısı",
+       "yalnız Cavid",
+       "müəyyən etmək olmaz",
+       "yalnız Həsən",
+       "heç kim"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Cavid"
+     },
+     {
+      "id": "logic-b-q5-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nGünel: «Aramızda ən azı bir yalançı var.»\nAnar: «Günel yalançıdır.»",
+      "lang": null,
+      "options": [
+       "müəyyən etmək olmaz",
+       "heç kim",
+       "yalnız Anar",
+       "hamısı",
+       "yalnız Günel"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Günel"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "logic-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bu gün bazar ertəsidir. 503 gün əvvəl həftənin hansı günü idi?",
+      "options": [
+       "çərşənbə",
+       "cümə",
+       "çərşənbə axşamı",
+       "bazar ertəsi",
+       "cümə axşamı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: çərşənbə axşamı"
+     },
+     {
+      "id": "logic-i-q1-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "p = 0, q = 0, r = 1 olduqda (r ∨ (q ∧ r)) ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "1",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-i-q1-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində ((p ∨ p) → q) ifadəsi doğrudur (1)?",
+      "answer": "6",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 6"
+     },
+     {
+      "id": "logic-i-q1-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 4, 7, 13, 25, 49, ?",
+      "answer": "97",
+      "explanation": "Hər hədd əvvəlkinin 2 misli − 1-dir. Düzgün cavab: 97"
+     },
+     {
+      "id": "logic-i-q1-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qutuda qırmızı, mavi, yaşıl rəngli çoxlu kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 4 eyni rəngli kürə olsun?",
+      "options": [
+       "11",
+       "8",
+       "12",
+       "10",
+       "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ən pis halda hər rəngdən 3 kürə götürülür (3·3); növbəti kürə mütləq 4-cini tamamlayır. Düzgün cavab: 10"
+     },
+     {
+      "id": "logic-i-q1-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bu gün cümə axşamıdır. 797 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "cümə axşamı",
+       "bazar ertəsi",
+       "çərşənbə axşamı",
+       "çərşənbə",
+       "cümə"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: çərşənbə"
+     },
+     {
+      "id": "logic-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı ifadə (p ∨ (q ∧ r)) ifadəsinə ekvivalentdir?",
+      "options": [
+       "((p ∨ q) ∧ r)",
+       "((p ∨ q) ∨ r)",
+       "((p ∧ q) ∨ (p ∧ r))",
+       "((p ∨ q) ∧ (¬r))",
+       "((p ∨ q) ∧ (p ∨ r))"
+      ],
+      "correctIndex": 4,
+      "explanation": "İki ifadə bütün dəyər dəstlərində eyni qiymət alırsa, ekvivalentdir (De Morqan, implikasiya, paylanma qanunları). Düzgün cavab: ((p ∨ q) ∧ (p ∨ r))"
+     },
+     {
+      "id": "logic-i-q1-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bu gün bazardır. 997 gün əvvəl həftənin hansı günü idi?",
+      "options": [
+       "cümə",
+       "bazar ertəsi",
+       "çərşənbə",
+       "cümə axşamı",
+       "çərşənbə axşamı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: cümə axşamı"
+     },
+     {
+      "id": "logic-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində ((p → (¬p)) ∨ q) ifadəsi doğrudur (1)?",
+      "options": [
+       "6",
+       "5",
+       "7",
+       "4",
+       "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 6"
+     },
+     {
+      "id": "logic-i-q1-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nGünel: «Cavid ilə mən fərqli tipdənik.»\nCavid: «Aramızda düz bir cəngavər var.»\nAnar: «Aramızda ən azı bir yalançı var.»",
+      "lang": null,
+      "answer": "2",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı ifadə (¬(p ∧ q)) ifadəsinə ekvivalentdir?",
+      "options": [
+       "(¬(p ∨ q))",
+       "((¬p) ∧ q)",
+       "((¬p) ∨ q)",
+       "((¬p) ∧ (¬q))",
+       "((¬p) ∨ (¬q))"
+      ],
+      "correctIndex": 4,
+      "explanation": "İki ifadə bütün dəyər dəstlərində eyni qiymət alırsa, ekvivalentdir (De Morqan, implikasiya, paylanma qanunları). Düzgün cavab: ((¬p) ∨ (¬q))"
+     },
+     {
+      "id": "logic-i-q1-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Bəzi musiqiçilər şahmatçı deyil.\nBütün rəssamlar şahmatçılardır.",
+      "lang": null,
+      "options": [
+       "Bəzi rəssamlar musiqiçilərdir.",
+       "Bəzi musiqiçilər rəssam deyil.",
+       "Bəzi rəssamlar musiqiçi deyil.",
+       "Bütün rəssamlar musiqiçilərdir.",
+       "Heç bir musiqiçi rəssam deyil."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi musiqiçilər rəssam deyil."
+     },
+     {
+      "id": "logic-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Bəzi tələbələr idmançılardır.\nHeç bir idmançı həkim deyil.",
+      "lang": null,
+      "options": [
+       "Bəzi tələbələr həkim deyil.",
+       "Bəzi həkimlər tələbələrdir.",
+       "Bəzi tələbələr həkimlərdir.",
+       "Bütün tələbələr həkimlərdir.",
+       "Heç bir həkim tələbə deyil."
+      ],
+      "correctIndex": 0,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi tələbələr həkim deyil."
+     },
+     {
+      "id": "logic-i-q1-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 3, 6, 18, 72, 360, ?",
+      "options": [
+       "2159",
+       "2161",
+       "2160",
+       "2162",
+       "2158"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hədd növbə ilə 2, 3, 4, 5, ... ədədlərinə vurulur. Düzgün cavab: 2160"
+     },
+     {
+      "id": "logic-i-q1-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qutuda qırmızı, mavi, yaşıl, sarı rəngli çoxlu kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 3 eyni rəngli kürə olsun?",
+      "options": [
+       "9",
+       "7",
+       "10",
+       "8",
+       "11"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ən pis halda hər rəngdən 2 kürə götürülür (4·2); növbəti kürə mütləq 3-cini tamamlayır. Düzgün cavab: 9"
+     },
+     {
+      "id": "logic-i-q1-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Növbədə birinci yerdə kim dayanıb?",
+      "code": "4 nəfər (Anar, Cavid, Emil, Həsən) növbədə dayanıb. Məlumdur ki:\n– Anar ilə Emil yan-yana deyil.\n– Emil ilə Həsən yan-yana deyil.\n– Həsən Anardan dərhal sonra dayanıb.\n– Anar Caviddən əvvəl dayanıb.",
+      "lang": null,
+      "options": [
+       "Cavid",
+       "müəyyən etmək olmaz",
+       "Emil",
+       "Anar",
+       "Həsən"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Anar, Həsən, Cavid, Emil. Düzgün cavab: Anar"
+     },
+     {
+      "id": "logic-i-q1-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nHəsən: «Bahar ilə mən eyni tipdənik.»\nBahar: «Ya mən, ya da Həsən yalançıdır (ən azı biri).»",
+      "lang": null,
+      "options": [
+       "yalnız Bahar",
+       "heç kim",
+       "yalnız Həsən",
+       "hamısı",
+       "müəyyən etmək olmaz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Bahar"
+     },
+     {
+      "id": "logic-i-q1-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Heç bir A B deyil» müddəasından hansı mütləq çıxır?",
+      "options": [
+       "Bəzi B-lər A-dır.",
+       "Bəzi A-lar B-dir.",
+       "Bütün A-lar B-dir.",
+       "Bütün B-lər A-dır.",
+       "Heç bir B A deyil."
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: Heç bir B A deyil."
+     },
+     {
+      "id": "logic-i-q1-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "p = 1, q = 0, r = 0 olduqda p ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "1",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-i-q1-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Saat 3:15-də saat və dəqiqə əqrəbləri arasındakı bucaq neçə dərəcədir?",
+      "options": [
+       "90",
+       "22.5",
+       "15",
+       "0",
+       "7.5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 7.5"
+     }
+    ],
+    [
+     {
+      "id": "logic-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Növbədə ikinci yerdə kim dayanıb?",
+      "code": "4 nəfər (Anar, Bahar, Cavid, Dilarə) növbədə dayanıb. Məlumdur ki:\n– Anar Dilarədən dərhal sonra dayanıb.\n– Cavid ilə Dilarə yan-yanadır.\n– Cavid birincidir.",
+      "lang": null,
+      "options": [
+       "Dilarə",
+       "müəyyən etmək olmaz",
+       "Cavid",
+       "Bahar",
+       "Anar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Cavid, Dilarə, Anar, Bahar. Düzgün cavab: Dilarə"
+     },
+     {
+      "id": "logic-i-q2-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (r ∧ r) ifadəsi doğrudur (1)?",
+      "options": [
+       "6",
+       "3",
+       "4",
+       "5",
+       "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 4"
+     },
+     {
+      "id": "logic-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bu gün çərşənbədir. 968 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "çərşənbə",
+       "cümə",
+       "çərşənbə axşamı",
+       "bazar ertəsi",
+       "cümə axşamı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: cümə"
+     },
+     {
+      "id": "logic-i-q2-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nAnar: «Bahar ilə mən fərqli tipdənik.»\nBahar: «Anar ilə mən fərqli tipdənik.»",
+      "lang": null,
+      "options": [
+       "heç kim",
+       "müəyyən etmək olmaz",
+       "yalnız Bahar",
+       "hamısı",
+       "yalnız Anar"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: heç kim"
+     },
+     {
+      "id": "logic-i-q2-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı ifadə (p ⊕ q) ifadəsinə ekvivalentdir?",
+      "options": [
+       "((p ∧ q) ∨ ((¬p) ∧ (¬q)))",
+       "(p ↔ q)",
+       "(p ∧ (¬q))",
+       "((¬p) ∨ (¬q))",
+       "((p ∨ q) ∧ (¬(p ∧ q)))"
+      ],
+      "correctIndex": 4,
+      "explanation": "İki ifadə bütün dəyər dəstlərində eyni qiymət alırsa, ekvivalentdir (De Morqan, implikasiya, paylanma qanunları). Düzgün cavab: ((p ∨ q) ∧ (¬(p ∧ q)))"
+     },
+     {
+      "id": "logic-i-q2-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı ifadə ((p ∧ q) → r) ifadəsinə ekvivalentdir?",
+      "options": [
+       "((p → r) ∧ (q → r))",
+       "((p → q) → r)",
+       "(p ∧ (q → r))",
+       "(r → (p ∧ q))",
+       "(p → (q → r))"
+      ],
+      "correctIndex": 4,
+      "explanation": "İki ifadə bütün dəyər dəstlərində eyni qiymət alırsa, ekvivalentdir (De Morqan, implikasiya, paylanma qanunları). Düzgün cavab: (p → (q → r))"
+     },
+     {
+      "id": "logic-i-q2-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nCavid: «Aramızda düz bir cəngavər var.»\nBahar: «Aramızda düz bir cəngavər var.»\nGünel: «Cavid ilə mən fərqli tipdənik.»",
+      "lang": null,
+      "answer": "0",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-i-q2-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Bütün idmançılar tələbələrdir.\nBütün tələbələr musiqiçilərdir.",
+      "lang": null,
+      "options": [
+       "Bəzi musiqiçilər idmançı deyil.",
+       "Bütün idmançılar musiqiçilərdir.",
+       "Bütün musiqiçilər idmançılardır.",
+       "Bəzi idmançılar musiqiçi deyil.",
+       "Heç bir musiqiçi idmançı deyil."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bütün idmançılar musiqiçilərdir."
+     },
+     {
+      "id": "logic-i-q2-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində ((r → (¬r)) → ((¬p) → (¬q))) ifadəsi doğrudur (1)?",
+      "answer": "7",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 7"
+     },
+     {
+      "id": "logic-i-q2-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "p = 0, q = 0, r = 0 olduqda ((¬(¬p)) ∧ (r ∧ r)) ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "0",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nBahar: «Günel cəngavərdir.»\nGünel: «Aramızda düz bir cəngavər var.»",
+      "lang": null,
+      "options": [
+       "heç kim",
+       "yalnız Günel",
+       "hamısı",
+       "yalnız Bahar",
+       "müəyyən etmək olmaz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: heç kim"
+     },
+     {
+      "id": "logic-i-q2-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (((¬p) → q) ∨ (r ∧ (¬p))) ifadəsi doğrudur (1)?",
+      "options": [
+       "5",
+       "8",
+       "6",
+       "1",
+       "7"
+      ],
+      "correctIndex": 4,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 7"
+     },
+     {
+      "id": "logic-i-q2-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qutuda qırmızı, mavi, yaşıl, sarı, qara rəngli çoxlu kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 4 eyni rəngli kürə olsun?",
+      "options": [
+       "16",
+       "14",
+       "17",
+       "15",
+       "18"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ən pis halda hər rəngdən 3 kürə götürülür (5·3); növbəti kürə mütləq 4-cini tamamlayır. Düzgün cavab: 16"
+     },
+     {
+      "id": "logic-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 5, 5, 10, 15, 25, ?",
+      "options": [
+       "39",
+       "38",
+       "42",
+       "41",
+       "40"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər hədd əvvəlki iki həddin cəmidir. Düzgün cavab: 40"
+     },
+     {
+      "id": "logic-i-q2-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı ifadə (p → q) ifadəsinə ekvivalentdir?",
+      "options": [
+       "((¬p) ∧ q)",
+       "(q → p)",
+       "(q ∨ (¬p) ∨ (p ∧ q) ∨ (¬q))",
+       "((¬p) → (¬q))",
+       "((¬q) → (¬p))"
+      ],
+      "correctIndex": 4,
+      "explanation": "İki ifadə bütün dəyər dəstlərində eyni qiymət alırsa, ekvivalentdir (De Morqan, implikasiya, paylanma qanunları). Düzgün cavab: ((¬q) → (¬p))"
+     },
+     {
+      "id": "logic-i-q2-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nHəsən: «Cavid ilə mən eyni tipdənik.»\nEmil: «Aramızda düz bir cəngavər var.»\nCavid: «Aramızda ən azı bir yalançı var.»",
+      "lang": null,
+      "answer": "2",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Yalnız imtahandan keçənlər sertifikat alır» müddəası hansına ekvivalentdir?",
+      "options": [
+       "Hamı sertifikat alır.",
+       "Sertifikat almayıbsa, imtahandan keçməyib.",
+       "İmtahandan keçibsə, sertifikat alıb.",
+       "İmtahandan keçməyibsə, sertifikat alıb.",
+       "Sertifikat alıbsa, imtahandan keçib."
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: Sertifikat alıbsa, imtahandan keçib."
+     },
+     {
+      "id": "logic-i-q2-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 9, 39, 13, 36, 17, ?",
+      "answer": "33",
+      "explanation": "İki ardıcıllıq növbələşir: tək yerlərdə artan, cüt yerlərdə azalan. Düzgün cavab: 33"
+     },
+     {
+      "id": "logic-i-q2-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 8, 27, 64, 125, ?",
+      "options": [
+       "216",
+       "217",
+       "214",
+       "215",
+       "218"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ardıcıl natural ədədlərin kublarıdır. Düzgün cavab: 216"
+     },
+     {
+      "id": "logic-i-q2-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Növbədə birinci yerdə kim dayanıb?",
+      "code": "4 nəfər (Anar, Bahar, Cavid, Günel) növbədə dayanıb. Məlumdur ki:\n– Günel Anardan əvvəl dayanıb.\n– Cavid ilə Günel yan-yana deyil.\n– Bahar Güneldən əvvəl dayanıb.\n– Bahar Caviddən əvvəl dayanıb.",
+      "lang": null,
+      "options": [
+       "müəyyən etmək olmaz",
+       "Günel",
+       "Cavid",
+       "Anar",
+       "Bahar"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Bahar, Günel, Anar, Cavid. Düzgün cavab: Bahar"
+     }
+    ],
+    [
+     {
+      "id": "logic-i-q3-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nBahar: «Günel yalançıdır.»\nGünel: «Bahar ilə mən fərqli tipdənik.»\nEmil: «Bahar yalançıdır.»",
+      "lang": null,
+      "answer": "2",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-i-q3-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində ((q ∨ (¬r)) → (q ∨ r)) ifadəsi doğrudur (1)?",
+      "answer": "6",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 6"
+     },
+     {
+      "id": "logic-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Bəzi şahmatçılar idmançı deyil.\nBütün həkimlər idmançılardır.",
+      "lang": null,
+      "options": [
+       "Bəzi həkimlər şahmatçı deyil.",
+       "Bəzi həkimlər şahmatçılardır.",
+       "Bəzi şahmatçılar həkimlərdir.",
+       "Bəzi şahmatçılar həkim deyil.",
+       "Heç bir həkim şahmatçı deyil."
+      ],
+      "correctIndex": 3,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi şahmatçılar həkim deyil."
+     },
+     {
+      "id": "logic-i-q3-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "p = 1, q = 1, r = 0 olduqda (((¬q) ∧ r) ∧ (r ∨ p)) ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "0",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«p → q» yalandırsa, hansı doğrudur?",
+      "options": [
+       "p doğru, q yalandır",
+       "hər ikisi doğrudur",
+       "p yalan, q doğrudur",
+       "hər ikisi yalandır",
+       "p yalandır"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: p doğru, q yalandır"
+     },
+     {
+      "id": "logic-i-q3-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 8, 39, 13, 37, 18, ?",
+      "answer": "35",
+      "explanation": "İki ardıcıllıq növbələşir: tək yerlərdə artan, cüt yerlərdə azalan. Düzgün cavab: 35"
+     },
+     {
+      "id": "logic-i-q3-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Bəzi A-lar B-dir» müddəasından hansı mütləq çıxır?",
+      "options": [
+       "Bütün A-lar B-dir.",
+       "Heç bir B A deyil.",
+       "Bəzi A-lar B deyil.",
+       "Bütün B-lər A-dır.",
+       "Bəzi B-lər A-dır."
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: Bəzi B-lər A-dır."
+     },
+     {
+      "id": "logic-i-q3-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bu gün bazardır. 906 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "cümə axşamı",
+       "cümə",
+       "çərşənbə axşamı",
+       "bazar ertəsi",
+       "çərşənbə"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: çərşənbə"
+     },
+     {
+      "id": "logic-i-q3-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nCavid: «Aramızda düz bir cəngavər var.»\nAnar: «Cavid yalançıdır.»",
+      "lang": null,
+      "options": [
+       "yalnız Cavid",
+       "hamısı",
+       "yalnız Anar",
+       "müəyyən etmək olmaz",
+       "heç kim"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Cavid"
+     },
+     {
+      "id": "logic-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nEmil: «Aramızda düz bir cəngavər var.»\nGünel: «Emil yalançıdır.»",
+      "lang": null,
+      "options": [
+       "heç kim",
+       "hamısı",
+       "yalnız Günel",
+       "yalnız Emil",
+       "müəyyən etmək olmaz"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Emil"
+     },
+     {
+      "id": "logic-i-q3-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 3, 2, 5, 7, 12, ?",
+      "options": [
+       "21",
+       "17",
+       "18",
+       "19",
+       "20"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər hədd əvvəlki iki həddin cəmidir. Düzgün cavab: 19"
+     },
+     {
+      "id": "logic-i-q3-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Bəzi şahmatçılar musiqiçilərdir.\nHeç bir rəssam musiqiçi deyil.",
+      "lang": null,
+      "options": [
+       "Bəzi şahmatçılar rəssamlardır.",
+       "Bütün rəssamlar şahmatçılardır.",
+       "Bəzi rəssamlar şahmatçılardır.",
+       "Heç bir rəssam şahmatçı deyil.",
+       "Bəzi şahmatçılar rəssam deyil."
+      ],
+      "correctIndex": 4,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi şahmatçılar rəssam deyil."
+     },
+     {
+      "id": "logic-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bu gün bazardır. 499 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "çərşənbə",
+       "çərşənbə axşamı",
+       "cümə",
+       "bazar ertəsi",
+       "cümə axşamı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: çərşənbə axşamı"
+     },
+     {
+      "id": "logic-i-q3-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nAnar: «Fidan ilə mən eyni tipdənik.»\nFidan: «Anar yalançıdır.»",
+      "lang": null,
+      "options": [
+       "yalnız Fidan",
+       "müəyyən etmək olmaz",
+       "yalnız Anar",
+       "heç kim",
+       "hamısı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Fidan"
+     },
+     {
+      "id": "logic-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı ifadə (p ↔ q) ifadəsinə ekvivalentdir?",
+      "options": [
+       "((p ∨ q) ∧ (¬(p ∧ q)))",
+       "(p ⊕ q)",
+       "(p ∧ q)",
+       "((p → q) ∨ (q → p))",
+       "((p → q) ∧ (q → p))"
+      ],
+      "correctIndex": 4,
+      "explanation": "İki ifadə bütün dəyər dəstlərində eyni qiymət alırsa, ekvivalentdir (De Morqan, implikasiya, paylanma qanunları). Düzgün cavab: ((p → q) ∧ (q → p))"
+     },
+     {
+      "id": "logic-i-q3-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 7, 22, 9, 19, 11, ?",
+      "options": [
+       "17",
+       "16",
+       "14",
+       "15",
+       "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "İki ardıcıllıq növbələşir: tək yerlərdə artan, cüt yerlərdə azalan. Düzgün cavab: 16"
+     },
+     {
+      "id": "logic-i-q3-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Növbədə üçüncü yerdə kim dayanıb?",
+      "code": "4 nəfər (Bahar, Dilarə, Emil, Fidan) növbədə dayanıb. Məlumdur ki:\n– Bahar Dilarədən əvvəl dayanıb.\n– Bahar Emildən dərhal sonra dayanıb.\n– Dilarə sonuncudur.\n– Emil birincidir.",
+      "lang": null,
+      "options": [
+       "Fidan",
+       "Bahar",
+       "Emil",
+       "müəyyən etmək olmaz",
+       "Dilarə"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Emil, Bahar, Fidan, Dilarə. Düzgün cavab: Fidan"
+     },
+     {
+      "id": "logic-i-q3-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 3, 21, 7, 19, 11, ?",
+      "answer": "17",
+      "explanation": "İki ardıcıllıq növbələşir: tək yerlərdə artan, cüt yerlərdə azalan. Düzgün cavab: 17"
+     },
+     {
+      "id": "logic-i-q3-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (q ∧ (¬(¬q))) ifadəsi doğrudur (1)?",
+      "options": [
+       "2",
+       "4",
+       "6",
+       "3",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 4"
+     },
+     {
+      "id": "logic-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qutuda qırmızı, mavi, yaşıl rəngli çoxlu kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 3 eyni rəngli kürə olsun?",
+      "options": [
+       "7",
+       "6",
+       "9",
+       "5",
+       "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ən pis halda hər rəngdən 2 kürə götürülür (3·2); növbəti kürə mütləq 3-cini tamamlayır. Düzgün cavab: 7"
+     }
+    ],
+    [
+     {
+      "id": "logic-i-q4-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (¬(q ∨ p)) ifadəsi doğrudur (1)?",
+      "answer": "2",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-i-q4-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Növbədə dördüncü yerdə kim dayanıb?",
+      "code": "4 nəfər (Dilarə, Emil, Fidan, Günel) növbədə dayanıb. Məlumdur ki:\n– Dilarə Güneldən dərhal sonra dayanıb.\n– Fidan sonuncu deyil.\n– Dilarə ilə Fidan yan-yanadır.",
+      "lang": null,
+      "options": [
+       "Günel",
+       "Dilarə",
+       "Fidan",
+       "Emil",
+       "müəyyən etmək olmaz"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Günel, Dilarə, Fidan, Emil. Düzgün cavab: Emil"
+     },
+     {
+      "id": "logic-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qutuda qırmızı, mavi, yaşıl, sarı, qara rəngli çoxlu kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 3 eyni rəngli kürə olsun?",
+      "options": [
+       "11",
+       "13",
+       "9",
+       "10",
+       "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ən pis halda hər rəngdən 2 kürə götürülür (5·2); növbəti kürə mütləq 3-cini tamamlayır. Düzgün cavab: 11"
+     },
+     {
+      "id": "logic-i-q4-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (¬((¬p) ∨ r)) ifadəsi doğrudur (1)?",
+      "options": [
+       "0",
+       "1",
+       "3",
+       "4",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-i-q4-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "p = 0, q = 1, r = 1 olduqda ((r ↔ (¬q)) ↔ ((¬p) ∧ p)) ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "1",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nEmil: «Fidan cəngavərdir.»\nFidan: «Emil ilə mən eyni tipdənik.»",
+      "lang": null,
+      "options": [
+       "yalnız Fidan",
+       "yalnız Emil",
+       "müəyyən etmək olmaz",
+       "heç kim",
+       "hamısı"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: hamısı"
+     },
+     {
+      "id": "logic-i-q4-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Bütün rəssamlar idmançılardır.\nBəzi həkimlər idmançı deyil.",
+      "lang": null,
+      "options": [
+       "Bütün rəssamlar həkimlərdir.",
+       "Bəzi həkimlər rəssam deyil.",
+       "Bəzi rəssamlar həkimlərdir.",
+       "Heç bir rəssam həkim deyil.",
+       "Bəzi rəssamlar həkim deyil."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi həkimlər rəssam deyil."
+     },
+     {
+      "id": "logic-i-q4-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Növbədə birinci yerdə kim dayanıb?",
+      "code": "4 nəfər (Anar, Cavid, Günel, Həsən) növbədə dayanıb. Məlumdur ki:\n– Həsən Caviddən dərhal sonra dayanıb.\n– Cavid Güneldən əvvəl dayanıb.\n– Cavid birinci deyil.",
+      "lang": null,
+      "options": [
+       "Anar",
+       "Günel",
+       "müəyyən etmək olmaz",
+       "Həsən",
+       "Cavid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Anar, Cavid, Həsən, Günel. Düzgün cavab: Anar"
+     },
+     {
+      "id": "logic-i-q4-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 1, 23, 5, 19, 9, ?",
+      "answer": "15",
+      "explanation": "İki ardıcıllıq növbələşir: tək yerlərdə artan, cüt yerlərdə azalan. Düzgün cavab: 15"
+     },
+     {
+      "id": "logic-i-q4-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "¬(p → q) ifadəsi hansına ekvivalentdir?",
+      "options": [
+       "¬p ∧ q",
+       "¬p ∨ q",
+       "p ∧ ¬q",
+       "¬p → ¬q",
+       "p ∨ ¬q"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: p ∧ ¬q"
+     },
+     {
+      "id": "logic-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı ifadə (¬(p ∨ q)) ifadəsinə ekvivalentdir?",
+      "options": [
+       "((¬p) ∨ q)",
+       "((¬p) ∧ (¬q))",
+       "(p ∧ (¬q))",
+       "(¬(p ∧ q))",
+       "((¬p) ∧ q)"
+      ],
+      "correctIndex": 1,
+      "explanation": "İki ifadə bütün dəyər dəstlərində eyni qiymət alırsa, ekvivalentdir (De Morqan, implikasiya, paylanma qanunları). Düzgün cavab: ((¬p) ∧ (¬q))"
+     },
+     {
+      "id": "logic-i-q4-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Bəzi tələbələr rəssamlardır.\nHeç bir idmançı rəssam deyil.",
+      "lang": null,
+      "options": [
+       "Bəzi idmançılar tələbə deyil.",
+       "Heç bir idmançı tələbə deyil.",
+       "Bütün idmançılar tələbələrdir.",
+       "Bəzi tələbələr idmançı deyil.",
+       "Heç bir tələbə idmançı deyil."
+      ],
+      "correctIndex": 3,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi tələbələr idmançı deyil."
+     },
+     {
+      "id": "logic-i-q4-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bu gün bazar ertəsidir. 776 gün əvvəl həftənin hansı günü idi?",
+      "options": [
+       "çərşənbə axşamı",
+       "çərşənbə",
+       "cümə axşamı",
+       "bazar ertəsi",
+       "cümə"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: çərşənbə axşamı"
+     },
+     {
+      "id": "logic-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 2, 20, 4, 18, 6, ?",
+      "options": [
+       "14",
+       "17",
+       "15",
+       "16",
+       "18"
+      ],
+      "correctIndex": 3,
+      "explanation": "İki ardıcıllıq növbələşir: tək yerlərdə artan, cüt yerlərdə azalan. Düzgün cavab: 16"
+     },
+     {
+      "id": "logic-i-q4-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (¬(q ∧ (¬r))) ifadəsi doğrudur (1)?",
+      "answer": "6",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 6"
+     },
+     {
+      "id": "logic-i-q4-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nGünel: «Emil yalançıdır.»\nEmil: «Cavid cəngavərdir.»\nCavid: «Emil ilə mən fərqli tipdənik.»",
+      "lang": null,
+      "answer": "1",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-i-q4-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı ifadə (¬(p → q)) ifadəsinə ekvivalentdir?",
+      "options": [
+       "(¬p) → (¬q)",
+       "((¬p) ∧ q)",
+       "(p ∧ (¬q))",
+       "((¬p) ∧ (¬q))",
+       "(p ∨ (¬q))"
+      ],
+      "correctIndex": 2,
+      "explanation": "İki ifadə bütün dəyər dəstlərində eyni qiymət alırsa, ekvivalentdir (De Morqan, implikasiya, paylanma qanunları). Düzgün cavab: (p ∧ (¬q))"
+     },
+     {
+      "id": "logic-i-q4-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Növbədə ikinci yerdə kim dayanıb?",
+      "code": "4 nəfər (Bahar, Emil, Fidan, Həsən) növbədə dayanıb. Məlumdur ki:\n– Həsən Emildən əvvəl dayanıb.\n– Fidan sonuncu deyil.\n– Bahar ilə Fidan yan-yanadır.\n– Fidan Həsəndən dərhal sonra dayanıb.",
+      "lang": null,
+      "options": [
+       "müəyyən etmək olmaz",
+       "Emil",
+       "Həsən",
+       "Fidan",
+       "Bahar"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Həsən, Fidan, Bahar, Emil. Düzgün cavab: Fidan"
+     },
+     {
+      "id": "logic-i-q4-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (r ∧ (¬p)) ifadəsi doğrudur (1)?",
+      "options": [
+       "2",
+       "0",
+       "1",
+       "3",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Üç qutudan birində qızıl var. Qutularda yazılıb: 1) «Qızıl burdadır», 2) «Qızıl burda deyil», 3) «Qızıl 1-ci qutuda deyil». Yalnız bir yazı doğrudursa, qızıl hansı qutudadır?",
+      "options": [
+       "2-ci qutuda",
+       "1-ci qutuda",
+       "müəyyən etmək olmaz",
+       "3-cü qutuda",
+       "heç birində"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 2-ci qutuda"
+     }
+    ],
+    [
+     {
+      "id": "logic-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində ((¬(¬r)) ∧ q) ifadəsi doğrudur (1)?",
+      "options": [
+       "2",
+       "3",
+       "4",
+       "0",
+       "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bu gün bazardır. 898 gün sonra həftənin hansı günü olacaq?",
+      "options": [
+       "cümə",
+       "cümə axşamı",
+       "çərşənbə axşamı",
+       "bazar ertəsi",
+       "çərşənbə"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: çərşənbə axşamı"
+     },
+     {
+      "id": "logic-i-q5-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (r ∨ ((¬p) ∧ r)) ifadəsi doğrudur (1)?",
+      "options": [
+       "3",
+       "5",
+       "4",
+       "6",
+       "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 4"
+     },
+     {
+      "id": "logic-i-q5-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "p = 1, q = 1, r = 0 olduqda ((q ∧ q) → (p → q)) ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "1",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-i-q5-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Növbədə ikinci yerdə kim dayanıb?",
+      "code": "4 nəfər (Dilarə, Fidan, Günel, Həsən) növbədə dayanıb. Məlumdur ki:\n– Dilarə birinci deyil.\n– Fidan birinci deyil.\n– Günel birinci deyil.\n– Dilarə Fidandan əvvəl dayanıb.\n– Dilarə ilə Günel yan-yana deyil.",
+      "lang": null,
+      "options": [
+       "Günel",
+       "Həsən",
+       "Dilarə",
+       "müəyyən etmək olmaz",
+       "Fidan"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Həsən, Dilarə, Fidan, Günel. Düzgün cavab: Dilarə"
+     },
+     {
+      "id": "logic-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nAnar: «Həsən ilə mən eyni tipdənik.»\nHəsən: «Aramızda ən azı bir yalançı var.»",
+      "lang": null,
+      "options": [
+       "heç kim",
+       "yalnız Anar",
+       "hamısı",
+       "müəyyən etmək olmaz",
+       "yalnız Həsən"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Həsən"
+     },
+     {
+      "id": "logic-i-q5-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "p = 0, q = 1, r = 1 olduqda (r → q) ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "1",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-i-q5-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində ((r ∨ q) → (p → r)) ifadəsi doğrudur (1)?",
+      "answer": "7",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 7"
+     },
+     {
+      "id": "logic-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Heç bir həkim idmançı deyil.\nBəzi idmançılar şahmatçılardır.",
+      "lang": null,
+      "options": [
+       "Heç bir şahmatçı həkim deyil.",
+       "Bəzi şahmatçılar həkim deyil.",
+       "Heç bir həkim şahmatçı deyil.",
+       "Bütün həkimlər şahmatçılardır.",
+       "Bəzi həkimlər şahmatçılardır."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi şahmatçılar həkim deyil."
+     },
+     {
+      "id": "logic-i-q5-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nGünel: «Həsən cəngavərdir.»\nHəsən: «Dilarə ilə mən eyni tipdənik.»\nDilarə: «Həsən ilə mən hər ikimiz cəngavərik.»",
+      "lang": null,
+      "answer": "3",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 3"
+     },
+     {
+      "id": "logic-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı ifadə (p ∧ (q ∨ r)) ifadəsinə ekvivalentdir?",
+      "options": [
+       "((p ∧ q) ∨ (p ∧ r))",
+       "((p ∧ q) ∨ r)",
+       "(p ∨ (q ∧ r))",
+       "((p ∨ q) ∧ (p ∨ r))",
+       "((p ∧ q) ∧ r)"
+      ],
+      "correctIndex": 0,
+      "explanation": "İki ifadə bütün dəyər dəstlərində eyni qiymət alırsa, ekvivalentdir (De Morqan, implikasiya, paylanma qanunları). Düzgün cavab: ((p ∧ q) ∨ (p ∧ r))"
+     },
+     {
+      "id": "logic-i-q5-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bu gün çərşənbədir. 364 gün əvvəl həftənin hansı günü idi?",
+      "options": [
+       "bazar ertəsi",
+       "cümə",
+       "cümə axşamı",
+       "çərşənbə",
+       "çərşənbə axşamı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər 7 gündən bir həftə günü təkrarlanır; günlərin sayının 7-yə bölünməsindən qalığa baxılır. Düzgün cavab: çərşənbə"
+     },
+     {
+      "id": "logic-i-q5-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Bir ailədə 4 qardaşın hər birinin bir bacısı var. Ailədə neçə uşaq var?",
+      "options": [
+       "8",
+       "9",
+       "5",
+       "4",
+       "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "logic-i-q5-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nBahar: «Anar ilə mən hər ikimiz cəngavərik.»\nAnar: «Ya mən, ya da Bahar yalançıdır (ən azı biri).»",
+      "lang": null,
+      "options": [
+       "heç kim",
+       "hamısı",
+       "yalnız Bahar",
+       "yalnız Anar",
+       "müəyyən etmək olmaz"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Anar"
+     },
+     {
+      "id": "logic-i-q5-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 1, 4, 10, 22, 46, ?",
+      "options": [
+       "93",
+       "95",
+       "96",
+       "92",
+       "94"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər hədd əvvəlkinin 2 misli + 2-dir. Düzgün cavab: 94"
+     },
+     {
+      "id": "logic-i-q5-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 1, 1, 2, 3, 5, ?",
+      "options": [
+       "10",
+       "9",
+       "7",
+       "8",
+       "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər hədd əvvəlki iki həddin cəmidir. Düzgün cavab: 8"
+     },
+     {
+      "id": "logic-i-q5-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 10, 24, 13, 22, 16, ?",
+      "answer": "20",
+      "explanation": "İki ardıcıllıq növbələşir: tək yerlərdə artan, cüt yerlərdə azalan. Düzgün cavab: 20"
+     },
+     {
+      "id": "logic-i-q5-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 9, 35, 12, 32, 15, ?",
+      "options": [
+       "28",
+       "29",
+       "27",
+       "31",
+       "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "İki ardıcıllıq növbələşir: tək yerlərdə artan, cüt yerlərdə azalan. Düzgün cavab: 29"
+     },
+     {
+      "id": "logic-i-q5-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Növbədə ikinci yerdə kim dayanıb?",
+      "code": "4 nəfər (Bahar, Cavid, Emil, Fidan) növbədə dayanıb. Məlumdur ki:\n– Fidan sonuncudur.\n– Fidan Caviddən dərhal sonra dayanıb.\n– Bahar ilə Cavid yan-yanadır.",
+      "lang": null,
+      "options": [
+       "müəyyən etmək olmaz",
+       "Bahar",
+       "Fidan",
+       "Emil",
+       "Cavid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Emil, Bahar, Cavid, Fidan. Düzgün cavab: Bahar"
+     },
+     {
+      "id": "logic-i-q5-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qutuda qırmızı, mavi, yaşıl, sarı rəngli çoxlu kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 4 eyni rəngli kürə olsun?",
+      "options": [
+       "13",
+       "11",
+       "12",
+       "15",
+       "14"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ən pis halda hər rəngdən 3 kürə götürülür (4·3); növbəti kürə mütləq 4-cini tamamlayır. Düzgün cavab: 13"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "logic-a-q1-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "p = 0, q = 1, r = 1 olduqda ((r → p) ∨ ((¬q) ↔ r)) ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "0",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-a-q1-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "p = 0, q = 1, r = 0 olduqda ((¬p) ∧ ((¬r) ↔ (¬q))) ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "0",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-a-q1-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Bəzi tələbələr musiqiçilərdir.\nHeç bir musiqiçi idmançı deyil.",
+      "lang": null,
+      "options": [
+       "Heç bir tələbə idmançı deyil.",
+       "Bəzi idmançılar tələbələrdir.",
+       "Bəzi tələbələr idmançı deyil.",
+       "Heç bir idmançı tələbə deyil.",
+       "Bütün tələbələr idmançılardır."
+      ],
+      "correctIndex": 2,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi tələbələr idmançı deyil."
+     },
+     {
+      "id": "logic-a-q1-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nBahar: «Cavid cəngavərdir.»\nCavid: «Aramızda ən azı bir yalançı var.»\nDilarə: «Bahar yalançıdır.»",
+      "lang": null,
+      "options": [
+       "hamısı",
+       "yalnız Bahar",
+       "Bahar və Cavid",
+       "Cavid və Dilarə",
+       "Bahar və Dilarə"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: Bahar və Cavid"
+     },
+     {
+      "id": "logic-a-q1-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "p = 0, q = 1, r = 1 olduqda ((q ↔ q) ∧ (r ∨ (¬p))) ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "1",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-a-q1-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "p = 0, q = 1, r = 0 olduqda ((p ↔ (¬r)) ↔ (r → (¬q))) ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "0",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-a-q1-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "p = 0, q = 1, r = 1 olduqda p ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "0",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-a-q1-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "p = 1, q = 1, r = 1 olduqda r ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "1",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-a-q1-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Qutuda 6 qırmızı, 8 mavi, 5 yaşıl, 9 sarı, 7 qara kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 3 sarı kürə olsun?",
+      "options": [
+       "29",
+       "27",
+       "30",
+       "28",
+       "31"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ən pis halda əvvəlcə sarı olmayan bütün kürələr (26), sonra 3 sarı kürə götürülür. Düzgün cavab: 29"
+     },
+     {
+      "id": "logic-a-q1-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Qutuda 9 qırmızı, 9 mavi, 6 yaşıl kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 2 yaşıl kürə olsun?",
+      "options": [
+       "18",
+       "19",
+       "22",
+       "21",
+       "20"
+      ],
+      "correctIndex": 4,
+      "explanation": "Ən pis halda əvvəlcə yaşıl olmayan bütün kürələr (18), sonra 2 yaşıl kürə götürülür. Düzgün cavab: 20"
+     },
+     {
+      "id": "logic-a-q1-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Üç şalter qonşu otaqdakı bir lampaya bağlıdır; otağa yalnız bir dəfə girə bilərsiniz. Hansı şalterin lampaya bağlı olduğunu mütləq müəyyən etmək üçün ən etibarlı üsul hansıdır?",
+      "options": [
+       "Birini bir neçə dəqiqə yandırıb söndürmək, ikincini yandırıb otağa girmək, lampanın istiliyinə də baxmaq",
+       "Növbə ilə hər birini yandırıb girmək",
+       "Heç birini yandırmadan girmək",
+       "Mümkün deyil",
+       "Üçünü də yandırıb girmək"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Birini bir neçə dəqiqə yandırıb söndürmək, ikincini yandırıb otağa girmək, lampanın istiliyinə də baxmaq"
+     },
+     {
+      "id": "logic-a-q1-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Növbədə dördüncü yerdə kim dayanıb?",
+      "code": "5 nəfər (Bahar, Cavid, Dilarə, Fidan, Günel) növbədə dayanıb. Məlumdur ki:\n– Günel birincidir.\n– Cavid ilə Günel yan-yanadır.\n– Bahar ilə Dilarə yan-yana deyil.\n– Bahar ilə Cavid yan-yana deyil.",
+      "lang": null,
+      "options": [
+       "Cavid",
+       "Fidan",
+       "Bahar",
+       "Dilarə",
+       "Günel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Günel, Cavid, Dilarə, Fidan, Bahar. Düzgün cavab: Fidan"
+     },
+     {
+      "id": "logic-a-q1-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Bəzi şahmatçılar musiqiçi deyil.\nBütün idmançılar musiqiçilərdir.",
+      "lang": null,
+      "options": [
+       "Bəzi idmançılar şahmatçı deyil.",
+       "Bəzi şahmatçılar idmançı deyil.",
+       "Heç bir idmançı şahmatçı deyil.",
+       "Bəzi idmançılar şahmatçılardır.",
+       "Bəzi şahmatçılar idmançılardır."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi şahmatçılar idmançı deyil."
+     },
+     {
+      "id": "logic-a-q1-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nBahar: «Ya mən, ya da Həsən yalançıdır (ən azı biri).»\nDilarə: «Bahar ilə mən eyni tipdənik.»\nHəsən: «Dilarə ilə mən eyni tipdənik.»",
+      "lang": null,
+      "options": [
+       "Bahar və Dilarə",
+       "yalnız Bahar",
+       "Bahar və Həsən",
+       "Dilarə və Həsən",
+       "hamısı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: Bahar və Dilarə"
+     },
+     {
+      "id": "logic-a-q1-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "p = 0, q = 0, r = 1 olduqda (¬r) ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "0",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-a-q1-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 3, 8, 15, 24, 35, ?",
+      "options": [
+       "47",
+       "49",
+       "48",
+       "46",
+       "50"
+      ],
+      "correctIndex": 2,
+      "explanation": "n² + 2·n düsturu ilə alınır (n = 1, 2, ...). Düzgün cavab: 48"
+     },
+     {
+      "id": "logic-a-q1-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində ((¬q) ∧ ((¬(¬r)) ∧ r)) ifadəsi doğrudur (1)?",
+      "options": [
+       "1",
+       "4",
+       "0",
+       "2",
+       "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-a-q1-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "p = 1, q = 0, r = 0 olduqda r ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "0",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-a-q1-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "p = 0, q = 1, r = 1 olduqda ((¬p) ∨ q) ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "1",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-a-q1-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "p = 0, q = 0, r = 1 olduqda ((r → (¬q)) ∨ (q ↔ p)) ifadəsinin qiyməti nədir? (1 və ya 0 yazın)",
+      "answer": "1",
+      "explanation": "Mötərizələrdən başlayaraq addım-addım hesablayın: → yalnız 1 → 0 halında 0-dır. Düzgün cavab: 1"
+     }
+    ],
+    [
+     {
+      "id": "logic-a-q2-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nDilarə: «Emil cəngavərdir.»\nEmil: «Aramızda ən azı bir yalançı var.»\nBahar: «Emil ilə mən hər ikimiz cəngavərik.»",
+      "lang": null,
+      "answer": "2",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-a-q2-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 3, 1, 3, 7, 11, ?",
+      "options": [
+       "21",
+       "20",
+       "23",
+       "22",
+       "19"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər hədd əvvəlki üç həddin cəmidir. Düzgün cavab: 21"
+     },
+     {
+      "id": "logic-a-q2-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində ((¬r) → ((¬q) ∨ r)) ifadəsi doğrudur (1)?",
+      "options": [
+       "6",
+       "5",
+       "4",
+       "8",
+       "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 6"
+     },
+     {
+      "id": "logic-a-q2-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (¬((r ∨ p) ∧ (¬q))) ifadəsi doğrudur (1)?",
+      "options": [
+       "4",
+       "7",
+       "6",
+       "3",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 5"
+     },
+     {
+      "id": "logic-a-q2-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nAnar: «Dilarə yalançıdır.»\nDilarə: «Həsən yalançıdır.»\nHəsən: «Dilarə ilə mən hər ikimiz cəngavərik.»",
+      "lang": null,
+      "answer": "1",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-a-q2-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nGünel: «Həsən ilə mən eyni tipdənik.»\nHəsən: «Bahar ilə mən eyni tipdənik.»\nBahar: «Ya mən, ya da Günel yalançıdır (ən azı biri).»",
+      "lang": null,
+      "answer": "2",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-a-q2-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nAnar: «Aramızda düz bir cəngavər var.»\nGünel: «Anar cəngavərdir.»\nEmil: «Aramızda düz bir cəngavər var.»",
+      "lang": null,
+      "answer": "0",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-a-q2-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Qutuda 7 qırmızı, 6 mavi, 6 yaşıl, 8 sarı, 9 qara kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 3 qara kürə olsun?",
+      "options": [
+       "31",
+       "28",
+       "32",
+       "30",
+       "29"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ən pis halda əvvəlcə qara olmayan bütün kürələr (27), sonra 3 qara kürə götürülür. Düzgün cavab: 30"
+     },
+     {
+      "id": "logic-a-q2-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Növbədə dördüncü yerdə kim dayanıb?",
+      "code": "5 nəfər (Anar, Cavid, Fidan, Günel, Həsən) növbədə dayanıb. Məlumdur ki:\n– Həsən sonuncu deyil.\n– Fidan Həsəndən əvvəl dayanıb.\n– Cavid Güneldən dərhal sonra dayanıb.\n– Fidan Anardan dərhal sonra dayanıb.",
+      "lang": null,
+      "options": [
+       "Fidan",
+       "Günel",
+       "Həsən",
+       "Cavid",
+       "Anar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Anar, Fidan, Həsən, Günel, Cavid. Düzgün cavab: Günel"
+     },
+     {
+      "id": "logic-a-q2-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nFidan: «Ya mən, ya da Cavid yalançıdır (ən azı biri).»\nHəsən: «Cavid yalançıdır.»\nCavid: «Fidan yalançıdır.»",
+      "lang": null,
+      "options": [
+       "hamısı",
+       "Həsən və Cavid",
+       "Fidan və Həsən",
+       "yalnız Fidan",
+       "Fidan və Cavid"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: Fidan və Həsən"
+     },
+     {
+      "id": "logic-a-q2-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nGünel: «Aramızda düz bir cəngavər var.»\nHəsən: «Günel cəngavərdir.»\nEmil: «Həsən ilə mən hər ikimiz cəngavərik.»",
+      "lang": null,
+      "answer": "0",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-a-q2-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nFidan: «Bahar ilə mən hər ikimiz cəngavərik.»\nBahar: «Aramızda ən azı bir yalançı var.»\nGünel: «Aramızda düz bir cəngavər var.»",
+      "lang": null,
+      "answer": "2",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-a-q2-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nGünel: «Ya mən, ya da Anar yalançıdır (ən azı biri).»\nAnar: «Günel yalançıdır.»\nHəsən: «Günel yalançıdır.»",
+      "lang": null,
+      "answer": "1",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-a-q2-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Bəzi musiqiçilər şahmatçı deyil.\nBütün idmançılar şahmatçılardır.",
+      "lang": null,
+      "options": [
+       "Bəzi musiqiçilər idmançılardır.",
+       "Bəzi idmançılar musiqiçi deyil.",
+       "Heç bir musiqiçi idmançı deyil.",
+       "Bəzi musiqiçilər idmançı deyil.",
+       "Heç bir idmançı musiqiçi deyil."
+      ],
+      "correctIndex": 3,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi musiqiçilər idmançı deyil."
+     },
+     {
+      "id": "logic-a-q2-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nFidan: «Emil cəngavərdir.»\nEmil: «Fidan ilə mən fərqli tipdənik.»\nBahar: «Emil ilə mən hər ikimiz cəngavərik.»",
+      "lang": null,
+      "answer": "0",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-a-q2-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nCavid: «Aramızda düz bir cəngavər var.»\nDilarə: «Cavid cəngavərdir.»\nAnar: «Cavid ilə mən hər ikimiz cəngavərik.»",
+      "lang": null,
+      "answer": "0",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 0"
+     },
+     {
+      "id": "logic-a-q2-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bir məntiqçi deyir: «Mənim dediyim hər şey yalandır». Bu cümlə haqqında hansı doğrudur?",
+      "options": [
+       "Bu cümlə mütləq doğrudur",
+       "Bu cümlə tavtologiyadır",
+       "Məntiqçi həmişə doğru danışır",
+       "Cümlə həm doğru, həm yalan ola bilər",
+       "Bu cümlə doğru ola bilməz"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: Bu cümlə doğru ola bilməz"
+     },
+     {
+      "id": "logic-a-q2-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Siyahıda üç cümlə var: 1) «Bu siyahıda düz bir cümlə yalandır», 2) «Bu siyahıda düz iki cümlə yalandır», 3) «Bu siyahıda düz üç cümlə yalandır». Neçə cümlə doğrudur?",
+      "options": [
+       "0",
+       "müəyyən etmək olmaz",
+       "2",
+       "3",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-a-q2-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Neçə nəfər cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nEmil: «Həsən ilə mən fərqli tipdənik.»\nHəsən: «Emil yalançıdır.»\nDilarə: «Emil yalançıdır.»",
+      "lang": null,
+      "answer": "1",
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: 1"
+     },
+     {
+      "id": "logic-a-q2-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 0, 2, 6, 12, 20, ?",
+      "options": [
+       "32",
+       "28",
+       "29",
+       "30",
+       "31"
+      ],
+      "correctIndex": 3,
+      "explanation": "n² − 1·n düsturu ilə alınır (n = 1, 2, ...). Düzgün cavab: 30"
+     }
+    ],
+    [
+     {
+      "id": "logic-a-q3-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 3 qırmızı, 3 mavi, 8 yaşıl kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 3 mavi kürə olsun?",
+      "answer": "14",
+      "explanation": "Ən pis halda əvvəlcə mavi olmayan bütün kürələr (11), sonra 3 mavi kürə götürülür. Düzgün cavab: 14"
+     },
+     {
+      "id": "logic-a-q3-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (p ∨ (q ∨ p)) ifadəsi doğrudur (1)?",
+      "options": [
+       "8",
+       "6",
+       "7",
+       "5",
+       "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 6"
+     },
+     {
+      "id": "logic-a-q3-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Bəzi musiqiçilər idmançılardır.\nHeç bir tələbə idmançı deyil.",
+      "lang": null,
+      "options": [
+       "Heç bir musiqiçi tələbə deyil.",
+       "Bəzi tələbələr musiqiçi deyil.",
+       "Bəzi musiqiçilər tələbə deyil.",
+       "Bütün tələbələr musiqiçilərdir.",
+       "Bütün musiqiçilər tələbələrdir."
+      ],
+      "correctIndex": 2,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi musiqiçilər tələbə deyil."
+     },
+     {
+      "id": "logic-a-q3-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nHəsən: «Anar yalançıdır.»\nGünel: «Həsən ilə mən eyni tipdənik.»\nAnar: «Günel ilə mən eyni tipdənik.»",
+      "lang": null,
+      "options": [
+       "Günel və Anar",
+       "hamısı",
+       "Həsən və Anar",
+       "yalnız Həsən",
+       "Həsən və Günel"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: Həsən və Günel"
+     },
+     {
+      "id": "logic-a-q3-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Bütün idmançılar musiqiçilərdir.\nBəzi həkimlər musiqiçi deyil.",
+      "lang": null,
+      "options": [
+       "Heç bir həkim idmançı deyil.",
+       "Bəzi həkimlər idmançı deyil.",
+       "Bəzi idmançılar həkimlərdir.",
+       "Heç bir idmançı həkim deyil.",
+       "Bəzi idmançılar həkim deyil."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi həkimlər idmançı deyil."
+     },
+     {
+      "id": "logic-a-q3-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 1, 3, 2, 6, 11, ?",
+      "options": [
+       "18",
+       "19",
+       "20",
+       "17",
+       "21"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər hədd əvvəlki üç həddin cəmidir. Düzgün cavab: 19"
+     },
+     {
+      "id": "logic-a-q3-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Növbədə birinci yerdə kim dayanıb?",
+      "code": "5 nəfər (Anar, Bahar, Dilarə, Fidan, Günel) növbədə dayanıb. Məlumdur ki:\n– Anar ilə Bahar yan-yana deyil.\n– Fidan Bahardan əvvəl dayanıb.\n– Bahar ilə Dilarə yan-yana deyil.\n– Günel Dilarədən əvvəl dayanıb.\n– Günel Bahardan əvvəl dayanıb.\n– Anar ilə Günel yan-yana deyil.",
+      "lang": null,
+      "options": [
+       "Fidan",
+       "Bahar",
+       "Dilarə",
+       "Anar",
+       "Günel"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Günel, Dilarə, Anar, Fidan, Bahar. Düzgün cavab: Günel"
+     },
+     {
+      "id": "logic-a-q3-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "100 nəfərlik qrupda ən azı neçə nəfərin doğum günü eyni aya düşür?",
+      "options": [
+       "10",
+       "9",
+       "2",
+       "12",
+       "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "logic-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 6 qırmızı, 4 mavi, 4 yaşıl, 8 sarı, 5 qara kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 2 qara kürə olsun?",
+      "answer": "24",
+      "explanation": "Ən pis halda əvvəlcə qara olmayan bütün kürələr (22), sonra 2 qara kürə götürülür. Düzgün cavab: 24"
+     },
+     {
+      "id": "logic-a-q3-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 5 qırmızı, 3 mavi, 8 yaşıl, 4 sarı kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 3 yaşıl kürə olsun?",
+      "answer": "15",
+      "explanation": "Ən pis halda əvvəlcə yaşıl olmayan bütün kürələr (12), sonra 3 yaşıl kürə götürülür. Düzgün cavab: 15"
+     },
+     {
+      "id": "logic-a-q3-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 9 qırmızı, 8 mavi, 6 yaşıl, 3 sarı, 8 qara kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 2 yaşıl kürə olsun?",
+      "answer": "30",
+      "explanation": "Ən pis halda əvvəlcə yaşıl olmayan bütün kürələr (28), sonra 2 yaşıl kürə götürülür. Düzgün cavab: 30"
+     },
+     {
+      "id": "logic-a-q3-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Qutuda 5 qırmızı, 4 mavi, 8 yaşıl kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 3 yaşıl kürə olsun?",
+      "options": [
+       "13",
+       "12",
+       "11",
+       "10",
+       "14"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ən pis halda əvvəlcə yaşıl olmayan bütün kürələr (9), sonra 3 yaşıl kürə götürülür. Düzgün cavab: 12"
+     },
+     {
+      "id": "logic-a-q3-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Növbədə dördüncü yerdə kim dayanıb?",
+      "code": "5 nəfər (Anar, Dilarə, Emil, Fidan, Günel) növbədə dayanıb. Məlumdur ki:\n– Dilarə birincidir.\n– Emil Dilarədən dərhal sonra dayanıb.\n– Fidan Emildən dərhal sonra dayanıb.\n– Anar ilə Fidan yan-yanadır.",
+      "lang": null,
+      "options": [
+       "Fidan",
+       "Günel",
+       "Dilarə",
+       "Anar",
+       "Emil"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Dilarə, Emil, Fidan, Anar, Günel. Düzgün cavab: Anar"
+     },
+     {
+      "id": "logic-a-q3-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 6 qırmızı, 5 mavi, 6 yaşıl, 5 sarı kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 3 sarı kürə olsun?",
+      "answer": "20",
+      "explanation": "Ən pis halda əvvəlcə sarı olmayan bütün kürələr (17), sonra 3 sarı kürə götürülür. Düzgün cavab: 20"
+     },
+     {
+      "id": "logic-a-q3-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 4 qırmızı, 6 mavi, 9 yaşıl, 3 sarı, 3 qara kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 2 qırmızı kürə olsun?",
+      "answer": "23",
+      "explanation": "Ən pis halda əvvəlcə qırmızı olmayan bütün kürələr (21), sonra 2 qırmızı kürə götürülür. Düzgün cavab: 23"
+     },
+     {
+      "id": "logic-a-q3-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 6 qırmızı, 6 mavi, 5 yaşıl, 7 sarı, 7 qara kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 2 sarı kürə olsun?",
+      "answer": "26",
+      "explanation": "Ən pis halda əvvəlcə sarı olmayan bütün kürələr (24), sonra 2 sarı kürə götürülür. Düzgün cavab: 26"
+     },
+     {
+      "id": "logic-a-q3-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 6 qırmızı, 5 mavi, 5 yaşıl, 6 sarı kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 2 mavi kürə olsun?",
+      "answer": "19",
+      "explanation": "Ən pis halda əvvəlcə mavi olmayan bütün kürələr (17), sonra 2 mavi kürə götürülür. Düzgün cavab: 19"
+     },
+     {
+      "id": "logic-a-q3-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 9 qırmızı, 3 mavi, 6 yaşıl, 8 sarı, 7 qara kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 2 yaşıl kürə olsun?",
+      "answer": "29",
+      "explanation": "Ən pis halda əvvəlcə yaşıl olmayan bütün kürələr (27), sonra 2 yaşıl kürə götürülür. Düzgün cavab: 29"
+     },
+     {
+      "id": "logic-a-q3-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nEmil: «Dilarə yalançıdır.»\nDilarə: «Ya mən, ya da Emil yalançıdır (ən azı biri).»\nGünel: «Emil yalançıdır.»",
+      "lang": null,
+      "options": [
+       "Emil və Günel",
+       "yalnız Emil",
+       "hamısı",
+       "Emil və Dilarə",
+       "Dilarə və Günel"
+      ],
+      "correctIndex": 4,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: Dilarə və Günel"
+     },
+     {
+      "id": "logic-a-q3-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Qutuda 8 qırmızı, 4 mavi, 4 yaşıl kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 3 yaşıl kürə olsun?",
+      "answer": "15",
+      "explanation": "Ən pis halda əvvəlcə yaşıl olmayan bütün kürələr (12), sonra 3 yaşıl kürə götürülür. Düzgün cavab: 15"
+     }
+    ],
+    [
+     {
+      "id": "logic-a-q4-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 2, 3, 2, 7, 12, ?",
+      "answer": "21",
+      "explanation": "Hər hədd əvvəlki üç həddin cəmidir. Düzgün cavab: 21"
+     },
+     {
+      "id": "logic-a-q4-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Bütün rəssamlar həkimlərdir.\nBəzi musiqiçilər həkim deyil.",
+      "lang": null,
+      "options": [
+       "Bəzi musiqiçilər rəssam deyil.",
+       "Bütün rəssamlar musiqiçilərdir.",
+       "Bəzi musiqiçilər rəssamlardır.",
+       "Bəzi rəssamlar musiqiçi deyil.",
+       "Heç bir musiqiçi rəssam deyil."
+      ],
+      "correctIndex": 0,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi musiqiçilər rəssam deyil."
+     },
+     {
+      "id": "logic-a-q4-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 3, 5, 7, 11, 13, ?",
+      "answer": "17",
+      "explanation": "Ardıcıl sadə ədədlərdir. Düzgün cavab: 17"
+     },
+     {
+      "id": "logic-a-q4-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində ((¬(¬q)) → (((¬q) → p) ↔ (p ∧ q))) ifadəsi doğrudur (1)?",
+      "options": [
+       "6",
+       "5",
+       "4",
+       "8",
+       "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 6"
+     },
+     {
+      "id": "logic-a-q4-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nGünel: «Dilarə ilə mən eyni tipdənik.»\nCavid: «Ya mən, ya da Günel yalançıdır (ən azı biri).»\nDilarə: «Ya mən, ya da Günel yalançıdır (ən azı biri).»",
+      "lang": null,
+      "options": [
+       "Günel və Cavid",
+       "hamısı",
+       "Günel və Dilarə",
+       "Cavid və Dilarə",
+       "yalnız Günel"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: Cavid və Dilarə"
+     },
+     {
+      "id": "logic-a-q4-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 3, 6, 12, 24, 48, ?",
+      "answer": "96",
+      "explanation": "Fərqlər hər dəfə ikiqat artır: 3, 6, 12, 24, ... Düzgün cavab: 96"
+     },
+     {
+      "id": "logic-a-q4-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (¬(q → ((¬q) ∨ p))) ifadəsi doğrudur (1)?",
+      "options": [
+       "3",
+       "4",
+       "1",
+       "2",
+       "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 2"
+     },
+     {
+      "id": "logic-a-q4-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 1, 2, 1, 4, 7, ?",
+      "answer": "12",
+      "explanation": "Hər hədd əvvəlki üç həddin cəmidir. Düzgün cavab: 12"
+     },
+     {
+      "id": "logic-a-q4-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 3, 4, 6, 10, 18, ?",
+      "answer": "34",
+      "explanation": "Fərqlər hər dəfə ikiqat artır: 1, 2, 4, 8, ... Düzgün cavab: 34"
+     },
+     {
+      "id": "logic-a-q4-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "12 eyni görünüşlü sikkədən biri saxtadır və digərlərindən yüngüldür. Tərəzidə minimum neçə çəki ilə onu mütləq tapmaq olar?",
+      "options": [
+       "4",
+       "6",
+       "2",
+       "11",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "logic-a-q4-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 2, 1, 1, 4, 6, ?",
+      "answer": "11",
+      "explanation": "Hər hədd əvvəlki üç həddin cəmidir. Düzgün cavab: 11"
+     },
+     {
+      "id": "logic-a-q4-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 2, 2, 2, 6, 10, ?",
+      "answer": "18",
+      "explanation": "Hər hədd əvvəlki üç həddin cəmidir. Düzgün cavab: 18"
+     },
+     {
+      "id": "logic-a-q4-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 2, 5, 14, 41, 122, ?",
+      "answer": "365",
+      "explanation": "Hər hədd əvvəlkinin 3 misli − 1-dir. Düzgün cavab: 365"
+     },
+     {
+      "id": "logic-a-q4-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Qutuda 5 qırmızı, 9 mavi, 4 yaşıl kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 3 yaşıl kürə olsun?",
+      "options": [
+       "18",
+       "15",
+       "19",
+       "17",
+       "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ən pis halda əvvəlcə yaşıl olmayan bütün kürələr (14), sonra 3 yaşıl kürə götürülür. Düzgün cavab: 17"
+     },
+     {
+      "id": "logic-a-q4-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 2, 1, 3, 6, 10, ?",
+      "answer": "19",
+      "explanation": "Hər hədd əvvəlki üç həddin cəmidir. Düzgün cavab: 19"
+     },
+     {
+      "id": "logic-a-q4-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 3, 3, 3, 9, 15, ?",
+      "options": [
+       "25",
+       "29",
+       "26",
+       "27",
+       "28"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər hədd əvvəlki üç həddin cəmidir. Düzgün cavab: 27"
+     },
+     {
+      "id": "logic-a-q4-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "p → (q → r) ifadəsi hansına ekvivalentdir?",
+      "options": [
+       "(p ∧ q) → r",
+       "p ∧ (q → r)",
+       "(p ∨ q) → r",
+       "(p → q) → r",
+       "r → (p ∧ q)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: (p ∧ q) → r"
+     },
+     {
+      "id": "logic-a-q4-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Qutuda 3 qırmızı, 5 mavi, 6 yaşıl, 4 sarı kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 2 yaşıl kürə olsun?",
+      "options": [
+       "13",
+       "14",
+       "16",
+       "15",
+       "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ən pis halda əvvəlcə yaşıl olmayan bütün kürələr (12), sonra 2 yaşıl kürə götürülür. Düzgün cavab: 14"
+     },
+     {
+      "id": "logic-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Növbədə ikinci yerdə kim dayanıb?",
+      "code": "5 nəfər (Anar, Bahar, Cavid, Fidan, Günel) növbədə dayanıb. Məlumdur ki:\n– Fidan Anardan əvvəl dayanıb.\n– Fidan ilə Günel yan-yana deyil.\n– Bahar birincidir.\n– Fidan Bahardan dərhal sonra dayanıb.\n– Cavid ilə Fidan yan-yanadır.\n– Anar ilə Cavid yan-yana deyil.",
+      "lang": null,
+      "options": [
+       "Cavid",
+       "Fidan",
+       "Bahar",
+       "Günel",
+       "Anar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Bahar, Fidan, Cavid, Günel, Anar. Düzgün cavab: Fidan"
+     },
+     {
+      "id": "logic-a-q4-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Ardıcıllığın növbəti həddini tapın: 5, 13, 37, 109, 325, ?",
+      "answer": "973",
+      "explanation": "Hər hədd əvvəlkinin 3 misli − 2-dir. Düzgün cavab: 973"
+     }
+    ],
+    [
+     {
+      "id": "logic-a-q5-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (((¬r) ∨ (¬(¬q))) ∧ (¬(p ∨ p))) ifadəsi doğrudur (1)?",
+      "answer": "3",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 3"
+     },
+     {
+      "id": "logic-a-q5-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (((¬q) ∧ (r ↔ q)) ↔ (¬(¬p))) ifadəsi doğrudur (1)?",
+      "answer": "4",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 4"
+     },
+     {
+      "id": "logic-a-q5-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Qutuda 5 qırmızı, 4 mavi, 8 yaşıl, 4 sarı kürə var. Baxmadan ən azı neçə kürə götürmək lazımdır ki, aralarında mütləq 3 qırmızı kürə olsun?",
+      "options": [
+       "20",
+       "19",
+       "21",
+       "18",
+       "17"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ən pis halda əvvəlcə qırmızı olmayan bütün kürələr (16), sonra 3 qırmızı kürə götürülür. Düzgün cavab: 19"
+     },
+     {
+      "id": "logic-a-q5-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 4, 11, 32, 95, 284, ?",
+      "options": [
+       "850",
+       "853",
+       "852",
+       "851",
+       "849"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər hədd əvvəlkinin 3 misli − 1-dir. Düzgün cavab: 851"
+     },
+     {
+      "id": "logic-a-q5-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Monty Hall məsələsində oyunçu ilk seçimini dəyişərsə, qazanma ehtimalı nə qədərdir?",
+      "options": [
+       "1/3",
+       "1/2",
+       "3/4",
+       "1",
+       "2/3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 2/3"
+     },
+     {
+      "id": "logic-a-q5-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Verilən iki müddəadan hansı nəticə mütləq çıxır?",
+      "code": "Heç bir həkim rəssam deyil.\nBəzi rəssamlar tələbələrdir.",
+      "lang": null,
+      "options": [
+       "Bütün həkimlər tələbələrdir.",
+       "Bəzi tələbələr həkim deyil.",
+       "Bəzi həkimlər tələbə deyil.",
+       "Bütün tələbələr həkimlərdir.",
+       "Bəzi tələbələr həkimlərdir."
+      ],
+      "correctIndex": 1,
+      "explanation": "Nəticə müddəaların doğru olduğu bütün mümkün hallarda (Venn diaqramının bütün variantlarında) doğru olmalıdır. Düzgün cavab: Bəzi tələbələr həkim deyil."
+     },
+     {
+      "id": "logic-a-q5-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (((q ∧ (¬p)) ↔ (¬q)) ↔ ((¬r) → ((¬p) ↔ (¬q)))) ifadəsi doğrudur (1)?",
+      "answer": "4",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 4"
+     },
+     {
+      "id": "logic-a-q5-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Ardıcıllığın növbəti həddini tapın: 2, 3, 5, 7, 11, ?",
+      "options": [
+       "12",
+       "15",
+       "13",
+       "11",
+       "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ardıcıl sadə ədədlərdir. Düzgün cavab: 13"
+     },
+     {
+      "id": "logic-a-q5-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (¬(¬(q → p))) ifadəsi doğrudur (1)?",
+      "answer": "6",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 6"
+     },
+     {
+      "id": "logic-a-q5-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (((¬(¬p)) ∨ (r ∨ (¬p))) ↔ (¬(q ∧ q))) ifadəsi doğrudur (1)?",
+      "answer": "4",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 4"
+     },
+     {
+      "id": "logic-a-q5-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (p ∨ (¬(¬(¬p)))) ifadəsi doğrudur (1)?",
+      "answer": "8",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 8"
+     },
+     {
+      "id": "logic-a-q5-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində ((¬p) ∨ r) ifadəsi doğrudur (1)?",
+      "options": [
+       "7",
+       "4",
+       "8",
+       "5",
+       "6"
+      ],
+      "correctIndex": 4,
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 6"
+     },
+     {
+      "id": "logic-a-q5-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Növbədə dördüncü yerdə kim dayanıb?",
+      "code": "5 nəfər (Bahar, Dilarə, Emil, Fidan, Günel) növbədə dayanıb. Məlumdur ki:\n– Fidan Bahardan əvvəl dayanıb.\n– Emil Dilarədən dərhal sonra dayanıb.\n– Dilarə Fidandan dərhal sonra dayanıb.\n– Bahar Emildən dərhal sonra dayanıb.\n– Günel Bahardan əvvəl dayanıb.",
+      "lang": null,
+      "options": [
+       "Fidan",
+       "Bahar",
+       "Günel",
+       "Emil",
+       "Dilarə"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Günel, Fidan, Dilarə, Emil, Bahar. Düzgün cavab: Emil"
+     },
+     {
+      "id": "logic-a-q5-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Növbədə ikinci yerdə kim dayanıb?",
+      "code": "5 nəfər (Bahar, Cavid, Emil, Günel, Həsən) növbədə dayanıb. Məlumdur ki:\n– Həsən birinci deyil.\n– Cavid ilə Həsən yan-yana deyil.\n– Emil Həsəndən dərhal sonra dayanıb.\n– Bahar ilə Emil yan-yanadır.\n– Cavid Həsəndən əvvəl dayanıb.",
+      "lang": null,
+      "options": [
+       "Bahar",
+       "Emil",
+       "Cavid",
+       "Günel",
+       "Həsən"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün mümkün düzülüşlər yoxlanır; ipuclarının hamısını ödəyən yeganə düzülüş: Cavid, Günel, Həsən, Emil, Bahar. Düzgün cavab: Günel"
+     },
+     {
+      "id": "logic-a-q5-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nDilarə: «Cavid ilə mən hər ikimiz cəngavərik.»\nCavid: «Ya mən, ya da Dilarə yalançıdır (ən azı biri).»\nGünel: «Cavid cəngavərdir.»",
+      "lang": null,
+      "options": [
+       "Dilarə və Günel",
+       "yalnız Dilarə",
+       "hamısı",
+       "Cavid və Günel",
+       "Dilarə və Cavid"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: Cavid və Günel"
+     },
+     {
+      "id": "logic-a-q5-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kim(lər) cəngavərdir?",
+      "code": "Adada cəngavərlər (həmişə doğru danışır) və yalançılar (həmişə yalan danışır) yaşayır.\nBahar: «Emil ilə mən fərqli tipdənik.»\nEmil: «Bahar yalançıdır.»\nFidan: «Emil cəngavərdir.»",
+      "lang": null,
+      "options": [
+       "yalnız Bahar",
+       "Emil və Fidan",
+       "Bahar və Emil",
+       "hamısı",
+       "Bahar və Fidan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bütün mümkün variantlar yoxlanır: hər kəsin sözü onun tipinə uyğun olmalıdır. Yalnız bir variant bütün şərtləri ödəyir. Düzgün cavab: yalnız Bahar"
+     },
+     {
+      "id": "logic-a-q5-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (¬((¬r) ↔ (q ↔ r))) ifadəsi doğrudur (1)?",
+      "answer": "4",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 4"
+     },
+     {
+      "id": "logic-a-q5-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (((r → p) → p) ∧ (q → (p → (¬r)))) ifadəsi doğrudur (1)?",
+      "answer": "5",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 5"
+     },
+     {
+      "id": "logic-a-q5-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində (((p ∧ p) ∧ (p ∧ q)) ∨ ((r ↔ (¬p)) ↔ (p ∧ q))) ifadəsi doğrudur (1)?",
+      "answer": "5",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 5"
+     },
+     {
+      "id": "logic-a-q5-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "p, q, r dəyişənlərinin bütün 8 mümkün dəyər dəstindən neçəsində ((¬(¬r)) → (q ∧ (¬r))) ifadəsi doğrudur (1)?",
+      "answer": "4",
+      "explanation": "∧ — «və», ∨ — «və ya», ¬ — inkar, → — implikasiya (yalnız 1 → 0 halında yalandır), ↔ — ekvivalentlik. Düzgün cavab: 4"
+     }
+    ]
+   ]
+  }
+ ]
+}
