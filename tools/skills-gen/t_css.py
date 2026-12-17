@@ -419,3 +419,56 @@ ADV_C = [("spec", tpl(c_spec_max, n_max=3, adv=True)), ("casc", tpl(c_cascade, i
 ADV_O = [("spec", tpl(c_spec_open, n_max=3, adv=True)), ("flex", tpl(c_flex, closed=False)), ("grid", tpl(c_grid, closed=False)), ("calc", tpl(c_calc, closed=False)),
          ("coll", tpl(c_collapse, closed=False)), ("em", tpl(c_em, closed=False))] + O_ADV
 LEVELS = {"beginner": (BEGIN_C, BEGIN_O), "intermediate": (MID_C, MID_O), "advanced": (ADV_C, ADV_O)}
+
+
+# ======================= 2-ci dəst =======================
+K2_BEGIN = mcqs([
+    ("Mətnin hərflərini böyük yazmaq üçün hansı xassə istifadə olunur?", "text-transform: uppercase", ["font-variant: big", "text-case: upper", "font-transform: uppercase", "letter-case: upper"]),
+    ("Kursiv mətn üçün hansı xassə istifadə olunur?", "font-style: italic", ["font-weight: italic", "text-style: italic", "font: slanted", "text-decoration: italic"]),
+    ("Elementə çərçivə (border) əlavə edən düzgün yazılış hansıdır?", "border: 1px solid black;", ["border: black 1px line;", "frame: 1px solid black;", "outline-border: 1px;", "border-style: 1px black;"]),
+    ("Sətirlər arasındakı məsafəni hansı xassə təyin edir?", "line-height", ["line-spacing", "letter-spacing", "text-height", "row-gap-text"]),
+    ("Hərflər arasındakı məsafəni hansı xassə təyin edir?", "letter-spacing", ["word-spacing", "line-height", "char-gap", "font-spacing"]),
+    ("Fon şəklini hansı xassə təyin edir?", "background-image", ["background-src", "image", "bg-picture", "background-file"]),
+    ("Siçan elementin üzərinə gələndə kursoru əl şəklində göstərmək üçün nə yazılır?", "cursor: pointer;", ["cursor: hand-only;", "mouse: pointer;", "pointer: hand;", "cursor: click;"]),
+    ("Elementin enini hansı xassə təyin edir?", "width", ["size", "length", "wide", "breadth"]),
+    ("Daxili CSS səhifəyə hansı teqlə yazılır?", "<style>", ["<css>", "<script>", "<link>", "<design>"]),
+    ("Siyahı markerlərini aradan qaldırmaq üçün nə yazılır?", "list-style: none;", ["list-marker: off;", "bullets: none;", "marker: hidden;", "list-type: empty;"]),
+], tid="k2")
+K2_MID = mcqs([
+    ("Flex elementlərinin növbəti sətrə keçməsinə icazə verən xassə hansıdır?", "flex-wrap: wrap", ["flex-flow: break", "wrap: true", "flex-break: auto", "display: wrap"]),
+    ("Grid konteynerində sətirlər və sütunlar arasındakı boşluğu təyin edən xassə hansıdır?", "gap", ["spacing", "grid-space", "margin-grid", "cell-padding"]),
+    ("Element məzmunu sığmayanda sürüşdürmə zolağı əlavə edən xassə hansıdır?", "overflow: auto", ["scroll: yes", "overflow: visible", "display: scroll", "content: auto"]),
+    ("Elementi pəncərənin hündürlüyünün tam ölçüsündə etmək üçün nə yazılır?", "height: 100vh;", ["height: 100%vw;", "height: full;", "height: 100vw;", "height: screen;"]),
+    ("Transition xassəsi nə edir?", "xassə dəyişəndə keçidi müəyyən müddətə hamar edir", ["elementi fırladır", "elementi gizlədir", "elementi başqa yerə köçürür", "animasiya açar kadrlarını təyin edir"]),
+    ("Elementi 45 dərəcə döndərmək üçün nə yazılır?", "transform: rotate(45deg);", ["rotate: 45;", "transform: turn(45);", "transition: rotate(45deg);", "angle: 45deg;"]),
+    ("::after psevdo-elementi harada yaradılır?", "elementin məzmununun sonunda (içində)", ["elementdən sonra qonşu kimi", "elementin valideynində", "sənədin sonunda", "elementin əvvəlində"]),
+    ("a:visited selektoru nəyi seçir?", "artıq açılmış (ziyarət edilmiş) keçidləri", ["siçan üzərində olan keçidləri", "klik edilən anda keçidləri", "fokusda olan keçidləri", "bütün keçidləri"]),
+    ("Elementin kölgəsini hansı xassə təyin edir?", "box-shadow", ["element-shadow", "shadow", "drop-box", "border-shadow"]),
+    ("object-fit: cover şəkil üçün nə edir?", "şəkli nisbətini saxlayaraq bloku tam doldurur, artıq hissəsi kəsilir", ["şəkli bloka sığdırıb boş yer saxlayır", "şəkli nisbətsiz uzadır", "şəkli gizlədir", "şəklin ölçüsünü dəyişmir"]),
+], tid="k2")
+K2_ADV = mcqs([
+    ("will-change xassəsinin məqsədi nədir?", "brauzerə elementin hansı xassəsinin dəyişəcəyini əvvəlcədən bildirib optimallaşdırmaya imkan vermək", ["xassəni dəyişməz etmək", "animasiyanı söndürmək", "elementi gizlətmək", "keşləməni söndürmək"]),
+    (":has() psevdo-sinfi nə edir?", "müəyyən elementi ehtiva edən valideyni (və ya elementi) seçir", ["yalnız birbaşa övladı seçir", "boş elementləri seçir", "fokusdakı elementi seçir", "ilk elementi seçir"]),
+    ("Konteyner sorğusu (@container) media sorğusundan nə ilə fərqlənir?", "pəncərəyə deyil, valideyn konteynerin ölçüsünə görə şərt qoyur", ["yalnız çap üçün işləyir", "yalnız rəngləri dəyişir", "fərq yoxdur", "JavaScript tələb edir"]),
+    ("aspect-ratio: 16 / 9 nə edir?", "elementin en və hündürlük nisbətini 16:9 saxlayır", ["şəkli 16 dəfə böyüdür", "elementi 16 sütuna bölür", "elementi 9 piksel kiçildir", "şriftin ölçüsünü dəyişir"]),
+    ("subgrid dəyəri nə imkan verir?", "daxili grid-in valideyn grid-in sətir/sütun xətlərini istifadə etməsinə", ["grid-i flex-ə çevirməyə", "grid-i gizlətməyə", "grid sütunlarını avtomatik silməyə", "grid elementlərini animasiya etməyə"]),
+    ("prefers-reduced-motion media sorğusu nə üçün istifadə olunur?", "istifadəçi hərəkətin azaldılmasını seçibsə animasiyaları azaltmaq üçün", ["ekran ölçüsünü yoxlamaq üçün", "qaranlıq rejimi yoxlamaq üçün", "çap rejimi üçün", "yavaş internet üçün"]),
+    ("prefers-color-scheme: dark nəyi yoxlayır?", "istifadəçinin sistemdə qaranlıq mövzunu seçib-seçmədiyini", ["ekranın parlaqlığını", "brauzerin versiyasını", "gecə saatını", "printerin rəngini"]),
+    ("isolation: isolate xassəsi nə edir?", "yeni yığılma konteksti yaradır", ["elementi DOM-dan ayırır", "elementin stillərini sıfırlayır", "elementi iframe-ə çevirir", "elementi gizlədir"]),
+], tid="k2")
+O2_BEGIN = opens([
+    ("Hərflər arasındakı məsafəni təyin edən xassənin adı nədir?", "letter-spacing"),
+    ("Sətirlər arasındakı məsafəni təyin edən xassənin adı nədir?", "line-height"),
+    ("Siçan kursorunun formasını dəyişən xassənin adı nədir?", "cursor"),
+])
+O2_MID = opens([
+    ("Elementi döndərmək, böyütmək və ya sürüşdürmək üçün istifadə olunan xassənin adı nədir?", "transform"),
+    ("Elementin kölgəsini təyin edən xassənin adı nədir?", "box-shadow"),
+    ("Flex elementlərinin növbəti sətrə keçməsini idarə edən xassənin adı nədir?", "flex-wrap"),
+])
+O2_ADV = opens([
+    ("Elementin en və hündürlük nisbətini təyin edən xassənin adı nədir?", "aspect-ratio"),
+    ("Konteynerin ölçüsünə görə şərt qoyan at-qayda hansıdır? (@ ilə yazın)", "@container"),
+    ("Müəyyən övladı olan valideyni seçməyə imkan verən psevdo-sinif hansıdır? (məsələn: :is)", ":has"),
+])
+LEVELS2 = {"beginner": (BEGIN_C + K2_BEGIN, BEGIN_O + O2_BEGIN), "intermediate": (MID_C + K2_MID, MID_O + O2_MID), "advanced": (ADV_C + K2_ADV, ADV_O + O2_ADV)}

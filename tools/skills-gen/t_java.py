@@ -427,3 +427,115 @@ BEGIN_C += K_BEGIN
 MID_C += K_MID
 ADV_C += K_ADV
 LEVELS = {"beginner": (BEGIN_C, BEGIN_O), "intermediate": (MID_C, MID_O), "advanced": (ADV_C, ADV_O)}
+
+
+# ======================= 2-ci dəst: əlavə şablonlar və bilik sualları =======================
+def m2_split(r):
+    s = r.choice(["a-b-c-d", "10,20,30,40", "x::y::z", "bir iki uc"])
+    sep = {"a-b-c-d": "-", "10,20,30,40": ",", "x::y::z": "::", "bir iki uc": " "}[s]
+    k = r.randint(0, 1)
+    body = (f'String[] p = "{s}".split("{sep}");\n{P}(p.length + " " + p[p.length - 1]);' if k == 0 else
+            f'String[] p = "{s}".split("{sep}");\n{P}(String.join("+", p));')
+    return out(main(body))
+
+
+def m2_arrays(r):
+    xs = r.sample(range(1, 50), 6)
+    k = r.randint(0, 1)
+    if k == 0:
+        i = r.randint(0, 5)
+        code = prog("import java.util.*;", f"int[] a = {{{', '.join(map(str, xs))}}};\nArrays.sort(a);\n{P}(a[{i}] + \" \" + a[a.length - 1 - {i}]);")
+    else:
+        code = prog("import java.util.*;", f"int[] a = {{{', '.join(map(str, xs))}}};\nint[] b = Arrays.copyOfRange(a, 1, 4);\nb[0] = 0;\n{P}(Arrays.toString(b) + \" \" + a[1]);")
+    return out(code)
+
+
+def m2_grade(r):
+    s = r.randint(30, 100)
+    body = (f'int s = {s};\nString g = s >= 90 ? "A" : s >= 75 ? "B" : s >= 60 ? "C" : "F";\n'
+            f'int bonus = (s % 10 >= 5) ? 1 : 0;\n{P}(g + bonus);')
+    return out(main(body), extra=["A0", "A1", "B0", "B1", "C0", "C1", "F0", "F1"])
+
+
+def m2_reverse(r):
+    n = r.randint(1000, 99999)
+    body = f"int n = {n}, rev = 0;\nwhile (n > 0) {{\n    rev = rev * 10 + n % 10;\n    n /= 10;\n}}\n{P}(rev % 1000);"
+    return out(main(body))
+
+
+def m2_dowhile(r):
+    a = r.randint(10, 40)
+    body = f"int x = {a}, c = 0;\ndo {{\n    x -= 7;\n    c++;\n}} while (x > 0);\n{P}(c + \" \" + x);"
+    return out(main(body), why="do-while əvvəl bloku icra edir, sonra şərti yoxlayır.")
+
+
+def a2_deque(r):
+    ops = []
+    for _ in range(r.randint(5, 7)):
+        ops.append(r.choice(["push", "push", "pop", "offer"]))
+    body = "Deque<Integer> d = new ArrayDeque<>();\nint s = 0;\n"
+    v = r.randint(1, 5)
+    for i, o in enumerate(ops):
+        if o == "push":
+            body += f"d.push({v + i});\n"
+        elif o == "offer":
+            body += f"d.offerLast({v + i * 2});\n"
+        else:
+            body += "if (!d.isEmpty()) s += d.pop();\n"
+    body += f'{P}(s + " " + d.size() + " " + (d.isEmpty() ? 0 : d.peekFirst()));'
+    return out(prog("import java.util.*;", body), why="push/pop yığının (stack) əvvəlində, offerLast isə sonunda işləyir.")
+
+
+def a2_set(r):
+    a = r.sample(range(1, 12), 6)
+    b = r.sample(range(1, 12), 6)
+    op = r.choice(["retainAll", "removeAll", "addAll"])
+    body = (f"Set<Integer> x = new TreeSet<>(List.of({', '.join(map(str, a))}));\nSet<Integer> y = new TreeSet<>(List.of({', '.join(map(str, b))}));\n"
+            f"x.{op}(y);\nint s = 0;\nfor (int v : x) s += v;\n{P}(x.size() * 100 + s);")
+    return out(prog("import java.util.*;", body))
+
+
+def a2_str_switch(r):
+    w = r.choice(["alma", "armud", "nar", "heyva", "gilas"])
+    body = (f'String w = "{w}";\nint v = switch (w.length()) {{\n    case 3 -> 10;\n    case 4 -> 20;\n    case 5 -> {{\n        int t = w.charAt(0) - \'a\';\n        yield t;\n    }}\n    default -> -1;\n}};\n{P}(v);')
+    return out(main(body), why="switch ifadəsi (->) fall-through etmir; blokda dəyər yield ilə qaytarılır.")
+
+
+K2_BEGIN = mcqs([
+    ("Java-da tək sətirlik şərh necə yazılır?", "// şərh", ["# şərh", "<!-- şərh -->", "-- şərh", "; şərh"]),
+    ("Hansı tip ən böyük tam ədədləri saxlaya bilir?", "long", ["int", "short", "byte", "char"]),
+    ("Math.max(3, 7) nəyə bərabərdir?", "7", ["3", "10", "3.7", "true"]),
+    ("Sətirlərin məzmununu müqayisə etmək üçün hansı metod istifadə olunur?", "equals()", ["==", "compare()", "same()", "match()"]),
+    ("Hansı operator «və ya» məntiqi əməliyyatıdır?", "||", ["&&", "or", "|=", "!"]),
+    ("int x = 10 / 4; ifadəsindən sonra x nəyə bərabərdir?", "2", ["2.5", "3", "2.0", "xəta verir"]),
+    ("Massiv necə elan olunur?", "int[] a = new int[5];", ["int a = new int(5);", "array<int> a(5);", "int a[] = int[5];", "int a = {5};"]),
+    ("Hansı açar söz metodun heç nə qaytarmadığını göstərir?", "void", ["null", "empty", "none", "static"]),
+    ("Scanner sinfi ilə klaviaturadan tam ədəd oxuyan metod hansıdır?", "nextInt()", ["readInt()", "getInt()", "scanInt()", "inputInt()"]),
+    ("Math.sqrt(16) nəyi qaytarır?", "4.0", ["4", "16", "8.0", "2.0"]),
+], tid="k2")
+K2_MID = mcqs([
+    ("protected üzvə haradan müraciət etmək olar?", "eyni paketdən və alt siniflərdən", ["yalnız həmin sinifdən", "yalnız eyni paketdən", "hər yerdən", "yalnız alt siniflərdən, paketdən yox"]),
+    ("Interfeysdəki metodlar defolt olaraq hansı giriş səviyyəsinə malikdir?", "public", ["private", "protected", "package-private", "static"]),
+    ("LinkedList ilə ArrayList arasındakı əsas fərq nədir?", "LinkedList elementləri əlaqəli düyünlərdə saxlayır, ArrayList isə massivdə", ["fərq yoxdur", "ArrayList təkrarlara icazə vermir", "LinkedList indekslə müraciəti dəstəkləmir", "ArrayList yalnız int saxlayır"]),
+    ("HashMap-də açarların sırası haqqında hansı doğrudur?", "sıra təmin edilmir", ["əlavə olunma sırası saxlanılır", "açarlar həmişə artan sırada olur", "açarlar azalan sırada olur", "sıra dəyərlərə görə olur"]),
+    ("Əlavə olunma sırasını saxlayan Map hansıdır?", "LinkedHashMap", ["HashMap", "TreeMap", "Hashtable", "EnumMap"]),
+    ("Açarları sıralanmış saxlayan Map hansıdır?", "TreeMap", ["HashMap", "LinkedHashMap", "WeakHashMap", "IdentityHashMap"]),
+    ("throw ilə throws arasındakı fərq nədir?", "throw istisna atır, throws isə metodun ata biləcəyi istisnaları elan edir", ["fərq yoxdur", "throws istisna atır", "throw metodun imzasında yazılır", "throws istisnanı tutur"]),
+    ("instanceof operatoru nəyi yoxlayır?", "obyektin müəyyən tipə (sinfə və ya interfeysə) aid olmasını", ["iki obyektin bərabərliyini", "dəyişənin null olmasını", "sinfin abstrakt olmasını", "metodun mövcudluğunu"]),
+    ("enum nə üçün istifadə olunur?", "sabit adlı qiymətlər dəstini təyin etmək üçün", ["dəyişən sayda arqument üçün", "istisnaları tutmaq üçün", "massiv yaratmaq üçün", "paket idxal etmək üçün"]),
+    ("Varargs parametri necə yazılır?", "void f(int... nums)", ["void f(int[]... nums)", "void f(*nums)", "void f(int nums...)", "void f(...int nums)"]),
+], tid="k2")
+K2_ADV = mcqs([
+    ("ConcurrentHashMap-in HashMap-dən əsas üstünlüyü nədir?", "çoxsaylı thread-lərin təhlükəsiz eyni vaxtda istifadəsi", ["açarları sıralayır", "null açarları qəbul edir", "daha az yaddaş tutur", "yalnız oxumaq üçündür"]),
+    ("ExecutorService nə üçün istifadə olunur?", "thread hovuzu vasitəsilə tapşırıqları idarə etmək üçün", ["faylları oxumaq üçün", "istisnaları idarə etmək üçün", "verilənlər bazasına qoşulmaq üçün", "obyektləri seriallaşdırmaq üçün"]),
+    ("CompletableFuture nəyi təmin edir?", "asinxron hesablamaları zəncirləmə və birləşdirmə imkanı", ["sinxron metod çağırışını", "obyektin klonlanmasını", "yaddaşın təmizlənməsini", "sinfin yüklənməsini"]),
+    ("record (Java 16+) haqqında hansı doğrudur?", "dəyişməz verilənlər daşıyıcısıdır; konstruktor, equals, hashCode və toString avtomatik yaradılır", ["miras ala və verə bilən adi sinifdir", "yalnız statik sahələri ola bilər", "interfeys növüdür", "abstrakt sinifdir"]),
+    ("sealed sinif nə üçündür?", "hansı siniflərin ondan miras ala biləcəyini məhdudlaşdırmaq üçün", ["sinfi dəyişməz etmək üçün", "sinfi gizlətmək üçün", "sinfi statik etmək üçün", "sinfi serializasiya etmək üçün"]),
+    ("Reflection API nə imkan verir?", "icra zamanı siniflər, metodlar və sahələr haqqında məlumat almaq və onları çağırmaq", ["kodu kompilyasiya etmək", "yaddaşı əl ilə azad etmək", "thread-ləri dayandırmaq", "şəbəkə sorğusu göndərmək"]),
+    ("Deadlock nədir?", "iki və ya daha çox thread-in bir-birinin tutduğu resursu sonsuz gözləməsi", ["thread-in çox sürətli işləməsi", "yaddaşın dolması", "istisnanın tutulmaması", "sonsuz rekursiya"]),
+    ("Java Memory Model-də happens-before münasibəti nəyi müəyyən edir?", "bir thread-in yazdığının digərinə görünmə qaydalarını", ["metodların çağırılma sırasını kompilyasiyada", "sinif yüklənmə sırasını", "obyektlərin silinmə sırasını", "paketlərin idxal sırasını"]),
+], tid="k2")
+LEVELS2 = {"beginner": (BEGIN_C + K2_BEGIN, BEGIN_O),
+           "intermediate": (MID_C + [("split", m2_split), ("arr", m2_arrays), ("grade", m2_grade), ("rev", m2_reverse), ("dw", m2_dowhile)] + K2_MID,
+                            MID_O + [("split", m2_split), ("rev", m2_reverse)]),
+           "advanced": (ADV_C + [("dq", a2_deque), ("set", a2_set)] + K2_ADV, ADV_O + [("dq", a2_deque), ("set", a2_set), ("sw", a2_str_switch)])}

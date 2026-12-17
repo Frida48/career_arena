@@ -1,0 +1,4373 @@
+{
+ "track": "css",
+ "name": "CSS",
+ "set": 2,
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "css-2-b-q1-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-left dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 20px 5px 25px;\n}",
+      "lang": "css",
+      "options": [
+       "15",
+       "10",
+       "20",
+       "5",
+       "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 5"
+     },
+     {
+      "id": "css-2-b-q1-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 340px;\n  padding: 10px;\n  border: 5px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "370",
+       "410",
+       "340",
+       "380",
+       "375"
+      ],
+      "correctIndex": 1,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 410"
+     },
+     {
+      "id": "css-2-b-q1-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #0ee83c;\n}",
+      "lang": "css",
+      "options": [
+       "232",
+       "60",
+       "30",
+       "14",
+       "224"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 14"
+     },
+     {
+      "id": "css-2-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Daxili CSS səhifəyə hansı teqlə yazılır?",
+      "options": [
+       "<script>",
+       "<link>",
+       "<design>",
+       "<css>",
+       "<style>"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: <style>"
+     },
+     {
+      "id": "css-2-b-q1-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin margin-top dəyəri neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".blok {\n  margin: 30px 15px 25px;\n}",
+      "lang": "css",
+      "answer": "30",
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 30"
+     },
+     {
+      "id": "css-2-b-q1-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin margin-top dəyəri neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".blok {\n  margin: 20px 30px;\n}",
+      "lang": "css",
+      "answer": "20",
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 20"
+     },
+     {
+      "id": "css-2-b-q1-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu rəngin mavi (B) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #1f31e5;\n}",
+      "lang": "css",
+      "answer": "229",
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 229"
+     },
+     {
+      "id": "css-2-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin görünən eni (border daxil, margin xaric) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 160px;\n  padding: 10px;\n  border: 3px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "160",
+       "180",
+       "173",
+       "226",
+       "186"
+      ],
+      "correctIndex": 4,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 186"
+     },
+     {
+      "id": "css-2-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-bottom dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 0 30px 10px 20px;\n}",
+      "lang": "css",
+      "options": [
+       "15",
+       "30",
+       "0",
+       "20",
+       "10"
+      ],
+      "correctIndex": 4,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 10"
+     },
+     {
+      "id": "css-2-b-q1-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin görünən eni (border daxil, margin xaric) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 140px;\n  padding: 20px;\n  border: 1px solid black;\n  margin: 0px;\n}",
+      "lang": "css",
+      "options": [
+       "180",
+       "182",
+       "161",
+       "140",
+       "142"
+      ],
+      "correctIndex": 1,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 182"
+     },
+     {
+      "id": "css-2-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 160px;\n  padding: 20px;\n  border: 2px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "204",
+       "200",
+       "202",
+       "160",
+       "244"
+      ],
+      "correctIndex": 4,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 244"
+     },
+     {
+      "id": "css-2-b-q1-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-right dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 30px 0 25px 10px;\n}",
+      "lang": "css",
+      "options": [
+       "10",
+       "0",
+       "25",
+       "5",
+       "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 0"
+     },
+     {
+      "id": "css-2-b-q1-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin yaşıl (G) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #21c;\n}",
+      "lang": "css",
+      "options": [
+       "34",
+       "17",
+       "18",
+       "33",
+       "204"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 17"
+     },
+     {
+      "id": "css-2-b-q1-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 120px;\n  padding: 10px;\n  border: 4px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "answer": "188",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 188"
+     },
+     {
+      "id": "css-2-b-q1-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin enini hansı xassə təyin edir?",
+      "options": [
+       "length",
+       "wide",
+       "width",
+       "breadth",
+       "size"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: width"
+     },
+     {
+      "id": "css-2-b-q1-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin görünən eni (border daxil, margin xaric) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 160px;\n  padding: 5px;\n  border: 2px solid black;\n  margin: 0px;\n}",
+      "lang": "css",
+      "answer": "174",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 174"
+     },
+     {
+      "id": "css-2-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-top dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 20px 10px 5px 15px;\n}",
+      "lang": "css",
+      "options": [
+       "10",
+       "25",
+       "15",
+       "5",
+       "20"
+      ],
+      "correctIndex": 4,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 20"
+     },
+     {
+      "id": "css-2-b-q1-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #00a6d9;\n}",
+      "lang": "css",
+      "options": [
+       "166",
+       "0",
+       "1",
+       "16",
+       "217"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 0"
+     },
+     {
+      "id": "css-2-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 320px;\n  padding: 15px;\n  border: 3px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "348",
+       "356",
+       "320",
+       "340",
+       "376"
+      ],
+      "correctIndex": 4,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 376"
+     },
+     {
+      "id": "css-2-b-q1-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin yaşıl (G) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #9ec;\n}",
+      "lang": "css",
+      "options": [
+       "254",
+       "239",
+       "153",
+       "204",
+       "238"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 238"
+     }
+    ],
+    [
+     {
+      "id": "css-2-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin mavi (B) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #e2c;\n}",
+      "lang": "css",
+      "options": [
+       "34",
+       "204",
+       "220",
+       "205",
+       "238"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 204"
+     },
+     {
+      "id": "css-2-b-q2-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #9c28b0;\n}",
+      "lang": "css",
+      "options": [
+       "201",
+       "156",
+       "172",
+       "40",
+       "176"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 156"
+     },
+     {
+      "id": "css-2-b-q2-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #75da85;\n}",
+      "lang": "css",
+      "options": [
+       "133",
+       "118",
+       "218",
+       "117",
+       "87"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 117"
+     },
+     {
+      "id": "css-2-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-top dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 20px 40px 30px 15px;\n}",
+      "lang": "css",
+      "options": [
+       "20",
+       "40",
+       "25",
+       "30",
+       "15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 20"
+     },
+     {
+      "id": "css-2-b-q2-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin görünən eni (border daxil, margin xaric) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 180px;\n  padding: 8px;\n  border: 4px solid black;\n  margin: 0px;\n}",
+      "lang": "css",
+      "options": [
+       "204",
+       "188",
+       "196",
+       "180",
+       "192"
+      ],
+      "correctIndex": 0,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 204"
+     },
+     {
+      "id": "css-2-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 100px;\n  padding: 15px;\n  border: 1px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "100",
+       "172",
+       "140",
+       "132",
+       "136"
+      ],
+      "correctIndex": 1,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 172"
+     },
+     {
+      "id": "css-2-b-q2-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin margin-right dəyəri neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".blok {\n  margin: 5px 10px 20px 30px;\n}",
+      "lang": "css",
+      "answer": "10",
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 10"
+     },
+     {
+      "id": "css-2-b-q2-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Siçan elementin üzərinə gələndə kursoru əl şəklində göstərmək üçün nə yazılır?",
+      "options": [
+       "mouse: pointer;",
+       "pointer: hand;",
+       "cursor: pointer;",
+       "cursor: hand-only;",
+       "cursor: click;"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: cursor: pointer;"
+     },
+     {
+      "id": "css-2-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin yaşıl (G) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #c96;\n}",
+      "lang": "css",
+      "options": [
+       "204",
+       "169",
+       "153",
+       "154",
+       "102"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 153"
+     },
+     {
+      "id": "css-2-b-q2-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu rəngin yaşıl (G) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #e46355;\n}",
+      "lang": "css",
+      "answer": "99",
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 99"
+     },
+     {
+      "id": "css-2-b-q2-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu rəngin yaşıl (G) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #d89662;\n}",
+      "lang": "css",
+      "answer": "150",
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 150"
+     },
+     {
+      "id": "css-2-b-q2-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-bottom dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 40px 20px 5px;\n}",
+      "lang": "css",
+      "options": [
+       "20",
+       "15",
+       "5",
+       "40",
+       "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 5"
+     },
+     {
+      "id": "css-2-b-q2-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-left dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 10px 20px 15px 30px;\n}",
+      "lang": "css",
+      "options": [
+       "15",
+       "35",
+       "10",
+       "30",
+       "20"
+      ],
+      "correctIndex": 3,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 30"
+     },
+     {
+      "id": "css-2-b-q2-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin görünən eni (border daxil, margin xaric) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 340px;\n  padding: 8px;\n  border: 5px solid black;\n  margin: 0px;\n}",
+      "lang": "css",
+      "answer": "366",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 366"
+     },
+     {
+      "id": "css-2-b-q2-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin görünən eni (border daxil, margin xaric) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 280px;\n  padding: 5px;\n  border: 3px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "288",
+       "316",
+       "280",
+       "296",
+       "290"
+      ],
+      "correctIndex": 3,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 296"
+     },
+     {
+      "id": "css-2-b-q2-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 140px;\n  padding: 5px;\n  border: 5px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "170",
+       "200",
+       "140",
+       "160",
+       "180"
+      ],
+      "correctIndex": 1,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 200"
+     },
+     {
+      "id": "css-2-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-top dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 5px 0 20px;\n}",
+      "lang": "css",
+      "options": [
+       "15",
+       "20",
+       "0",
+       "5",
+       "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 5"
+     },
+     {
+      "id": "css-2-b-q2-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Siçan kursorunun formasını dəyişən xassənin adı nədir?",
+      "answer": "cursor",
+      "explanation": "Düzgün cavab: cursor"
+     },
+     {
+      "id": "css-2-b-q2-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin yaşıl (G) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #b45257;\n}",
+      "lang": "css",
+      "options": [
+       "87",
+       "82",
+       "98",
+       "180",
+       "37"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 82"
+     },
+     {
+      "id": "css-2-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Sətirlər arasındakı məsafəni hansı xassə təyin edir?",
+      "options": [
+       "text-height",
+       "line-spacing",
+       "line-height",
+       "row-gap-text",
+       "letter-spacing"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: line-height"
+     }
+    ],
+    [
+     {
+      "id": "css-2-b-q3-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-top dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 40px 0 30px;\n}",
+      "lang": "css",
+      "options": [
+       "40",
+       "50",
+       "30",
+       "45",
+       "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 40"
+     },
+     {
+      "id": "css-2-b-q3-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #a4bd79;\n}",
+      "lang": "css",
+      "options": [
+       "180",
+       "74",
+       "121",
+       "164",
+       "189"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 164"
+     },
+     {
+      "id": "css-2-b-q3-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 240px;\n  padding: 10px;\n  border: 2px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "answer": "284",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 284"
+     },
+     {
+      "id": "css-2-b-q3-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 240px;\n  padding: 5px;\n  border: 4px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "298",
+       "269",
+       "258",
+       "280",
+       "240"
+      ],
+      "correctIndex": 0,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 298"
+     },
+     {
+      "id": "css-2-b-q3-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 220px;\n  padding: 12px;\n  border: 1px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "253",
+       "286",
+       "260",
+       "246",
+       "220"
+      ],
+      "correctIndex": 1,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 286"
+     },
+     {
+      "id": "css-2-b-q3-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Mətnin hərflərini böyük yazmaq üçün hansı xassə istifadə olunur?",
+      "options": [
+       "font-transform: uppercase",
+       "text-transform: uppercase",
+       "text-case: upper",
+       "letter-case: upper",
+       "font-variant: big"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: text-transform: uppercase"
+     },
+     {
+      "id": "css-2-b-q3-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin margin-right dəyəri neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".blok {\n  margin: 15px 0 5px;\n}",
+      "lang": "css",
+      "answer": "0",
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 0"
+     },
+     {
+      "id": "css-2-b-q3-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin margin-top dəyəri neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".blok {\n  margin: 25px 5px;\n}",
+      "lang": "css",
+      "answer": "25",
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 25"
+     },
+     {
+      "id": "css-2-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-right dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 40px 15px 25px 30px;\n}",
+      "lang": "css",
+      "options": [
+       "30",
+       "25",
+       "20",
+       "15",
+       "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 15"
+     },
+     {
+      "id": "css-2-b-q3-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #823;\n}",
+      "lang": "css",
+      "answer": "136",
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 136"
+     },
+     {
+      "id": "css-2-b-q3-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-left dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 40px 10px 0 15px;\n}",
+      "lang": "css",
+      "options": [
+       "0",
+       "40",
+       "20",
+       "10",
+       "15"
+      ],
+      "correctIndex": 4,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 15"
+     },
+     {
+      "id": "css-2-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-right dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 0 10px 40px 5px;\n}",
+      "lang": "css",
+      "options": [
+       "0",
+       "15",
+       "5",
+       "10",
+       "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 10"
+     },
+     {
+      "id": "css-2-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin görünən eni (border daxil, margin xaric) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 320px;\n  padding: 10px;\n  border: 2px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "340",
+       "320",
+       "364",
+       "332",
+       "344"
+      ],
+      "correctIndex": 4,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 344"
+     },
+     {
+      "id": "css-2-b-q3-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kursiv mətn üçün hansı xassə istifadə olunur?",
+      "options": [
+       "font-weight: italic",
+       "text-decoration: italic",
+       "font-style: italic",
+       "font: slanted",
+       "text-style: italic"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: font-style: italic"
+     },
+     {
+      "id": "css-2-b-q3-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin mavi (B) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #7e1b3e;\n}",
+      "lang": "css",
+      "options": [
+       "126",
+       "62",
+       "78",
+       "227",
+       "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 62"
+     },
+     {
+      "id": "css-2-b-q3-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #194;\n}",
+      "lang": "css",
+      "options": [
+       "68",
+       "153",
+       "33",
+       "18",
+       "17"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 17"
+     },
+     {
+      "id": "css-2-b-q3-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #aed;\n}",
+      "lang": "css",
+      "options": [
+       "221",
+       "170",
+       "186",
+       "171",
+       "238"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 170"
+     },
+     {
+      "id": "css-2-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 160px;\n  padding: 20px;\n  border: 1px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "191",
+       "180",
+       "202",
+       "222",
+       "160"
+      ],
+      "correctIndex": 3,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 222"
+     },
+     {
+      "id": "css-2-b-q3-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Hərflər arasındakı məsafəni təyin edən xassənin adı nədir?",
+      "answer": "letter-spacing",
+      "explanation": "Düzgün cavab: letter-spacing"
+     },
+     {
+      "id": "css-2-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-right dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 40px 20px 5px;\n}",
+      "lang": "css",
+      "options": [
+       "5",
+       "30",
+       "25",
+       "40",
+       "20"
+      ],
+      "correctIndex": 4,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 20"
+     }
+    ],
+    [
+     {
+      "id": "css-2-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin görünən eni (border daxil, margin xaric) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 340px;\n  padding: 20px;\n  border: 2px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "384",
+       "362",
+       "380",
+       "340",
+       "424"
+      ],
+      "correctIndex": 0,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 384"
+     },
+     {
+      "id": "css-2-b-q4-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-bottom dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 40px 30px 25px 5px;\n}",
+      "lang": "css",
+      "options": [
+       "25",
+       "30",
+       "40",
+       "35",
+       "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 25"
+     },
+     {
+      "id": "css-2-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-left dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 30px 10px 20px 15px;\n}",
+      "lang": "css",
+      "options": [
+       "25",
+       "20",
+       "15",
+       "10",
+       "30"
+      ],
+      "correctIndex": 2,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 15"
+     },
+     {
+      "id": "css-2-b-q4-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin görünən eni (border daxil, margin xaric) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 240px;\n  padding: 5px;\n  border: 3px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "296",
+       "248",
+       "250",
+       "240",
+       "256"
+      ],
+      "correctIndex": 4,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 256"
+     },
+     {
+      "id": "css-2-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Fon şəklini hansı xassə təyin edir?",
+      "options": [
+       "background-file",
+       "bg-picture",
+       "image",
+       "background-image",
+       "background-src"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: background-image"
+     },
+     {
+      "id": "css-2-b-q4-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin yaşıl (G) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #6125fa;\n}",
+      "lang": "css",
+      "options": [
+       "37",
+       "250",
+       "53",
+       "97",
+       "82"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 37"
+     },
+     {
+      "id": "css-2-b-q4-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu rəngin yaşıl (G) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #4e12d3;\n}",
+      "lang": "css",
+      "answer": "18",
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 18"
+     },
+     {
+      "id": "css-2-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin yaşıl (G) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #0949a0;\n}",
+      "lang": "css",
+      "options": [
+       "89",
+       "148",
+       "9",
+       "73",
+       "160"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 73"
+     },
+     {
+      "id": "css-2-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 400px;\n  padding: 8px;\n  border: 5px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "423",
+       "420",
+       "426",
+       "400",
+       "446"
+      ],
+      "correctIndex": 4,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 446"
+     },
+     {
+      "id": "css-2-b-q4-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Sətirlər arasındakı məsafəni təyin edən xassənin adı nədir?",
+      "answer": "line-height",
+      "explanation": "Düzgün cavab: line-height"
+     },
+     {
+      "id": "css-2-b-q4-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin margin-bottom dəyəri neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".blok {\n  margin: 15px 40px 0 30px;\n}",
+      "lang": "css",
+      "answer": "0",
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 0"
+     },
+     {
+      "id": "css-2-b-q4-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 260px;\n  padding: 5px;\n  border: 2px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "260",
+       "274",
+       "280",
+       "294",
+       "277"
+      ],
+      "correctIndex": 3,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 294"
+     },
+     {
+      "id": "css-2-b-q4-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #c069de;\n}",
+      "lang": "css",
+      "options": [
+       "208",
+       "12",
+       "105",
+       "222",
+       "192"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 192"
+     },
+     {
+      "id": "css-2-b-q4-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 140px;\n  padding: 12px;\n  border: 1px solid black;\n  margin: 0px;\n}",
+      "lang": "css",
+      "answer": "166",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 166"
+     },
+     {
+      "id": "css-2-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #e1f;\n}",
+      "lang": "css",
+      "options": [
+       "239",
+       "238",
+       "255",
+       "17",
+       "254"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 238"
+     },
+     {
+      "id": "css-2-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Siyahı markerlərini aradan qaldırmaq üçün nə yazılır?",
+      "options": [
+       "list-style: none;",
+       "marker: hidden;",
+       "list-marker: off;",
+       "bullets: none;",
+       "list-type: empty;"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: list-style: none;"
+     },
+     {
+      "id": "css-2-b-q4-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 260px;\n  padding: 5px;\n  border: 4px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "answer": "298",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 298"
+     },
+     {
+      "id": "css-2-b-q4-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-left dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 30px 15px 20px 25px;\n}",
+      "lang": "css",
+      "options": [
+       "35",
+       "25",
+       "30",
+       "20",
+       "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 25"
+     },
+     {
+      "id": "css-2-b-q4-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-right dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 20px 5px 0 25px;\n}",
+      "lang": "css",
+      "options": [
+       "5",
+       "0",
+       "25",
+       "10",
+       "20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 5"
+     },
+     {
+      "id": "css-2-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin görünən eni (border daxil, margin xaric) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 240px;\n  padding: 10px;\n  border: 1px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "302",
+       "260",
+       "262",
+       "251",
+       "240"
+      ],
+      "correctIndex": 2,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 262"
+     }
+    ],
+    [
+     {
+      "id": "css-2-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #61875c;\n}",
+      "lang": "css",
+      "options": [
+       "97",
+       "92",
+       "113",
+       "22",
+       "135"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 97"
+     },
+     {
+      "id": "css-2-b-q5-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #e3f227;\n}",
+      "lang": "css",
+      "answer": "227",
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 227"
+     },
+     {
+      "id": "css-2-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-left dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 0 15px 5px;\n}",
+      "lang": "css",
+      "options": [
+       "25",
+       "15",
+       "5",
+       "20",
+       "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 15"
+     },
+     {
+      "id": "css-2-b-q5-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 280px;\n  padding: 12px;\n  border: 5px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "354",
+       "317",
+       "320",
+       "314",
+       "280"
+      ],
+      "correctIndex": 0,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 354"
+     },
+     {
+      "id": "css-2-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 380px;\n  padding: 20px;\n  border: 5px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "380",
+       "400",
+       "415",
+       "450",
+       "430"
+      ],
+      "correctIndex": 3,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 450"
+     },
+     {
+      "id": "css-2-b-q5-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin margin-bottom dəyəri neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".blok {\n  margin: 10px 40px 20px;\n}",
+      "lang": "css",
+      "answer": "20",
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 20"
+     },
+     {
+      "id": "css-2-b-q5-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #d25;\n}",
+      "lang": "css",
+      "options": [
+       "34",
+       "221",
+       "85",
+       "222",
+       "237"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 221"
+     },
+     {
+      "id": "css-2-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-left dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 15px 0 20px;\n}",
+      "lang": "css",
+      "options": [
+       "20",
+       "15",
+       "0",
+       "5",
+       "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 0"
+     },
+     {
+      "id": "css-2-b-q5-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementə çərçivə (border) əlavə edən düzgün yazılış hansıdır?",
+      "options": [
+       "frame: 1px solid black;",
+       "outline-border: 1px;",
+       "border: black 1px line;",
+       "border-style: 1px black;",
+       "border: 1px solid black;"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: border: 1px solid black;"
+     },
+     {
+      "id": "css-2-b-q5-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #153b76;\n}",
+      "lang": "css",
+      "answer": "21",
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 21"
+     },
+     {
+      "id": "css-2-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin mavi (B) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #6ed;\n}",
+      "lang": "css",
+      "options": [
+       "222",
+       "238",
+       "221",
+       "237",
+       "102"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 221"
+     },
+     {
+      "id": "css-2-b-q5-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-left dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 10px 30px 0;\n}",
+      "lang": "css",
+      "options": [
+       "35",
+       "40",
+       "30",
+       "0",
+       "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 30"
+     },
+     {
+      "id": "css-2-b-q5-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hərflər arasındakı məsafəni hansı xassə təyin edir?",
+      "options": [
+       "char-gap",
+       "font-spacing",
+       "line-height",
+       "word-spacing",
+       "letter-spacing"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: letter-spacing"
+     },
+     {
+      "id": "css-2-b-q5-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin yaşıl (G) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #a25;\n}",
+      "lang": "css",
+      "options": [
+       "35",
+       "170",
+       "85",
+       "34",
+       "50"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 34"
+     },
+     {
+      "id": "css-2-b-q5-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin görünən eni (border daxil, margin xaric) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 220px;\n  padding: 10px;\n  border: 4px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "240",
+       "248",
+       "234",
+       "220",
+       "268"
+      ],
+      "correctIndex": 1,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 248"
+     },
+     {
+      "id": "css-2-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin margin-bottom dəyəri neçə pikseldir?",
+      "code": ".blok {\n  margin: 5px 40px 15px;\n}",
+      "lang": "css",
+      "options": [
+       "5",
+       "15",
+       "40",
+       "25",
+       "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Qısa yazılış: 2 dəyər — şaquli/üfüqi; 3 dəyər — yuxarı, üfüqi, aşağı; 4 dəyər — yuxarı, sağ, aşağı, sol (saat əqrəbi istiqamətində). Düzgün cavab: 15"
+     },
+     {
+      "id": "css-2-b-q5-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 140px;\n  padding: 5px;\n  border: 5px solid black;\n  margin: 0px;\n}",
+      "lang": "css",
+      "answer": "160",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 160"
+     },
+     {
+      "id": "css-2-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Elementin görünən eni (border daxil, margin xaric) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 140px;\n  padding: 8px;\n  border: 2px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "140",
+       "150",
+       "180",
+       "160",
+       "156"
+      ],
+      "correctIndex": 3,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 160"
+     },
+     {
+      "id": "css-2-b-q5-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu rəngin qırmızı (R) komponentinin onluq dəyəri neçədir (0–255)?",
+      "code": ".nişan {\n  color: #3e9cf9;\n}",
+      "lang": "css",
+      "options": [
+       "227",
+       "156",
+       "249",
+       "78",
+       "62"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər iki onaltılıq rəqəm bir kanalı verir; qısa yazılışda (#f80) hər rəqəm ikiləşdirilir (#ff8800). Düzgün cavab: 62"
+     },
+     {
+      "id": "css-2-b-q5-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Elementin görünən eni (border daxil, margin xaric) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: content-box;\n  width: 200px;\n  padding: 20px;\n  border: 5px solid black;\n  margin: 0px;\n}",
+      "lang": "css",
+      "answer": "250",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 250"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "css-2-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementi 45 dərəcə döndərmək üçün nə yazılır?",
+      "options": [
+       "transform: turn(45);",
+       "angle: 45deg;",
+       "transform: rotate(45deg);",
+       "transition: rotate(45deg);",
+       "rotate: 45;"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: transform: rotate(45deg);"
+     },
+     {
+      "id": "css-2-i-q1-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 20px; }\n.valideyn { font-size: 2em; }\n.usaq { font-size: 1.5em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "60",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 60"
+     },
+     {
+      "id": "css-2-i-q1-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir?",
+      "code": ".valideyn { width: 900px; }\n.usaq {\n  box-sizing: border-box;\n  width: 80%;\n  padding: 0 30px;\n}",
+      "lang": "css",
+      "options": [
+       "750",
+       "720",
+       "900",
+       "690",
+       "780"
+      ],
+      "correctIndex": 1,
+      "explanation": "box-sizing: border-box olduqda padding enin içinə daxil edilir. Düzgün cavab: 720"
+     },
+     {
+      "id": "css-2-i-q1-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Pəncərənin eni 360px olanda abzasın rəngi nə olacaq?",
+      "code": "p { color: black; }\n@media (min-width: 480px) {\n  p { color: red; }\n}\n@media (max-width: 600px) {\n  p { color: blue; }\n}\n@media (max-width: 992px) {\n  p { color: green; }\n}",
+      "lang": "css",
+      "options": [
+       "green",
+       "red",
+       "blue",
+       "black",
+       "white"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spesifiklik eyni olduqda, şərti ödənən qaydalardan ən sonra yazılanı tətbiq olunur. min-width: X — en ≥ X, max-width: X — en ≤ X. Düzgün cavab: green"
+     },
+     {
+      "id": "css-2-i-q1-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 10px; }\n.valideyn { font-size: 2em; }\n.usaq { font-size: 0.5em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "10px",
+       "8px",
+       "5px",
+       "20px",
+       "15px"
+      ],
+      "correctIndex": 0,
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 10px"
+     },
+     {
+      "id": "css-2-i-q1-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementin məzmun (content) sahəsinin eni neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 120px;\n  padding: 8px;\n  border: 2px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "120",
+       "104",
+       "100",
+       "116",
+       "80"
+      ],
+      "correctIndex": 2,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 100"
+     },
+     {
+      "id": "css-2-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir?",
+      "code": ".valideyn { width: 700px; }\n.usaq {\n  box-sizing: content-box;\n  width: 80%;\n  padding: 0 20px;\n}",
+      "lang": "css",
+      "options": [
+       "600",
+       "700",
+       "560",
+       "580",
+       "620"
+      ],
+      "correctIndex": 0,
+      "explanation": "box-sizing: border-box olduqda padding enin içinə daxil edilir. Düzgün cavab: 600"
+     },
+     {
+      "id": "css-2-i-q1-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementin məzmun (content) sahəsinin eni neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 360px;\n  padding: 8px;\n  border: 1px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "342",
+       "358",
+       "344",
+       "360",
+       "322"
+      ],
+      "correctIndex": 0,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 342"
+     },
+     {
+      "id": "css-2-i-q1-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 200px;\n  padding: 10px;\n  border: 2px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "answer": "220",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 220"
+     },
+     {
+      "id": "css-2-i-q1-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 360px;\n  padding: 15px;\n  border: 3px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "396",
+       "380",
+       "360",
+       "370",
+       "416"
+      ],
+      "correctIndex": 1,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 380"
+     },
+     {
+      "id": "css-2-i-q1-11",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 200px;\n  padding: 12px;\n  border: 4px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "answer": "220",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 220"
+     },
+     {
+      "id": "css-2-i-q1-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 10px; }\n.valideyn { font-size: 0.75em; }\n.usaq { font-size: 0.5rem; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "3.75px",
+       "7.5px",
+       "15px",
+       "5px",
+       "8px"
+      ],
+      "correctIndex": 3,
+      "explanation": "rem həmişə kök (html) elementin şrift ölçüsünə nisbətən hesablanır. Düzgün cavab: 5px"
+     },
+     {
+      "id": "css-2-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 10px; }\n.valideyn { font-size: 1.5em; }\n.usaq { font-size: 0.75em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "12px",
+       "15px",
+       "11.25px",
+       "7.5px",
+       "17.5px"
+      ],
+      "correctIndex": 2,
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 11.25px"
+     },
+     {
+      "id": "css-2-i-q1-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Pəncərənin eni 768px olanda abzasın rəngi nə olacaq?",
+      "code": "p { color: black; }\n@media (max-width: 480px) {\n  p { color: red; }\n}\n@media (min-width: 600px) {\n  p { color: blue; }\n}\n@media (min-width: 1200px) {\n  p { color: green; }\n}",
+      "lang": "css",
+      "options": [
+       "black",
+       "blue",
+       "red",
+       "white",
+       "green"
+      ],
+      "correctIndex": 1,
+      "explanation": "Spesifiklik eyni olduqda, şərti ödənən qaydalardan ən sonra yazılanı tətbiq olunur. min-width: X — en ≥ X, max-width: X — en ≤ X. Düzgün cavab: blue"
+     },
+     {
+      "id": "css-2-i-q1-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Elementin məzmun (content) sahəsinin eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 300px;\n  padding: 20px;\n  border: 2px solid black;\n  margin: 0px;\n}",
+      "lang": "css",
+      "answer": "256",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 256"
+     },
+     {
+      "id": "css-2-i-q1-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 20px; }\n.valideyn { font-size: 2em; }\n.usaq { font-size: 1.5rem; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "24px",
+       "60px",
+       "40px",
+       "30px",
+       "50px"
+      ],
+      "correctIndex": 3,
+      "explanation": "rem həmişə kök (html) elementin şrift ölçüsünə nisbətən hesablanır. Düzgün cavab: 30px"
+     },
+     {
+      "id": "css-2-i-q1-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 20px; }\n.valideyn { font-size: 1.5em; }\n.usaq { font-size: 0.75em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "35px",
+       "22.5px",
+       "15px",
+       "30px",
+       "12px"
+      ],
+      "correctIndex": 1,
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 22.5px"
+     },
+     {
+      "id": "css-2-i-q1-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 240px;\n  padding: 20px;\n  border: 5px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "answer": "260",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 260"
+     },
+     {
+      "id": "css-2-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Pəncərənin eni 480px olanda abzasın rəngi nə olacaq?",
+      "code": "p { color: black; }\n@media (min-width: 480px) {\n  p { color: red; }\n}\n@media (min-width: 600px) {\n  p { color: blue; }\n}\n@media (min-width: 992px) {\n  p { color: green; }\n}",
+      "lang": "css",
+      "options": [
+       "red",
+       "blue",
+       "green",
+       "white",
+       "black"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spesifiklik eyni olduqda, şərti ödənən qaydalardan ən sonra yazılanı tətbiq olunur. min-width: X — en ≥ X, max-width: X — en ≤ X. Düzgün cavab: red"
+     },
+     {
+      "id": "css-2-i-q1-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\n.box .note { color: red; }\np { color: blue; }\ndiv p { color: green; }",
+      "lang": "css",
+      "options": [
+       "red",
+       "blue",
+       "green",
+       "purple",
+       "orange"
+      ],
+      "correctIndex": 0,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: red"
+     }
+    ],
+    [
+     {
+      "id": "css-2-i-q2-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".valideyn { width: 400px; }\n.usaq {\n  box-sizing: content-box;\n  width: 25%;\n  padding: 0 10px;\n}",
+      "lang": "css",
+      "answer": "120",
+      "explanation": "Düzgün cavab: 120"
+     },
+     {
+      "id": "css-2-i-q2-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir?",
+      "code": ".valideyn { width: 1000px; }\n.usaq {\n  box-sizing: border-box;\n  width: 60%;\n  padding: 0 10px;\n}",
+      "lang": "css",
+      "options": [
+       "610",
+       "600",
+       "620",
+       "590",
+       "1000"
+      ],
+      "correctIndex": 1,
+      "explanation": "box-sizing: border-box olduqda padding enin içinə daxil edilir. Düzgün cavab: 600"
+     },
+     {
+      "id": "css-2-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Grid konteynerində sətirlər və sütunlar arasındakı boşluğu təyin edən xassə hansıdır?",
+      "options": [
+       "cell-padding",
+       "gap",
+       "grid-space",
+       "spacing",
+       "margin-grid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: gap"
+     },
+     {
+      "id": "css-2-i-q2-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 16px; }\n.valideyn { font-size: 1.5em; }\n.usaq { font-size: 0.5em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "12",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 12"
+     },
+     {
+      "id": "css-2-i-q2-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 10px; }\n.valideyn { font-size: 1.125em; }\n.usaq { font-size: 2em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "22.5px",
+       "11.25px",
+       "30px",
+       "20px",
+       "32px"
+      ],
+      "correctIndex": 0,
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 22.5px"
+     },
+     {
+      "id": "css-2-i-q2-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\ndiv.box p { color: red; }\n#msg.note { color: blue; }\n.box .note { color: green; }\n#box { color: orange; }",
+      "lang": "css",
+      "options": [
+       "orange",
+       "blue",
+       "red",
+       "purple",
+       "green"
+      ],
+      "correctIndex": 1,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: blue"
+     },
+     {
+      "id": "css-2-i-q2-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir?",
+      "code": ".valideyn { width: 700px; }\n.usaq {\n  box-sizing: border-box;\n  width: 80%;\n  padding: 0 30px;\n}",
+      "lang": "css",
+      "options": [
+       "620",
+       "530",
+       "700",
+       "560",
+       "590"
+      ],
+      "correctIndex": 3,
+      "explanation": "box-sizing: border-box olduqda padding enin içinə daxil edilir. Düzgün cavab: 560"
+     },
+     {
+      "id": "css-2-i-q2-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 20px; }\n.valideyn { font-size: 2em; }\n.usaq { font-size: 0.75rem; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "35px",
+       "40px",
+       "12px",
+       "30px",
+       "15px"
+      ],
+      "correctIndex": 4,
+      "explanation": "rem həmişə kök (html) elementin şrift ölçüsünə nisbətən hesablanır. Düzgün cavab: 15px"
+     },
+     {
+      "id": "css-2-i-q2-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementin məzmun (content) sahəsinin eni neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 280px;\n  padding: 20px;\n  border: 1px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "238",
+       "198",
+       "240",
+       "280",
+       "278"
+      ],
+      "correctIndex": 0,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 238"
+     },
+     {
+      "id": "css-2-i-q2-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Pəncərənin eni 480px olanda abzasın rəngi nə olacaq?",
+      "code": "p { color: black; }\n@media (min-width: 480px) {\n  p { color: red; }\n}\n@media (min-width: 600px) {\n  p { color: blue; }\n}\n@media (min-width: 768px) {\n  p { color: green; }\n}",
+      "lang": "css",
+      "options": [
+       "white",
+       "blue",
+       "black",
+       "red",
+       "green"
+      ],
+      "correctIndex": 3,
+      "explanation": "Spesifiklik eyni olduqda, şərti ödənən qaydalardan ən sonra yazılanı tətbiq olunur. min-width: X — en ≥ X, max-width: X — en ≤ X. Düzgün cavab: red"
+     },
+     {
+      "id": "css-2-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "::after psevdo-elementi harada yaradılır?",
+      "options": [
+       "sənədin sonunda",
+       "elementin məzmununun sonunda (içində)",
+       "elementin valideynində",
+       "elementin əvvəlində",
+       "elementdən sonra qonşu kimi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: elementin məzmununun sonunda (içində)"
+     },
+     {
+      "id": "css-2-i-q2-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementin məzmun (content) sahəsinin eni neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 300px;\n  padding: 15px;\n  border: 2px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "246",
+       "270",
+       "300",
+       "266",
+       "296"
+      ],
+      "correctIndex": 3,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 266"
+     },
+     {
+      "id": "css-2-i-q2-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir?",
+      "code": ".valideyn { width: 700px; }\n.usaq {\n  box-sizing: content-box;\n  width: 60%;\n  padding: 0 10px;\n}",
+      "lang": "css",
+      "options": [
+       "450",
+       "440",
+       "430",
+       "420",
+       "700"
+      ],
+      "correctIndex": 1,
+      "explanation": "box-sizing: border-box olduqda padding enin içinə daxil edilir. Düzgün cavab: 440"
+     },
+     {
+      "id": "css-2-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 220px;\n  padding: 12px;\n  border: 1px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "246",
+       "230",
+       "220",
+       "240",
+       "266"
+      ],
+      "correctIndex": 3,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 240"
+     },
+     {
+      "id": "css-2-i-q2-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 16px; }\n.valideyn { font-size: 1.5em; }\n.usaq { font-size: 1.5em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "36",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 36"
+     },
+     {
+      "id": "css-2-i-q2-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 16px; }\n.valideyn { font-size: 1.5em; }\n.usaq { font-size: 1.25em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "30",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 30"
+     },
+     {
+      "id": "css-2-i-q2-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 16px; }\n.valideyn { font-size: 1.25em; }\n.usaq { font-size: 0.75em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "15",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 15"
+     },
+     {
+      "id": "css-2-i-q2-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "a:visited selektoru nəyi seçir?",
+      "options": [
+       "siçan üzərində olan keçidləri",
+       "bütün keçidləri",
+       "fokusda olan keçidləri",
+       "artıq açılmış (ziyarət edilmiş) keçidləri",
+       "klik edilən anda keçidləri"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: artıq açılmış (ziyarət edilmiş) keçidləri"
+     },
+     {
+      "id": "css-2-i-q2-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\nsection p { color: red; }\np.note.big { color: blue; }\n.box .note { color: green; }",
+      "lang": "css",
+      "options": [
+       "orange",
+       "red",
+       "green",
+       "blue",
+       "purple"
+      ],
+      "correctIndex": 3,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: blue"
+     },
+     {
+      "id": "css-2-i-q2-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\n#msg.note { color: red; }\n.big { color: blue; }\n.box > #msg { color: green; }\n.box .note { color: orange; }",
+      "lang": "css",
+      "options": [
+       "blue",
+       "orange",
+       "green",
+       "purple",
+       "red"
+      ],
+      "correctIndex": 2,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: green"
+     }
+    ],
+    [
+     {
+      "id": "css-2-i-q3-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Elementin kölgəsini təyin edən xassənin adı nədir?",
+      "answer": "box-shadow",
+      "explanation": "Düzgün cavab: box-shadow"
+     },
+     {
+      "id": "css-2-i-q3-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Pəncərənin eni 1280px olanda abzasın rəngi nə olacaq?",
+      "code": "p { color: black; }\n@media (min-width: 480px) {\n  p { color: red; }\n}\n@media (min-width: 992px) {\n  p { color: blue; }\n}\n@media (max-width: 1200px) {\n  p { color: green; }\n}",
+      "lang": "css",
+      "options": [
+       "blue",
+       "red",
+       "green",
+       "black",
+       "white"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spesifiklik eyni olduqda, şərti ödənən qaydalardan ən sonra yazılanı tətbiq olunur. min-width: X — en ≥ X, max-width: X — en ≤ X. Düzgün cavab: blue"
+     },
+     {
+      "id": "css-2-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "display: inline-block elementin xüsusiyyəti nədir?",
+      "options": [
+       "gizlədilir",
+       "en və hündürlük qəbul etmir",
+       "sətir daxilində durur, amma en və hündürlük qəbul edir",
+       "flex konteyneri olur",
+       "yeni sətirdən başlayır və bütün eni tutur"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: sətir daxilində durur, amma en və hündürlük qəbul edir"
+     },
+     {
+      "id": "css-2-i-q3-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".valideyn { width: 800px; }\n.usaq {\n  box-sizing: content-box;\n  width: 80%;\n  padding: 0 20px;\n}",
+      "lang": "css",
+      "answer": "680",
+      "explanation": "Düzgün cavab: 680"
+     },
+     {
+      "id": "css-2-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 10px; }\n.valideyn { font-size: 1.25em; }\n.usaq { font-size: 0.5em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "12.5px",
+       "5px",
+       "8px",
+       "6.25px",
+       "15px"
+      ],
+      "correctIndex": 3,
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 6.25px"
+     },
+     {
+      "id": "css-2-i-q3-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 10px; }\n.valideyn { font-size: 0.75em; }\n.usaq { font-size: 1.5rem; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "11.25px",
+       "25px",
+       "15px",
+       "24px",
+       "7.5px"
+      ],
+      "correctIndex": 2,
+      "explanation": "rem həmişə kök (html) elementin şrift ölçüsünə nisbətən hesablanır. Düzgün cavab: 15px"
+     },
+     {
+      "id": "css-2-i-q3-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 20px; }\n.valideyn { font-size: 1.125em; }\n.usaq { font-size: 2em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "40px",
+       "60px",
+       "45px",
+       "22.5px",
+       "32px"
+      ],
+      "correctIndex": 2,
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 45px"
+     },
+     {
+      "id": "css-2-i-q3-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir?",
+      "code": ".valideyn { width: 900px; }\n.usaq {\n  box-sizing: content-box;\n  width: 60%;\n  padding: 0 30px;\n}",
+      "lang": "css",
+      "options": [
+       "570",
+       "630",
+       "900",
+       "540",
+       "600"
+      ],
+      "correctIndex": 4,
+      "explanation": "box-sizing: border-box olduqda padding enin içinə daxil edilir. Düzgün cavab: 600"
+     },
+     {
+      "id": "css-2-i-q3-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 20px; }\n.valideyn { font-size: 1.125em; }\n.usaq { font-size: 1.5rem; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "33.75px",
+       "50px",
+       "22.5px",
+       "30px",
+       "24px"
+      ],
+      "correctIndex": 3,
+      "explanation": "rem həmişə kök (html) elementin şrift ölçüsünə nisbətən hesablanır. Düzgün cavab: 30px"
+     },
+     {
+      "id": "css-2-i-q3-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Flex elementlərinin növbəti sətrə keçməsini idarə edən xassənin adı nədir?",
+      "answer": "flex-wrap",
+      "explanation": "Düzgün cavab: flex-wrap"
+     },
+     {
+      "id": "css-2-i-q3-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\n.note { color: red; }\ndiv.note { color: blue; }\n#msg { color: green; }",
+      "lang": "css",
+      "options": [
+       "orange",
+       "blue",
+       "green",
+       "purple",
+       "red"
+      ],
+      "correctIndex": 2,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: green"
+     },
+     {
+      "id": "css-2-i-q3-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Selektorun spesifikliyini a-b-c formatında yazın (a — id-lər, b — siniflər/atributlar/psevdo-siniflər, c — elementlər/psevdo-elementlər). Məsələn: 0-1-2",
+      "code": "ul#form.qutu p",
+      "lang": "css",
+      "answer": "1-1-2",
+      "explanation": "Hər hissə ayrıca sayılır; :where() 0 verir, :is() və :not() arqumentinin spesifikliyini alır. Düzgün cavab: 1-1-2"
+     },
+     {
+      "id": "css-2-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Transition xassəsi nə edir?",
+      "options": [
+       "elementi başqa yerə köçürür",
+       "elementi gizlədir",
+       "xassə dəyişəndə keçidi müəyyən müddətə hamar edir",
+       "elementi fırladır",
+       "animasiya açar kadrlarını təyin edir"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: xassə dəyişəndə keçidi müəyyən müddətə hamar edir"
+     },
+     {
+      "id": "css-2-i-q3-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Elementi döndərmək, böyütmək və ya sürüşdürmək üçün istifadə olunan xassənin adı nədir?",
+      "answer": "transform",
+      "explanation": "Düzgün cavab: transform"
+     },
+     {
+      "id": "css-2-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\np { color: red; }\n.big { color: blue; }\n.box p.big { color: green; }\np.note { color: orange; }",
+      "lang": "css",
+      "options": [
+       "green",
+       "red",
+       "blue",
+       "purple",
+       "orange"
+      ],
+      "correctIndex": 0,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: green"
+     },
+     {
+      "id": "css-2-i-q3-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 20px; }\n.valideyn { font-size: 1.25em; }\n.usaq { font-size: 2em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "60px",
+       "32px",
+       "40px",
+       "25px",
+       "50px"
+      ],
+      "correctIndex": 4,
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 50px"
+     },
+     {
+      "id": "css-2-i-q3-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Pəncərənin eni 480px olanda abzasın rəngi nə olacaq?",
+      "code": "p { color: black; }\n@media (max-width: 480px) {\n  p { color: red; }\n}\n@media (max-width: 992px) {\n  p { color: blue; }\n}\n@media (min-width: 1200px) {\n  p { color: green; }\n}",
+      "lang": "css",
+      "options": [
+       "red",
+       "green",
+       "black",
+       "white",
+       "blue"
+      ],
+      "correctIndex": 4,
+      "explanation": "Spesifiklik eyni olduqda, şərti ödənən qaydalardan ən sonra yazılanı tətbiq olunur. min-width: X — en ≥ X, max-width: X — en ≤ X. Düzgün cavab: blue"
+     },
+     {
+      "id": "css-2-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 10px; }\n.valideyn { font-size: 2em; }\n.usaq { font-size: 1.5rem; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "15px",
+       "24px",
+       "20px",
+       "30px",
+       "25px"
+      ],
+      "correctIndex": 0,
+      "explanation": "rem həmişə kök (html) elementin şrift ölçüsünə nisbətən hesablanır. Düzgün cavab: 15px"
+     },
+     {
+      "id": "css-2-i-q3-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 360px;\n  padding: 12px;\n  border: 3px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "400",
+       "430",
+       "360",
+       "380",
+       "390"
+      ],
+      "correctIndex": 0,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 400"
+     },
+     {
+      "id": "css-2-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\n.box .note { color: red; }\n.box p.big { color: blue; }\n.note { color: green; }\ndiv p { color: orange; }",
+      "lang": "css",
+      "options": [
+       "purple",
+       "blue",
+       "red",
+       "green",
+       "orange"
+      ],
+      "correctIndex": 1,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: blue"
+     }
+    ],
+    [
+     {
+      "id": "css-2-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementin məzmun (content) sahəsinin eni neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 340px;\n  padding: 5px;\n  border: 2px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "326",
+       "336",
+       "306",
+       "330",
+       "340"
+      ],
+      "correctIndex": 0,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 326"
+     },
+     {
+      "id": "css-2-i-q4-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir?",
+      "code": ".valideyn { width: 600px; }\n.usaq {\n  box-sizing: content-box;\n  width: 80%;\n  padding: 0 30px;\n}",
+      "lang": "css",
+      "options": [
+       "540",
+       "510",
+       "600",
+       "480",
+       "570"
+      ],
+      "correctIndex": 0,
+      "explanation": "box-sizing: border-box olduqda padding enin içinə daxil edilir. Düzgün cavab: 540"
+     },
+     {
+      "id": "css-2-i-q4-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".valideyn { width: 500px; }\n.usaq {\n  box-sizing: content-box;\n  width: 50%;\n  padding: 0 10px;\n}",
+      "lang": "css",
+      "answer": "270",
+      "explanation": "Düzgün cavab: 270"
+     },
+     {
+      "id": "css-2-i-q4-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Pəncərənin eni 1024px olanda abzasın rəngi nə olacaq?",
+      "code": "p { color: black; }\n@media (max-width: 768px) {\n  p { color: red; }\n}\n@media (min-width: 992px) {\n  p { color: blue; }\n}\n@media (max-width: 1200px) {\n  p { color: green; }\n}",
+      "lang": "css",
+      "options": [
+       "black",
+       "green",
+       "red",
+       "white",
+       "blue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Spesifiklik eyni olduqda, şərti ödənən qaydalardan ən sonra yazılanı tətbiq olunur. min-width: X — en ≥ X, max-width: X — en ≤ X. Düzgün cavab: green"
+     },
+     {
+      "id": "css-2-i-q4-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementin məzmun (content) sahəsinin eni neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 260px;\n  padding: 20px;\n  border: 4px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "220",
+       "212",
+       "260",
+       "172",
+       "252"
+      ],
+      "correctIndex": 1,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 212"
+     },
+     {
+      "id": "css-2-i-q4-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".valideyn { width: 500px; }\n.usaq {\n  box-sizing: border-box;\n  width: 80%;\n  padding: 0 30px;\n}",
+      "lang": "css",
+      "answer": "400",
+      "explanation": "Düzgün cavab: 400"
+     },
+     {
+      "id": "css-2-i-q4-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 20px; }\n.valideyn { font-size: 2em; }\n.usaq { font-size: 1.25em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "25px",
+       "20px",
+       "40px",
+       "45px",
+       "50px"
+      ],
+      "correctIndex": 4,
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 50px"
+     },
+     {
+      "id": "css-2-i-q4-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir?",
+      "code": ".valideyn { width: 600px; }\n.usaq {\n  box-sizing: border-box;\n  width: 50%;\n  padding: 0 10px;\n}",
+      "lang": "css",
+      "options": [
+       "600",
+       "320",
+       "300",
+       "290",
+       "310"
+      ],
+      "correctIndex": 2,
+      "explanation": "box-sizing: border-box olduqda padding enin içinə daxil edilir. Düzgün cavab: 300"
+     },
+     {
+      "id": "css-2-i-q4-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Elementin məzmun (content) sahəsinin eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 280px;\n  padding: 8px;\n  border: 1px solid black;\n  margin: 0px;\n}",
+      "lang": "css",
+      "answer": "262",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 262"
+     },
+     {
+      "id": "css-2-i-q4-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Flex elementlərinin növbəti sətrə keçməsinə icazə verən xassə hansıdır?",
+      "options": [
+       "flex-break: auto",
+       "wrap: true",
+       "flex-flow: break",
+       "flex-wrap: wrap",
+       "display: wrap"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: flex-wrap: wrap"
+     },
+     {
+      "id": "css-2-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\ndiv.box p { color: red; }\n.big { color: blue; }\n#msg.note { color: green; }\n.box .note { color: orange; }",
+      "lang": "css",
+      "options": [
+       "blue",
+       "orange",
+       "red",
+       "green",
+       "purple"
+      ],
+      "correctIndex": 3,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: green"
+     },
+     {
+      "id": "css-2-i-q4-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 10px; }\n.valideyn { font-size: 1.5em; }\n.usaq { font-size: 0.75rem; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "11.25px",
+       "15px",
+       "12px",
+       "17.5px",
+       "7.5px"
+      ],
+      "correctIndex": 4,
+      "explanation": "rem həmişə kök (html) elementin şrift ölçüsünə nisbətən hesablanır. Düzgün cavab: 7.5px"
+     },
+     {
+      "id": "css-2-i-q4-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".valideyn { width: 900px; }\n.usaq {\n  box-sizing: content-box;\n  width: 60%;\n  padding: 0 30px;\n}",
+      "lang": "css",
+      "answer": "600",
+      "explanation": "Düzgün cavab: 600"
+     },
+     {
+      "id": "css-2-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Pəncərənin eni 480px olanda abzasın rəngi nə olacaq?",
+      "code": "p { color: black; }\n@media (max-width: 600px) {\n  p { color: red; }\n}\n@media (min-width: 992px) {\n  p { color: blue; }\n}\n@media (max-width: 1200px) {\n  p { color: green; }\n}",
+      "lang": "css",
+      "options": [
+       "black",
+       "red",
+       "white",
+       "green",
+       "blue"
+      ],
+      "correctIndex": 3,
+      "explanation": "Spesifiklik eyni olduqda, şərti ödənən qaydalardan ən sonra yazılanı tətbiq olunur. min-width: X — en ≥ X, max-width: X — en ≤ X. Düzgün cavab: green"
+     },
+     {
+      "id": "css-2-i-q4-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 240px;\n  padding: 15px;\n  border: 3px solid black;\n  margin: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "250",
+       "296",
+       "240",
+       "260",
+       "276"
+      ],
+      "correctIndex": 3,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 260"
+     },
+     {
+      "id": "css-2-i-q4-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 20px; }\n.valideyn { font-size: 0.75em; }\n.usaq { font-size: 1.25em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "20px",
+       "15px",
+       "25px",
+       "45px",
+       "18.75px"
+      ],
+      "correctIndex": 4,
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 18.75px"
+     },
+     {
+      "id": "css-2-i-q4-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Selektorun spesifikliyini a-b-c formatında yazın (a — id-lər, b — siniflər/atributlar/psevdo-siniflər, c — elementlər/psevdo-elementlər). Məsələn: 0-1-2",
+      "code": "[type=\"text\"] a.aktiv",
+      "lang": "css",
+      "answer": "0-2-1",
+      "explanation": "Hər hissə ayrıca sayılır; :where() 0 verir, :is() və :not() arqumentinin spesifikliyini alır. Düzgün cavab: 0-2-1"
+     },
+     {
+      "id": "css-2-i-q4-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementin kölgəsini hansı xassə təyin edir?",
+      "options": [
+       "box-shadow",
+       "border-shadow",
+       "drop-box",
+       "element-shadow",
+       "shadow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: box-shadow"
+     },
+     {
+      "id": "css-2-i-q4-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Pəncərənin eni 1024px olanda abzasın rəngi nə olacaq?",
+      "code": "p { color: black; }\n@media (max-width: 480px) {\n  p { color: red; }\n}\n@media (max-width: 600px) {\n  p { color: blue; }\n}\n@media (min-width: 768px) {\n  p { color: green; }\n}",
+      "lang": "css",
+      "options": [
+       "white",
+       "black",
+       "green",
+       "blue",
+       "red"
+      ],
+      "correctIndex": 2,
+      "explanation": "Spesifiklik eyni olduqda, şərti ödənən qaydalardan ən sonra yazılanı tətbiq olunur. min-width: X — en ≥ X, max-width: X — en ≤ X. Düzgün cavab: green"
+     },
+     {
+      "id": "css-2-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "object-fit: cover şəkil üçün nə edir?",
+      "options": [
+       "şəkli gizlədir",
+       "şəkli nisbətsiz uzadır",
+       "şəklin ölçüsünü dəyişmir",
+       "şəkli nisbətini saxlayaraq bloku tam doldurur, artıq hissəsi kəsilir",
+       "şəkli bloka sığdırıb boş yer saxlayır"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: şəkli nisbətini saxlayaraq bloku tam doldurur, artıq hissəsi kəsilir"
+     }
+    ],
+    [
+     {
+      "id": "css-2-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\ndiv > p { color: red; }\np.note { color: blue; }\n.big { color: green; }",
+      "lang": "css",
+      "options": [
+       "orange",
+       "purple",
+       "green",
+       "red",
+       "blue"
+      ],
+      "correctIndex": 4,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: blue"
+     },
+     {
+      "id": "css-2-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\n.note { color: red; }\n.box > #msg { color: blue; }\np.note { color: green; }",
+      "lang": "css",
+      "options": [
+       "green",
+       "red",
+       "purple",
+       "orange",
+       "blue"
+      ],
+      "correctIndex": 4,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: blue"
+     },
+     {
+      "id": "css-2-i-q5-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Selektorun spesifikliyini a-b-c formatında yazın (a — id-lər, b — siniflər/atributlar/psevdo-siniflər, c — elementlər/psevdo-elementlər). Məsələn: 0-1-2",
+      "code": "nav#logo[href^=\"https\"]",
+      "lang": "css",
+      "answer": "1-1-1",
+      "explanation": "Hər hissə ayrıca sayılır; :where() 0 verir, :is() və :not() arqumentinin spesifikliyini alır. Düzgün cavab: 1-1-1"
+     },
+     {
+      "id": "css-2-i-q5-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 20px; }\n.valideyn { font-size: 2em; }\n.usaq { font-size: 1.5em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "60px",
+       "40px",
+       "24px",
+       "30px",
+       "50px"
+      ],
+      "correctIndex": 0,
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 60px"
+     },
+     {
+      "id": "css-2-i-q5-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 10px; }\n.valideyn { font-size: 0.75em; }\n.usaq { font-size: 2rem; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "15px",
+       "30px",
+       "20px",
+       "7.5px",
+       "32px"
+      ],
+      "correctIndex": 2,
+      "explanation": "rem həmişə kök (html) elementin şrift ölçüsünə nisbətən hesablanır. Düzgün cavab: 20px"
+     },
+     {
+      "id": "css-2-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Pəncərənin eni 768px olanda abzasın rəngi nə olacaq?",
+      "code": "p { color: black; }\n@media (min-width: 480px) {\n  p { color: red; }\n}\n@media (min-width: 768px) {\n  p { color: blue; }\n}\n@media (min-width: 1200px) {\n  p { color: green; }\n}",
+      "lang": "css",
+      "options": [
+       "green",
+       "white",
+       "blue",
+       "red",
+       "black"
+      ],
+      "correctIndex": 2,
+      "explanation": "Spesifiklik eyni olduqda, şərti ödənən qaydalardan ən sonra yazılanı tətbiq olunur. min-width: X — en ≥ X, max-width: X — en ≤ X. Düzgün cavab: blue"
+     },
+     {
+      "id": "css-2-i-q5-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Pəncərənin eni 1280px olanda abzasın rəngi nə olacaq?",
+      "code": "p { color: black; }\n@media (min-width: 480px) {\n  p { color: red; }\n}\n@media (min-width: 768px) {\n  p { color: blue; }\n}\n@media (min-width: 992px) {\n  p { color: green; }\n}",
+      "lang": "css",
+      "options": [
+       "red",
+       "green",
+       "white",
+       "blue",
+       "black"
+      ],
+      "correctIndex": 1,
+      "explanation": "Spesifiklik eyni olduqda, şərti ödənən qaydalardan ən sonra yazılanı tətbiq olunur. min-width: X — en ≥ X, max-width: X — en ≤ X. Düzgün cavab: green"
+     },
+     {
+      "id": "css-2-i-q5-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementi pəncərənin hündürlüyünün tam ölçüsündə etmək üçün nə yazılır?",
+      "options": [
+       "height: screen;",
+       "height: 100vh;",
+       "height: 100%vw;",
+       "height: full;",
+       "height: 100vw;"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: height: 100vh;"
+     },
+     {
+      "id": "css-2-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir?",
+      "code": ".valideyn { width: 1000px; }\n.usaq {\n  box-sizing: border-box;\n  width: 80%;\n  padding: 0 10px;\n}",
+      "lang": "css",
+      "options": [
+       "810",
+       "800",
+       "820",
+       "790",
+       "1000"
+      ],
+      "correctIndex": 1,
+      "explanation": "box-sizing: border-box olduqda padding enin içinə daxil edilir. Düzgün cavab: 800"
+     },
+     {
+      "id": "css-2-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir?",
+      "code": ".valideyn { width: 600px; }\n.usaq {\n  box-sizing: border-box;\n  width: 60%;\n  padding: 0 20px;\n}",
+      "lang": "css",
+      "options": [
+       "360",
+       "340",
+       "380",
+       "400",
+       "600"
+      ],
+      "correctIndex": 0,
+      "explanation": "box-sizing: border-box olduqda padding enin içinə daxil edilir. Düzgün cavab: 360"
+     },
+     {
+      "id": "css-2-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\n.box > #msg { color: red; }\ndiv > p { color: blue; }\n[class~=\"note\"] { color: green; }",
+      "lang": "css",
+      "options": [
+       "orange",
+       "blue",
+       "red",
+       "purple",
+       "green"
+      ],
+      "correctIndex": 2,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: red"
+     },
+     {
+      "id": "css-2-i-q5-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Element məzmunu sığmayanda sürüşdürmə zolağı əlavə edən xassə hansıdır?",
+      "options": [
+       "overflow: auto",
+       "overflow: visible",
+       "scroll: yes",
+       "display: scroll",
+       "content: auto"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: overflow: auto"
+     },
+     {
+      "id": "css-2-i-q5-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin görünən eni (padding daxil) neçə pikseldir?",
+      "code": ".valideyn { width: 800px; }\n.usaq {\n  box-sizing: border-box;\n  width: 80%;\n  padding: 0 10px;\n}",
+      "lang": "css",
+      "options": [
+       "640",
+       "650",
+       "800",
+       "660",
+       "630"
+      ],
+      "correctIndex": 0,
+      "explanation": "box-sizing: border-box olduqda padding enin içinə daxil edilir. Düzgün cavab: 640"
+     },
+     {
+      "id": "css-2-i-q5-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 20px; }\n.valideyn { font-size: 0.75em; }\n.usaq { font-size: 0.5em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "7.5",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 7.5"
+     },
+     {
+      "id": "css-2-i-q5-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir?",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 380px;\n  padding: 12px;\n  border: 3px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "400",
+       "420",
+       "380",
+       "450",
+       "410"
+      ],
+      "correctIndex": 1,
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 420"
+     },
+     {
+      "id": "css-2-i-q5-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir?",
+      "code": "html { font-size: 10px; }\n.valideyn { font-size: 1.5em; }\n.usaq { font-size: 1.25rem; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "options": [
+       "15px",
+       "18.75px",
+       "12.5px",
+       "20px",
+       "22.5px"
+      ],
+      "correctIndex": 2,
+      "explanation": "rem həmişə kök (html) elementin şrift ölçüsünə nisbətən hesablanır. Düzgün cavab: 12.5px"
+     },
+     {
+      "id": "css-2-i-q5-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Selektorun spesifikliyini a-b-c formatında yazın (a — id-lər, b — siniflər/atributlar/psevdo-siniflər, c — elementlər/psevdo-elementlər). Məsələn: 0-1-2",
+      "code": "input.aktiv > #menu.btn.menu",
+      "lang": "css",
+      "answer": "1-3-1",
+      "explanation": "Hər hissə ayrıca sayılır; :where() 0 verir, :is() və :not() arqumentinin spesifikliyini alır. Düzgün cavab: 1-3-1"
+     },
+     {
+      "id": "css-2-i-q5-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "CSS dəyişəninin dəyəri necə istifadə olunur?",
+      "options": [
+       "$esas-reng",
+       "get(--esas-reng)",
+       "@esas-reng",
+       "var(--esas-reng)",
+       "--esas-reng()"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: var(--esas-reng)"
+     },
+     {
+      "id": "css-2-i-q5-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Selektorun spesifikliyini a-b-c formatında yazın (a — id-lər, b — siniflər/atributlar/psevdo-siniflər, c — elementlər/psevdo-elementlər). Məsələn: 0-1-2",
+      "code": ".kart:nth-child(2) #menu.qutu.menu",
+      "lang": "css",
+      "answer": "1-4-0",
+      "explanation": "Hər hissə ayrıca sayılır; :where() 0 verir, :is() və :not() arqumentinin spesifikliyini alır. Düzgün cavab: 1-4-0"
+     },
+     {
+      "id": "css-2-i-q5-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Elementin ekranda tutduğu ümumi en (margin daxil) neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".kart {\n  box-sizing: border-box;\n  width: 400px;\n  padding: 15px;\n  border: 5px solid black;\n  margin: 20px;\n}",
+      "lang": "css",
+      "answer": "440",
+      "explanation": "content-box-da width yalnız məzmunun enidir; border-box-da isə width padding və border-i də əhatə edir. Düzgün cavab: 440"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "css-2-a-q1-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "2-ci sütunun eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".setka {\n  display: grid;\n  width: 660px;\n  grid-template-columns: 200px 3fr 2fr;\n  column-gap: 30px;\n}",
+      "lang": "css",
+      "answer": "240",
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 240"
+     },
+     {
+      "id": "css-2-a-q1-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".birinci { display: block; margin-bottom: 15px; }\n.ikinci { display: block; margin-top: 10px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "answer": "15",
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 15"
+     },
+     {
+      "id": "css-2-a-q1-03",
+      "level": "advanced",
+      "type": "single",
+      "text": ".i1 elementinin eni neçə piksel olacaq? (padding, border yoxdur)",
+      "code": ".konteyner {\n  display: flex;\n  width: 250px;\n  gap: 0px;\n}\n.i1 { flex: 2 0 80px; }\n.i2 { flex: 0 0 80px; }",
+      "lang": "css",
+      "options": [
+       "125",
+       "170",
+       "80",
+       "175",
+       "260"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 170"
+     },
+     {
+      "id": "css-2-a-q1-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\n[class~=\"note\"] { color: red; }\n#msg.note { color: blue; }\ndiv > p { color: green; }",
+      "lang": "css",
+      "options": [
+       "red",
+       "purple",
+       "orange",
+       "blue",
+       "green"
+      ],
+      "correctIndex": 3,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: blue"
+     },
+     {
+      "id": "css-2-a-q1-05",
+      "level": "advanced",
+      "type": "single",
+      "text": ".i1 elementinin eni neçə piksel olacaq? (padding, border yoxdur)",
+      "code": ".konteyner {\n  display: flex;\n  width: 260px;\n  gap: 0px;\n}\n.i1 { flex: 2 0 100px; }\n.i2 { flex: 2 0 100px; }",
+      "lang": "css",
+      "options": [
+       "135",
+       "130",
+       "120",
+       "220",
+       "100"
+      ],
+      "correctIndex": 1,
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 130"
+     },
+     {
+      "id": "css-2-a-q1-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\n#msg.note { color: red; }\ndiv.box p { color: blue; }\n.note { color: green !important; }\ndiv p { color: orange; }",
+      "lang": "css",
+      "options": [
+       "green",
+       "blue",
+       "orange",
+       "red",
+       "purple"
+      ],
+      "correctIndex": 0,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: green"
+     },
+     {
+      "id": "css-2-a-q1-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".birinci { display: block; margin-bottom: 15px; }\n.ikinci { display: block; margin-top: 20px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "answer": "20",
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 20"
+     },
+     {
+      "id": "css-2-a-q1-08",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 16px; }\n.valideyn { font-size: 2em; }\n.usaq { font-size: 0.75em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "24",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 24"
+     },
+     {
+      "id": "css-2-a-q1-09",
+      "level": "advanced",
+      "type": "single",
+      "text": ":has() psevdo-sinfi nə edir?",
+      "options": [
+       "müəyyən elementi ehtiva edən valideyni (və ya elementi) seçir",
+       "yalnız birbaşa övladı seçir",
+       "fokusdakı elementi seçir",
+       "boş elementləri seçir",
+       "ilk elementi seçir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: müəyyən elementi ehtiva edən valideyni (və ya elementi) seçir"
+     },
+     {
+      "id": "css-2-a-q1-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir?",
+      "code": ".birinci { display: block; margin-bottom: 40px; }\n.ikinci { display: block; margin-top: 15px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "options": [
+       "40",
+       "25",
+       "27",
+       "15",
+       "55"
+      ],
+      "correctIndex": 0,
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 40"
+     },
+     {
+      "id": "css-2-a-q1-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Elementin en və hündürlük nisbətini təyin edən xassənin adı nədir?",
+      "answer": "aspect-ratio",
+      "explanation": "Düzgün cavab: aspect-ratio"
+     },
+     {
+      "id": "css-2-a-q1-12",
+      "level": "advanced",
+      "type": "open",
+      "text": ".i2 elementinin eni neçə piksel olacaq? (padding, border yoxdur) (yalnız ədədi yazın)",
+      "code": ".konteyner {\n  display: flex;\n  width: 430px;\n  gap: 0px;\n}\n.i1 { flex: 2 0 80px; }\n.i2 { flex: 3 0 50px; }",
+      "lang": "css",
+      "answer": "230",
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 230"
+     },
+     {
+      "id": "css-2-a-q1-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "prefers-reduced-motion media sorğusu nə üçün istifadə olunur?",
+      "options": [
+       "çap rejimi üçün",
+       "ekran ölçüsünü yoxlamaq üçün",
+       "istifadəçi hərəkətin azaldılmasını seçibsə animasiyaları azaltmaq üçün",
+       "yavaş internet üçün",
+       "qaranlıq rejimi yoxlamaq üçün"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: istifadəçi hərəkətin azaldılmasını seçibsə animasiyaları azaltmaq üçün"
+     },
+     {
+      "id": "css-2-a-q1-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Selektorun spesifikliyini a-b-c formatında yazın (a — id-lər, b — siniflər/atributlar/psevdo-siniflər, c — elementlər/psevdo-elementlər). Məsələn: 0-1-2",
+      "code": "#esas.menu > ul#form.btn.kart[disabled] > a.menu",
+      "lang": "css",
+      "answer": "2-5-2",
+      "explanation": "Hər hissə ayrıca sayılır; :where() 0 verir, :is() və :not() arqumentinin spesifikliyini alır. Düzgün cavab: 2-5-2"
+     },
+     {
+      "id": "css-2-a-q1-15",
+      "level": "advanced",
+      "type": "single",
+      "text": ".usaq elementinin eni neçə pikseldir?",
+      "code": ".valideyn { width: 1000px; }\n.usaq { width: calc(25% - 3 * 60px); }",
+      "lang": "css",
+      "options": [
+       "190",
+       "820",
+       "70",
+       "130",
+       "205"
+      ],
+      "correctIndex": 2,
+      "explanation": "Faiz valideynin eninə nisbətən hesablanır, sonra çıxma aparılır. Düzgün cavab: 70"
+     },
+     {
+      "id": "css-2-a-q1-16",
+      "level": "advanced",
+      "type": "single",
+      "text": ".usaq elementinin eni neçə pikseldir?",
+      "code": ".valideyn { width: 500px; }\n.usaq { width: calc(75% - 3 * 20px); }",
+      "lang": "css",
+      "options": [
+       "440",
+       "355",
+       "335",
+       "315",
+       "330"
+      ],
+      "correctIndex": 3,
+      "explanation": "Faiz valideynin eninə nisbətən hesablanır, sonra çıxma aparılır. Düzgün cavab: 315"
+     },
+     {
+      "id": "css-2-a-q1-17",
+      "level": "advanced",
+      "type": "open",
+      "text": ".i2 elementinin eni neçə piksel olacaq? (padding, border yoxdur) (yalnız ədədi yazın)",
+      "code": ".konteyner {\n  display: flex;\n  width: 370px;\n  gap: 10px;\n}\n.i1 { flex: 0 0 50px; }\n.i2 { flex: 1 0 100px; }",
+      "lang": "css",
+      "answer": "310",
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 310"
+     },
+     {
+      "id": "css-2-a-q1-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "3-cü sütunun eni neçə pikseldir?",
+      "code": ".setka {\n  display: grid;\n  width: 620px;\n  grid-template-columns: 100px 3fr 2fr;\n  column-gap: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "200",
+       "210",
+       "208",
+       "206",
+       "300"
+      ],
+      "correctIndex": 0,
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 200"
+     },
+     {
+      "id": "css-2-a-q1-19",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".valideyn { width: 400px; }\n.usaq { width: calc(100% - 3 * 40px); }",
+      "lang": "css",
+      "answer": "280",
+      "explanation": "Düzgün cavab: 280"
+     },
+     {
+      "id": "css-2-a-q1-20",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".valideyn { width: 500px; }\n.usaq { width: calc(25% - 2 * 20px); }",
+      "lang": "css",
+      "answer": "85",
+      "explanation": "Düzgün cavab: 85"
+     }
+    ],
+    [
+     {
+      "id": "css-2-a-q2-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir?",
+      "code": ".birinci { display: block; margin-bottom: 15px; }\n.ikinci { display: block; margin-top: 10px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "options": [
+       "5",
+       "25",
+       "10",
+       "12",
+       "15"
+      ],
+      "correctIndex": 4,
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 15"
+     },
+     {
+      "id": "css-2-a-q2-02",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".valideyn { width: 1000px; }\n.usaq { width: calc(75% - 2 * 60px); }",
+      "lang": "css",
+      "answer": "630",
+      "explanation": "Düzgün cavab: 630"
+     },
+     {
+      "id": "css-2-a-q2-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir?",
+      "code": ".birinci { display: block; margin-bottom: 40px; }\n.ikinci { display: block; margin-top: 25px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "options": [
+       "65",
+       "40",
+       "32",
+       "25",
+       "15"
+      ],
+      "correctIndex": 1,
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 40"
+     },
+     {
+      "id": "css-2-a-q2-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".birinci { display: block; margin-bottom: 25px; }\n.ikinci { display: block; margin-top: 15px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "answer": "25",
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 25"
+     },
+     {
+      "id": "css-2-a-q2-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "2-ci sütunun eni neçə pikseldir?",
+      "code": ".setka {\n  display: grid;\n  width: 710px;\n  grid-template-columns: 150px 2fr 3fr;\n  column-gap: 30px;\n}",
+      "lang": "css",
+      "options": [
+       "236",
+       "200",
+       "300",
+       "230",
+       "224"
+      ],
+      "correctIndex": 1,
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 200"
+     },
+     {
+      "id": "css-2-a-q2-06",
+      "level": "advanced",
+      "type": "single",
+      "text": ".i3 elementinin eni neçə piksel olacaq? (padding, border yoxdur)",
+      "code": ".konteyner {\n  display: flex;\n  width: 510px;\n  gap: 0px;\n}\n.i1 { flex: 2 0 80px; }\n.i2 { flex: 0 0 50px; }\n.i3 { flex: 1 0 80px; }",
+      "lang": "css",
+      "options": [
+       "180",
+       "80",
+       "380",
+       "185",
+       "170"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 180"
+     },
+     {
+      "id": "css-2-a-q2-07",
+      "level": "advanced",
+      "type": "open",
+      "text": ".i2 elementinin eni neçə piksel olacaq? (padding, border yoxdur) (yalnız ədədi yazın)",
+      "code": ".konteyner {\n  display: flex;\n  width: 580px;\n  gap: 10px;\n}\n.i1 { flex: 0 0 120px; }\n.i2 { flex: 2 0 120px; }",
+      "lang": "css",
+      "answer": "450",
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 450"
+     },
+     {
+      "id": "css-2-a-q2-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Selektorun spesifikliyini a-b-c formatında yazın (a — id-lər, b — siniflər/atributlar/psevdo-siniflər, c — elementlər/psevdo-elementlər). Məsələn: 0-1-2",
+      "code": "input.kart",
+      "lang": "css",
+      "answer": "0-1-1",
+      "explanation": "Hər hissə ayrıca sayılır; :where() 0 verir, :is() və :not() arqumentinin spesifikliyini alır. Düzgün cavab: 0-1-1"
+     },
+     {
+      "id": "css-2-a-q2-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "2-ci sütunun eni neçə pikseldir?",
+      "code": ".setka {\n  display: grid;\n  width: 530px;\n  grid-template-columns: 150px 3fr 1fr;\n  column-gap: 30px;\n}",
+      "lang": "css",
+      "options": [
+       "318",
+       "240",
+       "270",
+       "80",
+       "285"
+      ],
+      "correctIndex": 1,
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 240"
+     },
+     {
+      "id": "css-2-a-q2-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "will-change xassəsinin məqsədi nədir?",
+      "options": [
+       "animasiyanı söndürmək",
+       "xassəni dəyişməz etmək",
+       "elementi gizlətmək",
+       "brauzerə elementin hansı xassəsinin dəyişəcəyini əvvəlcədən bildirib optimallaşdırmaya imkan vermək",
+       "keşləməni söndürmək"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: brauzerə elementin hansı xassəsinin dəyişəcəyini əvvəlcədən bildirib optimallaşdırmaya imkan vermək"
+     },
+     {
+      "id": "css-2-a-q2-11",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 16px; }\n.valideyn { font-size: 1.125em; }\n.usaq { font-size: 1.5em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "27",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 27"
+     },
+     {
+      "id": "css-2-a-q2-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Selektorun spesifikliyini a-b-c formatında yazın (a — id-lər, b — siniflər/atributlar/psevdo-siniflər, c — elementlər/psevdo-elementlər). Məsələn: 0-1-2",
+      "code": "ul::first-line",
+      "lang": "css",
+      "answer": "0-0-2",
+      "explanation": "Hər hissə ayrıca sayılır; :where() 0 verir, :is() və :not() arqumentinin spesifikliyini alır. Düzgün cavab: 0-0-2"
+     },
+     {
+      "id": "css-2-a-q2-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kaskad qatları (@layer) haqqında hansı doğrudur?",
+      "options": [
+       "qatlar yalnız animasiyalar üçündür",
+       "sonra elan olunan qat əvvəlkilərdən üstündür, qatsız stillər isə qatlı stillərdən üstündür",
+       "qatlar spesifikliyi artırır",
+       "qatlar !important-ı söndürür",
+       "ilk elan olunan qat həmişə qalib gəlir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: sonra elan olunan qat əvvəlkilərdən üstündür, qatsız stillər isə qatlı stillərdən üstündür"
+     },
+     {
+      "id": "css-2-a-q2-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\np { color: red; }\n.note { color: blue; }\ndiv p { color: green; }",
+      "lang": "css",
+      "options": [
+       "purple",
+       "orange",
+       "blue",
+       "green",
+       "red"
+      ],
+      "correctIndex": 2,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: blue"
+     },
+     {
+      "id": "css-2-a-q2-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\np.small { color: red !important; }\n[class~=\"note\"] { color: blue; }\np .note { color: green !important; }\n#msg { color: orange; }",
+      "lang": "css",
+      "options": [
+       "purple",
+       "blue",
+       "red",
+       "green",
+       "orange"
+      ],
+      "correctIndex": 4,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: orange"
+     },
+     {
+      "id": "css-2-a-q2-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "2-ci sütunun eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".setka {\n  display: grid;\n  width: 1040px;\n  grid-template-columns: 200px 3fr 2fr;\n  column-gap: 20px;\n}",
+      "lang": "css",
+      "answer": "480",
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 480"
+     },
+     {
+      "id": "css-2-a-q2-17",
+      "level": "advanced",
+      "type": "single",
+      "text": ".usaq elementinin eni neçə pikseldir?",
+      "code": ".valideyn { width: 700px; }\n.usaq { width: calc(50% - 3 * 20px); }",
+      "lang": "css",
+      "options": [
+       "320",
+       "640",
+       "290",
+       "310",
+       "330"
+      ],
+      "correctIndex": 2,
+      "explanation": "Faiz valideynin eninə nisbətən hesablanır, sonra çıxma aparılır. Düzgün cavab: 290"
+     },
+     {
+      "id": "css-2-a-q2-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".birinci { display: block; margin-bottom: 20px; }\n.ikinci { display: block; margin-top: 25px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "answer": "25",
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 25"
+     },
+     {
+      "id": "css-2-a-q2-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "2-ci sütunun eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".setka {\n  display: grid;\n  width: 330px;\n  grid-template-columns: 150px 2fr 1fr;\n  column-gap: 30px;\n}",
+      "lang": "css",
+      "answer": "80",
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 80"
+     },
+     {
+      "id": "css-2-a-q2-20",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 20px; }\n.valideyn { font-size: 0.75em; }\n.usaq { font-size: 1.5em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "22.5",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 22.5"
+     }
+    ],
+    [
+     {
+      "id": "css-2-a-q3-01",
+      "level": "advanced",
+      "type": "single",
+      "text": ".i3 elementinin eni neçə piksel olacaq? (padding, border yoxdur)",
+      "code": ".konteyner {\n  display: flex;\n  width: 520px;\n  gap: 20px;\n}\n.i1 { flex: 2 0 80px; }\n.i2 { flex: 0 0 50px; }\n.i3 { flex: 3 0 80px; }",
+      "lang": "css",
+      "options": [
+       "262",
+       "170",
+       "80",
+       "242",
+       "890"
+      ],
+      "correctIndex": 3,
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 242"
+     },
+     {
+      "id": "css-2-a-q3-02",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 16px; }\n.valideyn { font-size: 1.125em; }\n.usaq { font-size: 0.75em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "13.5",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 13.5"
+     },
+     {
+      "id": "css-2-a-q3-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir?",
+      "code": ".birinci { display: block; margin-bottom: 25px; }\n.ikinci { display: block; margin-top: 15px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "options": [
+       "20",
+       "15",
+       "10",
+       "25",
+       "40"
+      ],
+      "correctIndex": 3,
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 25"
+     },
+     {
+      "id": "css-2-a-q3-04",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 16px; }\n.valideyn { font-size: 0.75em; }\n.usaq { font-size: 2em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "24",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 24"
+     },
+     {
+      "id": "css-2-a-q3-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".birinci { display: block; margin-bottom: 30px; }\n.ikinci { display: block; margin-top: 40px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "answer": "40",
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 40"
+     },
+     {
+      "id": "css-2-a-q3-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir?",
+      "code": ".birinci { display: block; margin-bottom: 15px; }\n.ikinci { display: block; margin-top: 25px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "options": [
+       "20",
+       "40",
+       "10",
+       "15",
+       "25"
+      ],
+      "correctIndex": 4,
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 25"
+     },
+     {
+      "id": "css-2-a-q3-07",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".valideyn { width: 700px; }\n.usaq { width: calc(75% - 2 * 60px); }",
+      "lang": "css",
+      "answer": "405",
+      "explanation": "Düzgün cavab: 405"
+     },
+     {
+      "id": "css-2-a-q3-08",
+      "level": "advanced",
+      "type": "open",
+      "text": ".i2 elementinin eni neçə piksel olacaq? (padding, border yoxdur) (yalnız ədədi yazın)",
+      "code": ".konteyner {\n  display: flex;\n  width: 520px;\n  gap: 0px;\n}\n.i1 { flex: 1 0 50px; }\n.i2 { flex: 0 0 100px; }\n.i3 { flex: 1 0 100px; }",
+      "lang": "css",
+      "answer": "100",
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 100"
+     },
+     {
+      "id": "css-2-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": ".i2 elementinin eni neçə piksel olacaq? (padding, border yoxdur) (yalnız ədədi yazın)",
+      "code": ".konteyner {\n  display: flex;\n  width: 330px;\n  gap: 10px;\n}\n.i1 { flex: 2 0 120px; }\n.i2 { flex: 2 0 80px; }",
+      "lang": "css",
+      "answer": "140",
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 140"
+     },
+     {
+      "id": "css-2-a-q3-10",
+      "level": "advanced",
+      "type": "single",
+      "text": ".usaq elementinin eni neçə pikseldir?",
+      "code": ".valideyn { width: 600px; }\n.usaq { width: calc(50% - 3 * 20px); }",
+      "lang": "css",
+      "options": [
+       "540",
+       "270",
+       "280",
+       "260",
+       "240"
+      ],
+      "correctIndex": 4,
+      "explanation": "Faiz valideynin eninə nisbətən hesablanır, sonra çıxma aparılır. Düzgün cavab: 240"
+     },
+     {
+      "id": "css-2-a-q3-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteynerin ölçüsünə görə şərt qoyan at-qayda hansıdır? (@ ilə yazın)",
+      "answer": "@container",
+      "explanation": "Düzgün cavab: @container"
+     },
+     {
+      "id": "css-2-a-q3-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Selektorun spesifikliyini a-b-c formatında yazın (a — id-lər, b — siniflər/atributlar/psevdo-siniflər, c — elementlər/psevdo-elementlər). Məsələn: 0-1-2",
+      "code": "#form.kart.kart span #esas.kart.kart",
+      "lang": "css",
+      "answer": "2-4-1",
+      "explanation": "Hər hissə ayrıca sayılır; :where() 0 verir, :is() və :not() arqumentinin spesifikliyini alır. Düzgün cavab: 2-4-1"
+     },
+     {
+      "id": "css-2-a-q3-13",
+      "level": "advanced",
+      "type": "single",
+      "text": ".usaq elementinin eni neçə pikseldir?",
+      "code": ".valideyn { width: 1000px; }\n.usaq { width: calc(25% - 3 * 20px); }",
+      "lang": "css",
+      "options": [
+       "230",
+       "940",
+       "235",
+       "210",
+       "190"
+      ],
+      "correctIndex": 4,
+      "explanation": "Faiz valideynin eninə nisbətən hesablanır, sonra çıxma aparılır. Düzgün cavab: 190"
+     },
+     {
+      "id": "css-2-a-q3-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner sorğusu (@container) media sorğusundan nə ilə fərqlənir?",
+      "options": [
+       "JavaScript tələb edir",
+       "yalnız rəngləri dəyişir",
+       "yalnız çap üçün işləyir",
+       "pəncərəyə deyil, valideyn konteynerin ölçüsünə görə şərt qoyur",
+       "fərq yoxdur"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: pəncərəyə deyil, valideyn konteynerin ölçüsünə görə şərt qoyur"
+     },
+     {
+      "id": "css-2-a-q3-15",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".valideyn { width: 800px; }\n.usaq { width: calc(75% - 2 * 60px); }",
+      "lang": "css",
+      "answer": "480",
+      "explanation": "Düzgün cavab: 480"
+     },
+     {
+      "id": "css-2-a-q3-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "2-ci sütunun eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".setka {\n  display: grid;\n  width: 430px;\n  grid-template-columns: 150px 2fr 1fr;\n  column-gap: 20px;\n}",
+      "lang": "css",
+      "answer": "160",
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 160"
+     },
+     {
+      "id": "css-2-a-q3-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "aspect-ratio: 16 / 9 nə edir?",
+      "options": [
+       "elementi 9 piksel kiçildir",
+       "elementi 16 sütuna bölür",
+       "şəkli 16 dəfə böyüdür",
+       "elementin en və hündürlük nisbətini 16:9 saxlayır",
+       "şriftin ölçüsünü dəyişir"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: elementin en və hündürlük nisbətini 16:9 saxlayır"
+     },
+     {
+      "id": "css-2-a-q3-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "2-ci sütunun eni neçə pikseldir?",
+      "code": ".setka {\n  display: grid;\n  width: 570px;\n  grid-template-columns: 150px 2fr 1fr;\n  column-gap: 30px;\n}",
+      "lang": "css",
+      "options": [
+       "270",
+       "240",
+       "285",
+       "120",
+       "280"
+      ],
+      "correctIndex": 1,
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 240"
+     },
+     {
+      "id": "css-2-a-q3-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\n#msg { color: red; }\n.box > #msg { color: blue; }\ndiv p { color: green; }",
+      "lang": "css",
+      "options": [
+       "green",
+       "purple",
+       "red",
+       "blue",
+       "orange"
+      ],
+      "correctIndex": 3,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: blue"
+     },
+     {
+      "id": "css-2-a-q3-20",
+      "level": "advanced",
+      "type": "single",
+      "text": ".i2 elementinin eni neçə piksel olacaq? (padding, border yoxdur)",
+      "code": ".konteyner {\n  display: flex;\n  width: 560px;\n  gap: 0px;\n}\n.i1 { flex: 0 0 80px; }\n.i2 { flex: 2 0 120px; }",
+      "lang": "css",
+      "options": [
+       "840",
+       "485",
+       "120",
+       "300",
+       "480"
+      ],
+      "correctIndex": 4,
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 480"
+     }
+    ],
+    [
+     {
+      "id": "css-2-a-q4-01",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 20px; }\n.valideyn { font-size: 0.75em; }\n.usaq { font-size: 2em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "30",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 30"
+     },
+     {
+      "id": "css-2-a-q4-02",
+      "level": "advanced",
+      "type": "single",
+      "text": ".usaq elementinin eni neçə pikseldir?",
+      "code": ".valideyn { width: 1000px; }\n.usaq { width: calc(25% - 2 * 100px); }",
+      "lang": "css",
+      "options": [
+       "-50",
+       "50",
+       "150",
+       "200",
+       "800"
+      ],
+      "correctIndex": 1,
+      "explanation": "Faiz valideynin eninə nisbətən hesablanır, sonra çıxma aparılır. Düzgün cavab: 50"
+     },
+     {
+      "id": "css-2-a-q4-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Selektorun spesifikliyini a-b-c formatında yazın (a — id-lər, b — siniflər/atributlar/psevdo-siniflər, c — elementlər/psevdo-elementlər). Məsələn: 0-1-2",
+      "code": "span input.menu.aktiv:nth-child(2)",
+      "lang": "css",
+      "answer": "0-3-2",
+      "explanation": "Hər hissə ayrıca sayılır; :where() 0 verir, :is() və :not() arqumentinin spesifikliyini alır. Düzgün cavab: 0-3-2"
+     },
+     {
+      "id": "css-2-a-q4-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir?",
+      "code": ".birinci { display: block; margin-bottom: 10px; }\n.ikinci { display: block; margin-top: 25px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "options": [
+       "17",
+       "10",
+       "25",
+       "15",
+       "35"
+      ],
+      "correctIndex": 2,
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 25"
+     },
+     {
+      "id": "css-2-a-q4-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Selektorun spesifikliyini a-b-c formatında yazın (a — id-lər, b — siniflər/atributlar/psevdo-siniflər, c — elementlər/psevdo-elementlər). Məsələn: 0-1-2",
+      "code": ".menu.menu > .menu:first-child > ul.btn",
+      "lang": "css",
+      "answer": "0-5-1",
+      "explanation": "Hər hissə ayrıca sayılır; :where() 0 verir, :is() və :not() arqumentinin spesifikliyini alır. Düzgün cavab: 0-5-1"
+     },
+     {
+      "id": "css-2-a-q4-06",
+      "level": "advanced",
+      "type": "open",
+      "text": ".i3 elementinin eni neçə piksel olacaq? (padding, border yoxdur) (yalnız ədədi yazın)",
+      "code": ".konteyner {\n  display: flex;\n  width: 340px;\n  gap: 0px;\n}\n.i1 { flex: 1 0 80px; }\n.i2 { flex: 1 0 120px; }\n.i3 { flex: 1 0 50px; }",
+      "lang": "css",
+      "answer": "80",
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 80"
+     },
+     {
+      "id": "css-2-a-q4-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "2-ci sütunun eni neçə pikseldir?",
+      "code": ".setka {\n  display: grid;\n  width: 500px;\n  grid-template-columns: 200px 1fr 2fr;\n  column-gap: 30px;\n}",
+      "lang": "css",
+      "options": [
+       "160",
+       "100",
+       "125",
+       "110",
+       "80"
+      ],
+      "correctIndex": 4,
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 80"
+     },
+     {
+      "id": "css-2-a-q4-08",
+      "level": "advanced",
+      "type": "open",
+      "text": ".i1 elementinin eni neçə piksel olacaq? (padding, border yoxdur) (yalnız ədədi yazın)",
+      "code": ".konteyner {\n  display: flex;\n  width: 290px;\n  gap: 20px;\n}\n.i1 { flex: 0 0 100px; }\n.i2 { flex: 2 0 50px; }",
+      "lang": "css",
+      "answer": "100",
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 100"
+     },
+     {
+      "id": "css-2-a-q4-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".birinci { display: block; margin-bottom: 30px; }\n.ikinci { display: block; margin-top: 10px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "answer": "30",
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 30"
+     },
+     {
+      "id": "css-2-a-q4-10",
+      "level": "advanced",
+      "type": "single",
+      "text": ".i3 elementinin eni neçə piksel olacaq? (padding, border yoxdur)",
+      "code": ".konteyner {\n  display: flex;\n  width: 580px;\n  gap: 10px;\n}\n.i1 { flex: 2 0 100px; }\n.i2 { flex: 3 0 80px; }\n.i3 { flex: 1 0 50px; }",
+      "lang": "css",
+      "options": [
+       "105",
+       "380",
+       "50",
+       "160",
+       "115"
+      ],
+      "correctIndex": 0,
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 105"
+     },
+     {
+      "id": "css-2-a-q4-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "3-cü sütunun eni neçə pikseldir?",
+      "code": ".setka {\n  display: grid;\n  width: 360px;\n  grid-template-columns: 100px 1fr 2fr;\n  column-gap: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "173",
+       "170",
+       "180",
+       "160",
+       "80"
+      ],
+      "correctIndex": 3,
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 160"
+     },
+     {
+      "id": "css-2-a-q4-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "3-cü sütunun eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".setka {\n  display: grid;\n  width: 780px;\n  grid-template-columns: 200px 1fr 3fr;\n  column-gap: 10px;\n}",
+      "lang": "css",
+      "answer": "420",
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 420"
+     },
+     {
+      "id": "css-2-a-q4-13",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".valideyn { width: 1000px; }\n.usaq { width: calc(25% - 2 * 100px); }",
+      "lang": "css",
+      "answer": "50",
+      "explanation": "Düzgün cavab: 50"
+     },
+     {
+      "id": "css-2-a-q4-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\np.small { color: red; }\np.note { color: blue; }\nspan { color: green; }",
+      "lang": "css",
+      "options": [
+       "orange",
+       "red",
+       "blue",
+       "green",
+       "purple"
+      ],
+      "correctIndex": 2,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: blue"
+     },
+     {
+      "id": "css-2-a-q4-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "2-ci sütunun eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".setka {\n  display: grid;\n  width: 420px;\n  grid-template-columns: 100px 2fr 3fr;\n  column-gap: 10px;\n}",
+      "lang": "css",
+      "answer": "120",
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 120"
+     },
+     {
+      "id": "css-2-a-q4-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "subgrid dəyəri nə imkan verir?",
+      "options": [
+       "grid-i flex-ə çevirməyə",
+       "grid-i gizlətməyə",
+       "grid sütunlarını avtomatik silməyə",
+       "daxili grid-in valideyn grid-in sətir/sütun xətlərini istifadə etməsinə",
+       "grid elementlərini animasiya etməyə"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: daxili grid-in valideyn grid-in sətir/sütun xətlərini istifadə etməsinə"
+     },
+     {
+      "id": "css-2-a-q4-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".birinci { display: block; margin-bottom: 15px; }\n.ikinci { display: block; margin-top: 30px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "answer": "30",
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 30"
+     },
+     {
+      "id": "css-2-a-q4-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "contain: layout xassəsinin məqsədi nədir?",
+      "options": [
+       "elementə kölgə əlavə etmək",
+       "elementin ölçüsünü sabitləmək",
+       "elementi gizlətmək",
+       "elementi grid konteyneri etmək",
+       "elementin daxili düzülüşünün xaricə təsirini təcrid edib performansı artırmaq"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: elementin daxili düzülüşünün xaricə təsirini təcrid edib performansı artırmaq"
+     },
+     {
+      "id": "css-2-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": ".i1 elementinin eni neçə piksel olacaq? (padding, border yoxdur)",
+      "code": ".konteyner {\n  display: flex;\n  width: 550px;\n  gap: 0px;\n}\n.i1 { flex: 2 0 100px; }\n.i2 { flex: 0 0 120px; }",
+      "lang": "css",
+      "options": [
+       "435",
+       "100",
+       "760",
+       "265",
+       "430"
+      ],
+      "correctIndex": 4,
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 430"
+     },
+     {
+      "id": "css-2-a-q4-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\n#msg.note { color: red; }\n.box > #msg { color: blue; }\n.box .note { color: green !important; }",
+      "lang": "css",
+      "options": [
+       "blue",
+       "green",
+       "purple",
+       "red",
+       "orange"
+      ],
+      "correctIndex": 1,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: green"
+     }
+    ],
+    [
+     {
+      "id": "css-2-a-q5-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "3-cü sütunun eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".setka {\n  display: grid;\n  width: 880px;\n  grid-template-columns: 200px 3fr 1fr;\n  column-gap: 20px;\n}",
+      "lang": "css",
+      "answer": "160",
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 160"
+     },
+     {
+      "id": "css-2-a-q5-02",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 16px; }\n.valideyn { font-size: 1.125em; }\n.usaq { font-size: 1.25em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "22.5",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 22.5"
+     },
+     {
+      "id": "css-2-a-q5-03",
+      "level": "advanced",
+      "type": "single",
+      "text": ".i3 elementinin eni neçə piksel olacaq? (padding, border yoxdur)",
+      "code": ".konteyner {\n  display: flex;\n  width: 370px;\n  gap: 10px;\n}\n.i1 { flex: 0 0 120px; }\n.i2 { flex: 2 0 120px; }\n.i3 { flex: 1 0 50px; }",
+      "lang": "css",
+      "options": [
+       "60",
+       "110",
+       "70",
+       "50",
+       "80"
+      ],
+      "correctIndex": 2,
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 70"
+     },
+     {
+      "id": "css-2-a-q5-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "prefers-color-scheme: dark nəyi yoxlayır?",
+      "options": [
+       "istifadəçinin sistemdə qaranlıq mövzunu seçib-seçmədiyini",
+       "gecə saatını",
+       "brauzerin versiyasını",
+       "printerin rəngini",
+       "ekranın parlaqlığını"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: istifadəçinin sistemdə qaranlıq mövzunu seçib-seçmədiyini"
+     },
+     {
+      "id": "css-2-a-q5-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".birinci { display: block; margin-bottom: 25px; }\n.ikinci { display: block; margin-top: 40px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "answer": "40",
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 40"
+     },
+     {
+      "id": "css-2-a-q5-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir?",
+      "code": ".birinci { display: block; margin-bottom: 25px; }\n.ikinci { display: block; margin-top: 30px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "options": [
+       "55",
+       "27",
+       "25",
+       "5",
+       "30"
+      ],
+      "correctIndex": 4,
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 30"
+     },
+     {
+      "id": "css-2-a-q5-07",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".valideyn { width: 800px; }\n.usaq { width: calc(50% - 2 * 100px); }",
+      "lang": "css",
+      "answer": "200",
+      "explanation": "Düzgün cavab: 200"
+     },
+     {
+      "id": "css-2-a-q5-08",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin şrift ölçüsü neçə pikseldir? (yalnız ədədi yazın)",
+      "code": "html { font-size: 16px; }\n.valideyn { font-size: 2em; }\n.usaq { font-size: 0.5em; }\n\n/* <div class=\"valideyn\"><span class=\"usaq\">Mətn</span></div> */",
+      "lang": "css",
+      "answer": "16",
+      "explanation": "em valideyn elementin şrift ölçüsünə nisbətən hesablanır; iç-içə em-lər bir-birinə vurulur. Düzgün cavab: 16"
+     },
+     {
+      "id": "css-2-a-q5-09",
+      "level": "advanced",
+      "type": "open",
+      "text": ".i3 elementinin eni neçə piksel olacaq? (padding, border yoxdur) (yalnız ədədi yazın)",
+      "code": ".konteyner {\n  display: flex;\n  width: 590px;\n  gap: 0px;\n}\n.i1 { flex: 0 0 80px; }\n.i2 { flex: 1 0 50px; }\n.i3 { flex: 2 0 100px; }",
+      "lang": "css",
+      "answer": "340",
+      "explanation": "Boş yer = konteyner eni − bazis enlərin cəmi − boşluqlar; bu yer flex-grow nisbətində paylanır. Düzgün cavab: 340"
+     },
+     {
+      "id": "css-2-a-q5-10",
+      "level": "advanced",
+      "type": "single",
+      "text": ".usaq elementinin eni neçə pikseldir?",
+      "code": ".valideyn { width: 1100px; }\n.usaq { width: calc(25% - 2 * 100px); }",
+      "lang": "css",
+      "options": [
+       "-25",
+       "900",
+       "225",
+       "175",
+       "75"
+      ],
+      "correctIndex": 4,
+      "explanation": "Faiz valideynin eninə nisbətən hesablanır, sonra çıxma aparılır. Düzgün cavab: 75"
+     },
+     {
+      "id": "css-2-a-q5-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "«Salam» mətni hansı rəngdə görünəcək?",
+      "code": "/* HTML:\n<div class=\"box\">\n  <p id=\"msg\" class=\"note big\">Salam</p>\n</div>\n*/\n\np { color: red; }\n.box .note { color: blue; }\n#msg.note { color: green !important; }",
+      "lang": "css",
+      "options": [
+       "purple",
+       "green",
+       "red",
+       "blue",
+       "orange"
+      ],
+      "correctIndex": 1,
+      "explanation": "Əvvəlcə !important, sonra spesifiklik, bərabər olduqda isə sonra yazılan qayda qalib gəlir. Elementə uyğun gəlməyən selektorlar nəzərə alınmır. Düzgün cavab: green"
+     },
+     {
+      "id": "css-2-a-q5-12",
+      "level": "advanced",
+      "type": "single",
+      "text": ".usaq elementinin eni neçə pikseldir?",
+      "code": ".valideyn { width: 1100px; }\n.usaq { width: calc(75% - 2 * 100px); }",
+      "lang": "css",
+      "options": [
+       "525",
+       "625",
+       "675",
+       "900",
+       "725"
+      ],
+      "correctIndex": 1,
+      "explanation": "Faiz valideynin eninə nisbətən hesablanır, sonra çıxma aparılır. Düzgün cavab: 625"
+     },
+     {
+      "id": "css-2-a-q5-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "3-cü sütunun eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".setka {\n  display: grid;\n  width: 260px;\n  grid-template-columns: 100px 2fr 1fr;\n  column-gap: 20px;\n}",
+      "lang": "css",
+      "answer": "40",
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 40"
+     },
+     {
+      "id": "css-2-a-q5-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "isolation: isolate xassəsi nə edir?",
+      "options": [
+       "elementi iframe-ə çevirir",
+       "elementi gizlədir",
+       "elementin stillərini sıfırlayır",
+       "yeni yığılma konteksti yaradır",
+       "elementi DOM-dan ayırır"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: yeni yığılma konteksti yaradır"
+     },
+     {
+      "id": "css-2-a-q5-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "İki blok arasındakı şaquli məsafə neçə pikseldir?",
+      "code": ".birinci { display: block; margin-bottom: 20px; }\n.ikinci { display: block; margin-top: 30px; }\n\n/* <div class=\"birinci\">A</div>\n   <div class=\"ikinci\">B</div> */",
+      "lang": "css",
+      "options": [
+       "10",
+       "20",
+       "30",
+       "25",
+       "50"
+      ],
+      "correctIndex": 2,
+      "explanation": "Normal axında qonşu blokların şaquli margin-ləri birləşir (collapse): məsafə ən böyük margin-ə bərabər olur. Düzgün cavab: 30"
+     },
+     {
+      "id": "css-2-a-q5-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "2-ci sütunun eni neçə pikseldir?",
+      "code": ".setka {\n  display: grid;\n  width: 750px;\n  grid-template-columns: 150px 3fr 1fr;\n  column-gap: 20px;\n}",
+      "lang": "css",
+      "options": [
+       "140",
+       "440",
+       "400",
+       "420",
+       "450"
+      ],
+      "correctIndex": 3,
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 420"
+     },
+     {
+      "id": "css-2-a-q5-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "3-cü sütunun eni neçə pikseldir?",
+      "code": ".setka {\n  display: grid;\n  width: 490px;\n  grid-template-columns: 150px 3fr 1fr;\n  column-gap: 10px;\n}",
+      "lang": "css",
+      "options": [
+       "240",
+       "80",
+       "85",
+       "98",
+       "90"
+      ],
+      "correctIndex": 1,
+      "explanation": "fr vahidləri sabit sütunlar və boşluqlar çıxıldıqdan sonra qalan yeri bölüşür. Düzgün cavab: 80"
+     },
+     {
+      "id": "css-2-a-q5-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Müəyyən övladı olan valideyni seçməyə imkan verən psevdo-sinif hansıdır? (məsələn: :is)",
+      "answer": ":has",
+      "explanation": "Düzgün cavab: :has"
+     },
+     {
+      "id": "css-2-a-q5-19",
+      "level": "advanced",
+      "type": "open",
+      "text": ".usaq elementinin eni neçə pikseldir? (yalnız ədədi yazın)",
+      "code": ".valideyn { width: 500px; }\n.usaq { width: calc(100% - 2 * 60px); }",
+      "lang": "css",
+      "answer": "380",
+      "explanation": "Düzgün cavab: 380"
+     },
+     {
+      "id": "css-2-a-q5-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Selektorun spesifikliyini a-b-c formatında yazın (a — id-lər, b — siniflər/atributlar/psevdo-siniflər, c — elementlər/psevdo-elementlər). Məsələn: 0-1-2",
+      "code": "p.aktiv.kart[disabled]:nth-child(2) > .menu:where(#esas)",
+      "lang": "css",
+      "answer": "0-5-1",
+      "explanation": "Hər hissə ayrıca sayılır; :where() 0 verir, :is() və :not() arqumentinin spesifikliyini alır. Düzgün cavab: 0-5-1"
+     }
+    ]
+   ]
+  }
+ ]
+}

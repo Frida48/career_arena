@@ -209,8 +209,11 @@ def build_level(track, level, closed_tpls, open_tpls, seed, used, per_tpl=None):
     return quizzes
 
 
+ID_TAG = ""
+
+
 def _final(track, level, qi, k, q, r):
-    out = dict(id=f"{track}-{level[0]}-q{qi + 1}-{k + 1:02d}", level=level, type=q["type"], text=q["t"])
+    out = dict(id=f"{track}{ID_TAG}-{level[0]}-q{qi + 1}-{k + 1:02d}", level=level, type=q["type"], text=q["t"])
     if q.get("code"):
         out["code"] = q["code"]
         out["lang"] = q.get("lang")
@@ -229,10 +232,13 @@ def _final(track, level, qi, k, q, r):
     return out
 
 
-def build_track(track, name, levels, seed=2026):
-    """levels: {"beginner": (closed_tpls, open_tpls), ...}"""
-    used = set()
-    data = dict(track=track, name=name, levels=[])
+def build_track(track, name, levels, seed=2026, used=None, set_no=1):
+    """levels: {"beginner": (closed_tpls, open_tpls), ...}
+    used — əvvəlki dəstlərin sualları (mətn, kod): onlar təkrar seçilmir."""
+    global ID_TAG
+    ID_TAG = "" if set_no == 1 else f"-{set_no}"
+    used = set() if used is None else used
+    data = dict(track=track, name=name, set=set_no, levels=[])
     for lv, lname in LEVELS:
         c, o = levels[lv]
         data["levels"].append(dict(level=lv, name=lname, quizzes=build_level(track, lv, c, o, seed, used)))

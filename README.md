@@ -75,11 +75,12 @@ tools/question-gen/        # sual bankının generatorları və validator (bax: 
 ## Bacarıq testləri
 
 Proqramlaşdırma dilləri, məntiq və analitik düşünmə üzrə ayrıca bank: `src/data/skills/` (yükləyici `index.ts`).
-10 trek — Python, JavaScript, Java, C++, C#, SQL, HTML, CSS, Məntiq, Analitik düşünmə; hər trekdə 3 səviyyə
-(başlanğıc, orta, irəli) × 5 quiz × 20 sual, cəmi **3000 sual**. Başlanğıc və orta səviyyədə hər quizdə 15 qapalı
-(5 variant) və 5 açıq sual, irəli səviyyədə 10 qapalı və 10 açıq sual var. Açıq suallar kodun nəticəsini və ya
-buraxılmış hissəni soruşur. Kod suallarının cavabları proqramları real icra etməklə alınır və `tools/skills-gen/verify.py`
-ilə ayrıca yoxlanılır — ətraflı: `tools/skills-gen/README.md`.
+10 trek — Python, JavaScript, Java, C++, C#, SQL, HTML, CSS, Məntiq, Analitik düşünmə. İki dəst var
+(`<trek>.json` və `<trek>-2.json`); hər dəstdə hər trek 3 səviyyə (başlanğıc, orta, irəli) × 5 quiz × 20 sual,
+cəmi **6000 sual** (hər dəstdə 3000). Dəstlər arasında heç bir sual təkrarlanmır. Başlanğıc və orta səviyyədə hər
+quizdə 15 qapalı (5 variant) və 5 açıq sual, irəli səviyyədə 10 qapalı və 10 açıq sual var. Açıq suallar kodun
+nəticəsini və ya buraxılmış hissəni soruşur. Kod suallarının cavabları proqramları real icra etməklə alınır və
+`tools/skills-gen/verify.py` ilə ayrıca yoxlanılır — ətraflı: `tools/skills-gen/README.md`.
 
 ## Backend
 

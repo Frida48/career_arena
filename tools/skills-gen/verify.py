@@ -68,10 +68,17 @@ def run_one(lang, code, i):
 def main():
     errors, jobs, n = [], [], 0
     seen_ids = set()
-    for tr in TRACKS:
-        data = json.load(open(os.path.join(ROOT, f"{tr}.json"), encoding="utf-8"))
-        assert [lv["level"] for lv in data["levels"]] == ["beginner", "intermediate", "advanced"], tr
-        keys = set()
+    files = sorted(f for f in os.listdir(ROOT) if f.endswith(".json"))
+    track_keys = {}
+    for fn in files:
+        tr = fn[:-5].split("-")[0]
+        if tr not in TRACKS:
+            errors.append(f"{fn}: naməlum trek")
+            continue
+        data = json.load(open(os.path.join(ROOT, fn), encoding="utf-8"))
+        assert [lv["level"] for lv in data["levels"]] == ["beginner", "intermediate", "advanced"], fn
+        # eyni trekin bütün dəstləri birlikdə: sual heç bir dəstdə təkrarlanmamalıdır
+        keys = track_keys.setdefault(tr, set())
         for lv in data["levels"]:
             nc, no = SPLIT[lv["level"]]
             if len(lv["quizzes"]) != 5:
@@ -99,7 +106,7 @@ def main():
                     lang = q.get("lang")
                     if lang in ("python", "js", "java", "cpp", "sql") and q.get("code"):
                         jobs.append(q)
-    print(f"Struktur yoxlandı: {n} sual, {len(errors)} xəta")
+    print(f"Struktur yoxlandı: {len(files)} fayl, {n} sual, {len(errors)} xəta")
 
     # ---- kod sualları ----
     progs = []  # (q, alt-index, lang, program)

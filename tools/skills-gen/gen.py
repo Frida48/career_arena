@@ -14,19 +14,42 @@ TRACKS = [("python", "Python", "t_python"), ("js", "JavaScript", "t_js"), ("java
           ("analytic", "Analitik düşünmə", "t_analytic")]
 
 
-def main(only):
+SEEDS = {1: 2026, 2: 2027}
+
+
+def prior_keys(tid, set_no):
+    """Əvvəlki dəstlərdəki bütün sualların (mətn, kod) açarları."""
+    keys = set()
+    for k in range(1, set_no):
+        fn = os.path.join(OUT, f"{tid}.json" if k == 1 else f"{tid}-{k}.json")
+        d = json.load(open(fn, encoding="utf-8"))
+        for lv in d["levels"]:
+            for quiz in lv["quizzes"]:
+                for q in quiz:
+                    keys.add((q["text"], q.get("code") or ""))
+    return keys
+
+
+def main(only, set_no):
     os.makedirs(OUT, exist_ok=True)
     for tid, name, mod in TRACKS:
         if only and tid not in only:
             continue
         t0 = time.time()
         m = importlib.import_module(mod)
-        data = build_track(tid, name, m.LEVELS)
-        with open(os.path.join(OUT, f"{tid}.json"), "w", encoding="utf-8") as f:
+        levels = getattr(m, "LEVELS2", m.LEVELS) if set_no == 2 else m.LEVELS
+        data = build_track(tid, name, levels, seed=SEEDS[set_no], used=prior_keys(tid, set_no), set_no=set_no)
+        fn = f"{tid}.json" if set_no == 1 else f"{tid}-{set_no}.json"
+        with open(os.path.join(OUT, fn), "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
         n = sum(len(q) for lv in data["levels"] for q in lv["quizzes"])
         print(f"{name}: {n} sual ({time.time() - t0:.0f} san)")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    args = sys.argv[1:]
+    set_no = 1
+    if args and args[0].startswith("--set="):
+        set_no = int(args[0].split("=")[1])
+        args = args[1:]
+    main(args, set_no)

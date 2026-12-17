@@ -1,0 +1,4387 @@
+{
+ "track": "csharp",
+ "name": "C#",
+ "set": 2,
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "csharp-2-b-q1-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 23;\n        if (x > 12)\n            Console.WriteLine(\"A\");\n        else if (x > 1)\n            Console.WriteLine(\"B\");\n        else if (x == 1)\n            Console.WriteLine(\"C\");\n        else\n            Console.WriteLine(\"D\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "B",
+       "D",
+       "C",
+       "A",
+       "AB"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "csharp-2-b-q1-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"kompyuter\";\n        Console.WriteLine(s.IndexOf('t') + s.Length);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "13",
+       "14",
+       "16",
+       "17",
+       "15"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "csharp-2-b-q1-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 34;\n        int b = 2;\n        Console.WriteLine(a % b + 3);\n    }\n}",
+      "lang": "cs",
+      "answer": "3",
+      "explanation": "int / int tam bölmədir, kəsr hissə atılır. Düzgün cavab: 3"
+     },
+     {
+      "id": "csharp-2-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «4» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 19, b = 5;\n        Console.WriteLine(a ___ b);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "/",
+       "-",
+       "*",
+       "+",
+       "%"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "csharp-2-b-q1-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 8;\n        int b = 5;\n        Console.WriteLine(a * b + 9);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "50",
+       "112",
+       "10",
+       "12",
+       "49"
+      ],
+      "correctIndex": 4,
+      "explanation": "int / int tam bölmədir, kəsr hissə atılır. Düzgün cavab: 49"
+     },
+     {
+      "id": "csharp-2-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "«və» məntiqi operatoru necə yazılır?",
+      "options": [
+       "AND",
+       "and",
+       "&&",
+       "&",
+       "||"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: &&"
+     },
+     {
+      "id": "csharp-2-b-q1-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 10;\n        int b = 3;\n        Console.WriteLine(a / b + 6);\n    }\n}",
+      "lang": "cs",
+      "answer": "9",
+      "explanation": "int / int tam bölmədir, kəsr hissə atılır. Düzgün cavab: 9"
+     },
+     {
+      "id": "csharp-2-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 30;\n        int b = 9;\n        Console.WriteLine(a * b + 8);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "11",
+       "29",
+       "510",
+       "278",
+       "279"
+      ],
+      "correctIndex": 3,
+      "explanation": "int / int tam bölmədir, kəsr hissə atılır. Düzgün cavab: 278"
+     },
+     {
+      "id": "csharp-2-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int t = 0;\n        for (int i = 2; i < 12; i += 1)\n        {\n            t += i;\n        }\n        Console.WriteLine(t);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "77",
+       "63",
+       "65",
+       "66",
+       "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 65"
+     },
+     {
+      "id": "csharp-2-b-q1-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        char c = 'b';\n        c = (char)(c + 3);\n        int n = c - 'a';\n        Console.WriteLine(c + \" \" + n);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "e 2",
+       "e 6",
+       "e 5",
+       "e 4",
+       "e 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: e 4"
+     },
+     {
+      "id": "csharp-2-b-q1-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 12;\n        int b = 3;\n        Console.WriteLine(a / b + 5);\n    }\n}",
+      "lang": "cs",
+      "answer": "9",
+      "explanation": "int / int tam bölmədir, kəsr hissə atılır. Düzgün cavab: 9"
+     },
+     {
+      "id": "csharp-2-b-q1-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 32;\n        int b = 9;\n        Console.WriteLine(a % b + 9);\n    }\n}",
+      "lang": "cs",
+      "answer": "14",
+      "explanation": "int / int tam bölmədir, kəsr hissə atılır. Düzgün cavab: 14"
+     },
+     {
+      "id": "csharp-2-b-q1-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string name = \"Aysel\";\n        int a = 9, b = 3;\n        Console.WriteLine($\"{name}: {a * b}-{a + b}\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "Aysel: 2712",
+       "{name}: {a * b}-{a + b}",
+       "Aysel: 9*3-9+3",
+       "Aysel: 27-12",
+       "name: 27-12"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\"...\" sətir interpolyasiyasıdır: {} içindəki ifadələr hesablanıb yerinə qoyulur. Düzgün cavab: Aysel: 27-12"
+     },
+     {
+      "id": "csharp-2-b-q1-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 7;\n        int y = x--;\n        y += x;\n        Console.WriteLine(x + \" \" + y);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "7 13",
+       "5 13",
+       "6 13",
+       "6 14",
+       "6 12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 6 13"
+     },
+     {
+      "id": "csharp-2-b-q1-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"telefon\";\n        Console.WriteLine(s.Length + \" \" + s[0]);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "9 t",
+       "8 t",
+       "7 e",
+       "6 t",
+       "7 t"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 7 t"
+     },
+     {
+      "id": "csharp-2-b-q1-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 7;\n        if (x > 15)\n            Console.WriteLine(\"A\");\n        else if (x > 9)\n            Console.WriteLine(\"B\");\n        else if (x == 9)\n            Console.WriteLine(\"C\");\n        else\n            Console.WriteLine(\"D\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "D",
+       "AB",
+       "A",
+       "B",
+       "C"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: D"
+     },
+     {
+      "id": "csharp-2-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(\"S\" + 3 + 1);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "4S",
+       "S31",
+       "31S",
+       "S4",
+       "S 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "«+» soldan sağa hesablanır; sətirlə rastlaşandan sonra birləşdirmə aparılır. Düzgün cavab: S31"
+     },
+     {
+      "id": "csharp-2-b-q1-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 25;\n        int b = 6;\n        Console.WriteLine(a / b + 4);\n    }\n}",
+      "lang": "cs",
+      "answer": "8",
+      "explanation": "int / int tam bölmədir, kəsr hissə atılır. Düzgün cavab: 8"
+     },
+     {
+      "id": "csharp-2-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 3;\n        int y = x++;\n        int z = ++x;\n        Console.WriteLine(x + \" \" + y + \" \" + z);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "5 4 5",
+       "5 3 6",
+       "5 3 5",
+       "4 3 5",
+       "6 3 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5 3 5"
+     },
+     {
+      "id": "csharp-2-b-q1-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"kitab\";\n        Console.WriteLine(s.IndexOf('i') + s.Length);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "6",
+       "4",
+       "7",
+       "8",
+       "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 6"
+     }
+    ],
+    [
+     {
+      "id": "csharp-2-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string name = \"Leyla\";\n        int a = 3, b = 3;\n        Console.WriteLine($\"{name}: {a * b}-{a + b}\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "Leyla: 9-6",
+       "Leyla: 96",
+       "Leyla: 3*3-3+3",
+       "{name}: {a * b}-{a + b}",
+       "name: 9-6"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\"...\" sətir interpolyasiyasıdır: {} içindəki ifadələr hesablanıb yerinə qoyulur. Düzgün cavab: Leyla: 9-6"
+     },
+     {
+      "id": "csharp-2-b-q2-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "C#-da tək sətirlik şərh necə yazılır?",
+      "options": [
+       "// şərh",
+       "# şərh",
+       "' şərh",
+       "<!-- şərh -->",
+       "-- şərh"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: // şərh"
+     },
+     {
+      "id": "csharp-2-b-q2-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 20, 4, 11, 10, 25 };\n        Console.WriteLine(a[0] + a[2] + a.Length);\n    }\n}",
+      "lang": "cs",
+      "answer": "36",
+      "explanation": "Düzgün cavab: 36"
+     },
+     {
+      "id": "csharp-2-b-q2-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 17, 16, 13, 18, 4 };\n        Console.WriteLine(a[4] + a[2] + a.Length);\n    }\n}",
+      "lang": "cs",
+      "answer": "22",
+      "explanation": "Düzgün cavab: 22"
+     },
+     {
+      "id": "csharp-2-b-q2-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(\"S\" + (2 + 3));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "S5",
+       "23S",
+       "S23",
+       "5S",
+       "S 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "«+» soldan sağa hesablanır; sətirlə rastlaşandan sonra birləşdirmə aparılır. Düzgün cavab: S5"
+     },
+     {
+      "id": "csharp-2-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string name = \"Murad\";\n        int a = 2, b = 7;\n        Console.WriteLine($\"{name}: {a * b}-{a + b}\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "Murad: 14-9",
+       "Murad: 2*7-2+7",
+       "name: 14-9",
+       "Murad: 149",
+       "{name}: {a * b}-{a + b}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\"...\" sətir interpolyasiyasıdır: {} içindəki ifadələr hesablanıb yerinə qoyulur. Düzgün cavab: Murad: 14-9"
+     },
+     {
+      "id": "csharp-2-b-q2-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int v = 5;\n        string s;\n        switch (v)\n        {\n            case 1:\n            case 2:\n                s = \"kiçik\";\n                break;\n            case 3:\n                s = \"orta\";\n                break;\n            default:\n                s = \"böyük\";\n                break;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "orta",
+       "böyük",
+       "kiçik",
+       "kiçikorta",
+       "ortaböyük"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: böyük"
+     },
+     {
+      "id": "csharp-2-b-q2-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = -5;\n        if (x > 19)\n            Console.WriteLine(\"A\");\n        else if (x > 11)\n            Console.WriteLine(\"B\");\n        else if (x == 11)\n            Console.WriteLine(\"C\");\n        else\n            Console.WriteLine(\"D\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "A",
+       "C",
+       "D",
+       "B",
+       "AB"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: D"
+     },
+     {
+      "id": "csharp-2-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string name = \"Aysel\";\n        int a = 4, b = 3;\n        Console.WriteLine($\"{name}: {a * b}-{a + b}\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "Aysel: 127",
+       "{name}: {a * b}-{a + b}",
+       "name: 12-7",
+       "Aysel: 4*3-4+3",
+       "Aysel: 12-7"
+      ],
+      "correctIndex": 4,
+      "explanation": "$\"...\" sətir interpolyasiyasıdır: {} içindəki ifadələr hesablanıb yerinə qoyulur. Düzgün cavab: Aysel: 12-7"
+     },
+     {
+      "id": "csharp-2-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        char c = 'e';\n        c = (char)(c + 1);\n        int n = c - 'a';\n        Console.WriteLine(c + \" \" + n);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "f 5",
+       "f 3",
+       "f 6",
+       "f 7",
+       "f 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: f 5"
+     },
+     {
+      "id": "csharp-2-b-q2-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «32» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 28, b = 4;\n        Console.WriteLine(a ___ b);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "*",
+       "%",
+       "-",
+       "/",
+       "+"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "csharp-2-b-q2-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 18, 16, 1, 24, 21 };\n        Console.WriteLine(a[0] + a[0] + a.Length);\n    }\n}",
+      "lang": "cs",
+      "answer": "41",
+      "explanation": "Düzgün cavab: 41"
+     },
+     {
+      "id": "csharp-2-b-q2-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 27, 9, 24, 29, 7 };\n        Console.WriteLine(a[1] + a[4] + a.Length);\n    }\n}",
+      "lang": "cs",
+      "answer": "21",
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "csharp-2-b-q2-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        char c = 'd';\n        c = (char)(c + 5);\n        int n = c - 'a';\n        Console.WriteLine(c + \" \" + n);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "i 6",
+       "i 7",
+       "i 9",
+       "i 8",
+       "i 10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: i 8"
+     },
+     {
+      "id": "csharp-2-b-q2-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "C# proqramının icrası hansı metoddan başlayır?",
+      "options": [
+       "Start",
+       "Init",
+       "Begin",
+       "Run",
+       "Main"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: Main"
+     },
+     {
+      "id": "csharp-2-b-q2-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int t = 0;\n        for (int i = 3; i < 7; i += 1)\n        {\n            t += i;\n        }\n        Console.WriteLine(t);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "25",
+       "19",
+       "15",
+       "18",
+       "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "csharp-2-b-q2-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 4, 26, 6, 21, 11 };\n        Console.WriteLine(a[1] + a[3] + a.Length);\n    }\n}",
+      "lang": "cs",
+      "answer": "52",
+      "explanation": "Düzgün cavab: 52"
+     },
+     {
+      "id": "csharp-2-b-q2-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 29;\n        int b = 5;\n        Console.WriteLine(a / b + 8);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "2",
+       "153",
+       "32",
+       "12",
+       "13"
+      ],
+      "correctIndex": 4,
+      "explanation": "int / int tam bölmədir, kəsr hissə atılır. Düzgün cavab: 13"
+     },
+     {
+      "id": "csharp-2-b-q2-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 12;\n        int b = 8;\n        Console.WriteLine(a * b + 2);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "120",
+       "99",
+       "6",
+       "3",
+       "98"
+      ],
+      "correctIndex": 4,
+      "explanation": "int / int tam bölmədir, kəsr hissə atılır. Düzgün cavab: 98"
+     },
+     {
+      "id": "csharp-2-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string name = \"Murad\";\n        int a = 3, b = 4;\n        Console.WriteLine($\"{name}: {a * b}-{a + b}\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "name: 12-7",
+       "Murad: 127",
+       "{name}: {a * b}-{a + b}",
+       "Murad: 12-7",
+       "Murad: 3*4-3+4"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\"...\" sətir interpolyasiyasıdır: {} içindəki ifadələr hesablanıb yerinə qoyulur. Düzgün cavab: Murad: 12-7"
+     }
+    ],
+    [
+     {
+      "id": "csharp-2-b-q3-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int t = 0;\n        for (int i = 1; i < 10; i += 2)\n        {\n            t += i;\n        }\n        Console.WriteLine(t);\n    }\n}",
+      "lang": "cs",
+      "answer": "25",
+      "explanation": "Düzgün cavab: 25"
+     },
+     {
+      "id": "csharp-2-b-q3-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(\"S\" + (1 + 2));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "S 3",
+       "S3",
+       "12S",
+       "S12",
+       "3S"
+      ],
+      "correctIndex": 1,
+      "explanation": "«+» soldan sağa hesablanır; sətirlə rastlaşandan sonra birləşdirmə aparılır. Düzgün cavab: S3"
+     },
+     {
+      "id": "csharp-2-b-q3-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"alma\";\n        Console.WriteLine(s.IndexOf('l') + s.Length);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "4",
+       "5",
+       "6",
+       "3",
+       "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "csharp-2-b-q3-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int t = 0;\n        for (int i = 3; i < 12; i += 3)\n        {\n            t += i;\n        }\n        Console.WriteLine(t);\n    }\n}",
+      "lang": "cs",
+      "answer": "18",
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "csharp-2-b-q3-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = -3;\n        if (x > 13)\n            Console.WriteLine(\"A\");\n        else if (x > 4)\n            Console.WriteLine(\"B\");\n        else if (x == 4)\n            Console.WriteLine(\"C\");\n        else\n            Console.WriteLine(\"D\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "C",
+       "AB",
+       "D",
+       "A",
+       "B"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: D"
+     },
+     {
+      "id": "csharp-2-b-q3-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int t = 0;\n        for (int i = 1; i < 7; i += 1)\n        {\n            t += i;\n        }\n        Console.WriteLine(t);\n    }\n}",
+      "lang": "cs",
+      "answer": "21",
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "csharp-2-b-q3-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        char c = 'e';\n        c = (char)(c + 3);\n        int n = c - 'a';\n        Console.WriteLine(c + \" \" + n);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "h 8",
+       "h 7",
+       "h 6",
+       "h 5",
+       "h 9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: h 7"
+     },
+     {
+      "id": "csharp-2-b-q3-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Sətri böyük hərflərə çevirən metod hansıdır?",
+      "options": [
+       "Capitalize()",
+       "ToUpper()",
+       "toUpperCase()",
+       "Upper()",
+       "MakeUpper()"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: ToUpper()"
+     },
+     {
+      "id": "csharp-2-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 15;\n        int b = 9;\n        Console.WriteLine(a % b + 5);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "140",
+       "12",
+       "6",
+       "1",
+       "11"
+      ],
+      "correctIndex": 4,
+      "explanation": "int / int tam bölmədir, kəsr hissə atılır. Düzgün cavab: 11"
+     },
+     {
+      "id": "csharp-2-b-q3-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı dövr kolleksiyanın elementlərini indekssiz gəzir?",
+      "options": [
+       "do-while",
+       "foreach",
+       "switch",
+       "while",
+       "for"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: foreach"
+     },
+     {
+      "id": "csharp-2-b-q3-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int t = 0;\n        for (int i = 2; i < 10; i += 3)\n        {\n            t += i;\n        }\n        Console.WriteLine(t);\n    }\n}",
+      "lang": "cs",
+      "answer": "15",
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "csharp-2-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 7;\n        int y = x++;\n        int z = ++x;\n        Console.WriteLine(x + \" \" + y + \" \" + z);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "8 7 9",
+       "9 8 9",
+       "10 7 9",
+       "9 7 9",
+       "9 7 10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 9 7 9"
+     },
+     {
+      "id": "csharp-2-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        char c = 'd';\n        c = (char)(c + 3);\n        int n = c - 'a';\n        Console.WriteLine(c + \" \" + n);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "g 4",
+       "g 7",
+       "g 6",
+       "g 5",
+       "g 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: g 6"
+     },
+     {
+      "id": "csharp-2-b-q3-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Math.Max(4, 9) nəyə bərabərdir?",
+      "options": [
+       "4",
+       "true",
+       "9",
+       "4.9",
+       "13"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "csharp-2-b-q3-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "bool tipinin dəyərləri hansılardır?",
+      "options": [
+       "true və false",
+       "1 və 0 sətirləri",
+       "T və F",
+       "on və off",
+       "yes və no"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: true və false"
+     },
+     {
+      "id": "csharp-2-b-q3-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int t = 0;\n        for (int i = 1; i < 7; i += 2)\n        {\n            t += i;\n        }\n        Console.WriteLine(t);\n    }\n}",
+      "lang": "cs",
+      "answer": "9",
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "csharp-2-b-q3-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "int x = 17 / 5; ifadəsindən sonra x nəyə bərabərdir?",
+      "options": [
+       "3",
+       "4",
+       "2",
+       "3.4",
+       "xəta verir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "csharp-2-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «9» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 16, b = 7;\n        Console.WriteLine(a ___ b);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "/",
+       "-",
+       "*",
+       "%",
+       "+"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: -"
+     },
+     {
+      "id": "csharp-2-b-q3-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(9 + 5 + \"S\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "S 14",
+       "S95",
+       "S14",
+       "95S",
+       "14S"
+      ],
+      "correctIndex": 4,
+      "explanation": "«+» soldan sağa hesablanır; sətirlə rastlaşandan sonra birləşdirmə aparılır. Düzgün cavab: 14S"
+     },
+     {
+      "id": "csharp-2-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int t = 0;\n        for (int i = 2; i < 9; i += 3)\n        {\n            t += i;\n        }\n        Console.WriteLine(t);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "9",
+       "3",
+       "14",
+       "16",
+       "15"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 15"
+     }
+    ],
+    [
+     {
+      "id": "csharp-2-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 15;\n        int b = 9;\n        Console.WriteLine(a / b + 6);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "12",
+       "7",
+       "8",
+       "141",
+       "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "int / int tam bölmədir, kəsr hissə atılır. Düzgün cavab: 7"
+     },
+     {
+      "id": "csharp-2-b-q4-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 8;\n        x += 4;\n        x *= 4;\n        x %= 7;\n        Console.WriteLine(x);\n    }\n}",
+      "lang": "cs",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "csharp-2-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «3» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 22, b = 6;\n        Console.WriteLine(a ___ b);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "+",
+       "%",
+       "*",
+       "/",
+       "-"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: /"
+     },
+     {
+      "id": "csharp-2-b-q4-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 5;\n        int y = x++;\n        int z = ++x;\n        Console.WriteLine(x + \" \" + y + \" \" + z);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "7 6 7",
+       "7 5 7",
+       "6 5 7",
+       "7 5 8",
+       "8 5 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 7 5 7"
+     },
+     {
+      "id": "csharp-2-b-q4-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 9;\n        x += 6;\n        x *= 2;\n        x %= 7;\n        Console.WriteLine(x);\n    }\n}",
+      "lang": "cs",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "csharp-2-b-q4-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 2;\n        x += 2;\n        x *= 2;\n        x %= 7;\n        Console.WriteLine(x);\n    }\n}",
+      "lang": "cs",
+      "answer": "1",
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "csharp-2-b-q4-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(\"S\" + 1 + 8);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "9S",
+       "S18",
+       "18S",
+       "S 9",
+       "S9"
+      ],
+      "correctIndex": 1,
+      "explanation": "«+» soldan sağa hesablanır; sətirlə rastlaşandan sonra birləşdirmə aparılır. Düzgün cavab: S18"
+     },
+     {
+      "id": "csharp-2-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        char c = 'k';\n        c = (char)(c + 5);\n        int n = c - 'a';\n        Console.WriteLine(c + \" \" + n);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "p 17",
+       "p 14",
+       "p 16",
+       "p 13",
+       "p 15"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: p 15"
+     },
+     {
+      "id": "csharp-2-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int t = 0;\n        for (int i = 0; i < 10; i += 2)\n        {\n            t += i;\n        }\n        Console.WriteLine(t);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "21",
+       "20",
+       "25",
+       "30",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "csharp-2-b-q4-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 9;\n        x += 9;\n        x *= 5;\n        x %= 7;\n        Console.WriteLine(x);\n    }\n}",
+      "lang": "cs",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "csharp-2-b-q4-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int t = 0;\n        for (int i = 3; i < 8; i += 3)\n        {\n            t += i;\n        }\n        Console.WriteLine(t);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "11",
+       "8",
+       "2",
+       "9",
+       "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "csharp-2-b-q4-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «3» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 12, b = 4;\n        Console.WriteLine(a ___ b);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "%",
+       "-",
+       "/",
+       "+",
+       "*"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: /"
+     },
+     {
+      "id": "csharp-2-b-q4-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 9;\n        x += 3;\n        x *= 3;\n        x %= 7;\n        Console.WriteLine(x);\n    }\n}",
+      "lang": "cs",
+      "answer": "1",
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "csharp-2-b-q4-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int t = 0;\n        for (int i = 1; i < 8; i += 2)\n        {\n            t += i;\n        }\n        Console.WriteLine(t);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "16",
+       "12",
+       "17",
+       "15",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 16"
+     },
+     {
+      "id": "csharp-2-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(\"S\" + 3 + 6);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "S 9",
+       "S9",
+       "36S",
+       "9S",
+       "S36"
+      ],
+      "correctIndex": 4,
+      "explanation": "«+» soldan sağa hesablanır; sətirlə rastlaşandan sonra birləşdirmə aparılır. Düzgün cavab: S36"
+     },
+     {
+      "id": "csharp-2-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int t = 0;\n        for (int i = 0; i < 8; i += 2)\n        {\n            t += i;\n        }\n        Console.WriteLine(t);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "4",
+       "13",
+       "12",
+       "16",
+       "20"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "csharp-2-b-q4-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"telefon\";\n        Console.WriteLine(s.Length + \" \" + s[4]);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "9 f",
+       "8 f",
+       "7 o",
+       "6 f",
+       "7 f"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 7 f"
+     },
+     {
+      "id": "csharp-2-b-q4-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Sətri tam ədədə çevirən metod hansıdır?",
+      "options": [
+       "Convert.ToStr()",
+       "int.Parse()",
+       "int.Read()",
+       "int.ToString()",
+       "parseInt()"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: int.Parse()"
+     },
+     {
+      "id": "csharp-2-b-q4-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string name = \"Ali\";\n        int a = 3, b = 2;\n        Console.WriteLine($\"{name}: {a * b}-{a + b}\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "name: 6-5",
+       "Ali: 65",
+       "{name}: {a * b}-{a + b}",
+       "Ali: 6-5",
+       "Ali: 3*2-3+2"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\"...\" sətir interpolyasiyasıdır: {} içindəki ifadələr hesablanıb yerinə qoyulur. Düzgün cavab: Ali: 6-5"
+     },
+     {
+      "id": "csharp-2-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 6;\n        if (x > 16)\n            Console.WriteLine(\"A\");\n        else if (x > 10)\n            Console.WriteLine(\"B\");\n        else if (x == 10)\n            Console.WriteLine(\"C\");\n        else\n            Console.WriteLine(\"D\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "D",
+       "A",
+       "B",
+       "AB",
+       "C"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: D"
+     }
+    ],
+    [
+     {
+      "id": "csharp-2-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(\"S\" + 1 + 5);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "15S",
+       "6S",
+       "S15",
+       "S 6",
+       "S6"
+      ],
+      "correctIndex": 2,
+      "explanation": "«+» soldan sağa hesablanır; sətirlə rastlaşandan sonra birləşdirmə aparılır. Düzgün cavab: S15"
+     },
+     {
+      "id": "csharp-2-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Massivin elementlərinin sayını hansı xassə verir?",
+      "options": [
+       "Length",
+       "Size",
+       "length()",
+       "Items",
+       "Count"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Length"
+     },
+     {
+      "id": "csharp-2-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 3;\n        int y = x--;\n        y += x;\n        Console.WriteLine(x + \" \" + y);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "2 4",
+       "2 5",
+       "1 5",
+       "3 5",
+       "2 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2 5"
+     },
+     {
+      "id": "csharp-2-b-q5-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kolleksiyanın hər elementi üzərində dövr üçün hansı açar söz istifadə olunur?",
+      "options": [
+       "loop",
+       "forall",
+       "foreach",
+       "iterate",
+       "each"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: foreach"
+     },
+     {
+      "id": "csharp-2-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «13» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 10, b = 3;\n        Console.WriteLine(a ___ b);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "/",
+       "%",
+       "+",
+       "*",
+       "-"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "csharp-2-b-q5-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        char c = 'k';\n        c = (char)(c + 4);\n        int n = c - 'a';\n        Console.WriteLine(c + \" \" + n);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "o 14",
+       "o 15",
+       "o 13",
+       "o 16",
+       "o 12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: o 14"
+     },
+     {
+      "id": "csharp-2-b-q5-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «24» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 17, b = 7;\n        Console.WriteLine(a ___ b);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "/",
+       "-",
+       "*",
+       "+",
+       "%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "csharp-2-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kompilyator tərəfindən tipi avtomatik müəyyən olunan lokal dəyişən hansı açar sözlə elan olunur?",
+      "options": [
+       "let",
+       "var",
+       "dynamic type",
+       "dim",
+       "auto"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: var"
+     },
+     {
+      "id": "csharp-2-b-q5-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 20;\n        if (x > 19)\n            Console.WriteLine(\"A\");\n        else if (x > 5)\n            Console.WriteLine(\"B\");\n        else if (x == 5)\n            Console.WriteLine(\"C\");\n        else\n            Console.WriteLine(\"D\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "B",
+       "C",
+       "AB",
+       "D",
+       "A"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "csharp-2-b-q5-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int a = 40;\n        int b = 7;\n        Console.WriteLine(a * b + 4);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "37",
+       "285",
+       "9",
+       "284",
+       "440"
+      ],
+      "correctIndex": 3,
+      "explanation": "int / int tam bölmədir, kəsr hissə atılır. Düzgün cavab: 284"
+     },
+     {
+      "id": "csharp-2-b-q5-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 83, k = 0;\n        while (n > 0)\n        {\n            n /= 3;\n            k++;\n        }\n        Console.WriteLine(k);\n    }\n}",
+      "lang": "cs",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "csharp-2-b-q5-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 61, k = 0;\n        while (n > 0)\n        {\n            n /= 3;\n            k++;\n        }\n        Console.WriteLine(k);\n    }\n}",
+      "lang": "cs",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "csharp-2-b-q5-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 30, k = 0;\n        while (n > 0)\n        {\n            n /= 2;\n            k++;\n        }\n        Console.WriteLine(k);\n    }\n}",
+      "lang": "cs",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "csharp-2-b-q5-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"alma\";\n        Console.WriteLine(s.Length + \" \" + s[1]);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "6 l",
+       "4 l",
+       "4 m",
+       "3 l",
+       "5 l"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4 l"
+     },
+     {
+      "id": "csharp-2-b-q5-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 20, k = 0;\n        while (n > 0)\n        {\n            n /= 2;\n            k++;\n        }\n        Console.WriteLine(k);\n    }\n}",
+      "lang": "cs",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "csharp-2-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string name = \"Ali\";\n        int a = 7, b = 2;\n        Console.WriteLine($\"{name}: {a * b}-{a + b}\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "Ali: 14-9",
+       "name: 14-9",
+       "Ali: 7*2-7+2",
+       "Ali: 149",
+       "{name}: {a * b}-{a + b}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\"...\" sətir interpolyasiyasıdır: {} içindəki ifadələr hesablanıb yerinə qoyulur. Düzgün cavab: Ali: 14-9"
+     },
+     {
+      "id": "csharp-2-b-q5-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"telefon\";\n        Console.WriteLine(s.Length + \" \" + s[3]);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "6 e",
+       "7 f",
+       "8 e",
+       "7 e",
+       "9 e"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 7 e"
+     },
+     {
+      "id": "csharp-2-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int x = 11;\n        if (x > 8)\n            Console.WriteLine(\"A\");\n        else if (x > 0)\n            Console.WriteLine(\"B\");\n        else if (x == 0)\n            Console.WriteLine(\"C\");\n        else\n            Console.WriteLine(\"D\");\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "A",
+       "B",
+       "AB",
+       "D",
+       "C"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "csharp-2-b-q5-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 43, k = 0;\n        while (n > 0)\n        {\n            n /= 2;\n            k++;\n        }\n        Console.WriteLine(k);\n    }\n}",
+      "lang": "cs",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "csharp-2-b-q5-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Massiv necə elan olunur?",
+      "options": [
+       "int a = new int[5];",
+       "int[] a = new int[5];",
+       "int[5] a;",
+       "array<int> a = 5;",
+       "int a[5];"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: int[] a = new int[5];"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "csharp-2-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        P p1 = new P { X = 6 };\n        P p2 = p1;\n        p2.X = 6;\n        C c1 = new C { X = 6 };\n        C c2 = c1;\n        c2.X = 6;\n        Console.WriteLine(p1.X + \" \" + c1.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "6 6",
+       "5 6",
+       "7 6",
+       "6 7",
+       "12 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "struct dəyər tipidir (mənimsətmədə surət çıxarılır), class isə istinad tipidir. Düzgün cavab: 6 6"
+     },
+     {
+      "id": "csharp-2-i-q1-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «63» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 11, 1, 15, 19, 7 };\n        int s = 0;\n        foreach (int x in a)\n            s += x ___ 2;\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "+",
+       "/",
+       "-",
+       "*",
+       "%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "csharp-2-i-q1-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void F(int x, ref int y, out int z)\n    {\n        x += 10;\n        y += 10;\n        z = x + y;\n    }\n\n    static void Main()\n    {\n        int a = 9, b = 2, c;\n        F(a, ref b, out c);\n        Console.WriteLine(a + \" \" + b + \" \" + c);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "19 2 21",
+       "9 2 11",
+       "19 12 31",
+       "9 12 21",
+       "9 12 31"
+      ],
+      "correctIndex": 4,
+      "explanation": "ref və out parametrləri çağıran tərəfin dəyişəninə istinad edir; adi parametr isə surətdir. Düzgün cavab: 9 12 31"
+     },
+     {
+      "id": "csharp-2-i-q1-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 96401, p = 1;\n        while (n > 0)\n        {\n            int d = n % 10;\n            if (d != 0) p *= d;\n            n /= 10;\n        }\n        Console.WriteLine(p);\n    }\n}",
+      "lang": "cs",
+      "answer": "216",
+      "explanation": "Düzgün cavab: 216"
+     },
+     {
+      "id": "csharp-2-i-q1-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 20, 3, 18, 7, 23, 19 };\n        int s = 0;\n        foreach (int x in a)\n        {\n            if (x % 3 == 0) continue;\n            if (x > 25) break;\n            s += x;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "71",
+       "67",
+       "69",
+       "70",
+       "68"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 69"
+     },
+     {
+      "id": "csharp-2-i-q1-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı LINQ metodu elementləri artan sırada düzür?",
+      "options": [
+       "OrderBy()",
+       "GroupBy()",
+       "SortBy()",
+       "OrderByDescending()",
+       "Arrange()"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: OrderBy()"
+     },
+     {
+      "id": "csharp-2-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"alma-armud\";\n        string t = s.Replace(\"r\", \"*\");\n        Console.WriteLine(t + \" \" + (t.Length - s.Length));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "alma-a*mud 1",
+       "alma-a*mud -1",
+       "alma-a*mud -2",
+       "alma-a*mud 0",
+       "alma-a*mud 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: alma-a*mud 0"
+     },
+     {
+      "id": "csharp-2-i-q1-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 32411, p = 1;\n        while (n > 0)\n        {\n            int d = n % 10;\n            if (d != 0) p *= d;\n            n /= 10;\n        }\n        Console.WriteLine(p);\n    }\n}",
+      "lang": "cs",
+      "answer": "24",
+      "explanation": "Düzgün cavab: 24"
+     },
+     {
+      "id": "csharp-2-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 13, 11, 23, 12, 26, 29 };\n        int s = 0;\n        foreach (int x in a)\n        {\n            if (x % 5 == 0) continue;\n            if (x > 25) break;\n            s += x;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "61",
+       "58",
+       "59",
+       "57",
+       "60"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 59"
+     },
+     {
+      "id": "csharp-2-i-q1-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "private giriş modifikatoru nə deməkdir?",
+      "options": [
+       "üzv yalnız eyni layihədə görünür",
+       "üzv yalnız alt siniflərdə görünür",
+       "üzv statik olur",
+       "üzvə hər yerdən müraciət olunur",
+       "üzvə yalnız həmin sinfin içindən müraciət oluna bilər"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: üzvə yalnız həmin sinfin içindən müraciət oluna bilər"
+     },
+     {
+      "id": "csharp-2-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"abracadabra\";\n        string t = s.Replace(\"c\", \"*\");\n        Console.WriteLine(t + \" \" + (t.Length - s.Length));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "abra*adabra -1",
+       "abra*adabra -2",
+       "abra*adabra 1",
+       "abra*adabra 2",
+       "abra*adabra 0"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: abra*adabra 0"
+     },
+     {
+      "id": "csharp-2-i-q1-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Collections.Generic;\n\nclass Program\n{\n    static void Main()\n    {\n        var a = new List<int> { 10, 27, 29, 13 };\n        a.Insert(1, 55);\n        a.Remove(29);\n        a.RemoveAt(0);\n        Console.WriteLine(string.Join(\",\", a) + \" \" + a.Count);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "55,27,14 3",
+       "55,27,13 4",
+       "55,28,13 3",
+       "55,27,13 3",
+       "56,27,13 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Remove(x) dəyərə görə, RemoveAt(i) isə indeksə görə silir. Düzgün cavab: 55,27,13 3"
+     },
+     {
+      "id": "csharp-2-i-q1-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 7, 21, 23, 28, 11, 1 };\n        int s = 0;\n        foreach (int x in a)\n        {\n            if (x % 4 == 0) continue;\n            if (x > 25) break;\n            s += x;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "answer": "63",
+      "explanation": "Düzgün cavab: 63"
+     },
+     {
+      "id": "csharp-2-i-q1-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 58488, p = 1;\n        while (n > 0)\n        {\n            int d = n % 10;\n            if (d != 0) p *= d;\n            n /= 10;\n        }\n        Console.WriteLine(p);\n    }\n}",
+      "lang": "cs",
+      "answer": "10240",
+      "explanation": "Düzgün cavab: 10240"
+     },
+     {
+      "id": "csharp-2-i-q1-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 18, 7, 13, 6, 4, 9 };\n        var q = a.OrderByDescending(x => x).Skip(1).Take(3);\n        Console.WriteLine(string.Join(\" \", q));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "12 9 7",
+       "13 10 7",
+       "13 9 8",
+       "13 9 7",
+       "14 9 7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 13 9 7"
+     },
+     {
+      "id": "csharp-2-i-q1-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 81198, rev = 0;\n        while (n > 0)\n        {\n            rev = rev * 10 + n % 10;\n            n /= 10;\n        }\n        Console.WriteLine(rev % 1000);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "116",
+       "118",
+       "117",
+       "119",
+       "120"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 118"
+     },
+     {
+      "id": "csharp-2-i-q1-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "override açar sözü nə üçün istifadə olunur?",
+      "options": [
+       "sinfi abstrakt etmək üçün",
+       "yeni metod əlavə etmək üçün",
+       "metodu gizlətmək üçün",
+       "baza sinfin virtual metodunu alt sinifdə yenidən təyin etmək üçün",
+       "metodu statik etmək üçün"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: baza sinfin virtual metodunu alt sinifdə yenidən təyin etmək üçün"
+     },
+     {
+      "id": "csharp-2-i-q1-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Box\n{\n    private int w;\n    public int W\n    {\n        get { return w; }\n        set { w = value < 0 ? 0 : value; }\n    }\n    public int Area => W * W;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        var b = new Box();\n        b.W = -1;\n        int x = b.Area;\n        b.W = 11;\n        Console.WriteLine(x + \" \" + b.Area);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "0 122",
+       "-1 121",
+       "0 121",
+       "0 120",
+       "1 121"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 0 121"
+     },
+     {
+      "id": "csharp-2-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Box\n{\n    private int w;\n    public int W\n    {\n        get { return w; }\n        set { w = value < 0 ? 0 : value; }\n    }\n    public int Area => W * W;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        var b = new Box();\n        b.W = -9;\n        int x = b.Area;\n        b.W = 7;\n        Console.WriteLine(x + \" \" + b.Area);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "1 49",
+       "-1 49",
+       "0 50",
+       "0 48",
+       "0 49"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 0 49"
+     },
+     {
+      "id": "csharp-2-i-q1-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 52752, rev = 0;\n        while (n > 0)\n        {\n            rev = rev * 10 + n % 10;\n            n /= 10;\n        }\n        Console.WriteLine(rev % 1000);\n    }\n}",
+      "lang": "cs",
+      "answer": "725",
+      "explanation": "Düzgün cavab: 725"
+     }
+    ],
+    [
+     {
+      "id": "csharp-2-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        P p1 = new P { X = 6 };\n        P p2 = p1;\n        p2.X = 8;\n        C c1 = new C { X = 6 };\n        C c2 = c1;\n        c2.X = 8;\n        Console.WriteLine(p1.X + \" \" + c1.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "6 6",
+       "14 8",
+       "8 6",
+       "8 8",
+       "6 8"
+      ],
+      "correctIndex": 4,
+      "explanation": "struct dəyər tipidir (mənimsətmədə surət çıxarılır), class isə istinad tipidir. Düzgün cavab: 6 8"
+     },
+     {
+      "id": "csharp-2-i-q2-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 16, 5, 6, 9, 3, 18 };\n        var q = a.OrderByDescending(x => x).Skip(1).Take(3);\n        Console.WriteLine(string.Join(\" \", q));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "17 9 6",
+       "16 9 7",
+       "15 9 6",
+       "16 10 6",
+       "16 9 6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 16 9 6"
+     },
+     {
+      "id": "csharp-2-i-q2-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 22, 5, 20, 21, 14, 25 };\n        int s = 0;\n        foreach (int x in a)\n        {\n            if (x % 5 == 0) continue;\n            if (x > 25) break;\n            s += x;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "answer": "57",
+      "explanation": "Düzgün cavab: 57"
+     },
+     {
+      "id": "csharp-2-i-q2-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void F(int x, ref int y, out int z)\n    {\n        x += 10;\n        y += 10;\n        z = x + y;\n    }\n\n    static void Main()\n    {\n        int a = 3, b = 1, c;\n        F(a, ref b, out c);\n        Console.WriteLine(a + \" \" + b + \" \" + c);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "13 11 24",
+       "13 1 14",
+       "3 1 4",
+       "3 11 14",
+       "3 11 24"
+      ],
+      "correctIndex": 4,
+      "explanation": "ref və out parametrləri çağıran tərəfin dəyişəninə istinad edir; adi parametr isə surətdir. Düzgün cavab: 3 11 24"
+     },
+     {
+      "id": "csharp-2-i-q2-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 3, 24, 1, 26, 25, 8 };\n        int s = 0;\n        foreach (int x in a)\n        {\n            if (x % 3 == 0) continue;\n            if (x > 25) break;\n            s += x;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "answer": "1",
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "csharp-2-i-q2-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void F(int x, ref int y, out int z)\n    {\n        x += 10;\n        y += 10;\n        z = x + y;\n    }\n\n    static void Main()\n    {\n        int a = 7, b = 9, c;\n        F(a, ref b, out c);\n        Console.WriteLine(a + \" \" + b + \" \" + c);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "17 19 36",
+       "7 19 36",
+       "17 9 26",
+       "7 19 26",
+       "7 9 16"
+      ],
+      "correctIndex": 1,
+      "explanation": "ref və out parametrləri çağıran tərəfin dəyişəninə istinad edir; adi parametr isə surətdir. Düzgün cavab: 7 19 36"
+     },
+     {
+      "id": "csharp-2-i-q2-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 50488, p = 1;\n        while (n > 0)\n        {\n            int d = n % 10;\n            if (d != 0) p *= d;\n            n /= 10;\n        }\n        Console.WriteLine(p);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "1282",
+       "1281",
+       "1278",
+       "1280",
+       "1279"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 1280"
+     },
+     {
+      "id": "csharp-2-i-q2-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sinif neçə sinifdən birbaşa miras ala bilər?",
+      "options": [
+       "heç birindən",
+       "yalnız interfeyslərdən iki",
+       "bir",
+       "istənilən sayda",
+       "iki"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: bir"
+     },
+     {
+      "id": "csharp-2-i-q2-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Hansı LINQ metodu ilk elementi, yoxdursa defolt dəyəri qaytarır?",
+      "options": [
+       "ElementAt(0)",
+       "FirstOrDefault()",
+       "First()",
+       "Take(1)",
+       "Single()"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: FirstOrDefault()"
+     },
+     {
+      "id": "csharp-2-i-q2-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int? x = null;\n        int? y = 7;\n        int s = (x ?? 10) + (y ?? 10);\n        Console.WriteLine(s + \" \" + (x.HasValue ? 1 : 0));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "17 0",
+       "18 0",
+       "17 1",
+       "17 -1",
+       "16 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "?? sol tərəf null olanda sağ tərəfi qaytarır; ?. null olanda null qaytarır. Düzgün cavab: 17 0"
+     },
+     {
+      "id": "csharp-2-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 12, 15, 7, 22, 10, 4 };\n        int s = 0;\n        foreach (int x in a)\n        {\n            if (x % 3 == 0) continue;\n            if (x > 25) break;\n            s += x;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "43",
+       "44",
+       "42",
+       "41",
+       "45"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 43"
+     },
+     {
+      "id": "csharp-2-i-q2-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 16, 14, 9, 8, 6 };\n        int s = 0;\n        foreach (int x in a)\n            s += x ___ 3;\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "%",
+       "/",
+       "*",
+       "-",
+       "+"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "csharp-2-i-q2-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 14, 13, 18, 11, 23, 22 };\n        int s = 0;\n        foreach (int x in a)\n        {\n            if (x % 3 == 0) continue;\n            if (x > 25) break;\n            s += x;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "answer": "83",
+      "explanation": "Düzgün cavab: 83"
+     },
+     {
+      "id": "csharp-2-i-q2-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 8, 5, 14, 12, 11, 10 };\n        var q = a.OrderByDescending(x => x).Skip(1).Take(3);\n        Console.WriteLine(string.Join(\" \", q));\n    }\n}",
+      "lang": "cs",
+      "answer": "12 11 10",
+      "explanation": "Düzgün cavab: 12 11 10"
+     },
+     {
+      "id": "csharp-2-i-q2-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Collections.Generic;\n\nclass Program\n{\n    static void Main()\n    {\n        var a = new List<int> { 20, 9, 26, 4 };\n        a.Insert(1, 46);\n        a.Remove(26);\n        a.RemoveAt(0);\n        Console.WriteLine(string.Join(\",\", a) + \" \" + a.Count);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "46,10,4 3",
+       "46,9,4 3",
+       "46,9,5 3",
+       "46,9,4 4",
+       "47,9,4 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remove(x) dəyərə görə, RemoveAt(i) isə indeksə görə silir. Düzgün cavab: 46,9,4 3"
+     },
+     {
+      "id": "csharp-2-i-q2-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"alma-armud\";\n        string t = s.Replace(\"l\", \"#\");\n        Console.WriteLine(t + \" \" + (t.Length - s.Length));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "a#ma-armud -2",
+       "a#ma-armud 0",
+       "a#ma-armud 1",
+       "a#ma-armud 2",
+       "a#ma-armud -1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: a#ma-armud 0"
+     },
+     {
+      "id": "csharp-2-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        P p1 = new P { X = 8 };\n        P p2 = p1;\n        p2.X = 1;\n        C c1 = new C { X = 8 };\n        C c2 = c1;\n        c2.X = 1;\n        Console.WriteLine(p1.X + \" \" + c1.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "1 8",
+       "1 1",
+       "8 1",
+       "9 1",
+       "8 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "struct dəyər tipidir (mənimsətmədə surət çıxarılır), class isə istinad tipidir. Düzgün cavab: 8 1"
+     },
+     {
+      "id": "csharp-2-i-q2-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 8, 4, 17, 14, 12, 2 };\n        var q = a.OrderByDescending(x => x).Skip(1).Take(3);\n        Console.WriteLine(string.Join(\" \", q));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "13 12 8",
+       "14 12 9",
+       "15 12 8",
+       "14 13 8",
+       "14 12 8"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 14 12 8"
+     },
+     {
+      "id": "csharp-2-i-q2-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 25, 4, 15, 6, 23, 24 };\n        int s = 0;\n        foreach (int x in a)\n        {\n            if (x % 5 == 0) continue;\n            if (x > 25) break;\n            s += x;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "answer": "57",
+      "explanation": "Düzgün cavab: 57"
+     },
+     {
+      "id": "csharp-2-i-q2-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «2» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 3, 2, 18, 1, 10 };\n        int s = 0;\n        foreach (int x in a)\n            s += x ___ 2;\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "-",
+       "*",
+       "+",
+       "/",
+       "%"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: %"
+     }
+    ],
+    [
+     {
+      "id": "csharp-2-i-q3-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "namespace nə üçün istifadə olunur?",
+      "options": [
+       "istisnaları tutmaq üçün",
+       "faylları birləşdirmək üçün",
+       "proqramı sürətləndirmək üçün",
+       "tipləri məntiqi qruplaşdırmaq və ad toqquşmalarının qarşısını almaq üçün",
+       "yaddaşı idarə etmək üçün"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: tipləri məntiqi qruplaşdırmaq və ad toqquşmalarının qarşısını almaq üçün"
+     },
+     {
+      "id": "csharp-2-i-q3-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Box\n{\n    private int w;\n    public int W\n    {\n        get { return w; }\n        set { w = value < 0 ? 0 : value; }\n    }\n    public int Area => W * W;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        var b = new Box();\n        b.W = -9;\n        int x = b.Area;\n        b.W = 2;\n        Console.WriteLine(x + \" \" + b.Area);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "0 4",
+       "-1 4",
+       "0 3",
+       "1 4",
+       "0 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 0 4"
+     },
+     {
+      "id": "csharp-2-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 9, 28, 14, 23, 16, 25 };\n        int s = 0;\n        foreach (int x in a)\n        {\n            if (x % 3 == 0) continue;\n            if (x > 25) break;\n            s += x;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "2",
+       "0",
+       "-1",
+       "1",
+       "-2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 0"
+     },
+     {
+      "id": "csharp-2-i-q3-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"proqramlasdirma\";\n        string t = s.Replace(\"s\", \"#\");\n        Console.WriteLine(t + \" \" + (t.Length - s.Length));\n    }\n}",
+      "lang": "cs",
+      "answer": "proqramla#dirma 0",
+      "explanation": "Düzgün cavab: proqramla#dirma 0"
+     },
+     {
+      "id": "csharp-2-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 6, 16, 10, 11, 8, 2 };\n        var q = a.OrderByDescending(x => x).Skip(1).Take(3);\n        Console.WriteLine(string.Join(\" \", q));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "11 10 9",
+       "12 10 8",
+       "11 11 8",
+       "10 10 8",
+       "11 10 8"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 11 10 8"
+     },
+     {
+      "id": "csharp-2-i-q3-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = null;\n        string t = s ?? \"boş\";\n        int n = s?.Length ?? -6;\n        Console.WriteLine(t + \" \" + n);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "boş -5",
+       "boş -6",
+       "boş -7",
+       "boş -4",
+       "boş -8"
+      ],
+      "correctIndex": 1,
+      "explanation": "?? sol tərəf null olanda sağ tərəfi qaytarır; ?. null olanda null qaytarır. Düzgün cavab: boş -6"
+     },
+     {
+      "id": "csharp-2-i-q3-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"kitabxana\";\n        string t = s.Replace(\"i\", \"#\");\n        Console.WriteLine(t + \" \" + (t.Length - s.Length));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "k#tabxana -2",
+       "k#tabxana -1",
+       "k#tabxana 2",
+       "k#tabxana 0",
+       "k#tabxana 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: k#tabxana 0"
+     },
+     {
+      "id": "csharp-2-i-q3-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 1484, rev = 0;\n        while (n > 0)\n        {\n            rev = rev * 10 + n % 10;\n            n /= 10;\n        }\n        Console.WriteLine(rev % 1000);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "843",
+       "842",
+       "840",
+       "841",
+       "839"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 841"
+     },
+     {
+      "id": "csharp-2-i-q3-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"abracadabra\";\n        string t = s.Replace(\"c\", \"xx\");\n        Console.WriteLine(t + \" \" + (t.Length - s.Length));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "abraxxadabra 2",
+       "abraxxadabra 0",
+       "abraxxadabra 3",
+       "abraxxadabra -1",
+       "abraxxadabra 1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: abraxxadabra 1"
+     },
+     {
+      "id": "csharp-2-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «147» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 15, 2, 12, 13, 7 };\n        int s = 0;\n        foreach (int x in a)\n            s += x ___ 3;\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "%",
+       "/",
+       "+",
+       "-",
+       "*"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "csharp-2-i-q3-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Collections.Generic;\n\nclass Program\n{\n    static void Main()\n    {\n        var a = new List<int> { 15, 6, 28, 19 };\n        a.Insert(1, 34);\n        a.Remove(28);\n        a.RemoveAt(0);\n        Console.WriteLine(string.Join(\",\", a) + \" \" + a.Count);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "35,6,19 3",
+       "34,6,20 3",
+       "34,6,19 3",
+       "34,7,19 3",
+       "34,6,19 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Remove(x) dəyərə görə, RemoveAt(i) isə indeksə görə silir. Düzgün cavab: 34,6,19 3"
+     },
+     {
+      "id": "csharp-2-i-q3-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 2, 8, 19, 13, 11, 9 };\n        var q = a.OrderByDescending(x => x).Skip(1).Take(3);\n        Console.WriteLine(string.Join(\" \", q));\n    }\n}",
+      "lang": "cs",
+      "answer": "13 11 9",
+      "explanation": "Düzgün cavab: 13 11 9"
+     },
+     {
+      "id": "csharp-2-i-q3-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 4, 1, 8, 13, 17, 12 };\n        var q = a.Where(x => x % 2 == 0).Select(x => x * x);\n        Console.WriteLine(q.Sum() + \" \" + q.Count());\n    }\n}",
+      "lang": "cs",
+      "answer": "224 3",
+      "explanation": "Düzgün cavab: 224 3"
+     },
+     {
+      "id": "csharp-2-i-q3-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 7, 11, 4, 12, 17, 18 };\n        var q = a.Where(x => x % 3 == 0).Select(x => x * x);\n        Console.WriteLine(q.Sum() + \" \" + q.Count());\n    }\n}",
+      "lang": "cs",
+      "answer": "468 2",
+      "explanation": "Düzgün cavab: 468 2"
+     },
+     {
+      "id": "csharp-2-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        P p1 = new P { X = 1 };\n        P p2 = p1;\n        p2.X = 8;\n        C c1 = new C { X = 1 };\n        C c2 = c1;\n        c2.X = 8;\n        Console.WriteLine(p1.X + \" \" + c1.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "9 8",
+       "1 1",
+       "1 8",
+       "8 8",
+       "8 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "struct dəyər tipidir (mənimsətmədə surət çıxarılır), class isə istinad tipidir. Düzgün cavab: 1 8"
+     },
+     {
+      "id": "csharp-2-i-q3-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 7, 17, 16, 6, 3, 1 };\n        var q = a.OrderByDescending(x => x).Skip(1).Take(3);\n        Console.WriteLine(string.Join(\" \", q));\n    }\n}",
+      "lang": "cs",
+      "answer": "16 7 6",
+      "explanation": "Düzgün cavab: 16 7 6"
+     },
+     {
+      "id": "csharp-2-i-q3-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int? x = null;\n        int? y = 3;\n        int s = (x ?? 10) + (y ?? 10);\n        Console.WriteLine(s + \" \" + (x.HasValue ? 1 : 0));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "13 -1",
+       "14 0",
+       "12 0",
+       "13 1",
+       "13 0"
+      ],
+      "correctIndex": 4,
+      "explanation": "?? sol tərəf null olanda sağ tərəfi qaytarır; ?. null olanda null qaytarır. Düzgün cavab: 13 0"
+     },
+     {
+      "id": "csharp-2-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "StringBuilder-in string-dən üstünlüyü nədir?",
+      "options": [
+       "daha az metodu var",
+       "çoxlu dəyişikliklərdə hər dəfə yeni obyekt yaratmır",
+       "dəyişdirilə bilməz",
+       "yalnız rəqəmləri saxlayır",
+       "thread-təhlükəsizdir və sürətlidir həmişə"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: çoxlu dəyişikliklərdə hər dəfə yeni obyekt yaratmır"
+     },
+     {
+      "id": "csharp-2-i-q3-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 4179, p = 1;\n        while (n > 0)\n        {\n            int d = n % 10;\n            if (d != 0) p *= d;\n            n /= 10;\n        }\n        Console.WriteLine(p);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "253",
+       "252",
+       "254",
+       "251",
+       "250"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 252"
+     },
+     {
+      "id": "csharp-2-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Collections.Generic;\n\nclass Program\n{\n    static void Main()\n    {\n        var a = new List<int> { 7, 22, 15, 20 };\n        a.Insert(1, 54);\n        a.Remove(15);\n        a.RemoveAt(0);\n        Console.WriteLine(string.Join(\",\", a) + \" \" + a.Count);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "55,22,20 3",
+       "54,22,20 3",
+       "54,22,21 3",
+       "54,22,20 4",
+       "54,23,20 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remove(x) dəyərə görə, RemoveAt(i) isə indeksə görə silir. Düzgün cavab: 54,22,20 3"
+     }
+    ],
+    [
+     {
+      "id": "csharp-2-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 14, 15, 11, 7, 28, 13 };\n        int s = 0;\n        foreach (int x in a)\n        {\n            if (x % 4 == 0) continue;\n            if (x > 25) break;\n            s += x;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "59",
+       "62",
+       "61",
+       "58",
+       "60"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 60"
+     },
+     {
+      "id": "csharp-2-i-q4-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 68057, rev = 0;\n        while (n > 0)\n        {\n            rev = rev * 10 + n % 10;\n            n /= 10;\n        }\n        Console.WriteLine(rev % 1000);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "87",
+       "86",
+       "88",
+       "85",
+       "84"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 86"
+     },
+     {
+      "id": "csharp-2-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "abstract sinif haqqında hansı doğrudur?",
+      "options": [
+       "ondan birbaşa obyekt yaratmaq olmaz",
+       "miras alına bilməz",
+       "konstruktoru ola bilməz",
+       "bütün metodları abstrakt olmalıdır",
+       "interfeys ilə eynidir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: ondan birbaşa obyekt yaratmaq olmaz"
+     },
+     {
+      "id": "csharp-2-i-q4-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 12, 1, 13, 15, 2, 10 };\n        var q = a.OrderByDescending(x => x).Skip(1).Take(3);\n        Console.WriteLine(string.Join(\" \", q));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "13 12 11",
+       "14 12 10",
+       "13 13 10",
+       "13 12 10",
+       "12 12 10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 13 12 10"
+     },
+     {
+      "id": "csharp-2-i-q4-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Box\n{\n    private int w;\n    public int W\n    {\n        get { return w; }\n        set { w = value < 0 ? 0 : value; }\n    }\n    public int Area => W * W;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        var b = new Box();\n        b.W = -6;\n        int x = b.Area;\n        b.W = 2;\n        Console.WriteLine(x + \" \" + b.Area);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "0 4",
+       "0 5",
+       "1 4",
+       "-1 4",
+       "0 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 0 4"
+     },
+     {
+      "id": "csharp-2-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "interface ilə abstract class arasındakı əsas fərqlərdən biri hansıdır?",
+      "options": [
+       "abstrakt sinifdən obyekt yaratmaq olar",
+       "interfeysdə metod ola bilməz",
+       "sinif bir neçə interfeysi implement edə bilər, amma yalnız bir sinifdən miras ala bilər",
+       "interfeys sahələr saxlayır",
+       "fərq yoxdur"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: sinif bir neçə interfeysi implement edə bilər, amma yalnız bir sinifdən miras ala bilər"
+     },
+     {
+      "id": "csharp-2-i-q4-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Collections.Generic;\n\nclass Program\n{\n    static void Main()\n    {\n        var a = new List<int> { 23, 27, 5, 19 };\n        a.Insert(1, 57);\n        a.Remove(5);\n        a.RemoveAt(0);\n        Console.WriteLine(string.Join(\",\", a) + \" \" + a.Count);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "57,28,19 3",
+       "57,27,19 4",
+       "57,27,20 3",
+       "58,27,19 3",
+       "57,27,19 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Remove(x) dəyərə görə, RemoveAt(i) isə indeksə görə silir. Düzgün cavab: 57,27,19 3"
+     },
+     {
+      "id": "csharp-2-i-q4-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Box\n{\n    private int w;\n    public int W\n    {\n        get { return w; }\n        set { w = value < 0 ? 0 : value; }\n    }\n    public int Area => W * W;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        var b = new Box();\n        b.W = -9;\n        int x = b.Area;\n        b.W = 9;\n        Console.WriteLine(x + \" \" + b.Area);\n    }\n}",
+      "lang": "cs",
+      "answer": "0 81",
+      "explanation": "Düzgün cavab: 0 81"
+     },
+     {
+      "id": "csharp-2-i-q4-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «15» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 2, 15, 7, 1, 5 };\n        int s = 0;\n        foreach (int x in a)\n            s += x ___ 3;\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "%",
+       "-",
+       "*",
+       "/",
+       "+"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: -"
+     },
+     {
+      "id": "csharp-2-i-q4-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void F(int x, ref int y, out int z)\n    {\n        x += 10;\n        y += 10;\n        z = x + y;\n    }\n\n    static void Main()\n    {\n        int a = 1, b = 5, c;\n        F(a, ref b, out c);\n        Console.WriteLine(a + \" \" + b + \" \" + c);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "11 5 16",
+       "1 5 6",
+       "11 15 26",
+       "1 15 16",
+       "1 15 26"
+      ],
+      "correctIndex": 4,
+      "explanation": "ref və out parametrləri çağıran tərəfin dəyişəninə istinad edir; adi parametr isə surətdir. Düzgün cavab: 1 15 26"
+     },
+     {
+      "id": "csharp-2-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        P p1 = new P { X = 2 };\n        P p2 = p1;\n        p2.X = 6;\n        C c1 = new C { X = 2 };\n        C c2 = c1;\n        c2.X = 6;\n        Console.WriteLine(p1.X + \" \" + c1.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "6 2",
+       "6 6",
+       "2 2",
+       "2 6",
+       "8 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "struct dəyər tipidir (mənimsətmədə surət çıxarılır), class isə istinad tipidir. Düzgün cavab: 2 6"
+     },
+     {
+      "id": "csharp-2-i-q4-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 5267, p = 1;\n        while (n > 0)\n        {\n            int d = n % 10;\n            if (d != 0) p *= d;\n            n /= 10;\n        }\n        Console.WriteLine(p);\n    }\n}",
+      "lang": "cs",
+      "answer": "420",
+      "explanation": "Düzgün cavab: 420"
+     },
+     {
+      "id": "csharp-2-i-q4-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = null;\n        string t = s ?? \"boş\";\n        int n = s?.Length ?? -5;\n        Console.WriteLine(t + \" \" + n);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "boş -6",
+       "boş -7",
+       "boş -5",
+       "boş -4",
+       "boş -3"
+      ],
+      "correctIndex": 2,
+      "explanation": "?? sol tərəf null olanda sağ tərəfi qaytarır; ?. null olanda null qaytarır. Düzgün cavab: boş -5"
+     },
+     {
+      "id": "csharp-2-i-q4-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"proqramlasdirma\";\n        string t = s.Replace(\"q\", \"#\");\n        Console.WriteLine(t + \" \" + (t.Length - s.Length));\n    }\n}",
+      "lang": "cs",
+      "answer": "pro#ramlasdirma 0",
+      "explanation": "Düzgün cavab: pro#ramlasdirma 0"
+     },
+     {
+      "id": "csharp-2-i-q4-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Box\n{\n    private int w;\n    public int W\n    {\n        get { return w; }\n        set { w = value < 0 ? 0 : value; }\n    }\n    public int Area => W * W;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        var b = new Box();\n        b.W = -4;\n        int x = b.Area;\n        b.W = 8;\n        Console.WriteLine(x + \" \" + b.Area);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "-1 64",
+       "1 64",
+       "0 65",
+       "0 63",
+       "0 64"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 0 64"
+     },
+     {
+      "id": "csharp-2-i-q4-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 9, 7, 12, 15, 1, 14 };\n        var q = a.OrderByDescending(x => x).Skip(1).Take(3);\n        Console.WriteLine(string.Join(\" \", q));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "14 12 9",
+       "14 13 9",
+       "15 12 9",
+       "13 12 9",
+       "14 12 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 14 12 9"
+     },
+     {
+      "id": "csharp-2-i-q4-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 14, 1, 2, 24, 20, 6 };\n        int s = 0;\n        foreach (int x in a)\n        {\n            if (x % 3 == 0) continue;\n            if (x > 25) break;\n            s += x;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "35",
+       "38",
+       "36",
+       "37",
+       "39"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 37"
+     },
+     {
+      "id": "csharp-2-i-q4-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        P p1 = new P { X = 8 };\n        P p2 = p1;\n        p2.X = 9;\n        C c1 = new C { X = 8 };\n        C c2 = c1;\n        c2.X = 9;\n        Console.WriteLine(p1.X + \" \" + c1.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "17 9",
+       "9 9",
+       "8 9",
+       "8 8",
+       "9 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "struct dəyər tipidir (mənimsətmədə surət çıxarılır), class isə istinad tipidir. Düzgün cavab: 8 9"
+     },
+     {
+      "id": "csharp-2-i-q4-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Box\n{\n    private int w;\n    public int W\n    {\n        get { return w; }\n        set { w = value < 0 ? 0 : value; }\n    }\n    public int Area => W * W;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        var b = new Box();\n        b.W = -8;\n        int x = b.Area;\n        b.W = 8;\n        Console.WriteLine(x + \" \" + b.Area);\n    }\n}",
+      "lang": "cs",
+      "answer": "0 64",
+      "explanation": "Düzgün cavab: 0 64"
+     },
+     {
+      "id": "csharp-2-i-q4-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Box\n{\n    private int w;\n    public int W\n    {\n        get { return w; }\n        set { w = value < 0 ? 0 : value; }\n    }\n    public int Area => W * W;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        var b = new Box();\n        b.W = -2;\n        int x = b.Area;\n        b.W = 8;\n        Console.WriteLine(x + \" \" + b.Area);\n    }\n}",
+      "lang": "cs",
+      "answer": "0 64",
+      "explanation": "Düzgün cavab: 0 64"
+     }
+    ],
+    [
+     {
+      "id": "csharp-2-i-q5-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"kitabxana\";\n        string t = s.Replace(\"n\", \"*\");\n        Console.WriteLine(t + \" \" + (t.Length - s.Length));\n    }\n}",
+      "lang": "cs",
+      "answer": "kitabxa*a 0",
+      "explanation": "Düzgün cavab: kitabxa*a 0"
+     },
+     {
+      "id": "csharp-2-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 87210, p = 1;\n        while (n > 0)\n        {\n            int d = n % 10;\n            if (d != 0) p *= d;\n            n /= 10;\n        }\n        Console.WriteLine(p);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "111",
+       "114",
+       "110",
+       "113",
+       "112"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 112"
+     },
+     {
+      "id": "csharp-2-i-q5-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"kitabxana\";\n        string t = s.Replace(\"k\", \"*\");\n        Console.WriteLine(t + \" \" + (t.Length - s.Length));\n    }\n}",
+      "lang": "cs",
+      "answer": "*itabxana 0",
+      "explanation": "Düzgün cavab: *itabxana 0"
+     },
+     {
+      "id": "csharp-2-i-q5-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Box\n{\n    private int w;\n    public int W\n    {\n        get { return w; }\n        set { w = value < 0 ? 0 : value; }\n    }\n    public int Area => W * W;\n}\n\nclass Program\n{\n    static void Main()\n    {\n        var b = new Box();\n        b.W = -4;\n        int x = b.Area;\n        b.W = 7;\n        Console.WriteLine(x + \" \" + b.Area);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "0 48",
+       "1 49",
+       "0 49",
+       "0 50",
+       "-1 49"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 0 49"
+     },
+     {
+      "id": "csharp-2-i-q5-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Collections.Generic;\n\nclass Program\n{\n    static void Main()\n    {\n        var a = new List<int> { 21, 28, 18, 9 };\n        a.Insert(1, 35);\n        a.Remove(18);\n        a.RemoveAt(0);\n        Console.WriteLine(string.Join(\",\", a) + \" \" + a.Count);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "36,28,9 3",
+       "35,28,9 4",
+       "35,28,10 3",
+       "35,28,9 3",
+       "35,29,9 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Remove(x) dəyərə görə, RemoveAt(i) isə indeksə görə silir. Düzgün cavab: 35,28,9 3"
+     },
+     {
+      "id": "csharp-2-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 1, 5, 6, 13, 2, 10 };\n        var q = a.Where(x => x % 3 == 0).Select(x => x * x);\n        Console.WriteLine(q.Sum() + \" \" + q.Count());\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "36 2",
+       "35 1",
+       "36 1",
+       "37 1",
+       "36 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 36 1"
+     },
+     {
+      "id": "csharp-2-i-q5-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «67» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 7, 13, 5, 17, 15 };\n        int s = 0;\n        foreach (int x in a)\n            s += x ___ 2;\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "%",
+       "*",
+       "/",
+       "+",
+       "-"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "csharp-2-i-q5-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 25, 1, 15, 23, 26, 7 };\n        int s = 0;\n        foreach (int x in a)\n        {\n            if (x % 5 == 0) continue;\n            if (x > 25) break;\n            s += x;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "24",
+       "26",
+       "22",
+       "23",
+       "25"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 24"
+     },
+     {
+      "id": "csharp-2-i-q5-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"kitabxana\";\n        string t = s.Replace(\"x\", \"xx\");\n        Console.WriteLine(t + \" \" + (t.Length - s.Length));\n    }\n}",
+      "lang": "cs",
+      "answer": "kitabxxana 1",
+      "explanation": "Düzgün cavab: kitabxxana 1"
+     },
+     {
+      "id": "csharp-2-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = \"kitabxana\";\n        string t = s.Replace(\"i\", \"*\");\n        Console.WriteLine(t + \" \" + (t.Length - s.Length));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "k*tabxana 0",
+       "k*tabxana -1",
+       "k*tabxana -2",
+       "k*tabxana 2",
+       "k*tabxana 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: k*tabxana 0"
+     },
+     {
+      "id": "csharp-2-i-q5-11",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 37652, p = 1;\n        while (n > 0)\n        {\n            int d = n % 10;\n            if (d != 0) p *= d;\n            n /= 10;\n        }\n        Console.WriteLine(p);\n    }\n}",
+      "lang": "cs",
+      "answer": "1260",
+      "explanation": "Düzgün cavab: 1260"
+     },
+     {
+      "id": "csharp-2-i-q5-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "string.IsNullOrEmpty(s) nəyi yoxlayır?",
+      "options": [
+       "sətrin rəqəm olmasını",
+       "sətrin böyük hərfli olmasını",
+       "sətrin uzunluğunun 1 olmasını",
+       "sətrin null və ya boş olmasını",
+       "sətrin yalnız boşluqlardan ibarət olmasını"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: sətrin null və ya boş olmasını"
+     },
+     {
+      "id": "csharp-2-i-q5-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «3» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 14, 3, 17, 5, 6 };\n        int s = 0;\n        foreach (int x in a)\n            s += x ___ 2;\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "-",
+       "%",
+       "*",
+       "/",
+       "+"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "csharp-2-i-q5-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int n = 88211, rev = 0;\n        while (n > 0)\n        {\n            rev = rev * 10 + n % 10;\n            n /= 10;\n        }\n        Console.WriteLine(rev % 1000);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "287",
+       "288",
+       "286",
+       "290",
+       "289"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 288"
+     },
+     {
+      "id": "csharp-2-i-q5-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 9, 17, 6, 20, 4, 23 };\n        int s = 0;\n        foreach (int x in a)\n        {\n            if (x % 4 == 0) continue;\n            if (x > 25) break;\n            s += x;\n        }\n        Console.WriteLine(s);\n    }\n}",
+      "lang": "cs",
+      "answer": "55",
+      "explanation": "Düzgün cavab: 55"
+     },
+     {
+      "id": "csharp-2-i-q5-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = null;\n        string t = s ?? \"boş\";\n        int n = s?.Length ?? -7;\n        Console.WriteLine(t + \" \" + n);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "boş -6",
+       "boş -8",
+       "boş -5",
+       "boş -9",
+       "boş -7"
+      ],
+      "correctIndex": 4,
+      "explanation": "?? sol tərəf null olanda sağ tərəfi qaytarır; ?. null olanda null qaytarır. Düzgün cavab: boş -7"
+     },
+     {
+      "id": "csharp-2-i-q5-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void F(int x, ref int y, out int z)\n    {\n        x += 10;\n        y += 10;\n        z = x + y;\n    }\n\n    static void Main()\n    {\n        int a = 5, b = 9, c;\n        F(a, ref b, out c);\n        Console.WriteLine(a + \" \" + b + \" \" + c);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "5 9 14",
+       "5 19 34",
+       "15 19 34",
+       "5 19 24",
+       "15 9 24"
+      ],
+      "correctIndex": 1,
+      "explanation": "ref və out parametrləri çağıran tərəfin dəyişəninə istinad edir; adi parametr isə surətdir. Düzgün cavab: 5 19 34"
+     },
+     {
+      "id": "csharp-2-i-q5-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        string s = null;\n        string t = s ?? \"boş\";\n        int n = s?.Length ?? -4;\n        Console.WriteLine(t + \" \" + n);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "boş -4",
+       "boş -5",
+       "boş -3",
+       "boş -6",
+       "boş -2"
+      ],
+      "correctIndex": 0,
+      "explanation": "?? sol tərəf null olanda sağ tərəfi qaytarır; ?. null olanda null qaytarır. Düzgün cavab: boş -4"
+     },
+     {
+      "id": "csharp-2-i-q5-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Collections.Generic;\n\nclass Program\n{\n    static void Main()\n    {\n        var a = new List<int> { 4, 20, 5, 11 };\n        a.Insert(1, 58);\n        a.Remove(5);\n        a.RemoveAt(0);\n        Console.WriteLine(string.Join(\",\", a) + \" \" + a.Count);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "59,20,11 3",
+       "58,20,11 4",
+       "58,20,12 3",
+       "58,20,11 3",
+       "58,21,11 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Remove(x) dəyərə görə, RemoveAt(i) isə indeksə görə silir. Düzgün cavab: 58,20,11 3"
+     },
+     {
+      "id": "csharp-2-i-q5-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void F(int x, ref int y, out int z)\n    {\n        x += 10;\n        y += 10;\n        z = x + y;\n    }\n\n    static void Main()\n    {\n        int a = 1, b = 1, c;\n        F(a, ref b, out c);\n        Console.WriteLine(a + \" \" + b + \" \" + c);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "1 11 12",
+       "1 1 2",
+       "11 11 22",
+       "1 11 22",
+       "11 1 12"
+      ],
+      "correctIndex": 3,
+      "explanation": "ref və out parametrləri çağıran tərəfin dəyişəninə istinad edir; adi parametr isə surətdir. Düzgün cavab: 1 11 22"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "csharp-2-a-q1-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 4, 5, 8, 6 };\n        int r = a.Aggregate((acc, x) => acc * 10 + x);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "answer": "4586",
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 4586"
+     },
+     {
+      "id": "csharp-2-a-q1-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 4, 8, 2, 5 };\n        int r = a.Aggregate(1, (acc, x) => acc * x - 1);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "answer": "224",
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 224"
+     },
+     {
+      "id": "csharp-2-a-q1-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 7, 8, 6, 5 };\n        int r = a.Aggregate((acc, x) => acc * 10 + x);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "answer": "7865",
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 7865"
+     },
+     {
+      "id": "csharp-2-a-q1-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static int F(int n) => n == 0 ? 0 : n % 10 + F(n / 10);\n\n    static void Main()\n    {\n        Console.WriteLine(F(79459));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "36",
+       "34",
+       "33",
+       "32",
+       "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 34"
+     },
+     {
+      "id": "csharp-2-a-q1-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "ConfigureAwait(false) nə üçün istifadə olunur?",
+      "options": [
+       "tapşırığı ləğv etmək üçün",
+       "tapşırığı təkrar işlətmək üçün",
+       "tapşırığı sinxron etmək üçün",
+       "await-dən sonra davamın ilkin sinxronizasiya kontekstində işləməsini tələb etməmək üçün",
+       "istisnaları gizlətmək üçün"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: await-dən sonra davamın ilkin sinxronizasiya kontekstində işləməsini tələb etməmək üçün"
+     },
+     {
+      "id": "csharp-2-a-q1-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(50 | 6);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "53",
+       "52",
+       "55",
+       "54",
+       "56"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 54"
+     },
+     {
+      "id": "csharp-2-a-q1-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Inc(P p, C c)\n    {\n        p.X += 4;\n        c.X += 4;\n    }\n\n    static void IncRef(ref P p)\n    {\n        p.X *= 2;\n    }\n\n    static void Main()\n    {\n        var p = new P { X = 4 };\n        var c = new C { X = 4 };\n        Inc(p, c);\n        IncRef(ref p);\n        Console.WriteLine(p.X + \" \" + c.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "8 4",
+       "8 8",
+       "4 8",
+       "16 16",
+       "16 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "struct metoda surət kimi ötürülür (ref olmadan dəyişiklik itir), class isə istinad kimi. Düzgün cavab: 8 8"
+     },
+     {
+      "id": "csharp-2-a-q1-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 3, 8, 2, 4 };\n        int r = a.Aggregate((acc, x) => acc * 10 + x);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "answer": "3824",
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 3824"
+     },
+     {
+      "id": "csharp-2-a-q1-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "event açar sözü delegate ilə müqayisədə nəyi məhdudlaşdırır?",
+      "options": [
+       "metodların sayını",
+       "sinfin varisliyini",
+       "heç nəyi",
+       "xaricdən yalnız += və -= ilə abunə olmağa icazə verir, birbaşa çağırmağa yox",
+       "delegate-in tipini"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: xaricdən yalnız += və -= ilə abunə olmağa icazə verir, birbaşa çağırmağa yox"
+     },
+     {
+      "id": "csharp-2-a-q1-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static int F(int n) => n == 0 ? 0 : n % 10 + F(n / 10);\n\n    static void Main()\n    {\n        Console.WriteLine(F(81388));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "26",
+       "30",
+       "28",
+       "29",
+       "27"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 28"
+     },
+     {
+      "id": "csharp-2-a-q1-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 5, 2, 1, 3 };\n        int r = a.Aggregate((acc, x) => acc * 10 + x);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "5211",
+       "5212",
+       "5214",
+       "5215",
+       "5213"
+      ],
+      "correctIndex": 4,
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 5213"
+     },
+     {
+      "id": "csharp-2-a-q1-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 3, 1, 7, 6 };\n        int r = a.Aggregate(1, (acc, x) => acc * x - 1);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "answer": "35",
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 35"
+     },
+     {
+      "id": "csharp-2-a-q1-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 4, 1, 3, 2 };\n        int r = a.Aggregate((acc, x) => acc * 10 + x);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "answer": "4132",
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 4132"
+     },
+     {
+      "id": "csharp-2-a-q1-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "IDisposable interfeysi hansı metodu tələb edir?",
+      "options": [
+       "Close()",
+       "Free()",
+       "Dispose()",
+       "Finalize()",
+       "Release()"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: Dispose()"
+     },
+     {
+      "id": "csharp-2-a-q1-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 2, 7, 4, 5 };\n        int r = a.Aggregate(1, (acc, x) => acc * x - 1);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "answer": "114",
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 114"
+     },
+     {
+      "id": "csharp-2-a-q1-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 3, 6, 4, 7 };\n        int r = a.Aggregate(1, (acc, x) => acc * x - 1);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "answer": "300",
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 300"
+     },
+     {
+      "id": "csharp-2-a-q1-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 7, 2, 3, 4 };\n        int r = a.Aggregate(1, (acc, x) => acc * x - 1);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "answer": "127",
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 127"
+     },
+     {
+      "id": "csharp-2-a-q1-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "init aksessoru (C# 9) nə imkan verir?",
+      "options": [
+       "xassəni hesablanan etmək",
+       "xassəyə yalnız obyekt yaradılarkən dəyər vermək",
+       "xassəni gizlətmək",
+       "xassəni yalnız statik etmək",
+       "xassəyə istənilən vaxt dəyər vermək"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: xassəyə yalnız obyekt yaradılarkən dəyər vermək"
+     },
+     {
+      "id": "csharp-2-a-q1-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Span<T> tipinin əsas üstünlüyü nədir?",
+      "options": [
+       "obyektləri seriallaşdırır",
+       "elementləri sıralayır",
+       "avtomatik paralel işləyir",
+       "yaddaşın ardıcıl hissəsini yeni ayrılma etmədən təhlükəsiz təqdim edir",
+       "verilənlər bazasına yazır"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: yaddaşın ardıcıl hissəsini yeni ayrılma etmədən təhlükəsiz təqdim edir"
+     },
+     {
+      "id": "csharp-2-a-q1-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 1, 2, 7, 8 };\n        int r = a.Aggregate(1, (acc, x) => acc * x - 1);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "answer": "-65",
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: -65"
+     }
+    ],
+    [
+     {
+      "id": "csharp-2-a-q2-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Inc(P p, C c)\n    {\n        p.X += 5;\n        c.X += 5;\n    }\n\n    static void IncRef(ref P p)\n    {\n        p.X *= 2;\n    }\n\n    static void Main()\n    {\n        var p = new P { X = 6 };\n        var c = new C { X = 6 };\n        Inc(p, c);\n        IncRef(ref p);\n        Console.WriteLine(p.X + \" \" + c.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "12 11",
+       "11 11",
+       "6 11",
+       "22 11",
+       "12 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "struct metoda surət kimi ötürülür (ref olmadan dəyişiklik itir), class isə istinad kimi. Düzgün cavab: 12 11"
+     },
+     {
+      "id": "csharp-2-a-q2-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(35 << 2);\n    }\n}",
+      "lang": "cs",
+      "answer": "140",
+      "explanation": "Düzgün cavab: 140"
+     },
+     {
+      "id": "csharp-2-a-q2-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(56 >> 3);\n    }\n}",
+      "lang": "cs",
+      "answer": "7",
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "csharp-2-a-q2-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Inc(P p, C c)\n    {\n        p.X += 2;\n        c.X += 2;\n    }\n\n    static void IncRef(ref P p)\n    {\n        p.X *= 2;\n    }\n\n    static void Main()\n    {\n        var p = new P { X = 6 };\n        var c = new C { X = 6 };\n        Inc(p, c);\n        IncRef(ref p);\n        Console.WriteLine(p.X + \" \" + c.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "12 8",
+       "12 6",
+       "8 8",
+       "6 8",
+       "16 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "struct metoda surət kimi ötürülür (ref olmadan dəyişiklik itir), class isə istinad kimi. Düzgün cavab: 12 8"
+     },
+     {
+      "id": "csharp-2-a-q2-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(51 & 3);\n    }\n}",
+      "lang": "cs",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "csharp-2-a-q2-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(21 | 4);\n    }\n}",
+      "lang": "cs",
+      "answer": "21",
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "csharp-2-a-q2-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(12 << 2);\n    }\n}",
+      "lang": "cs",
+      "answer": "48",
+      "explanation": "Düzgün cavab: 48"
+     },
+     {
+      "id": "csharp-2-a-q2-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Inc(P p, C c)\n    {\n        p.X += 2;\n        c.X += 2;\n    }\n\n    static void IncRef(ref P p)\n    {\n        p.X *= 2;\n    }\n\n    static void Main()\n    {\n        var p = new P { X = 9 };\n        var c = new C { X = 9 };\n        Inc(p, c);\n        IncRef(ref p);\n        Console.WriteLine(p.X + \" \" + c.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "18 11",
+       "22 11",
+       "9 11",
+       "18 9",
+       "11 11"
+      ],
+      "correctIndex": 0,
+      "explanation": "struct metoda surət kimi ötürülür (ref olmadan dəyişiklik itir), class isə istinad kimi. Düzgün cavab: 18 11"
+     },
+     {
+      "id": "csharp-2-a-q2-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(7 << 2);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "29",
+       "28",
+       "30",
+       "26",
+       "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 28"
+     },
+     {
+      "id": "csharp-2-a-q2-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(36 | 5);\n    }\n}",
+      "lang": "cs",
+      "answer": "37",
+      "explanation": "Düzgün cavab: 37"
+     },
+     {
+      "id": "csharp-2-a-q2-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Inc(P p, C c)\n    {\n        p.X += 9;\n        c.X += 9;\n    }\n\n    static void IncRef(ref P p)\n    {\n        p.X *= 2;\n    }\n\n    static void Main()\n    {\n        var p = new P { X = 3 };\n        var c = new C { X = 3 };\n        Inc(p, c);\n        IncRef(ref p);\n        Console.WriteLine(p.X + \" \" + c.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "6 3",
+       "6 12",
+       "24 12",
+       "3 12",
+       "12 12"
+      ],
+      "correctIndex": 1,
+      "explanation": "struct metoda surət kimi ötürülür (ref olmadan dəyişiklik itir), class isə istinad kimi. Düzgün cavab: 6 12"
+     },
+     {
+      "id": "csharp-2-a-q2-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Inc(P p, C c)\n    {\n        p.X += 7;\n        c.X += 7;\n    }\n\n    static void IncRef(ref P p)\n    {\n        p.X *= 2;\n    }\n\n    static void Main()\n    {\n        var p = new P { X = 3 };\n        var c = new C { X = 3 };\n        Inc(p, c);\n        IncRef(ref p);\n        Console.WriteLine(p.X + \" \" + c.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "6 10",
+       "20 10",
+       "3 10",
+       "6 3",
+       "10 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "struct metoda surət kimi ötürülür (ref olmadan dəyişiklik itir), class isə istinad kimi. Düzgün cavab: 6 10"
+     },
+     {
+      "id": "csharp-2-a-q2-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Inc(P p, C c)\n    {\n        p.X += 6;\n        c.X += 6;\n    }\n\n    static void IncRef(ref P p)\n    {\n        p.X *= 2;\n    }\n\n    static void Main()\n    {\n        var p = new P { X = 8 };\n        var c = new C { X = 8 };\n        Inc(p, c);\n        IncRef(ref p);\n        Console.WriteLine(p.X + \" \" + c.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "16 14",
+       "16 8",
+       "28 14",
+       "14 14",
+       "8 14"
+      ],
+      "correctIndex": 0,
+      "explanation": "struct metoda surət kimi ötürülür (ref olmadan dəyişiklik itir), class isə istinad kimi. Düzgün cavab: 16 14"
+     },
+     {
+      "id": "csharp-2-a-q2-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(20 | 6);\n    }\n}",
+      "lang": "cs",
+      "answer": "22",
+      "explanation": "Düzgün cavab: 22"
+     },
+     {
+      "id": "csharp-2-a-q2-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"kiwi\", \"date\", \"cherry\", \"fig\", \"banana\", \"pear\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "3 3",
+       "5 3",
+       "4 4",
+       "4 2",
+       "4 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 4 3"
+     },
+     {
+      "id": "csharp-2-a-q2-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Boxing nədir?",
+      "options": [
+       "dəyər tipinin object (istinad tipi) kimi heap-də sarınması",
+       "metodun paketlənməsi",
+       "obyektin silinməsi",
+       "string-in char massivinə çevrilməsi",
+       "sinfin interfeysə çevrilməsi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: dəyər tipinin object (istinad tipi) kimi heap-də sarınması"
+     },
+     {
+      "id": "csharp-2-a-q2-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(56 << 1);\n    }\n}",
+      "lang": "cs",
+      "answer": "112",
+      "explanation": "Düzgün cavab: 112"
+     },
+     {
+      "id": "csharp-2-a-q2-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(43 | 15);\n    }\n}",
+      "lang": "cs",
+      "answer": "47",
+      "explanation": "Düzgün cavab: 47"
+     },
+     {
+      "id": "csharp-2-a-q2-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(50 << 3);\n    }\n}",
+      "lang": "cs",
+      "answer": "400",
+      "explanation": "Düzgün cavab: 400"
+     },
+     {
+      "id": "csharp-2-a-q2-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 1, 3, 8, 2 };\n        int r = a.Aggregate((acc, x) => acc * 10 + x);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "1384",
+       "1381",
+       "1382",
+       "1383",
+       "1380"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 1382"
+     }
+    ],
+    [
+     {
+      "id": "csharp-2-a-q3-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"kiwi\", \"cherry\", \"mango\", \"date\", \"plum\", \"pear\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "answer": "4 4",
+      "explanation": "Düzgün cavab: 4 4"
+     },
+     {
+      "id": "csharp-2-a-q3-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"kiwi\", \"plum\", \"fig\", \"cherry\", \"mango\", \"pear\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "answer": "4 3",
+      "explanation": "Düzgün cavab: 4 3"
+     },
+     {
+      "id": "csharp-2-a-q3-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"mango\", \"cherry\", \"kiwi\", \"banana\", \"plum\", \"apple\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "answer": "4 2",
+      "explanation": "Düzgün cavab: 4 2"
+     },
+     {
+      "id": "csharp-2-a-q3-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"cherry\", \"mango\", \"date\", \"fig\", \"pear\", \"banana\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "answer": "4 2",
+      "explanation": "Düzgün cavab: 4 2"
+     },
+     {
+      "id": "csharp-2-a-q3-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Task.Run nə edir?",
+      "options": [
+       "yeni proses yaradır",
+       "metodu kompilyasiya edir",
+       "thread-i dayandırır",
+       "işi thread hovuzunda asinxron icra üçün planlaşdırır",
+       "işi sinxron icra edir"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: işi thread hovuzunda asinxron icra üçün planlaşdırır"
+     },
+     {
+      "id": "csharp-2-a-q3-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 8, 3, 1, 2 };\n        int r = a.Aggregate(1, (acc, x) => acc * x - 1);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "38",
+       "37",
+       "35",
+       "36",
+       "39"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 37"
+     },
+     {
+      "id": "csharp-2-a-q3-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 7, 3, 4, 8 };\n        int r = a.Aggregate(1, (acc, x) => acc * x - 1);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "536",
+       "535",
+       "537",
+       "534",
+       "533"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 535"
+     },
+     {
+      "id": "csharp-2-a-q3-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"date\", \"pear\", \"apple\", \"plum\", \"banana\", \"kiwi\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "answer": "4 4",
+      "explanation": "Düzgün cavab: 4 4"
+     },
+     {
+      "id": "csharp-2-a-q3-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(42 & 1);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "2",
+       "0",
+       "-1",
+       "-2",
+       "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 0"
+     },
+     {
+      "id": "csharp-2-a-q3-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"cherry\", \"date\", \"banana\", \"fig\", \"mango\", \"plum\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "4 3",
+       "4 1",
+       "5 2",
+       "3 2",
+       "4 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 4 2"
+     },
+     {
+      "id": "csharp-2-a-q3-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 7, 4, 1, 3 };\n        int r = a.Aggregate((acc, x) => acc * 10 + x);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "7415",
+       "7414",
+       "7413",
+       "7412",
+       "7411"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 7413"
+     },
+     {
+      "id": "csharp-2-a-q3-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 2, 7, 8, 4 };\n        int r = a.Aggregate((acc, x) => acc * 10 + x);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "2782",
+       "2785",
+       "2784",
+       "2786",
+       "2783"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 2784"
+     },
+     {
+      "id": "csharp-2-a-q3-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"date\", \"plum\", \"fig\", \"pear\", \"banana\", \"mango\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "answer": "4 3",
+      "explanation": "Düzgün cavab: 4 3"
+     },
+     {
+      "id": "csharp-2-a-q3-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"fig\", \"apple\", \"plum\", \"banana\", \"mango\", \"kiwi\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "answer": "4 2",
+      "explanation": "Düzgün cavab: 4 2"
+     },
+     {
+      "id": "csharp-2-a-q3-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 4, 2, 7, 5 };\n        int r = a.Aggregate(1, (acc, x) => acc * x - 1);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "170",
+       "168",
+       "171",
+       "169",
+       "167"
+      ],
+      "correctIndex": 3,
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 169"
+     },
+     {
+      "id": "csharp-2-a-q3-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"cherry\", \"pear\", \"mango\", \"banana\", \"kiwi\", \"date\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "answer": "4 3",
+      "explanation": "Düzgün cavab: 4 3"
+     },
+     {
+      "id": "csharp-2-a-q3-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 4, 3, 1, 2 };\n        int r = a.Aggregate((acc, x) => acc * 10 + x);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "4311",
+       "4313",
+       "4312",
+       "4314",
+       "4310"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 4312"
+     },
+     {
+      "id": "csharp-2-a-q3-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static int F(int n) => n == 0 ? 0 : n % 10 + F(n / 10);\n\n    static void Main()\n    {\n        Console.WriteLine(F(67442));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "21",
+       "25",
+       "22",
+       "23",
+       "24"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 23"
+     },
+     {
+      "id": "csharp-2-a-q3-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"date\", \"apple\", \"pear\", \"plum\", \"kiwi\", \"banana\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "answer": "4 4",
+      "explanation": "Düzgün cavab: 4 4"
+     },
+     {
+      "id": "csharp-2-a-q3-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"kiwi\", \"cherry\", \"date\", \"apple\", \"plum\", \"banana\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "answer": "4 3",
+      "explanation": "Düzgün cavab: 4 3"
+     }
+    ],
+    [
+     {
+      "id": "csharp-2-a-q4-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static int F(int n) => n == 0 ? 0 : n % 10 + F(n / 10);\n\n    static void Main()\n    {\n        Console.WriteLine(F(77507));\n    }\n}",
+      "lang": "cs",
+      "answer": "26",
+      "explanation": "Düzgün cavab: 26"
+     },
+     {
+      "id": "csharp-2-a-q4-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static int F(int n) => n == 0 ? 0 : n % 10 + F(n / 10);\n\n    static void Main()\n    {\n        Console.WriteLine(F(76028));\n    }\n}",
+      "lang": "cs",
+      "answer": "23",
+      "explanation": "Düzgün cavab: 23"
+     },
+     {
+      "id": "csharp-2-a-q4-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static int F(int n) => n == 0 ? 0 : n % 10 + F(n / 10);\n\n    static void Main()\n    {\n        Console.WriteLine(F(9789));\n    }\n}",
+      "lang": "cs",
+      "answer": "33",
+      "explanation": "Düzgün cavab: 33"
+     },
+     {
+      "id": "csharp-2-a-q4-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Pattern matching-də is ifadəsi ilə hansı yoxlama aparıla bilər?",
+      "options": [
+       "obj is string s && s.Length > 0",
+       "obj.is(string)",
+       "obj typeof string",
+       "obj == typeof(string)",
+       "obj as string == true"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: obj is string s && s.Length > 0"
+     },
+     {
+      "id": "csharp-2-a-q4-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static int F(int n) => n == 0 ? 0 : n % 10 + F(n / 10);\n\n    static void Main()\n    {\n        Console.WriteLine(F(50649));\n    }\n}",
+      "lang": "cs",
+      "answer": "24",
+      "explanation": "Düzgün cavab: 24"
+     },
+     {
+      "id": "csharp-2-a-q4-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static int F(int n) => n == 0 ? 0 : n % 10 + F(n / 10);\n\n    static void Main()\n    {\n        Console.WriteLine(F(40171));\n    }\n}",
+      "lang": "cs",
+      "answer": "13",
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "csharp-2-a-q4-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"plum\", \"kiwi\", \"pear\", \"fig\", \"apple\" };\n        var q = w.Where(x => x.Length > 3).Select(x => x.Substring(0, 2));\n        Console.WriteLine(string.Join(\"-\", q));\n    }\n}",
+      "lang": "cs",
+      "answer": "pl-ki-pe-ap",
+      "explanation": "Düzgün cavab: pl-ki-pe-ap"
+     },
+     {
+      "id": "csharp-2-a-q4-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static int F(int n) => n == 0 ? 0 : n % 10 + F(n / 10);\n\n    static void Main()\n    {\n        Console.WriteLine(F(90493));\n    }\n}",
+      "lang": "cs",
+      "answer": "25",
+      "explanation": "Düzgün cavab: 25"
+     },
+     {
+      "id": "csharp-2-a-q4-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static int F(int n) => n == 0 ? 0 : n % 10 + F(n / 10);\n\n    static void Main()\n    {\n        Console.WriteLine(F(63602));\n    }\n}",
+      "lang": "cs",
+      "answer": "17",
+      "explanation": "Düzgün cavab: 17"
+     },
+     {
+      "id": "csharp-2-a-q4-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(10 << 2);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "40",
+       "38",
+       "41",
+       "39",
+       "42"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 40"
+     },
+     {
+      "id": "csharp-2-a-q4-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(31 | 10);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "31",
+       "29",
+       "32",
+       "33",
+       "30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 31"
+     },
+     {
+      "id": "csharp-2-a-q4-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nstruct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}\n\nclass Program\n{\n    static void Inc(P p, C c)\n    {\n        p.X += 6;\n        c.X += 6;\n    }\n\n    static void IncRef(ref P p)\n    {\n        p.X *= 2;\n    }\n\n    static void Main()\n    {\n        var p = new P { X = 6 };\n        var c = new C { X = 6 };\n        Inc(p, c);\n        IncRef(ref p);\n        Console.WriteLine(p.X + \" \" + c.X);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "24 12",
+       "24 24",
+       "12 12",
+       "6 12",
+       "12 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "struct metoda surət kimi ötürülür (ref olmadan dəyişiklik itir), class isə istinad kimi. Düzgün cavab: 12 12"
+     },
+     {
+      "id": "csharp-2-a-q4-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "record tipinin əsas xüsusiyyəti nədir?",
+      "options": [
+       "dəyərə əsaslanan bərabərlik (Equals) və qısa sintaksis",
+       "miras ala bilməz və verə bilməz",
+       "xassələri ola bilməz",
+       "həmişə struct-dır",
+       "yalnız statik üzvlərə malikdir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: dəyərə əsaslanan bərabərlik (Equals) və qısa sintaksis"
+     },
+     {
+      "id": "csharp-2-a-q4-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(59 ^ 14);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "51",
+       "55",
+       "54",
+       "52",
+       "53"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 53"
+     },
+     {
+      "id": "csharp-2-a-q4-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static int F(int n) => n == 0 ? 0 : n % 10 + F(n / 10);\n\n    static void Main()\n    {\n        Console.WriteLine(F(42285));\n    }\n}",
+      "lang": "cs",
+      "answer": "21",
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "csharp-2-a-q4-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(52 & 4);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "5",
+       "2",
+       "4",
+       "6",
+       "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "csharp-2-a-q4-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(60 | 8);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "62",
+       "60",
+       "59",
+       "61",
+       "58"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 60"
+     },
+     {
+      "id": "csharp-2-a-q4-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static int F(int n) => n == 0 ? 0 : n % 10 + F(n / 10);\n\n    static void Main()\n    {\n        Console.WriteLine(F(34066));\n    }\n}",
+      "lang": "cs",
+      "answer": "19",
+      "explanation": "Düzgün cavab: 19"
+     },
+     {
+      "id": "csharp-2-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"kiwi\", \"cherry\", \"date\", \"mango\", \"fig\", \"apple\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "5 2",
+       "4 3",
+       "4 2",
+       "4 1",
+       "3 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4 2"
+     },
+     {
+      "id": "csharp-2-a-q4-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static void Main()\n    {\n        Console.WriteLine(12 & 12);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "10",
+       "13",
+       "12",
+       "14",
+       "11"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 12"
+     }
+    ],
+    [
+     {
+      "id": "csharp-2-a-q5-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Garbage Collector nəyi təmizləyir?",
+      "options": [
+       "açıq faylları",
+       "struct tipli bütün dəyərləri",
+       "stack-dəki bütün dəyişənləri",
+       "statik sahələri",
+       "heç bir istinadı qalmayan idarə olunan (managed) obyektləri"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: heç bir istinadı qalmayan idarə olunan (managed) obyektləri"
+     },
+     {
+      "id": "csharp-2-a-q5-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"kiwi\", \"fig\", \"date\", \"mango\", \"pear\", \"cherry\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "3 3",
+       "4 4",
+       "4 2",
+       "4 3",
+       "5 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 4 3"
+     },
+     {
+      "id": "csharp-2-a-q5-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"apple\", \"date\", \"cherry\", \"kiwi\", \"pear\" };\n        var q = w.Where(x => x.Length > 4).Select(x => x.Substring(0, 2));\n        Console.WriteLine(string.Join(\"-\", q));\n    }\n}",
+      "lang": "cs",
+      "answer": "ap-ch",
+      "explanation": "Düzgün cavab: ap-ch"
+     },
+     {
+      "id": "csharp-2-a-q5-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\n\nclass Program\n{\n    static int F(int n) => n == 0 ? 0 : n % 10 + F(n / 10);\n\n    static void Main()\n    {\n        Console.WriteLine(F(17986));\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "33",
+       "32",
+       "30",
+       "29",
+       "31"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 31"
+     },
+     {
+      "id": "csharp-2-a-q5-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"fig\", \"plum\", \"pear\", \"date\", \"kiwi\" };\n        var q = w.Where(x => x.Length > 3).Select(x => x.Substring(0, 2));\n        Console.WriteLine(string.Join(\"-\", q));\n    }\n}",
+      "lang": "cs",
+      "answer": "pl-pe-da-ki",
+      "explanation": "Düzgün cavab: pl-pe-da-ki"
+     },
+     {
+      "id": "csharp-2-a-q5-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"cherry\", \"apple\", \"plum\", \"banana\", \"kiwi\" };\n        var q = w.Where(x => x.Length > 3).Select(x => x.Substring(0, 2));\n        Console.WriteLine(string.Join(\"-\", q));\n    }\n}",
+      "lang": "cs",
+      "answer": "ch-ap-pl-ba-ki",
+      "explanation": "Düzgün cavab: ch-ap-pl-ba-ki"
+     },
+     {
+      "id": "csharp-2-a-q5-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"apple\", \"kiwi\", \"pear\", \"plum\", \"fig\" };\n        var q = w.Where(x => x.Length > 2).Select(x => x.Substring(0, 2));\n        Console.WriteLine(string.Join(\"-\", q));\n    }\n}",
+      "lang": "cs",
+      "answer": "ap-ki-pe-pl-fi",
+      "explanation": "Düzgün cavab: ap-ki-pe-pl-fi"
+     },
+     {
+      "id": "csharp-2-a-q5-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"fig\", \"cherry\", \"banana\", \"kiwi\", \"plum\" };\n        var q = w.Where(x => x.Length > 2).Select(x => x.Substring(0, 2));\n        Console.WriteLine(string.Join(\"-\", q));\n    }\n}",
+      "lang": "cs",
+      "answer": "fi-ch-ba-ki-pl",
+      "explanation": "Düzgün cavab: fi-ch-ba-ki-pl"
+     },
+     {
+      "id": "csharp-2-a-q5-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"banana\", \"plum\", \"mango\", \"cherry\", \"fig\", \"date\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "3 2",
+       "4 3",
+       "5 2",
+       "4 2",
+       "4 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 4 2"
+     },
+     {
+      "id": "csharp-2-a-q5-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"cherry\", \"kiwi\", \"pear\", \"fig\", \"banana\", \"date\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "4 2",
+       "4 4",
+       "4 3",
+       "5 3",
+       "3 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4 3"
+     },
+     {
+      "id": "csharp-2-a-q5-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"kiwi\", \"plum\", \"apple\", \"cherry\", \"fig\", \"date\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "4 4",
+       "4 2",
+       "3 3",
+       "5 3",
+       "4 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 4 3"
+     },
+     {
+      "id": "csharp-2-a-q5-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"banana\", \"kiwi\", \"date\", \"fig\", \"plum\", \"pear\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "4 4",
+       "5 4",
+       "4 5",
+       "4 3",
+       "3 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4 4"
+     },
+     {
+      "id": "csharp-2-a-q5-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"plum\", \"apple\", \"cherry\", \"date\", \"fig\" };\n        var q = w.Where(x => x.Length > 4).Select(x => x.Substring(0, 2));\n        Console.WriteLine(string.Join(\"-\", q));\n    }\n}",
+      "lang": "cs",
+      "answer": "ap-ch",
+      "explanation": "Düzgün cavab: ap-ch"
+     },
+     {
+      "id": "csharp-2-a-q5-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"fig\", \"apple\", \"plum\", \"cherry\", \"pear\" };\n        var q = w.Where(x => x.Length > 3).Select(x => x.Substring(0, 2));\n        Console.WriteLine(string.Join(\"-\", q));\n    }\n}",
+      "lang": "cs",
+      "answer": "ap-pl-ch-pe",
+      "explanation": "Düzgün cavab: ap-pl-ch-pe"
+     },
+     {
+      "id": "csharp-2-a-q5-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Generic constraint where T : class nəyi tələb edir?",
+      "options": [
+       "T dəyər tipi olmalıdır",
+       "T interfeys olmalıdır",
+       "T istinad tipi olmalıdır",
+       "T string olmalıdır",
+       "T-nin parametrsiz konstruktoru olmalıdır"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: T istinad tipi olmalıdır"
+     },
+     {
+      "id": "csharp-2-a-q5-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 8, 3, 5, 7 };\n        int r = a.Aggregate(1, (acc, x) => acc * x - 1);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "693",
+       "694",
+       "691",
+       "692",
+       "690"
+      ],
+      "correctIndex": 3,
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 692"
+     },
+     {
+      "id": "csharp-2-a-q5-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"plum\", \"mango\", \"pear\", \"fig\", \"date\", \"apple\" };\n        var g = w.GroupBy(x => x.Length).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).First();\n        Console.WriteLine(g.Key + \" \" + g.Count());\n    }\n}",
+      "lang": "cs",
+      "options": [
+       "4 3",
+       "4 4",
+       "4 2",
+       "3 3",
+       "5 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4 3"
+     },
+     {
+      "id": "csharp-2-a-q5-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"banana\", \"kiwi\", \"plum\", \"pear\", \"fig\" };\n        var q = w.Where(x => x.Length > 4).Select(x => x.Substring(0, 2));\n        Console.WriteLine(string.Join(\"-\", q));\n    }\n}",
+      "lang": "cs",
+      "answer": "ba",
+      "explanation": "Düzgün cavab: ba"
+     },
+     {
+      "id": "csharp-2-a-q5-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        int[] a = { 3, 2, 4, 8 };\n        int r = a.Aggregate((acc, x) => acc * 10 + x);\n        Console.WriteLine(r);\n    }\n}",
+      "lang": "cs",
+      "answer": "3248",
+      "explanation": "Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür. Düzgün cavab: 3248"
+     },
+     {
+      "id": "csharp-2-a-q5-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "using System;\nusing System.Linq;\n\nclass Program\n{\n    static void Main()\n    {\n        string[] w = { \"fig\", \"cherry\", \"pear\", \"apple\", \"banana\" };\n        var q = w.Where(x => x.Length > 3).Select(x => x.Substring(0, 2));\n        Console.WriteLine(string.Join(\"-\", q));\n    }\n}",
+      "lang": "cs",
+      "answer": "ch-pe-ap-ba",
+      "explanation": "Düzgün cavab: ch-pe-ap-ba"
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4387 @@
+{
+ "track": "cpp",
+ "name": "C++",
+ "set": 2,
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "cpp-2-b-q1-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int t = 0;\n    for (int i = 0; i < 12; i += 2) {\n        t += i;\n    }\n    cout << t << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "30",
+      "explanation": "Düzgün cavab: 30"
+     },
+     {
+      "id": "cpp-2-b-q1-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 19, b = 3;\n    cout << a / b + 6 << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "12",
+       "2",
+       "63",
+       "7",
+       "22"
+      ],
+      "correctIndex": 0,
+      "explanation": "int / int tam bölmədir. Düzgün cavab: 12"
+     },
+     {
+      "id": "cpp-2-b-q1-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 4;\n    int y = x--;\n    y += 2;\n    cout << x << \" \" << y << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "3 6",
+       "4 6",
+       "3 5",
+       "3 7",
+       "2 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 6"
+     },
+     {
+      "id": "cpp-2-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int t = 0;\n    for (int i = 2; i < 6; i += 3) {\n        t += i;\n    }\n    cout << t << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "3",
+       "6",
+       "8",
+       "2",
+       "7"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "cpp-2-b-q1-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 18;\n    double x = a / 5;\n    double y = a / 5.0;\n    cout << x << \" \" << y << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 3.6",
+       "3 3",
+       "3 3.6",
+       "3.6 3.6",
+       "3 4.6"
+      ],
+      "correctIndex": 2,
+      "explanation": "a / 2 tam bölünür, sonra double-a mənimsədilir. Düzgün cavab: 3 3.6"
+     },
+     {
+      "id": "cpp-2-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 4, b = 5;\n    cout << (a > b) << \" \" << (a == b || b > 5) << \" \" << !(a < 3) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "0 0 2",
+       "1 0 1",
+       "0 0 1",
+       "-1 0 1",
+       "0 1 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "cout bool-u defolt olaraq 1 və ya 0 kimi çap edir. Düzgün cavab: 0 0 1"
+     },
+     {
+      "id": "cpp-2-b-q1-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"proqram\";\n    s += \"pr\";\n    cout << s.find(\"o\") << \" \" << s.length() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "2 8",
+       "3 9",
+       "2 9",
+       "1 9",
+       "2 10"
+      ],
+      "correctIndex": 2,
+      "explanation": "find ilk rast gəlinən mövqeyi qaytarır. Düzgün cavab: 2 9"
+     },
+     {
+      "id": "cpp-2-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 0;\n    if (x > 13)\n        cout << \"A\";\n    else if (x > 12)\n        cout << \"B\";\n    else if (x == 12)\n        cout << \"C\";\n    else\n        cout << \"D\";\n    cout << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "C",
+       "AB",
+       "D",
+       "B",
+       "A"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: D"
+     },
+     {
+      "id": "cpp-2-b-q1-09",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int t = 0;\n    for (int i = 3; i < 11; i += 1) {\n        t += i;\n    }\n    cout << t << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "52",
+      "explanation": "Düzgün cavab: 52"
+     },
+     {
+      "id": "cpp-2-b-q1-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c = 'c';\n    c = c + 4;\n    int n = c - 'a';\n    cout << c << \" \" << n << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "g 6",
+       "g 4",
+       "g 8",
+       "g 5",
+       "g 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "char əslində ədəddir (ASCII kodu); hərfə ədəd əlavə etmək növbəti hərfləri verir. Düzgün cavab: g 6"
+     },
+     {
+      "id": "cpp-2-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «19» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 16, b = 3;\n    cout << (a ___ b) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "/",
+       "-",
+       "+",
+       "*",
+       "%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "cpp-2-b-q1-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 71, k = 0;\n    while (n > 0) {\n        n /= 2;\n        k++;\n    }\n    cout << k << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "7",
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "cpp-2-b-q1-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Massivin elementlərini sadalayan dövr necə yazılır (C++11)?",
+      "options": [
+       "foreach (int x in a)",
+       "for each x of a",
+       "for (x in a)",
+       "for (int x : a)",
+       "for (int x = a)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: for (int x : a)"
+     },
+     {
+      "id": "cpp-2-b-q1-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 3;\n    x += 7;\n    x *= 3;\n    x %= 7;\n    cout << x << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "cpp-2-b-q1-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 16;\n    if (x > 9)\n        cout << \"A\";\n    else if (x > 0)\n        cout << \"B\";\n    else if (x == 0)\n        cout << \"C\";\n    else\n        cout << \"D\";\n    cout << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "AB",
+       "A",
+       "C",
+       "D",
+       "B"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "cpp-2-b-q1-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 32, b = 7;\n    cout << a % b + 2 << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "6",
+      "explanation": "int / int tam bölmədir. Düzgün cavab: 6"
+     },
+     {
+      "id": "cpp-2-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «1» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 19, b = 6;\n    cout << (a ___ b) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "/",
+       "+",
+       "-",
+       "%",
+       "*"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "cpp-2-b-q1-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "cin hansı başlıq faylında elan olunub?",
+      "options": [
+       "<cin>",
+       "<iostream>",
+       "<string>",
+       "<stdio>",
+       "<input>"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: <iostream>"
+     },
+     {
+      "id": "cpp-2-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 19, b = 2;\n    cout << a / b + 3 << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "20",
+       "41",
+       "4",
+       "12",
+       "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "int / int tam bölmədir. Düzgün cavab: 12"
+     },
+     {
+      "id": "cpp-2-b-q1-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"dunya\";\n    cout << s.size() << \" \" << s[2] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 n",
+       "5 y",
+       "6 n",
+       "5 n",
+       "7 n"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 5 n"
+     }
+    ],
+    [
+     {
+      "id": "cpp-2-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "int a = 7 % 3; ifadəsindən sonra a nəyə bərabərdir?",
+      "options": [
+       "2.33",
+       "3",
+       "1",
+       "0",
+       "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "cpp-2-b-q2-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 11, b = 5;\n    cout << a / b + 1 << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "3",
+      "explanation": "int / int tam bölmədir. Düzgün cavab: 3"
+     },
+     {
+      "id": "cpp-2-b-q2-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 0, b = 9;\n    cout << (a > b) << \" \" << (a == b || b > 5) << \" \" << !(a < 3) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "0 2 0",
+       "1 1 0",
+       "0 1 0",
+       "-1 1 0",
+       "0 1 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "cout bool-u defolt olaraq 1 və ya 0 kimi çap edir. Düzgün cavab: 0 1 0"
+     },
+     {
+      "id": "cpp-2-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 30, b = 5;\n    cout << a * b + 3 << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "3",
+       "240",
+       "9",
+       "153",
+       "28"
+      ],
+      "correctIndex": 3,
+      "explanation": "int / int tam bölmədir. Düzgün cavab: 153"
+     },
+     {
+      "id": "cpp-2-b-q2-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 6;\n    int y = x--;\n    y += 2;\n    cout << x << \" \" << y << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "6 8",
+       "4 8",
+       "5 8",
+       "5 7",
+       "5 9"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5 8"
+     },
+     {
+      "id": "cpp-2-b-q2-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 3;\n    x += 8;\n    x *= 5;\n    x %= 7;\n    cout << x << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "cpp-2-b-q2-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 1, b = 1;\n    cout << (a > b) << \" \" << (a == b || b > 5) << \" \" << !(a < 3) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "1 1 0",
+       "0 1 0",
+       "0 2 0",
+       "-1 1 0",
+       "0 1 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "cout bool-u defolt olaraq 1 və ya 0 kimi çap edir. Düzgün cavab: 0 1 0"
+     },
+     {
+      "id": "cpp-2-b-q2-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = -3;\n    if (x > 10)\n        cout << \"A\";\n    else if (x > 5)\n        cout << \"B\";\n    else if (x == 5)\n        cout << \"C\";\n    else\n        cout << \"D\";\n    cout << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "D",
+       "AB",
+       "C",
+       "A",
+       "B"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: D"
+     },
+     {
+      "id": "cpp-2-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 6;\n    if (x > 10)\n        cout << \"A\";\n    else if (x > 2)\n        cout << \"B\";\n    else if (x == 2)\n        cout << \"C\";\n    else\n        cout << \"D\";\n    cout << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "AB",
+       "D",
+       "C",
+       "B",
+       "A"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: B"
+     },
+     {
+      "id": "cpp-2-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int t = 0;\n    for (int i = 2; i < 10; i += 1) {\n        t += i;\n    }\n    cout << t << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "42",
+       "45",
+       "44",
+       "8",
+       "54"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 44"
+     },
+     {
+      "id": "cpp-2-b-q2-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 29, b = 7;\n    cout << a % b + 6 << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "7",
+       "3",
+       "10",
+       "209",
+       "28"
+      ],
+      "correctIndex": 0,
+      "explanation": "int / int tam bölmədir. Düzgün cavab: 7"
+     },
+     {
+      "id": "cpp-2-b-q2-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 10;\n    double x = a / 5;\n    double y = a / 5.0;\n    cout << x << \" \" << y << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "2 2",
+       "3 2",
+       "2 1",
+       "1 2",
+       "2 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "a / 2 tam bölünür, sonra double-a mənimsədilir. Düzgün cavab: 2 2"
+     },
+     {
+      "id": "cpp-2-b-q2-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 30, k = 0;\n    while (n > 0) {\n        n /= 2;\n        k++;\n    }\n    cout << k << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "cpp-2-b-q2-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"kitab\";\n    cout << s.size() << \" \" << s[2] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "5 a",
+       "6 t",
+       "7 t",
+       "5 t",
+       "4 t"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 5 t"
+     },
+     {
+      "id": "cpp-2-b-q2-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {11, 15, 12, 8, 17};\n    cout << a[2] + a[0] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "23",
+      "explanation": "Düzgün cavab: 23"
+     },
+     {
+      "id": "cpp-2-b-q2-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c = 'c';\n    c = c + 3;\n    int n = c - 'a';\n    cout << c << \" \" << n << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "f 7",
+       "f 6",
+       "f 4",
+       "f 5",
+       "f 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "char əslində ədəddir (ASCII kodu); hərfə ədəd əlavə etmək növbəti hərfləri verir. Düzgün cavab: f 5"
+     },
+     {
+      "id": "cpp-2-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ekrana çıxış üçün hansı obyekt istifadə olunur?",
+      "options": [
+       "cout",
+       "print",
+       "cin",
+       "console",
+       "printf_obj"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: cout"
+     },
+     {
+      "id": "cpp-2-b-q2-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 9;\n    x += 9;\n    x *= 5;\n    x %= 7;\n    cout << x << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "cpp-2-b-q2-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «84» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 21, b = 4;\n    cout << (a ___ b) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "*",
+       "/",
+       "-",
+       "%",
+       "+"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "cpp-2-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 7;\n    int y = x++;\n    int z = ++x;\n    cout << x << \" \" << y << \" \" << z << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "8 7 9",
+       "9 7 9",
+       "9 7 10",
+       "9 8 9",
+       "10 7 9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 9 7 9"
+     }
+    ],
+    [
+     {
+      "id": "cpp-2-b-q3-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 58, k = 0;\n    while (n > 0) {\n        n /= 2;\n        k++;\n    }\n    cout << k << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "cpp-2-b-q3-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {25, 9, 7, 3, 20};\n    cout << a[1] + a[0] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "34",
+      "explanation": "Düzgün cavab: 34"
+     },
+     {
+      "id": "cpp-2-b-q3-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "«::» operatoru necə adlanır?",
+      "options": [
+       "göstərici operatoru",
+       "mənimsətmə operatoru",
+       "müqayisə operatoru",
+       "istinad operatoru",
+       "görünmə sahəsi (scope resolution) operatoru"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: görünmə sahəsi (scope resolution) operatoru"
+     },
+     {
+      "id": "cpp-2-b-q3-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c = 'b';\n    c = c + 3;\n    int n = c - 'a';\n    cout << c << \" \" << n << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "e 2",
+       "e 5",
+       "e 6",
+       "e 4",
+       "e 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "char əslində ədəddir (ASCII kodu); hərfə ədəd əlavə etmək növbəti hərfləri verir. Düzgün cavab: e 4"
+     },
+     {
+      "id": "cpp-2-b-q3-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 8;\n    int y = x++;\n    int z = ++x;\n    cout << x << \" \" << y << \" \" << z << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "10 8 11",
+       "10 8 10",
+       "9 8 10",
+       "11 8 10",
+       "10 9 10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 10 8 10"
+     },
+     {
+      "id": "cpp-2-b-q3-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «144» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 24, b = 6;\n    cout << (a ___ b) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "/",
+       "+",
+       "-",
+       "%",
+       "*"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "cpp-2-b-q3-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Funksiya heç nə qaytarmırsa, qaytarma tipi nə yazılır?",
+      "options": [
+       "null",
+       "none",
+       "void",
+       "empty",
+       "int"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: void"
+     },
+     {
+      "id": "cpp-2-b-q3-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 9, b = 4;\n    cout << a % b + 2 << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "3",
+      "explanation": "int / int tam bölmədir. Düzgün cavab: 3"
+     },
+     {
+      "id": "cpp-2-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c = 'h';\n    c = c + 4;\n    int n = c - 'a';\n    cout << c << \" \" << n << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "l 13",
+       "l 10",
+       "l 11",
+       "l 9",
+       "l 12"
+      ],
+      "correctIndex": 2,
+      "explanation": "char əslində ədəddir (ASCII kodu); hərfə ədəd əlavə etmək növbəti hərfləri verir. Düzgün cavab: l 11"
+     },
+     {
+      "id": "cpp-2-b-q3-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 13;\n    if (x > 14)\n        cout << \"A\";\n    else if (x > 4)\n        cout << \"B\";\n    else if (x == 4)\n        cout << \"C\";\n    else\n        cout << \"D\";\n    cout << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "C",
+       "D",
+       "B",
+       "AB",
+       "A"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: B"
+     },
+     {
+      "id": "cpp-2-b-q3-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int t = 0;\n    for (int i = 2; i < 12; i += 2) {\n        t += i;\n    }\n    cout << t << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "35",
+       "30",
+       "42",
+       "5",
+       "31"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 30"
+     },
+     {
+      "id": "cpp-2-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı operator «bərabərdir» müqayisəsidir?",
+      "options": [
+       "eq",
+       "==",
+       "=",
+       ":=",
+       "==="
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: =="
+     },
+     {
+      "id": "cpp-2-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "sizeof(char) neçədir?",
+      "options": [
+       "4",
+       "2",
+       "0",
+       "8",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "cpp-2-b-q3-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 51, k = 0;\n    while (n > 0) {\n        n /= 2;\n        k++;\n    }\n    cout << k << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "cpp-2-b-q3-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 9, y = 9;\n    int p = x++ * 2;\n    int q = ++y * 2;\n    cout << p << \" \" << q << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "18 20",
+      "explanation": "Düzgün cavab: 18 20"
+     },
+     {
+      "id": "cpp-2-b-q3-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"cpp\";\n    cout << s.size() << \" \" << s[0] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 c",
+       "3 p",
+       "3 c",
+       "2 c",
+       "5 c"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3 c"
+     },
+     {
+      "id": "cpp-2-b-q3-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 6, b = 5;\n    cout << (a > b) << \" \" << (a == b || b > 5) << \" \" << !(a < 3) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "1 1 1",
+       "1 0 2",
+       "2 0 1",
+       "1 0 1",
+       "0 0 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "cout bool-u defolt olaraq 1 və ya 0 kimi çap edir. Düzgün cavab: 1 0 1"
+     },
+     {
+      "id": "cpp-2-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 16;\n    double x = a / 4;\n    double y = a / 4.0;\n    cout << x << \" \" << y << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "3 4",
+       "4 4",
+       "4 3",
+       "5 4",
+       "4 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "a / 2 tam bölünür, sonra double-a mənimsədilir. Düzgün cavab: 4 4"
+     },
+     {
+      "id": "cpp-2-b-q3-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 5, b = 6;\n    cout << (a > b) << \" \" << (a == b || b > 5) << \" \" << !(a < 3) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "0 2 1",
+       "0 1 2",
+       "0 1 1",
+       "1 1 1",
+       "-1 1 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "cout bool-u defolt olaraq 1 və ya 0 kimi çap edir. Düzgün cavab: 0 1 1"
+     },
+     {
+      "id": "cpp-2-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 36, b = 8;\n    cout << a / b + 5 << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "2",
+       "9",
+       "33",
+       "293",
+       "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "int / int tam bölmədir. Düzgün cavab: 9"
+     }
+    ],
+    [
+     {
+      "id": "cpp-2-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c = 'f';\n    c = c + 4;\n    int n = c - 'a';\n    cout << c << \" \" << n << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "j 8",
+       "j 9",
+       "j 10",
+       "j 11",
+       "j 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "char əslində ədəddir (ASCII kodu); hərfə ədəd əlavə etmək növbəti hərfləri verir. Düzgün cavab: j 9"
+     },
+     {
+      "id": "cpp-2-b-q4-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c = 'a';\n    c = c + 5;\n    int n = c - 'a';\n    cout << c << \" \" << n << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "f 6",
+       "f 7",
+       "f 3",
+       "f 5",
+       "f 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "char əslində ədəddir (ASCII kodu); hərfə ədəd əlavə etmək növbəti hərfləri verir. Düzgün cavab: f 5"
+     },
+     {
+      "id": "cpp-2-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"server\";\n    cout << s.size() << \" \" << s[0] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "6 s",
+       "6 e",
+       "8 s",
+       "5 s",
+       "7 s"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 6 s"
+     },
+     {
+      "id": "cpp-2-b-q4-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 5;\n    int y = x--;\n    y += 2;\n    cout << x << \" \" << y << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 7",
+       "5 7",
+       "3 7",
+       "4 6",
+       "4 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4 7"
+     },
+     {
+      "id": "cpp-2-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 30;\n    double x = a / 4;\n    double y = a / 4.0;\n    cout << x << \" \" << y << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "7.5 7.5",
+       "7 7.5",
+       "8 7.5",
+       "7 7",
+       "7 8.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "a / 2 tam bölünür, sonra double-a mənimsədilir. Düzgün cavab: 7 7.5"
+     },
+     {
+      "id": "cpp-2-b-q4-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {17, 21, 12, 8, 25};\n    cout << a[0] + a[4] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "42",
+      "explanation": "Düzgün cavab: 42"
+     },
+     {
+      "id": "cpp-2-b-q4-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 4, b = 0;\n    cout << (a > b) << \" \" << (a == b || b > 5) << \" \" << !(a < 3) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "2 0 1",
+       "0 0 1",
+       "1 0 2",
+       "1 1 1",
+       "1 0 1"
+      ],
+      "correctIndex": 4,
+      "explanation": "cout bool-u defolt olaraq 1 və ya 0 kimi çap edir. Düzgün cavab: 1 0 1"
+     },
+     {
+      "id": "cpp-2-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int t = 0;\n    for (int i = 3; i < 12; i += 1) {\n        t += i;\n    }\n    cout << t << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "75",
+       "60",
+       "9",
+       "63",
+       "64"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 63"
+     },
+     {
+      "id": "cpp-2-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int t = 0;\n    for (int i = 0; i < 7; i += 2) {\n        t += i;\n    }\n    cout << t << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "11",
+       "12",
+       "13",
+       "9",
+       "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "cpp-2-b-q4-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int t = 0;\n    for (int i = 1; i < 9; i += 2) {\n        t += i;\n    }\n    cout << t << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "17",
+       "4",
+       "20",
+       "16",
+       "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 16"
+     },
+     {
+      "id": "cpp-2-b-q4-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Massivin ilk elementinin indeksi neçədir?",
+      "options": [
+       "0",
+       "istənilən",
+       "-1",
+       "massivin ölçüsünə bərabər",
+       "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 0"
+     },
+     {
+      "id": "cpp-2-b-q4-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 34, b = 2;\n    cout << a / b + 1 << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "18",
+      "explanation": "int / int tam bölmədir. Düzgün cavab: 18"
+     },
+     {
+      "id": "cpp-2-b-q4-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 8, y = 8;\n    int p = x++ * 2;\n    int q = ++y * 2;\n    cout << p << \" \" << q << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "16 18",
+      "explanation": "Düzgün cavab: 16 18"
+     },
+     {
+      "id": "cpp-2-b-q4-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = -4;\n    if (x > 15)\n        cout << \"A\";\n    else if (x > 12)\n        cout << \"B\";\n    else if (x == 12)\n        cout << \"C\";\n    else\n        cout << \"D\";\n    cout << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "B",
+       "AB",
+       "C",
+       "A",
+       "D"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: D"
+     },
+     {
+      "id": "cpp-2-b-q4-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 32, b = 8;\n    cout << a * b + 4 << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "260",
+      "explanation": "int / int tam bölmədir. Düzgün cavab: 260"
+     },
+     {
+      "id": "cpp-2-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 11, b = 7;\n    cout << a % b + 2 << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "7",
+       "3",
+       "6",
+       "2",
+       "79"
+      ],
+      "correctIndex": 2,
+      "explanation": "int / int tam bölmədir. Düzgün cavab: 6"
+     },
+     {
+      "id": "cpp-2-b-q4-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dövrü dərhal dayandıran açar söz hansıdır?",
+      "options": [
+       "return_loop",
+       "break",
+       "exit",
+       "continue",
+       "stop"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: break"
+     },
+     {
+      "id": "cpp-2-b-q4-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «22» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 18, b = 4;\n    cout << (a ___ b) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "/",
+       "-",
+       "%",
+       "+",
+       "*"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "cpp-2-b-q4-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 13;\n    double x = a / 2;\n    double y = a / 2.0;\n    cout << x << \" \" << y << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "6 7.5",
+       "6 6.5",
+       "7 6.5",
+       "6.5 6.5",
+       "6 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "a / 2 tam bölünür, sonra double-a mənimsədilir. Düzgün cavab: 6 6.5"
+     },
+     {
+      "id": "cpp-2-b-q4-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int t = 0;\n    for (int i = 3; i < 10; i += 2) {\n        t += i;\n    }\n    cout << t << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "24",
+      "explanation": "Düzgün cavab: 24"
+     }
+    ],
+    [
+     {
+      "id": "cpp-2-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 20;\n    double x = a / 2;\n    double y = a / 2.0;\n    cout << x << \" \" << y << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "10 10",
+       "9 10",
+       "10 9",
+       "11 10",
+       "10 11"
+      ],
+      "correctIndex": 0,
+      "explanation": "a / 2 tam bölünür, sonra double-a mənimsədilir. Düzgün cavab: 10 10"
+     },
+     {
+      "id": "cpp-2-b-q5-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 5, y = 5;\n    int p = x++ * 2;\n    int q = ++y * 2;\n    cout << p << \" \" << q << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "10 12",
+      "explanation": "Düzgün cavab: 10 12"
+     },
+     {
+      "id": "cpp-2-b-q5-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {10, 1, 13, 7, 29};\n    cout << a[2] + a[3] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "20",
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "cpp-2-b-q5-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int t = 0;\n    for (int i = 2; i < 6; i += 2) {\n        t += i;\n    }\n    cout << t << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "cpp-2-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «48» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 12, b = 4;\n    cout << (a ___ b) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "/",
+       "-",
+       "*",
+       "+",
+       "%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "cpp-2-b-q5-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "using namespace std; sətri nə edir?",
+      "options": [
+       "proqramı sürətləndirir",
+       "main funksiyasını elan edir",
+       "standart kitabxananı yükləyir",
+       "std adlar fəzasındakı adları std:: yazmadan istifadəyə imkan verir",
+       "bütün başlıq fayllarını qoşur"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: std adlar fəzasındakı adları std:: yazmadan istifadəyə imkan verir"
+     },
+     {
+      "id": "cpp-2-b-q5-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı ifadə x-i 1 artırır?",
+      "options": [
+       "x+",
+       "x =+ 1",
+       "x++",
+       "++x++",
+       "x =+= 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: x++"
+     },
+     {
+      "id": "cpp-2-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"cpp\";\n    s += \"cp\";\n    cout << s.find(\"c\") << \" \" << s.length() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "0 5",
+       "-1 5",
+       "0 4",
+       "0 6",
+       "1 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "find ilk rast gəlinən mövqeyi qaytarır. Düzgün cavab: 0 5"
+     },
+     {
+      "id": "cpp-2-b-q5-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 7;\n    int y = x--;\n    y += 2;\n    cout << x << \" \" << y << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "6 10",
+       "6 9",
+       "5 9",
+       "7 9",
+       "6 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 6 9"
+     },
+     {
+      "id": "cpp-2-b-q5-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 15, b = 6;\n    cout << a * b + 7 << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "97",
+       "9",
+       "195",
+       "16",
+       "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "int / int tam bölmədir. Düzgün cavab: 97"
+     },
+     {
+      "id": "cpp-2-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "C++-da sabit dəyişən hansı açar sözlə elan olunur?",
+      "options": [
+       "static",
+       "const",
+       "fixed",
+       "final",
+       "let"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: const"
+     },
+     {
+      "id": "cpp-2-b-q5-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int t = 0;\n    for (int i = 1; i < 11; i += 2) {\n        t += i;\n    }\n    cout << t << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "25",
+       "30",
+       "26",
+       "5",
+       "36"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 25"
+     },
+     {
+      "id": "cpp-2-b-q5-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 7;\n    x += 6;\n    x *= 4;\n    x %= 7;\n    cout << x << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "cpp-2-b-q5-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 19;\n    double x = a / 4;\n    double y = a / 4.0;\n    cout << x << \" \" << y << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 4",
+       "4 4.75",
+       "5 4.75",
+       "4.75 4.75",
+       "4 5.75"
+      ],
+      "correctIndex": 1,
+      "explanation": "a / 2 tam bölünür, sonra double-a mənimsədilir. Düzgün cavab: 4 4.75"
+     },
+     {
+      "id": "cpp-2-b-q5-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    char c = 'a';\n    c = c + 3;\n    int n = c - 'a';\n    cout << c << \" \" << n << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "d 1",
+       "d 5",
+       "d 4",
+       "d 2",
+       "d 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "char əslində ədəddir (ASCII kodu); hərfə ədəd əlavə etmək növbəti hərfləri verir. Düzgün cavab: d 3"
+     },
+     {
+      "id": "cpp-2-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 6;\n    if (x > 12)\n        cout << \"A\";\n    else if (x > 0)\n        cout << \"B\";\n    else if (x == 0)\n        cout << \"C\";\n    else\n        cout << \"D\";\n    cout << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "D",
+       "B",
+       "A",
+       "C",
+       "AB"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: B"
+     },
+     {
+      "id": "cpp-2-b-q5-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {7, 8, 28, 17, 9};\n    cout << a[2] + a[3] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "45",
+      "explanation": "Düzgün cavab: 45"
+     },
+     {
+      "id": "cpp-2-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 2, b = 7;\n    cout << (a > b) << \" \" << (a == b || b > 5) << \" \" << !(a < 3) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "-1 1 0",
+       "0 1 0",
+       "1 1 0",
+       "0 1 1",
+       "0 2 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "cout bool-u defolt olaraq 1 və ya 0 kimi çap edir. Düzgün cavab: 0 1 0"
+     },
+     {
+      "id": "cpp-2-b-q5-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hansı dövr şərti sonda yoxlayır?",
+      "options": [
+       "do-while",
+       "for",
+       "range-based for",
+       "while",
+       "switch"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: do-while"
+     },
+     {
+      "id": "cpp-2-b-q5-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «4» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 12, b = 3;\n    cout << (a ___ b) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "-",
+       "*",
+       "+",
+       "%",
+       "/"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: /"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "cpp-2-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 151, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "6",
+       "5",
+       "7",
+       "4",
+       "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "cpp-2-i-q1-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 89, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "4",
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 4"
+     },
+     {
+      "id": "cpp-2-i-q1-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {4, 17, 7, 15, 20};\n    int* p = a + 1;\n    *p = *p + 1;\n    p += 1;\n    cout << *p << \" \" << a[1] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "7 18",
+       "8 18",
+       "7 19",
+       "7 17",
+       "6 18"
+      ],
+      "correctIndex": 0,
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 7 18"
+     },
+     {
+      "id": "cpp-2-i-q1-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 126, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "6",
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 6"
+     },
+     {
+      "id": "cpp-2-i-q1-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "friend funksiya nəyə çıxış əldə edir?",
+      "options": [
+       "bütün siniflərin üzvlərinə",
+       "yalnız statik üzvlərə",
+       "sinfin private və protected üzvlərinə",
+       "yalnız public üzvlərə",
+       "heç nəyə"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: sinfin private və protected üzvlərinə"
+     },
+     {
+      "id": "cpp-2-i-q1-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 68, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4",
+       "0",
+       "2",
+       "3",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 2"
+     },
+     {
+      "id": "cpp-2-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 112, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "5",
+       "2",
+       "3",
+       "1",
+       "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 3"
+     },
+     {
+      "id": "cpp-2-i-q1-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {13, 37, 34, 29, 33, 12};\n    sort(a.begin(), a.end(), greater<int>());\n    cout << a[0] << \" \" << a[2] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "37 33",
+       "37 34",
+       "37 32",
+       "36 33",
+       "38 33"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 37 33"
+     },
+     {
+      "id": "cpp-2-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 119, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "7",
+       "5",
+       "4",
+       "8",
+       "6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 6"
+     },
+     {
+      "id": "cpp-2-i-q1-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {24, 29, 1, 10, 14};\n    int* p = a + 2;\n    *p = *p + 1;\n    p += 1;\n    cout << *p << \" \" << a[2] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "10 2",
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 10 2"
+     },
+     {
+      "id": "cpp-2-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «omp» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"computer\";\n    cout << s.___ << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "front()",
+       "length()",
+       "substr(1, 3)",
+       "at(1)",
+       "substr(1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: substr(1, 3)"
+     },
+     {
+      "id": "cpp-2-i-q1-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nvoid f(int x, int& y) {\n    x += 10;\n    y += 10;\n}\n\nint main() {\n    int a = 2, b = 1;\n    f(a, b);\n    cout << a << \" \" << b << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "12 11",
+       "1 12",
+       "12 1",
+       "2 1",
+       "2 11"
+      ],
+      "correctIndex": 4,
+      "explanation": "Dəyərlə ötürülən parametr surətdir; istinadla (&) ötürülən isə əsl dəyişəndir. Düzgün cavab: 2 11"
+     },
+     {
+      "id": "cpp-2-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nvoid f(int x, int& y) {\n    x += 10;\n    y += 10;\n}\n\nint main() {\n    int a = 7, b = 1;\n    f(a, b);\n    cout << a << \" \" << b << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "7 11",
+       "17 1",
+       "17 11",
+       "7 1",
+       "1 17"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dəyərlə ötürülən parametr surətdir; istinadla (&) ötürülən isə əsl dəyişəndir. Düzgün cavab: 7 11"
+     },
+     {
+      "id": "cpp-2-i-q1-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {15, 8, 14, 20, 5};\n    int* p = a + 1;\n    *p = *p + 1;\n    p += 1;\n    cout << *p << \" \" << a[1] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "15 9",
+       "14 10",
+       "14 9",
+       "14 8",
+       "13 9"
+      ],
+      "correctIndex": 2,
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 14 9"
+     },
+     {
+      "id": "cpp-2-i-q1-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <set>\nusing namespace std;\n\nint main() {\n    set<int> s = {1, 8, 3, 5, 6, 8, 3};\n    cout << s.size() << \" \" << *s.begin() << \" \" << *s.rbegin() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 1 8",
+       "5 1 8",
+       "5 2 8",
+       "5 1 9",
+       "6 1 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 5 1 8"
+     },
+     {
+      "id": "cpp-2-i-q1-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {1, 6, 4, 3};\n    for (int& x : a) x *= 2;\n    for (int x : a) x += 100;\n    int s = 0;\n    for (int x : a) s += x;\n    cout << s << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "28",
+      "explanation": "İstinadsız dövr dəyişəni surətdir, dəyişikliyi vektora təsir etmir. Düzgün cavab: 28"
+     },
+     {
+      "id": "cpp-2-i-q1-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nclass Counter {\n    int v;\npublic:\n    Counter(int s) : v(s) {}\n    void add(int k) { v += k; }\n    int get() const { return v; }\n};\n\nint main() {\n    Counter c(5);\n    Counter d = c;\n    c.add(2);\n    d.add(1);\n    cout << c.get() << \" \" << d.get() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "8 8",
+       "5 6",
+       "7 8",
+       "7 6",
+       "7 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Counter d = c; surət yaradır, obyektlər müstəqildir. Düzgün cavab: 7 6"
+     },
+     {
+      "id": "cpp-2-i-q1-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {3, 2, 12, 11, 4};\n    int* p = a + 0;\n    *p = *p + 1;\n    p += 1;\n    cout << *p << \" \" << a[0] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "2 5",
+       "2 4",
+       "3 4",
+       "2 3",
+       "1 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 2 4"
+     },
+     {
+      "id": "cpp-2-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {15, 16, 13, 2};\n    a.push_back(49);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 50);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "5 16 49",
+       "6 15 49",
+       "5 15 49",
+       "4 15 49",
+       "5 15 50"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5 15 49"
+     },
+     {
+      "id": "cpp-2-i-q1-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {21, 28, 12, 19};\n    a.push_back(49);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 50);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "5 21 49",
+      "explanation": "Düzgün cavab: 5 21 49"
+     }
+    ],
+    [
+     {
+      "id": "cpp-2-i-q2-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {6, 8, 27, 1};\n    a.push_back(46);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 47);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "5 6 46",
+      "explanation": "Düzgün cavab: 5 6 46"
+     },
+     {
+      "id": "cpp-2-i-q2-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nvoid f(int x, int& y) {\n    x += 10;\n    y += 10;\n}\n\nint main() {\n    int a = 7, b = 9;\n    f(a, b);\n    cout << a << \" \" << b << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "17 19",
+       "7 19",
+       "7 9",
+       "17 9",
+       "9 17"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dəyərlə ötürülən parametr surətdir; istinadla (&) ötürülən isə əsl dəyişəndir. Düzgün cavab: 7 19"
+     },
+     {
+      "id": "cpp-2-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nclass Counter {\n    int v;\npublic:\n    Counter(int s) : v(s) {}\n    void add(int k) { v += k; }\n    int get() const { return v; }\n};\n\nint main() {\n    Counter c(6);\n    Counter d = c;\n    c.add(2);\n    d.add(1);\n    cout << c.get() << \" \" << d.get() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "9 9",
+       "6 7",
+       "8 9",
+       "8 6",
+       "8 7"
+      ],
+      "correctIndex": 4,
+      "explanation": "Counter d = c; surət yaradır, obyektlər müstəqildir. Düzgün cavab: 8 7"
+     },
+     {
+      "id": "cpp-2-i-q2-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «gor» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"algorithm\";\n    cout << s.___ << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "at(2)",
+       "substr(2, 3)",
+       "substr(2)",
+       "length()",
+       "front()"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: substr(2, 3)"
+     },
+     {
+      "id": "cpp-2-i-q2-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {2, 6, 1, 5};\n    for (int& x : a) x *= 2;\n    for (int x : a) x += 100;\n    int s = 0;\n    for (int x : a) s += x;\n    cout << s << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "28",
+      "explanation": "İstinadsız dövr dəyişəni surətdir, dəyişikliyi vektora təsir etmir. Düzgün cavab: 28"
+     },
+     {
+      "id": "cpp-2-i-q2-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nclass Counter {\n    int v;\npublic:\n    Counter(int s) : v(s) {}\n    void add(int k) { v += k; }\n    int get() const { return v; }\n};\n\nint main() {\n    Counter c(1);\n    Counter d = c;\n    c.add(4);\n    d.add(1);\n    cout << c.get() << \" \" << d.get() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "5 2",
+       "5 6",
+       "6 6",
+       "1 2",
+       "5 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Counter d = c; surət yaradır, obyektlər müstəqildir. Düzgün cavab: 5 2"
+     },
+     {
+      "id": "cpp-2-i-q2-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Statik sinif üzvü haqqında hansı doğrudur?",
+      "options": [
+       "yalnız private ola bilər",
+       "sinfin bütün obyektləri üçün bir nüsxədir",
+       "dəyişdirilə bilməz",
+       "hər obyektin öz nüsxəsi var",
+       "yalnız konstruktorda istifadə olunur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: sinfin bütün obyektləri üçün bir nüsxədir"
+     },
+     {
+      "id": "cpp-2-i-q2-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <set>\nusing namespace std;\n\nint main() {\n    set<int> s = {5, 2, 2, 6, 2, 5, 1};\n    cout << s.size() << \" \" << *s.begin() << \" \" << *s.rbegin() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "3 1 6",
+       "5 1 6",
+       "4 1 7",
+       "4 1 6",
+       "4 2 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 4 1 6"
+     },
+     {
+      "id": "cpp-2-i-q2-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nclass Counter {\n    int v;\npublic:\n    Counter(int s) : v(s) {}\n    void add(int k) { v += k; }\n    int get() const { return v; }\n};\n\nint main() {\n    Counter c(9);\n    Counter d = c;\n    c.add(7);\n    d.add(1);\n    cout << c.get() << \" \" << d.get() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "17 17",
+       "16 10",
+       "16 17",
+       "16 9",
+       "9 10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Counter d = c; surət yaradır, obyektlər müstəqildir. Düzgün cavab: 16 10"
+     },
+     {
+      "id": "cpp-2-i-q2-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {9, 12, 16, 23, 6};\n    int* p = a + 2;\n    *p = *p + 2;\n    p += 2;\n    cout << *p << \" \" << a[2] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "6 18",
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 6 18"
+     },
+     {
+      "id": "cpp-2-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {39, 34, 36, 24, 17, 16};\n    sort(a.begin(), a.end(), greater<int>());\n    cout << a[0] << \" \" << a[2] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "39 35",
+       "38 34",
+       "39 33",
+       "39 34",
+       "40 34"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 39 34"
+     },
+     {
+      "id": "cpp-2-i-q2-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {14, 22, 25, 7, 27};\n    int* p = a + 1;\n    *p = *p + 2;\n    p += 2;\n    cout << *p << \" \" << a[1] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "7 24",
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 7 24"
+     },
+     {
+      "id": "cpp-2-i-q2-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nclass Counter {\n    int v;\npublic:\n    Counter(int s) : v(s) {}\n    void add(int k) { v += k; }\n    int get() const { return v; }\n};\n\nint main() {\n    Counter c(4);\n    Counter d = c;\n    c.add(1);\n    d.add(1);\n    cout << c.get() << \" \" << d.get() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "5 6",
+       "5 4",
+       "6 6",
+       "5 5",
+       "4 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Counter d = c; surət yaradır, obyektlər müstəqildir. Düzgün cavab: 5 5"
+     },
+     {
+      "id": "cpp-2-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {23, 6, 3, 2};\n    a.push_back(49);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 50);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 23 49",
+       "5 24 49",
+       "6 23 49",
+       "5 23 49",
+       "5 23 50"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 5 23 49"
+     },
+     {
+      "id": "cpp-2-i-q2-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nvoid f(int x, int& y) {\n    x += 10;\n    y += 10;\n}\n\nint main() {\n    int a = 5, b = 3;\n    f(a, b);\n    cout << a << \" \" << b << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "15 3",
+       "5 13",
+       "15 13",
+       "5 3",
+       "3 15"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dəyərlə ötürülən parametr surətdir; istinadla (&) ötürülən isə əsl dəyişəndir. Düzgün cavab: 5 13"
+     },
+     {
+      "id": "cpp-2-i-q2-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 183, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4",
+       "7",
+       "5",
+       "6",
+       "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 6"
+     },
+     {
+      "id": "cpp-2-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {6, 3, 27, 21, 26};\n    int* p = a + 0;\n    *p = *p + 1;\n    p += 1;\n    cout << *p << \" \" << a[0] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 7",
+       "2 7",
+       "3 7",
+       "3 6",
+       "3 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 3 7"
+     },
+     {
+      "id": "cpp-2-i-q2-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <set>\nusing namespace std;\n\nint main() {\n    set<int> s = {8, 3, 9, 2, 7, 5, 7};\n    cout << s.size() << \" \" << *s.begin() << \" \" << *s.rbegin() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "6 2 10",
+       "7 2 9",
+       "5 2 9",
+       "6 3 9",
+       "6 2 9"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 6 2 9"
+     },
+     {
+      "id": "cpp-2-i-q2-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 11, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "3",
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 3"
+     },
+     {
+      "id": "cpp-2-i-q2-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nvoid f(int x, int& y) {\n    x += 10;\n    y += 10;\n}\n\nint main() {\n    int a = 3, b = 4;\n    f(a, b);\n    cout << a << \" \" << b << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "13 4",
+       "3 4",
+       "3 14",
+       "13 14",
+       "4 13"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dəyərlə ötürülən parametr surətdir; istinadla (&) ötürülən isə əsl dəyişəndir. Düzgün cavab: 3 14"
+     }
+    ],
+    [
+     {
+      "id": "cpp-2-i-q3-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {4, 20, 21, 12};\n    a.push_back(32);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 33);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "5 5 32",
+       "4 4 32",
+       "6 4 32",
+       "5 4 32",
+       "5 4 33"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 5 4 32"
+     },
+     {
+      "id": "cpp-2-i-q3-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {9, 4, 3, 13, 23};\n    int* p = a + 0;\n    *p = *p + 2;\n    p += 2;\n    cout << *p << \" \" << a[0] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "3 11",
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 3 11"
+     },
+     {
+      "id": "cpp-2-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 55, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "5",
+       "4",
+       "6",
+       "3",
+       "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "cpp-2-i-q3-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «a» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"abcdefgh\";\n    cout << s.___ << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "at(3)",
+       "front()",
+       "substr(3, 3)",
+       "substr(3)",
+       "length()"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: front()"
+     },
+     {
+      "id": "cpp-2-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «o» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"algorithm\";\n    cout << s.___ << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "substr(3)",
+       "length()",
+       "front()",
+       "substr(3, 3)",
+       "at(3)"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: at(3)"
+     },
+     {
+      "id": "cpp-2-i-q3-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {28, 1, 15, 17};\n    a.push_back(55);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 56);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "5 28 55",
+      "explanation": "Düzgün cavab: 5 28 55"
+     },
+     {
+      "id": "cpp-2-i-q3-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <set>\nusing namespace std;\n\nint main() {\n    set<int> s = {8, 3, 5, 2, 5, 6, 9};\n    cout << s.size() << \" \" << *s.begin() << \" \" << *s.rbegin() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "6 2 9",
+       "6 2 10",
+       "6 3 9",
+       "7 2 9",
+       "5 2 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 6 2 9"
+     },
+     {
+      "id": "cpp-2-i-q3-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «p» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"computer\";\n    cout << s.___ << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "length()",
+       "substr(3, 3)",
+       "at(3)",
+       "substr(3)",
+       "front()"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: at(3)"
+     },
+     {
+      "id": "cpp-2-i-q3-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 76, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "3",
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 3"
+     },
+     {
+      "id": "cpp-2-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {25, 26, 28, 16, 14};\n    int* p = a + 0;\n    *p = *p + 2;\n    p += 2;\n    cout << *p << \" \" << a[0] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "28 26",
+       "28 28",
+       "28 27",
+       "27 27",
+       "29 27"
+      ],
+      "correctIndex": 2,
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 28 27"
+     },
+     {
+      "id": "cpp-2-i-q3-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <set>\nusing namespace std;\n\nint main() {\n    set<int> s = {1, 1, 7, 6, 7, 3, 4};\n    cout << s.size() << \" \" << *s.begin() << \" \" << *s.rbegin() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "5 2 7",
+       "6 1 7",
+       "5 1 7",
+       "4 1 7",
+       "5 1 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5 1 7"
+     },
+     {
+      "id": "cpp-2-i-q3-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nclass Counter {\n    int v;\npublic:\n    Counter(int s) : v(s) {}\n    void add(int k) { v += k; }\n    int get() const { return v; }\n};\n\nint main() {\n    Counter c(2);\n    Counter d = c;\n    c.add(7);\n    d.add(1);\n    cout << c.get() << \" \" << d.get() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "10 10",
+       "9 10",
+       "2 3",
+       "9 3",
+       "9 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Counter d = c; surət yaradır, obyektlər müstəqildir. Düzgün cavab: 9 3"
+     },
+     {
+      "id": "cpp-2-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «bcdefgh» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"abcdefgh\";\n    cout << s.___ << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "front()",
+       "length()",
+       "substr(1, 3)",
+       "substr(1)",
+       "at(1)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: substr(1)"
+     },
+     {
+      "id": "cpp-2-i-q3-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {21, 15, 33, 7, 2, 34};\n    sort(a.begin() + 1, a.end() - 1);\n    cout << a[1] << \" \" << a[4] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "1 33",
+       "3 33",
+       "2 34",
+       "2 32",
+       "2 33"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 2 33"
+     },
+     {
+      "id": "cpp-2-i-q3-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {1, 4, 5, 7};\n    for (int& x : a) x *= 2;\n    for (int x : a) x += 100;\n    int s = 0;\n    for (int x : a) s += x;\n    cout << s << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "34",
+      "explanation": "İstinadsız dövr dəyişəni surətdir, dəyişikliyi vektora təsir etmir. Düzgün cavab: 34"
+     },
+     {
+      "id": "cpp-2-i-q3-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {3, 2, 4, 8};\n    for (int& x : a) x *= 2;\n    for (int x : a) x += 100;\n    int s = 0;\n    for (int x : a) s += x;\n    cout << s << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "34",
+      "explanation": "İstinadsız dövr dəyişəni surətdir, dəyişikliyi vektora təsir etmir. Düzgün cavab: 34"
+     },
+     {
+      "id": "cpp-2-i-q3-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {28, 37, 36, 14, 39, 1};\n    sort(a.begin() + 1, a.end() - 1);\n    cout << a[1] << \" \" << a[4] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "15 39",
+       "14 38",
+       "14 40",
+       "13 39",
+       "14 39"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 14 39"
+     },
+     {
+      "id": "cpp-2-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <set>\nusing namespace std;\n\nint main() {\n    set<int> s = {2, 2, 1, 1, 1, 4, 6};\n    cout << s.size() << \" \" << *s.begin() << \" \" << *s.rbegin() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 2 6",
+       "5 1 6",
+       "3 1 6",
+       "4 1 7",
+       "4 1 6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 4 1 6"
+     },
+     {
+      "id": "cpp-2-i-q3-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "inline funksiyanın məqsədi nədir?",
+      "options": [
+       "funksiyanı gizlətmək",
+       "funksiyanı ayrıca thread-də işlətmək",
+       "funksiyanı virtual etmək",
+       "kompilyatora çağırış yerinə funksiyanın kodunu qoymağı təklif etmək",
+       "funksiyanı statik etmək"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: kompilyatora çağırış yerinə funksiyanın kodunu qoymağı təklif etmək"
+     },
+     {
+      "id": "cpp-2-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nvoid f(int x, int& y) {\n    x += 10;\n    y += 10;\n}\n\nint main() {\n    int a = 8, b = 7;\n    f(a, b);\n    cout << a << \" \" << b << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "18 17",
+       "18 7",
+       "8 7",
+       "7 18",
+       "8 17"
+      ],
+      "correctIndex": 4,
+      "explanation": "Dəyərlə ötürülən parametr surətdir; istinadla (&) ötürülən isə əsl dəyişəndir. Düzgün cavab: 8 17"
+     }
+    ],
+    [
+     {
+      "id": "cpp-2-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {16, 19, 7, 13};\n    a.push_back(60);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 61);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "5 16 60",
+       "4 16 60",
+       "5 17 60",
+       "6 16 60",
+       "5 16 61"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5 16 60"
+     },
+     {
+      "id": "cpp-2-i-q4-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nvoid f(int x, int& y) {\n    x += 10;\n    y += 10;\n}\n\nint main() {\n    int a = 2, b = 8;\n    f(a, b);\n    cout << a << \" \" << b << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "8 12",
+       "12 8",
+       "2 18",
+       "2 8",
+       "12 18"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dəyərlə ötürülən parametr surətdir; istinadla (&) ötürülən isə əsl dəyişəndir. Düzgün cavab: 2 18"
+     },
+     {
+      "id": "cpp-2-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {21, 36, 23, 19, 1, 24};\n    sort(a.begin() + 1, a.end() - 1);\n    cout << a[1] << \" \" << a[4] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "2 36",
+       "1 37",
+       "1 35",
+       "1 36",
+       "0 36"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 1 36"
+     },
+     {
+      "id": "cpp-2-i-q4-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {5, 4, 6, 7};\n    for (int& x : a) x *= 2;\n    for (int x : a) x += 100;\n    int s = 0;\n    for (int x : a) s += x;\n    cout << s << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "44",
+      "explanation": "İstinadsız dövr dəyişəni surətdir, dəyişikliyi vektora təsir etmir. Düzgün cavab: 44"
+     },
+     {
+      "id": "cpp-2-i-q4-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {9, 8, 21, 28};\n    a.push_back(54);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 55);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "5 9 54",
+       "4 9 54",
+       "6 9 54",
+       "5 9 55",
+       "5 10 54"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5 9 54"
+     },
+     {
+      "id": "cpp-2-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "std::pair<int, string> p; p.second nəyə müraciət edir?",
+      "options": [
+       "növbəti cütə",
+       "heç nəyə",
+       "cütün ölçüsünə",
+       "int tipli birinci elementə",
+       "string tipli ikinci elementə"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: string tipli ikinci elementə"
+     },
+     {
+      "id": "cpp-2-i-q4-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "std::vector-un sonundan elementi silən metod hansıdır?",
+      "options": [
+       "pop_front()",
+       "erase_last()",
+       "pop_back()",
+       "remove_back()",
+       "pop()"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: pop_back()"
+     },
+     {
+      "id": "cpp-2-i-q4-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {4, 8, 12, 25, 26};\n    int* p = a + 0;\n    *p = *p + 1;\n    p += 1;\n    cout << *p << \" \" << a[0] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "8 5",
+       "7 5",
+       "9 5",
+       "8 4",
+       "8 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 8 5"
+     },
+     {
+      "id": "cpp-2-i-q4-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «g» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"programming\";\n    cout << s.___ << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "substr(3, 3)",
+       "front()",
+       "substr(3)",
+       "length()",
+       "at(3)"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: at(3)"
+     },
+     {
+      "id": "cpp-2-i-q4-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {4, 28, 10, 7};\n    a.push_back(38);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 39);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "5 4 38",
+      "explanation": "Düzgün cavab: 5 4 38"
+     },
+     {
+      "id": "cpp-2-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Funksiyanın standart (defolt) arqumenti harada göstərilir?",
+      "options": [
+       "main funksiyasında",
+       "funksiya elanında parametrə = dəyər yazmaqla",
+       "çağırışda",
+       "funksiyanın gövdəsində",
+       "#define ilə"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: funksiya elanında parametrə = dəyər yazmaqla"
+     },
+     {
+      "id": "cpp-2-i-q4-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <set>\nusing namespace std;\n\nint main() {\n    set<int> s = {4, 5, 5, 5, 7, 7, 1};\n    cout << s.size() << \" \" << *s.begin() << \" \" << *s.rbegin() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 1 7",
+       "3 1 7",
+       "4 1 8",
+       "4 2 7",
+       "5 1 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4 1 7"
+     },
+     {
+      "id": "cpp-2-i-q4-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {2, 19, 9, 5};\n    a.push_back(46);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 47);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "5 2 46",
+      "explanation": "Düzgün cavab: 5 2 46"
+     },
+     {
+      "id": "cpp-2-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {14, 32, 11, 36, 16, 18};\n    sort(a.begin(), a.end(), greater<int>());\n    cout << a[0] << \" \" << a[2] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "35 18",
+       "36 19",
+       "36 17",
+       "37 18",
+       "36 18"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 36 18"
+     },
+     {
+      "id": "cpp-2-i-q4-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {30, 17, 10, 12, 20, 3};\n    sort(a.begin(), a.end(), greater<int>());\n    cout << a[0] << \" \" << a[2] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "30 17",
+       "31 17",
+       "30 16",
+       "29 17",
+       "30 18"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 30 17"
+     },
+     {
+      "id": "cpp-2-i-q4-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 134, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4",
+       "5",
+       "3",
+       "2",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 3"
+     },
+     {
+      "id": "cpp-2-i-q4-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 192, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "2",
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 2"
+     },
+     {
+      "id": "cpp-2-i-q4-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "auto açar sözü nə edir?",
+      "options": [
+       "dəyişəni qlobal edir",
+       "dəyişənin tipini başlanğıc dəyərdən kompilyatorun çıxarmasını təmin edir",
+       "dəyişəni avtomatik silir",
+       "dəyişəni sabit edir",
+       "yaddaşı avtomatik ayırır"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: dəyişənin tipini başlanğıc dəyərdən kompilyatorun çıxarmasını təmin edir"
+     },
+     {
+      "id": "cpp-2-i-q4-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {13, 27, 10, 21, 15};\n    int* p = a + 1;\n    *p = *p + 2;\n    p += 2;\n    cout << *p << \" \" << a[1] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "21 29",
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 21 29"
+     },
+     {
+      "id": "cpp-2-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nclass Counter {\n    int v;\npublic:\n    Counter(int s) : v(s) {}\n    void add(int k) { v += k; }\n    int get() const { return v; }\n};\n\nint main() {\n    Counter c(6);\n    Counter d = c;\n    c.add(8);\n    d.add(1);\n    cout << c.get() << \" \" << d.get() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "14 6",
+       "15 15",
+       "14 15",
+       "14 7",
+       "6 7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Counter d = c; surət yaradır, obyektlər müstəqildir. Düzgün cavab: 14 7"
+     }
+    ],
+    [
+     {
+      "id": "cpp-2-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {19, 10, 24, 18};\n    a.push_back(50);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 51);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "5 19 50",
+       "6 19 50",
+       "5 19 51",
+       "5 20 50",
+       "4 19 50"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5 19 50"
+     },
+     {
+      "id": "cpp-2-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {20, 3, 19, 21, 28};\n    int* p = a + 0;\n    *p = *p + 1;\n    p += 1;\n    cout << *p << \" \" << a[0] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "3 21",
+       "3 22",
+       "3 20",
+       "4 21",
+       "2 21"
+      ],
+      "correctIndex": 0,
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 3 21"
+     },
+     {
+      "id": "cpp-2-i-q5-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nclass Counter {\n    int v;\npublic:\n    Counter(int s) : v(s) {}\n    void add(int k) { v += k; }\n    int get() const { return v; }\n};\n\nint main() {\n    Counter c(9);\n    Counter d = c;\n    c.add(8);\n    d.add(1);\n    cout << c.get() << \" \" << d.get() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "17 9",
+       "18 18",
+       "17 10",
+       "17 18",
+       "9 10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Counter d = c; surət yaradır, obyektlər müstəqildir. Düzgün cavab: 17 10"
+     },
+     {
+      "id": "cpp-2-i-q5-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {23, 9, 12, 18, 4};\n    int* p = a + 2;\n    *p = *p + 2;\n    p += 2;\n    cout << *p << \" \" << a[2] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "4 14",
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 4 14"
+     },
+     {
+      "id": "cpp-2-i-q5-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 122, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "5",
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "cpp-2-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 73, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4",
+       "2",
+       "5",
+       "1",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 3"
+     },
+     {
+      "id": "cpp-2-i-q5-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {8, 1, 4, 5};\n    for (int& x : a) x *= 2;\n    for (int x : a) x += 100;\n    int s = 0;\n    for (int x : a) s += x;\n    cout << s << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "36",
+      "explanation": "İstinadsız dövr dəyişəni surətdir, dəyişikliyi vektora təsir etmir. Düzgün cavab: 36"
+     },
+     {
+      "id": "cpp-2-i-q5-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "nullptr nədir?",
+      "options": [
+       "xəta kodu",
+       "boş sətir",
+       "0 tam ədədi",
+       "heç bir obyektə işarə etməyən göstərici dəyəri",
+       "silinmiş obyekt"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: heç bir obyektə işarə etməyən göstərici dəyəri"
+     },
+     {
+      "id": "cpp-2-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {9, 17, 23, 16};\n    a.push_back(42);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 43);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 9 42",
+       "5 9 43",
+       "5 10 42",
+       "5 9 42",
+       "6 9 42"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 5 9 42"
+     },
+     {
+      "id": "cpp-2-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {22, 36, 8, 27, 3, 5};\n    sort(a.begin() + 1, a.end() - 1);\n    cout << a[1] << \" \" << a[4] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "3 36",
+       "4 36",
+       "3 35",
+       "3 37",
+       "2 36"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 36"
+     },
+     {
+      "id": "cpp-2-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «lgo» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\nint main() {\n    string s = \"algorithm\";\n    cout << s.___ << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "length()",
+       "substr(1)",
+       "at(1)",
+       "front()",
+       "substr(1, 3)"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: substr(1, 3)"
+     },
+     {
+      "id": "cpp-2-i-q5-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <set>\nusing namespace std;\n\nint main() {\n    set<int> s = {2, 4, 8, 9, 6, 3, 3};\n    cout << s.size() << \" \" << *s.begin() << \" \" << *s.rbegin() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "6 2 10",
+       "6 3 9",
+       "6 2 9",
+       "7 2 9",
+       "5 2 9"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 6 2 9"
+     },
+     {
+      "id": "cpp-2-i-q5-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "struct-da üzvlərin defolt giriş səviyyəsi nədir?",
+      "options": [
+       "protected",
+       "static",
+       "private",
+       "internal",
+       "public"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: public"
+     },
+     {
+      "id": "cpp-2-i-q5-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {6, 11, 13, 10};\n    a.push_back(47);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 48);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "6 6 47",
+       "5 7 47",
+       "5 6 47",
+       "4 6 47",
+       "5 6 48"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5 6 47"
+     },
+     {
+      "id": "cpp-2-i-q5-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "new ilə ayrılan yaddaş necə azad edilməlidir?",
+      "options": [
+       "heç nə etmək lazım deyil",
+       "free ilə avtomatik",
+       "delete ilə",
+       "remove ilə",
+       "clear ilə"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: delete ilə"
+     },
+     {
+      "id": "cpp-2-i-q5-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nvoid f(int x, int& y) {\n    x += 10;\n    y += 10;\n}\n\nint main() {\n    int a = 2, b = 3;\n    f(a, b);\n    cout << a << \" \" << b << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "12 13",
+       "3 12",
+       "2 13",
+       "2 3",
+       "12 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dəyərlə ötürülən parametr surətdir; istinadla (&) ötürülən isə əsl dəyişəndir. Düzgün cavab: 2 13"
+     },
+     {
+      "id": "cpp-2-i-q5-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint main() {\n    vector<int> a = {22, 2, 4, 17};\n    a.push_back(49);\n    a.erase(a.begin() + 1);\n    a.insert(a.begin(), 50);\n    cout << a.size() << \" \" << a[1] << \" \" << a.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "5 22 49",
+      "explanation": "Düzgün cavab: 5 22 49"
+     },
+     {
+      "id": "cpp-2-i-q5-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 91, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "6",
+       "3",
+       "5",
+       "4",
+       "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "cpp-2-i-q5-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int n = 99, c = 0;\n    while (n) {\n        c += n & 1;\n        n >>= 1;\n    }\n    cout << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "4",
+      "explanation": "Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır. Düzgün cavab: 4"
+     },
+     {
+      "id": "cpp-2-i-q5-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int a[5] = {23, 16, 5, 10, 14};\n    int* p = a + 2;\n    *p = *p + 2;\n    p += 2;\n    cout << *p << \" \" << a[2] << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "14 6",
+       "13 7",
+       "15 7",
+       "14 7",
+       "14 8"
+      ],
+      "correctIndex": 3,
+      "explanation": "p + k göstəricini k element irəli aparır; *p göstərilən elementi verir. Düzgün cavab: 14 7"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "cpp-2-a-q1-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {6, 8, 4, 5, 2};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "25 4 1",
+      "explanation": "Düzgün cavab: 25 4 1"
+     },
+     {
+      "id": "cpp-2-a-q1-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (23 ^ 3) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "19",
+       "20",
+       "18",
+       "22",
+       "21"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "cpp-2-a-q1-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"cpp\";\n    int c = count(s.begin(), s.end(), 'p');\n    s.replace(0, 1, \"XY\");\n    cout << s << \" \" << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "XYpp 3",
+       "XYpp 4",
+       "XYpp 0",
+       "XYpp 2",
+       "XYpp 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: XYpp 2"
+     },
+     {
+      "id": "cpp-2-a-q1-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {7, 1, 3, 6, 9};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "26 1 4",
+      "explanation": "Düzgün cavab: 26 1 4"
+     },
+     {
+      "id": "cpp-2-a-q1-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {3, 2, 6, 5, 7};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "23 2 4",
+      "explanation": "Düzgün cavab: 23 2 4"
+     },
+     {
+      "id": "cpp-2-a-q1-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "std::shared_ptr obyekti nə vaxt silir?",
+      "options": [
+       "ona işarə edən son shared_ptr məhv olanda",
+       "heç vaxt",
+       "ilk shared_ptr məhv olanda",
+       "reset çağırılmadan dərhal",
+       "proqram bitəndə"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: ona işarə edən son shared_ptr məhv olanda"
+     },
+     {
+      "id": "cpp-2-a-q1-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(9);\n    q.push(14);\n    q.push(15);\n    q.push(11);\n    q.push(13);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "29 13",
+       "29 12",
+       "28 13",
+       "30 13",
+       "29 14"
+      ],
+      "correctIndex": 0,
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 29 13"
+     },
+     {
+      "id": "cpp-2-a-q1-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (19 ^ 11) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "26",
+       "23",
+       "22",
+       "25",
+       "24"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 24"
+     },
+     {
+      "id": "cpp-2-a-q1-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (31 << 2) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "124",
+      "explanation": "Düzgün cavab: 124"
+     },
+     {
+      "id": "cpp-2-a-q1-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 2;\n    auto byVal = [x]() { return x * 2; };\n    auto byRef = [&x]() { return x * 2; };\n    x = 3;\n    cout << byVal() << \" \" << byRef() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "6 4",
+       "4 6",
+       "2 3",
+       "4 4",
+       "6 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "[x] lambdanın yarandığı andakı surəti, [&x] isə dəyişənin özünü tutur. Düzgün cavab: 4 6"
+     },
+     {
+      "id": "cpp-2-a-q1-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint f(int n) {\n    return n == 0 ? 0 : n % 10 + f(n / 10);\n}\n\nint main() {\n    cout << f(16743) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "21",
+       "23",
+       "22",
+       "19",
+       "20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "cpp-2-a-q1-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {9, 3, 5, 2, 8};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "27 2 0",
+      "explanation": "Düzgün cavab: 27 2 0"
+     },
+     {
+      "id": "cpp-2-a-q1-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\ntemplate <typename T>\nT mx(T a, T b) {\n    return a > b ? a : b;\n}\n\nint main() {\n    cout << mx(3, 1) << \" \" << mx(string(\"cpp\"), string(\"cpp\")) << \" \" << mx(2.5, 2.25) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 cpp 2.5",
+       "3 cpp 3.5",
+       "3 cpp 2.5",
+       "2 cpp 2.5",
+       "3 cpp 2.6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3 cpp 2.5"
+     },
+     {
+      "id": "cpp-2-a-q1-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {1, 6, 8, 4, 5};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "24 3 2",
+      "explanation": "Düzgün cavab: 24 3 2"
+     },
+     {
+      "id": "cpp-2-a-q1-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {3, 7, 6, 4, 5};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "25 2 1",
+      "explanation": "Düzgün cavab: 25 2 1"
+     },
+     {
+      "id": "cpp-2-a-q1-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {4, 5, 2, 8, 3};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "22 4 3",
+       "21 3 3",
+       "22 3 4",
+       "23 3 3",
+       "22 3 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 22 3 3"
+     },
+     {
+      "id": "cpp-2-a-q1-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {4, 5, 9, 6, 1};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "25 2 2",
+      "explanation": "Düzgün cavab: 25 2 2"
+     },
+     {
+      "id": "cpp-2-a-q1-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint f(int n) {\n    return n == 0 ? 0 : n % 10 + f(n / 10);\n}\n\nint main() {\n    cout << f(50517) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "17",
+       "20",
+       "19",
+       "16",
+       "18"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "cpp-2-a-q1-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <stack>\nusing namespace std;\n\nint main() {\n    stack<int> s;\n    s.push(9);\n    s.push(12);\n    s.push(16);\n    s.push(6);\n    s.push(14);\n    s.pop();\n    int t = s.top();\n    s.pop();\n    cout << t + s.top() << \" \" << s.size() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "22 3",
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 22 3"
+     },
+     {
+      "id": "cpp-2-a-q1-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {8, 7, 6, 3, 9};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "33 2 4",
+      "explanation": "Düzgün cavab: 33 2 4"
+     }
+    ],
+    [
+     {
+      "id": "cpp-2-a-q2-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <stack>\nusing namespace std;\n\nint main() {\n    stack<int> s;\n    s.push(15);\n    s.push(10);\n    s.push(2);\n    s.push(11);\n    s.push(16);\n    s.pop();\n    int t = s.top();\n    s.pop();\n    cout << t + s.top() << \" \" << s.size() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "13 3",
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 13 3"
+     },
+     {
+      "id": "cpp-2-a-q2-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Hansı halda qeyri-müəyyən davranış (undefined behavior) baş verir?",
+      "options": [
+       "nullptr ilə müqayisə",
+       "unsigned int-in sıfırdan aşağı düşməsi",
+       "boş vektorun size() çağırılması",
+       "const dəyişənin oxunması",
+       "işarəli int-in daşması (overflow)"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: işarəli int-in daşması (overflow)"
+     },
+     {
+      "id": "cpp-2-a-q2-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "std::weak_ptr nə üçün istifadə olunur?",
+      "options": [
+       "massiv saxlamaq üçün",
+       "göstəricini sabit etmək üçün",
+       "obyekti dərhal silmək üçün",
+       "thread yaratmaq üçün",
+       "shared_ptr-lər arasında dövri istinadların qarşısını almaq üçün"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: shared_ptr-lər arasında dövri istinadların qarşısını almaq üçün"
+     },
+     {
+      "id": "cpp-2-a-q2-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (42 | 1) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "42",
+       "43",
+       "45",
+       "41",
+       "44"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 43"
+     },
+     {
+      "id": "cpp-2-a-q2-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 2;\n    auto byVal = [x]() { return x * 2; };\n    auto byRef = [&x]() { return x * 2; };\n    x = 1;\n    cout << byVal() << \" \" << byRef() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 4",
+       "2 2",
+       "2 1",
+       "4 2",
+       "2 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "[x] lambdanın yarandığı andakı surəti, [&x] isə dəyişənin özünü tutur. Düzgün cavab: 4 2"
+     },
+     {
+      "id": "cpp-2-a-q2-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (40 | 14) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "46",
+      "explanation": "Düzgün cavab: 46"
+     },
+     {
+      "id": "cpp-2-a-q2-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <stack>\nusing namespace std;\n\nint main() {\n    stack<int> s;\n    s.push(1);\n    s.push(12);\n    s.push(3);\n    s.push(16);\n    s.push(10);\n    s.pop();\n    int t = s.top();\n    s.pop();\n    cout << t + s.top() << \" \" << s.size() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "20 3",
+       "19 3",
+       "18 3",
+       "19 2",
+       "19 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 19 3"
+     },
+     {
+      "id": "cpp-2-a-q2-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "std::unique_lock və std::mutex nə üçün birlikdə istifadə olunur?",
+      "options": [
+       "thread-lər arasında paylaşılan məlumata girişi sinxronlaşdırmaq üçün",
+       "yaddaşı azad etmək üçün",
+       "göstəriciləri müqayisə etmək üçün",
+       "faylları kilidləmək üçün",
+       "istisnaları tutmaq üçün"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: thread-lər arasında paylaşılan məlumata girişi sinxronlaşdırmaq üçün"
+     },
+     {
+      "id": "cpp-2-a-q2-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (15 | 13) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "15",
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "cpp-2-a-q2-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (41 ^ 15) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "38",
+      "explanation": "Düzgün cavab: 38"
+     },
+     {
+      "id": "cpp-2-a-q2-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (27 ^ 13) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "22",
+      "explanation": "Düzgün cavab: 22"
+     },
+     {
+      "id": "cpp-2-a-q2-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"proqram\";\n    reverse(s.begin(), s.end());\n    s.erase(0, 2);\n    cout << s << \" \" << s.size() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "rqorp 5",
+      "explanation": "Düzgün cavab: rqorp 5"
+     },
+     {
+      "id": "cpp-2-a-q2-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (36 << 3) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "288",
+      "explanation": "Düzgün cavab: 288"
+     },
+     {
+      "id": "cpp-2-a-q2-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {9, 2, 6, 1, 4};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "22 3 0",
+       "23 3 0",
+       "22 4 0",
+       "22 3 1",
+       "21 3 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 22 3 0"
+     },
+     {
+      "id": "cpp-2-a-q2-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (56 << 3) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "448",
+      "explanation": "Düzgün cavab: 448"
+     },
+     {
+      "id": "cpp-2-a-q2-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (44 >> 2) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "11",
+      "explanation": "Düzgün cavab: 11"
+     },
+     {
+      "id": "cpp-2-a-q2-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(9);\n    q.push(11);\n    q.push(18);\n    q.push(19);\n    q.push(3);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "28 3",
+       "30 3",
+       "29 3",
+       "29 4",
+       "29 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 29 3"
+     },
+     {
+      "id": "cpp-2-a-q2-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\ntemplate <typename T>\nT mx(T a, T b) {\n    return a > b ? a : b;\n}\n\nint main() {\n    cout << mx(2, 3) << \" \" << mx(string(\"cpp\"), string(\"kitab\")) << \" \" << mx(2.5, 2.25) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "3 kitab 2.5",
+       "2 kitab 2.5",
+       "3 kitab 2.6",
+       "3 kitab 3.5",
+       "4 kitab 2.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 kitab 2.5"
+     },
+     {
+      "id": "cpp-2-a-q2-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (36 & 15) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "cpp-2-a-q2-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"kitab\";\n    reverse(s.begin(), s.end());\n    s.erase(0, 2);\n    cout << s << \" \" << s.size() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "tik 3",
+       "tik 2",
+       "tik 5",
+       "tik 4",
+       "tik 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: tik 3"
+     }
+    ],
+    [
+     {
+      "id": "cpp-2-a-q3-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Move konstruktorunun imzası hansıdır?",
+      "options": [
+       "T(move T other)",
+       "T(T* other)",
+       "T(T&& other)",
+       "T(&T other)",
+       "T(const T& other)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: T(T&& other)"
+     },
+     {
+      "id": "cpp-2-a-q3-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"telefon\";\n    reverse(s.begin(), s.end());\n    s.erase(0, 2);\n    cout << s << \" \" << s.size() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "felet 3",
+       "felet 6",
+       "felet 5",
+       "felet 7",
+       "felet 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: felet 5"
+     },
+     {
+      "id": "cpp-2-a-q3-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(5);\n    q.push(4);\n    q.push(14);\n    q.push(12);\n    q.push(13);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "18 13",
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 18 13"
+     },
+     {
+      "id": "cpp-2-a-q3-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"telefon\";\n    int c = count(s.begin(), s.end(), 'f');\n    s.replace(0, 1, \"XY\");\n    cout << s << \" \" << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "XYelefon 1",
+      "explanation": "Düzgün cavab: XYelefon 1"
+     },
+     {
+      "id": "cpp-2-a-q3-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (60 ^ 14) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "52",
+       "48",
+       "50",
+       "49",
+       "51"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 50"
+     },
+     {
+      "id": "cpp-2-a-q3-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint f(int n) {\n    return n == 0 ? 0 : n % 10 + f(n / 10);\n}\n\nint main() {\n    cout << f(94706) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "26",
+      "explanation": "Düzgün cavab: 26"
+     },
+     {
+      "id": "cpp-2-a-q3-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {4, 3, 9, 2, 8};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "25 3 2",
+       "26 4 2",
+       "26 3 2",
+       "26 3 3",
+       "27 3 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 26 3 2"
+     },
+     {
+      "id": "cpp-2-a-q3-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"dunya\";\n    int c = count(s.begin(), s.end(), 'y');\n    s.replace(0, 1, \"XY\");\n    cout << s << \" \" << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "XYunya -1",
+       "XYunya 2",
+       "XYunya 0",
+       "XYunya 3",
+       "XYunya 1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: XYunya 1"
+     },
+     {
+      "id": "cpp-2-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint f(int n) {\n    return n == 0 ? 0 : n % 10 + f(n / 10);\n}\n\nint main() {\n    cout << f(36591) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "24",
+      "explanation": "Düzgün cavab: 24"
+     },
+     {
+      "id": "cpp-2-a-q3-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint f(int n) {\n    return n == 0 ? 0 : n % 10 + f(n / 10);\n}\n\nint main() {\n    cout << f(25538) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "23",
+      "explanation": "Düzgün cavab: 23"
+     },
+     {
+      "id": "cpp-2-a-q3-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\ntemplate <typename T>\nT mx(T a, T b) {\n    return a > b ? a : b;\n}\n\nint main() {\n    cout << mx(4, 7) << \" \" << mx(string(\"dunya\"), string(\"istanbul\")) << \" \" << mx(2.5, 2.25) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "7 istanbul 2.5",
+       "6 istanbul 2.5",
+       "7 istanbul 3.5",
+       "8 istanbul 2.5",
+       "7 istanbul 2.6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 7 istanbul 2.5"
+     },
+     {
+      "id": "cpp-2-a-q3-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {4, 1, 8, 5, 2};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "20 3 2",
+      "explanation": "Düzgün cavab: 20 3 2"
+     },
+     {
+      "id": "cpp-2-a-q3-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint f(int n) {\n    return n == 0 ? 0 : n % 10 + f(n / 10);\n}\n\nint main() {\n    cout << f(97078) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "31",
+       "33",
+       "29",
+       "32",
+       "30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 31"
+     },
+     {
+      "id": "cpp-2-a-q3-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint f(int n) {\n    return n == 0 ? 0 : n % 10 + f(n / 10);\n}\n\nint main() {\n    cout << f(6816) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "21",
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "cpp-2-a-q3-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 4;\n    auto byVal = [x]() { return x * 2; };\n    auto byRef = [&x]() { return x * 2; };\n    x = 2;\n    cout << byVal() << \" \" << byRef() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 8",
+       "8 4",
+       "8 8",
+       "4 2",
+       "4 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "[x] lambdanın yarandığı andakı surəti, [&x] isə dəyişənin özünü tutur. Düzgün cavab: 8 4"
+     },
+     {
+      "id": "cpp-2-a-q3-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 5;\n    auto byVal = [x]() { return x * 2; };\n    auto byRef = [&x]() { return x * 2; };\n    x = 8;\n    cout << byVal() << \" \" << byRef() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "5 8",
+       "16 10",
+       "10 16",
+       "10 10",
+       "16 16"
+      ],
+      "correctIndex": 2,
+      "explanation": "[x] lambdanın yarandığı andakı surəti, [&x] isə dəyişənin özünü tutur. Düzgün cavab: 10 16"
+     },
+     {
+      "id": "cpp-2-a-q3-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint f(int n) {\n    return n == 0 ? 0 : n % 10 + f(n / 10);\n}\n\nint main() {\n    cout << f(57578) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "32",
+      "explanation": "Düzgün cavab: 32"
+     },
+     {
+      "id": "cpp-2-a-q3-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "«Rule of three» hansı üç üzvə aiddir?",
+      "options": [
+       "new, delete, malloc",
+       "konstruktor, destruktor, main",
+       "public, private, protected",
+       "destruktor, surət konstruktoru, surət mənimsətmə operatoru",
+       "move, copy, swap"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: destruktor, surət konstruktoru, surət mənimsətmə operatoru"
+     },
+     {
+      "id": "cpp-2-a-q3-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint f(int n) {\n    return n == 0 ? 0 : n % 10 + f(n / 10);\n}\n\nint main() {\n    cout << f(16139) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "20",
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "cpp-2-a-q3-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint f(int n) {\n    return n == 0 ? 0 : n % 10 + f(n / 10);\n}\n\nint main() {\n    cout << f(93244) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "22",
+      "explanation": "Düzgün cavab: 22"
+     }
+    ],
+    [
+     {
+      "id": "cpp-2-a-q4-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(9);\n    q.push(10);\n    q.push(1);\n    q.push(12);\n    q.push(17);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "11 17",
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 11 17"
+     },
+     {
+      "id": "cpp-2-a-q4-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(7);\n    q.push(3);\n    q.push(18);\n    q.push(8);\n    q.push(1);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "21 1",
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 21 1"
+     },
+     {
+      "id": "cpp-2-a-q4-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "std::move nə edir?",
+      "options": [
+       "obyekti rvalue-ya çevirərək resurslarının köçürülməsinə imkan verir",
+       "göstəricini sıfırlayır",
+       "obyekti silir",
+       "obyektin dərin surətini çıxarır",
+       "obyekti yaddaşda başqa ünvana fiziki köçürür"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: obyekti rvalue-ya çevirərək resurslarının köçürülməsinə imkan verir"
+     },
+     {
+      "id": "cpp-2-a-q4-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(12);\n    q.push(19);\n    q.push(2);\n    q.push(10);\n    q.push(15);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "21 15",
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 21 15"
+     },
+     {
+      "id": "cpp-2-a-q4-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint f(int n) {\n    if (n <= 1) return n;\n    return f(n - 1) + f(n - 2);\n}\n\nint main() {\n    cout << f(6) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "8",
+       "9",
+       "10",
+       "7",
+       "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "cpp-2-a-q4-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint f(int n) {\n    return n == 0 ? 0 : n % 10 + f(n / 10);\n}\n\nint main() {\n    cout << f(23026) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "11",
+       "12",
+       "13",
+       "15",
+       "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "cpp-2-a-q4-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {1, 9, 3, 8, 4};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "25 2 1",
+       "24 2 1",
+       "25 3 1",
+       "25 2 2",
+       "26 2 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 25 2 1"
+     },
+     {
+      "id": "cpp-2-a-q4-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (11 >> 2) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "cpp-2-a-q4-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (28 | 9) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "29",
+       "27",
+       "31",
+       "30",
+       "28"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 29"
+     },
+     {
+      "id": "cpp-2-a-q4-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "noexcept nəyi bildirir?",
+      "options": [
+       "funksiyanın istisna atmayacağını",
+       "funksiyanın sürətli olduğunu",
+       "funksiyanın inline olduğunu",
+       "funksiyanın virtual olduğunu",
+       "funksiyanın heç nə qaytarmadığını"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: funksiyanın istisna atmayacağını"
+     },
+     {
+      "id": "cpp-2-a-q4-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\ntemplate <typename T>\nT mx(T a, T b) {\n    return a > b ? a : b;\n}\n\nint main() {\n    cout << mx(9, 5) << \" \" << mx(string(\"cpp\"), string(\"alma\")) << \" \" << mx(2.5, 2.25) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "8 cpp 2.5",
+       "9 cpp 3.5",
+       "10 cpp 2.5",
+       "9 cpp 2.6",
+       "9 cpp 2.5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 9 cpp 2.5"
+     },
+     {
+      "id": "cpp-2-a-q4-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"dunya\";\n    int c = count(s.begin(), s.end(), 'd');\n    s.replace(0, 1, \"XY\");\n    cout << s << \" \" << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "XYunya 1",
+      "explanation": "Düzgün cavab: XYunya 1"
+     },
+     {
+      "id": "cpp-2-a-q4-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 7;\n    auto byVal = [x]() { return x * 2; };\n    auto byRef = [&x]() { return x * 2; };\n    x = 2;\n    cout << byVal() << \" \" << byRef() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "4 4",
+       "7 2",
+       "14 4",
+       "14 14",
+       "4 14"
+      ],
+      "correctIndex": 2,
+      "explanation": "[x] lambdanın yarandığı andakı surəti, [&x] isə dəyişənin özünü tutur. Düzgün cavab: 14 4"
+     },
+     {
+      "id": "cpp-2-a-q4-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(2);\n    q.push(1);\n    q.push(18);\n    q.push(12);\n    q.push(14);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "20 14",
+       "19 14",
+       "18 14",
+       "19 13",
+       "19 15"
+      ],
+      "correctIndex": 1,
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 19 14"
+     },
+     {
+      "id": "cpp-2-a-q4-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(12);\n    q.push(9);\n    q.push(11);\n    q.push(5);\n    q.push(7);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "20 7",
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 20 7"
+     },
+     {
+      "id": "cpp-2-a-q4-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(17);\n    q.push(16);\n    q.push(13);\n    q.push(7);\n    q.push(2);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "29 2",
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 29 2"
+     },
+     {
+      "id": "cpp-2-a-q4-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(8);\n    q.push(4);\n    q.push(12);\n    q.push(15);\n    q.push(7);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "16 7",
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 16 7"
+     },
+     {
+      "id": "cpp-2-a-q4-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(11);\n    q.push(10);\n    q.push(16);\n    q.push(13);\n    q.push(8);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "26 8",
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 26 8"
+     },
+     {
+      "id": "cpp-2-a-q4-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {2, 6, 8, 4, 1};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "21 4 2",
+      "explanation": "Düzgün cavab: 21 4 2"
+     },
+     {
+      "id": "cpp-2-a-q4-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\nusing namespace std;\n\ntemplate <typename T>\nT mx(T a, T b) {\n    return a > b ? a : b;\n}\n\nint main() {\n    cout << mx(2, 8) << \" \" << mx(string(\"kompyuter\"), string(\"kompyuter\")) << \" \" << mx(2.5, 2.25) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "7 kompyuter 2.5",
+       "8 kompyuter 2.5",
+       "8 kompyuter 3.5",
+       "9 kompyuter 2.5",
+       "8 kompyuter 2.6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 8 kompyuter 2.5"
+     }
+    ],
+    [
+     {
+      "id": "cpp-2-a-q5-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(15);\n    q.push(3);\n    q.push(12);\n    q.push(5);\n    q.push(4);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "15 4",
+       "15 3",
+       "15 5",
+       "14 4",
+       "16 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 15 4"
+     },
+     {
+      "id": "cpp-2-a-q5-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(4);\n    q.push(11);\n    q.push(3);\n    q.push(1);\n    q.push(9);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "14 10",
+       "14 9",
+       "15 9",
+       "13 9",
+       "14 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 14 9"
+     },
+     {
+      "id": "cpp-2-a-q5-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"telefon\";\n    int c = count(s.begin(), s.end(), 'e');\n    s.replace(0, 1, \"XY\");\n    cout << s << \" \" << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "XYelefon 2",
+      "explanation": "Düzgün cavab: XYelefon 2"
+     },
+     {
+      "id": "cpp-2-a-q5-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {9, 2, 1, 7, 8};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "27 2 0",
+      "explanation": "Düzgün cavab: 27 2 0"
+     },
+     {
+      "id": "cpp-2-a-q5-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {7, 8, 5, 9, 6};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "34 2 3",
+       "35 3 3",
+       "36 2 3",
+       "35 2 4",
+       "35 2 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 35 2 3"
+     },
+     {
+      "id": "cpp-2-a-q5-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (26 << 1) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "53",
+       "52",
+       "54",
+       "51",
+       "50"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 52"
+     },
+     {
+      "id": "cpp-2-a-q5-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"server\";\n    reverse(s.begin(), s.end());\n    s.erase(0, 2);\n    cout << s << \" \" << s.size() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "vres 2",
+       "vres 3",
+       "vres 6",
+       "vres 4",
+       "vres 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: vres 4"
+     },
+     {
+      "id": "cpp-2-a-q5-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <queue>\nusing namespace std;\n\nint main() {\n    queue<int> q;\n    q.push(18);\n    q.push(6);\n    q.push(9);\n    q.push(14);\n    q.push(5);\n    q.pop();\n    int t = q.front();\n    q.pop();\n    cout << t + q.front() << \" \" << q.back() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "15 5",
+      "explanation": "stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir. Düzgün cavab: 15 5"
+     },
+     {
+      "id": "cpp-2-a-q5-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint f(int n) {\n    return n == 0 ? 0 : n % 10 + f(n / 10);\n}\n\nint main() {\n    cout << f(13166) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "16",
+       "17",
+       "19",
+       "15",
+       "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 17"
+     },
+     {
+      "id": "cpp-2-a-q5-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Şablonun ixtisaslaşdırılması (template specialization) nədir?",
+      "options": [
+       "şablonun virtual edilməsi",
+       "şablonun silinməsi",
+       "şablonun makroya çevrilməsi",
+       "müəyyən tip üçün şablonun ayrıca reallaşdırılması",
+       "şablonun icra zamanı yaradılması"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: müəyyən tip üçün şablonun ayrıca reallaşdırılması"
+     },
+     {
+      "id": "cpp-2-a-q5-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"cpp\";\n    int c = count(s.begin(), s.end(), 'c');\n    s.replace(0, 1, \"XY\");\n    cout << s << \" \" << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "XYpp 1",
+      "explanation": "Düzgün cavab: XYpp 1"
+     },
+     {
+      "id": "cpp-2-a-q5-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"cpp\";\n    reverse(s.begin(), s.end());\n    s.erase(0, 2);\n    cout << s << \" \" << s.size() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "c 1",
+      "explanation": "Düzgün cavab: c 1"
+     },
+     {
+      "id": "cpp-2-a-q5-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << (12 & 6) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "cpp-2-a-q5-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"baki\";\n    reverse(s.begin(), s.end());\n    s.erase(0, 2);\n    cout << s << \" \" << s.size() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "ab 2",
+      "explanation": "Düzgün cavab: ab 2"
+     },
+     {
+      "id": "cpp-2-a-q5-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    vector<int> a = {4, 3, 9, 8, 2};\n    int s = accumulate(a.begin(), a.end(), 0);\n    int c = count_if(a.begin(), a.end(), [](int x) { return x % 2 == 0; });\n    auto it = max_element(a.begin(), a.end());\n    cout << s << \" \" << c << \" \" << (it - a.begin()) << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "27 3 2",
+       "26 4 2",
+       "25 3 2",
+       "26 3 2",
+       "26 3 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 26 3 2"
+     },
+     {
+      "id": "cpp-2-a-q5-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"alma\";\n    int c = count(s.begin(), s.end(), 'l');\n    s.replace(0, 1, \"XY\");\n    cout << s << \" \" << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "XYlma 1",
+      "explanation": "Düzgün cavab: XYlma 1"
+     },
+     {
+      "id": "cpp-2-a-q5-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int x = 3;\n    auto byVal = [x]() { return x * 2; };\n    auto byRef = [&x]() { return x * 2; };\n    x = 2;\n    cout << byVal() << \" \" << byRef() << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "options": [
+       "6 4",
+       "4 4",
+       "3 2",
+       "6 6",
+       "4 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "[x] lambdanın yarandığı andakı surəti, [&x] isə dəyişənin özünü tutur. Düzgün cavab: 6 4"
+     },
+     {
+      "id": "cpp-2-a-q5-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Polimorf baza sinifdə destruktor niyə virtual olmalıdır?",
+      "options": [
+       "kompilyasiya xətasını aradan qaldırmaq üçün",
+       "virtual olmaması mümkün deyil",
+       "sürəti artırmaq üçün",
+       "obyektin kopyalanmasını qadağan etmək üçün",
+       "baza göstəricisi ilə silinəndə törəmə sinfin destruktorunun da çağırılması üçün"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: baza göstəricisi ilə silinəndə törəmə sinfin destruktorunun da çağırılması üçün"
+     },
+     {
+      "id": "cpp-2-a-q5-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"baki\";\n    int c = count(s.begin(), s.end(), 'b');\n    s.replace(0, 1, \"XY\");\n    cout << s << \" \" << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "XYaki 1",
+      "explanation": "Düzgün cavab: XYaki 1"
+     },
+     {
+      "id": "cpp-2-a-q5-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "#include <iostream>\n#include <string>\n#include <algorithm>\nusing namespace std;\n\nint main() {\n    string s = \"istanbul\";\n    int c = count(s.begin(), s.end(), 'u');\n    s.replace(0, 1, \"XY\");\n    cout << s << \" \" << c << endl;\n    return 0;\n}",
+      "lang": "cpp",
+      "answer": "XYstanbul 1",
+      "explanation": "Düzgün cavab: XYstanbul 1"
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -390,3 +390,58 @@ MID_O = [("list", tpl(c_list_count, depth=1, closed=False)), ("table", tpl(c_tab
 ADV_C = [("url", c_url), ("form", c_form), ("table", c_table), ("ol", tpl(c_ol, mode=2))] + K_ADV
 ADV_O = [("form", tpl(c_form, closed=False)), ("table", tpl(c_table, closed=False)), ("ol", tpl(c_ol, mode=2, closed=False))] + O_ADV
 LEVELS = {"beginner": (BEGIN_C, BEGIN_O), "intermediate": (MID_C, MID_O), "advanced": (ADV_C, ADV_O)}
+
+
+# ======================= 2-ci dəst =======================
+K2_BEGIN = mcqs([
+    ("Mətni altından xətt çəkilmiş göstərən teq hansıdır?", "<u>", ["<ul>", "<under>", "<line>", "<s>"]),
+    ("Üstündən xətt çəkilmiş (artıq keçərli olmayan) mətn üçün hansı teq istifadə olunur?", "<s>", ["<u>", "<strike-line>", "<del-text>", "<cross>"]),
+    ("Kimyəvi formulda aşağı indeks (H₂O) üçün hansı teq istifadə olunur?", "<sub>", ["<sup>", "<low>", "<small>", "<index>"]),
+    ("Riyazi qüvvət (x²) üçün yuxarı indeks hansı teqlə yazılır?", "<sup>", ["<sub>", "<top>", "<pow>", "<up>"]),
+    ("Səhifəyə favicon (tab ikonu) hansı teqlə qoşulur?", "<link rel=\"icon\" href=\"favicon.ico\">", ["<img rel=\"icon\">", "<meta icon=\"favicon.ico\">", "<icon src=\"favicon.ico\">", "<favicon href=\"favicon.ico\">"]),
+    ("Cədvəlin başlıq sətirlərini qruplaşdıran teq hansıdır?", "<thead>", ["<th>", "<header>", "<caption>", "<tophead>"]),
+    ("Keçidə klikləyəndə telefon nömrəsinə zəng etmək üçün href necə yazılır?", "tel:+994501234567", ["call:+994501234567", "phone:+994501234567", "mailto:+994501234567", "sms-call:+994501234567"]),
+    ("Elementi səhifədə gizlədən HTML atributu hansıdır?", "hidden", ["invisible", "display", "secret", "none"]),
+    ("Daxili səhifə bölməsinə (id=\"elaqe\") keçid necə yazılır?", "<a href=\"#elaqe\">", ["<a href=\"elaqe\">", "<a href=\".elaqe\">", "<a link=\"#elaqe\">", "<a id=\"#elaqe\">"]),
+    ("Sitat bloku (uzun sitat) üçün hansı teq istifadə olunur?", "<blockquote>", ["<quote-block>", "<q-long>", "<cite-block>", "<pre>"]),
+], tid="k2")
+K2_MID = mcqs([
+    ("Formdakı sahələri məntiqi qrupa ayırıb çərçivəyə alan teq hansıdır?", "<fieldset>", ["<group>", "<formgroup>", "<section>", "<frame>"]),
+    ("<fieldset> qrupunun başlığı hansı teqlə yazılır?", "<legend>", ["<caption>", "<label>", "<title>", "<summary>"]),
+    ("Sahədə yalnız 1-dən 10-a qədər ədəd seçmək üçün sürüşdürmə zolağı hansı input tipi ilə yaradılır?", "type=\"range\"", ["type=\"slider\"", "type=\"number-range\"", "type=\"scroll\"", "type=\"level\""]),
+    ("Tarix seçmək üçün hansı input tipi istifadə olunur?", "type=\"date\"", ["type=\"calendar\"", "type=\"day\"", "type=\"datetime-picker\"", "type=\"time-date\""]),
+    ("Rəng seçmək üçün hansı input tipi istifadə olunur?", "type=\"color\"", ["type=\"rgb\"", "type=\"palette\"", "type=\"hex\"", "type=\"colour-picker\""]),
+    ("<datalist> elementi nə üçündür?", "input sahəsinə təklif olunan variantlar siyahısı vermək üçün", ["cədvəl yaratmaq üçün", "verilənləri serverə göndərmək üçün", "tərif siyahısı üçün", "seçim düymələri üçün"]),
+    ("Şəkil və onun başlığını semantik olaraq birləşdirən teq hansıdır?", "<figure> və <figcaption>", ["<img> və <caption>", "<picture> və <title>", "<div> və <label>", "<frame> və <legend>"]),
+    ("Əsas məzmundan ayrı, əlavə məlumat (yan panel) üçün semantik teq hansıdır?", "<aside>", ["<side>", "<nav>", "<section>", "<sidebar>"]),
+    ("<audio controls> atributu nə edir?", "brauzerin oynatma idarəetmə düymələrini göstərir", ["səsi avtomatik başladır", "səsi təkrarlayır", "səsi söndürür", "səsi yükləmir"]),
+    ("Formun fayl yükləyə bilməsi üçün hansı enctype lazımdır?", "multipart/form-data", ["application/json", "text/plain", "application/x-www-form-urlencoded", "file/upload"]),
+], tid="k2")
+K2_ADV = mcqs([
+    ("<link rel=\"preload\"> nə üçün istifadə olunur?", "vacib resursu (şrift, stil) erkən yükləmək üçün", ["resursu gecikdirmək üçün", "səhifəni keşdən silmək üçün", "keçidi gizlətmək üçün", "yeni tab açmaq üçün"]),
+    ("Open Graph meta teqləri (og:title və s.) nə üçündür?", "səhifə sosial şəbəkələrdə paylaşılanda başlıq, şəkil və təsviri müəyyən etmək üçün", ["axtarış sistemində reytinqi artırmaq üçün", "səhifəni şifrələmək üçün", "brauzer keşini idarə etmək üçün", "mobil görünüşü təyin etmək üçün"]),
+    ("Content Security Policy (CSP) nəyə qarşı qoruyur?", "əsasən XSS hücumlarına — icazəsiz skript və resursların yüklənməsinə", ["SQL injection-a", "DDoS hücumlarına", "parolun təxmin edilməsinə", "şəbəkə kəsilməsinə"]),
+    ("Shadow DOM nəyi təmin edir?", "veb komponentin daxili DOM və stillərinin səhifədən təcrid olunmasını", ["səhifənin gizli surətini", "elementlərin animasiyasını", "serverdə render olunmanı", "brauzer keşini"]),
+    ("<dialog> elementi nə üçündür?", "modal və ya qeyri-modal dialoq pəncərəsi yaratmaq üçün", ["söhbət mesajlarını saxlamaq üçün", "form göndərmək üçün", "cədvəl başlığı üçün", "audio oynatmaq üçün"]),
+    ("Əlçatanlıq üçün düymə əvəzinə <div onclick> istifadəsinin əsas problemi nədir?", "klaviatura ilə fokus və aktivləşdirmə, ekran oxuyucusu üçün rol avtomatik olmur", ["div klik hadisəsini dəstəkləmir", "div stil qəbul etmir", "div formu göndərir", "heç bir problem yoxdur"]),
+    ("lang atributunun əlçatanlıq üçün əhəmiyyəti nədir?", "ekran oxuyucularının mətni düzgün tələffüz etməsinə kömək edir", ["şrifti dəyişir", "səhifəni tərcümə edir", "mətni sağdan sola yazır", "SEO-nu söndürür"]),
+    ("<meta name=\"robots\" content=\"noindex\"> nə edir?", "axtarış sistemlərinə səhifəni indeksləməməyi bildirir", ["səhifəni gizlədir", "botların daxil olmasını tam bloklayır", "səhifəni yükləməyi qadağan edir", "keçidləri söndürür"]),
+], tid="k2")
+O2_BEGIN = opens([
+    ("Aşağı indeks (məsələn, H₂O-dakı 2) üçün hansı teq istifadə olunur? (yalnız adı)", "sub"),
+    ("Yuxarı indeks (məsələn, x²) üçün hansı teq istifadə olunur? (yalnız adı)", "sup"),
+    ("Cədvəl yaratmaq üçün əsas teqin adı nədir?", "table"),
+    ("Üfüqi ayırıcı xətt çəkən teqin adı nədir?", "hr"),
+])
+O2_MID = opens([
+    ("Formdakı sahələri qrupa ayıran teqin adı nədir?", "fieldset"),
+    ("<fieldset> qrupunun başlığını yazan teqin adı nədir?", "legend"),
+    ("Şəklin semantik başlığını (izahını) yazan teqin adı nədir? (figure daxilində)", "figcaption"),
+    ("Yan panel (əlavə məzmun) üçün semantik teqin adı nədir?", "aside"),
+])
+O2_ADV = opens([
+    ("Modal pəncərə yaratmaq üçün nəzərdə tutulmuş HTML elementinin adı nədir?", "dialog"),
+    ("İnput sahəsinə təklif siyahısı vermək üçün istifadə olunan elementin adı nədir?", "datalist"),
+    ("Fayl yükləyən formun enctype dəyəri nədir?", "multipart/form-data"),
+])
+LEVELS2 = {"beginner": (BEGIN_C + K2_BEGIN, BEGIN_O + O2_BEGIN), "intermediate": (MID_C + K2_MID, MID_O + O2_MID), "advanced": (ADV_C + K2_ADV, ADV_O + O2_ADV)}

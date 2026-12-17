@@ -1,7 +1,9 @@
 # Bacarıq testləri: generator və yoxlama
 
 10 trek: Python, JavaScript, Java, C++, C#, SQL, HTML, CSS, Məntiq, Analitik düşünmə.
-Hər trek: 3 səviyyə (başlanğıc, orta, irəli) × 5 quiz × 20 sual = 300 sual; cəmi 3000 sual.
+Hər trek: 3 səviyyə (başlanğıc, orta, irəli) × 5 quiz × 20 sual = 300 sual. İki dəst var: 1-ci dəst `<trek>.json`,
+2-ci dəst `<trek>-2.json` — cəmi 6000 sual. 2-ci dəst yaradılarkən 1-ci dəstin bütün sualları istisna olunur,
+ona görə dəstlər arasında təkrar yoxdur (`verify.py` bunu da yoxlayır).
 
 | Səviyyə | Qapalı (5 variant) | Açıq (cavab yazılır) |
 | --- | --- | --- |
@@ -30,11 +32,15 @@ Nəticə: `src/data/skills/<trek>.json`, yükləyici: `src/data/skills/index.ts`
 ## İşə salmaq
 
 ```bash
-python3 gen.py            # bütün treklər (və ya: python3 gen.py python sql)
+python3 gen.py            # 1-ci dəst, bütün treklər (və ya: python3 gen.py python sql)
+python3 gen.py --set=2    # 2-ci dəst (1-ci dəstin sualları istisna olunur)
 python3 verify.py         # müstəqil yoxlama
 ```
 
 `verify.py` strukturu yoxlayır və bütün kod suallarını generatordan asılı olmayaraq yenidən icra edir:
 hər proqram ayrıca prosesdə (C++ ayrıca kompilyasiya ilə) işə salınır, açarla müqayisə olunur.
 
-Fayllar: `skcore.py` (quiz quruluşu), `runners.py` (toplu icraçılar), `t_<trek>.py` (şablonlar və bilik sualları).
+Fayllar: `skcore.py` (quiz quruluşu), `runners.py` (toplu icraçılar), `t_<trek>.py` (şablonlar və bilik sualları;
+`LEVELS2` — 2-ci dəst üçün əlavə şablonlar və yeni bilik sualları).
+
+Qeyd: 1-ci dəst artıq dərc olunub; şablonlar dəyişdiyi üçün `python3 gen.py` (1-ci dəst) yenidən işə salınmamalıdır.

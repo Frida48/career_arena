@@ -1,5 +1,6 @@
 // Bacarıq testləri (proqramlaşdırma dilləri, məntiq, analitik düşünmə).
-// Hər trek: 3 səviyyə (başlanğıc, orta, irəli) × 5 quiz × 20 sual.
+// İki dəst: <trek>.json (1-ci dəst) və <trek>-2.json (2-ci dəst); dəstlər arasında heç bir sual təkrarlanmır.
+// Hər dəstdə hər trek: 3 səviyyə (başlanğıc, orta, irəli) × 5 quiz × 20 sual.
 // Başlanğıc və orta: hər quizdə 15 qapalı (5 variant) + 5 açıq sual; irəli: 10 qapalı + 10 açıq.
 // JSON faylları tools/skills-gen/ skriptləri ilə yaradılır və yoxlanılır — əl ilə redaktə etməyin.
 
@@ -44,6 +45,8 @@ export interface SkillLevel {
 export interface SkillTrack {
   track: SkillTrackId;
   name: string;
+  /** Dəstin nömrəsi (1, 2) */
+  set: number;
   levels: SkillLevel[];
 }
 
@@ -51,17 +54,22 @@ const files = import.meta.glob<SkillTrack>('./*.json', { eager: true, import: 'd
 
 const ORDER: SkillTrackId[] = ['python', 'js', 'java', 'cpp', 'csharp', 'sql', 'html', 'css', 'logic', 'analytic'];
 
-export const SKILL_TRACKS: SkillTrack[] = Object.values(files).sort(
-  (a, b) => ORDER.indexOf(a.track) - ORDER.indexOf(b.track),
-);
+/** Bütün dəstlər: əvvəl trek sırası, sonra dəst nömrəsi */
+export const SKILL_TRACKS: SkillTrack[] = Object.values(files)
+  .map((t) => ({ ...t, set: t.set ?? 1 }))
+  .sort((a, b) => ORDER.indexOf(a.track) - ORDER.indexOf(b.track) || a.set - b.set);
 
-const byId = new Map(SKILL_TRACKS.map((t) => [t.track, t]));
+const key = (id: SkillTrackId, set: number) => `${id}#${set}`;
+const byId = new Map(SKILL_TRACKS.map((t) => [key(t.track, t.set), t]));
 
-export const skillTrack = (id: SkillTrackId) => byId.get(id);
+export const skillTrack = (id: SkillTrackId, set = 1) => byId.get(key(id, set));
+
+/** Trekin mövcud dəstləri */
+export const skillSets = (id: SkillTrackId) => SKILL_TRACKS.filter((t) => t.track === id).map((t) => t.set);
 
 /** Səviyyənin quizləri (5 quiz) */
-export const skillQuizzes = (id: SkillTrackId, level: SkillLevelId): SkillQuestion[][] =>
-  byId.get(id)?.levels.find((l) => l.level === level)?.quizzes ?? [];
+export const skillQuizzes = (id: SkillTrackId, level: SkillLevelId, set = 1): SkillQuestion[][] =>
+  byId.get(key(id, set))?.levels.find((l) => l.level === level)?.quizzes ?? [];
 
 const normalize = (s: string) =>
   s.replace(/\s+/g, '').replace(/,/g, '.').replace(/−/g, '-').toLowerCase();

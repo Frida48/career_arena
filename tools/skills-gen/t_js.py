@@ -449,3 +449,66 @@ BEGIN_C += K_BEGIN
 MID_C += K_MID
 ADV_C += K_ADV
 LEVELS = {"beginner": (BEGIN_C, BEGIN_O), "intermediate": (MID_C, MID_O), "advanced": (ADV_C, ADV_O)}
+
+
+def a2_flat(r):
+    xs = [r.sample(range(1, 10), r.randint(1, 3)) for _ in range(3)]
+    k = r.randint(0, 1)
+    if k == 0:
+        code = f"const a = {xs};\nconst f = a.flat();\nconsole.log(f.length, f.reduce((s, x) => s + x, 0));"
+    else:
+        code = f"const a = {xs};\nconst f = a.flatMap(x => x.length > 1 ? x.slice(0, 2) : []);\nconsole.log(f.length, Math.max(...f, 0));"
+    return out(code)
+
+
+def a2_chars(r):
+    w = r.choice(["javascript", "brauzer", "programlasdirma", "algoritm", "funksiya", "massivler"])
+    code = f'const s = "{w}";\nconst c = [...s].reduce((m, ch) => (m[ch] = (m[ch] || 0) + 1, m), {{}});\nconsole.log(Object.keys(c).length, Math.max(...Object.values(c)));'
+    return out(code)
+
+
+def a2_sortobj(r):
+    names = r.sample(NAMES, 4)
+    ages = [r.randint(18, 40) for _ in range(4)]
+    objs = ", ".join(f'{{ n: "{n}", a: {a} }}' for n, a in zip(names, ages))
+    code = f"const p = [{objs}];\np.sort((x, y) => y.a - x.a || x.n.localeCompare(y.n));\nconsole.log(p[0].n, p[3].a);"
+    return out(code)
+
+
+# ======================= 2-ci dəst: əlavə bilik sualları =======================
+K2_BEGIN = mcqs([
+    ("Bloka aid, sonradan dəyəri dəyişdirilə bilən dəyişən hansı açar sözlə elan olunur?", "let", ["const", "def", "dim", "val"]),
+    ("Massivin əvvəlinə element əlavə edən metod hansıdır?", "unshift()", ["shift()", "push()", "prepend()", "insert()"]),
+    ("\"5\" * 2 ifadəsinin nəticəsi nədir?", "10", ["\"55\"", "\"52\"", "NaN", "xəta verir"]),
+    ("Math.round(2.5) nəyə bərabərdir?", "3", ["2", "2.5", "2.0", "NaN"]),
+    ("Sətrin uzunluğunu hansı xassə verir?", "length", ["size", "count", "len()", "length()"]),
+    ("«və» məntiqi operatoru JavaScript-də necə yazılır?", "&&", ["and", "&", "AND", "||"]),
+    ("Hansı ifadə istifadəçiyə xəbərdarlıq pəncərəsi göstərir?", "alert(\"Salam\")", ["console.log(\"Salam\")", "print(\"Salam\")", "msg(\"Salam\")", "window.print(\"Salam\")"]),
+    ("typeof \"salam\" ifadəsinin nəticəsi nədir?", "\"string\"", ["\"text\"", "\"char\"", "\"object\"", "\"String\""]),
+    ("Massivin elementlərini bir sətrə birləşdirən metod hansıdır?", "join()", ["concat()", "merge()", "toList()", "combine()"]),
+    ("10 % 4 ifadəsinin nəticəsi nədir?", "2", ["2.5", "0", "4", "1"]),
+], tid="k2")
+K2_MID = mcqs([
+    ("Obyektin bütün dəyərlərini massiv kimi qaytaran metod hansıdır?", "Object.values()", ["Object.keys()", "Object.entries()", "Object.items()", "Object.data()"]),
+    ("JSON sətrini obyektə çevirən funksiya hansıdır?", "JSON.parse()", ["JSON.stringify()", "JSON.toObject()", "Object.fromJSON()", "JSON.decode()"]),
+    ("Massivdə ən azı bir elementin şərti ödəyib-ödəmədiyini yoxlayan metod hansıdır?", "some()", ["every()", "find()", "filter()", "includes()"]),
+    ("Funksiyanın standart (defolt) parametri necə yazılır?", "function f(x = 5) {}", ["function f(x := 5) {}", "function f(x == 5) {}", "function f(default x = 5) {}", "function f(x ?= 5) {}"]),
+    ("DOM-da id-yə görə element tapan metod hansıdır?", "document.getElementById(\"id\")", ["document.getElement(\"#id\")", "document.findById(\"id\")", "document.queryId(\"id\")", "window.getElementById(\"id\")"]),
+    ("Elementə klik hadisəsi əlavə etmək üçün hansı metod istifadə olunur?", "addEventListener(\"click\", f)", ["onEvent(\"click\", f)", "attachClick(f)", "addClick(f)", "listen(\"click\", f)"]),
+    ("Massivin bir hissəsini ilkin massivi dəyişmədən qaytaran metod hansıdır?", "slice()", ["splice()", "cut()", "substr()", "pop()"]),
+    ("Ədədi müəyyən sayda onluq rəqəmlə sətrə çevirən metod hansıdır?", "toFixed()", ["toPrecisionInt()", "round()", "toDecimal()", "format()"]),
+    ("Rest parametri necə yazılır?", "function f(...args) {}", ["function f(*args) {}", "function f(args...) {}", "function f(&args) {}", "function f([args]) {}"]),
+    ("localStorage-də saxlanan məlumat nə vaxt silinir?", "açıq şəkildə silinənə qədər qalır", ["brauzer tabı bağlananda", "səhifə yenilənəndə", "24 saatdan sonra", "sessiya bitəndə"]),
+], tid="k2")
+K2_ADV = mcqs([
+    ("Promise.allSettled() nə qaytarır?", "bütün promise-lər bitəndən sonra hər birinin nəticəsini (uğurlu və ya rədd) təsvir edən massiv", ["yalnız ilk bitən promise-in nəticəsini", "ilk rədd edilən promise-in xətasını", "yalnız uğurlu nəticələri", "heç nə"]),
+    ("Promise.race() nə qaytarır?", "ilk həll olunan (uğurlu və ya rədd) promise-in nəticəsini", ["bütün nəticələri", "ən uzun çəkən promise-in nəticəsini", "yalnız uğurlu nəticələri", "undefined"]),
+    ("Debounce texnikasının məqsədi nədir?", "funksiyanın tez-tez təkrarlanan hadisələrdə yalnız son hadisədən müəyyən vaxt sonra işləməsini təmin etmək", ["funksiyanı paralel işlətmək", "funksiyanın nəticəsini keşləmək", "hadisələri ləğv etmək", "funksiyanı dərhal iki dəfə işlətmək"]),
+    ("ES modullarında idxal necə yazılır?", "import { f } from \"./mod.js\";", ["require(\"./mod.js\").f;", "include \"./mod.js\";", "using f from \"./mod.js\";", "#import \"./mod.js\""]),
+    ("Proxy obyekti nə üçün istifadə olunur?", "obyekt üzərindəki əməliyyatları (oxuma, yazma və s.) ələ keçirib dəyişmək üçün", ["şəbəkə sorğusu göndərmək üçün", "obyektin dərin surətini çıxarmaq üçün", "obyekti dondurmaq üçün", "modulu yükləmək üçün"]),
+    ("structuredClone(obj) nə edir?", "obyektin dərin surətini çıxarır", ["obyektin dayaz surətini çıxarır", "obyekti JSON sətrinə çevirir", "obyekti dondurur", "obyekti silir"]),
+    ("Generator funksiya necə elan olunur?", "function* gen() {}", ["function gen*() {}", "generator gen() {}", "async gen() {}", "function gen() yield {}"]),
+    ("Tagged template literal nədir?", "şablon sətrinin funksiya ilə emal olunması: tag`mətn ${x}`", ["HTML teqi daxil olan sətir", "yalnız oxuna bilən sətir", "şərh kimi yazılan sətir", "JSON sətri"]),
+], tid="k2")
+LEVELS2 = {"beginner": (BEGIN_C + K2_BEGIN, BEGIN_O), "intermediate": (MID_C + K2_MID, MID_O),
+           "advanced": (ADV_C + [("flat", a2_flat), ("so", a2_sortobj)] + K2_ADV, ADV_O + [("flat", a2_flat), ("ch", a2_chars), ("so", a2_sortobj)])}

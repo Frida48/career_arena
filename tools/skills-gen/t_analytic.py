@@ -440,3 +440,31 @@ ADV_C = [("v3", a_venn3), ("meet", a_meeting), ("prob", a_prob), ("comm", a_comm
 ADV_O = [("v3", tpl(a_venn3, closed=False)), ("meet", tpl(a_meeting, closed=False)), ("prob", tpl(a_prob, closed=False)), ("comm", tpl(a_committee, closed=False)),
          ("comp", tpl(a_compound, closed=False)), ("opt", tpl(a_optimize, closed=False)), ("clock", tpl(m_clock, closed=False))]
 LEVELS = {"beginner": (BEGIN_C, BEGIN_O), "intermediate": (MID_C, MID_O), "advanced": (ADV_C, ADV_O)}
+
+
+# ======================= 2-ci dəst =======================
+K2_BEGIN = mcqs([
+    ("Bir dəftər 3 manat, bir qələm 2 manatdır. 4 dəftər və 5 qələm neçə manatdır?", "22", ["20", "25", "14", "23"]),
+    ("1 saat 45 dəqiqə neçə dəqiqədir?", "105", ["145", "95", "115", "100"]),
+    ("Bir sinifdə 12 oğlan və 18 qız var. Qızlar sinfin neçə faizini təşkil edir?", "60%", ["40%", "18%", "66%", "50%"]),
+    ("Ardıcıl iki cüt ədədin cəmi 46-dır. Kiçiyi neçədir?", "22", ["23", "24", "20", "21"]),
+    ("Bir velosipedçi saatda 15 km gedir. 45 km yolu neçə saata gedər?", "3", ["2", "4", "30", "2.5"]),
+    ("Bir əşya 25% endirimlə 60 manata satılır. Endirim neçə manatdır?", "20", ["15", "25", "45", "80"]),
+], tid="k2")
+K2_MID = mcqs([
+    ("Bir hovuzu bir kran 6 saata doldurur, digər kran isə 12 saata boşaldır. Hər ikisi açıq olsa, boş hovuz neçə saata dolar?", "12", ["6", "18", "4", "9"]),
+    ("Bir şəhərin əhalisi hər il 10% artır. İndi 100 000 nəfərdirsə, 2 ildən sonra neçə nəfər olacaq?", "121000", ["120000", "110000", "122000", "121100"]),
+    ("Atanın yaşı oğlunun yaşının 3 mislidir, ikisinin yaşları cəmi 48-dir. Oğul neçə yaşındadır?", "12", ["16", "36", "14", "10"]),
+    ("Bir qatar 300 m uzunluğunda körpünü 200 m uzunluğu ilə 25 saniyəyə tam keçir. Qatarın sürəti neçə m/s-dir?", "20", ["12", "8", "25", "15"]),
+    ("5 nəfər bir-biri ilə bir dəfə əl sıxır. Cəmi neçə əl sıxma olur?", "10", ["20", "25", "5", "15"]),
+    ("Bir mağaza məhsulu 20% qazancla 360 manata satır. Məhsulun maya dəyəri neçə manatdır?", "300", ["288", "340", "320", "432"]),
+], tid="k2")
+K2_ADV = mcqs([
+    ("İki zər atılır. Ən azı birində 6 düşməsi ehtimalı nədir?", "11/36", ["1/6", "1/3", "1/36", "12/36"]),
+    ("Bir şirkətdə işçilərin 60%-i qadındır. Qadınların 25%-i, kişilərin 50%-i menecerdir. Menecerlərin neçə faizi qadındır?", "42.86% (3/7)", ["25%", "60%", "50%", "37.5%"]),
+    ("4 nəfər dairəvi masa ətrafında neçə müxtəlif üsulla oturar (yalnız qarşılıqlı yerləşmə nəzərə alınır)?", "6", ["24", "12", "4", "8"]),
+    ("Bir məhsulun qiyməti 2 dəfə ardıcıl 20% endirildi. Ümumi endirim neçə faizdir?", "36%", ["40%", "38%", "32%", "44%"]),
+    ("A işi 10 günə, B 15 günə görür. A 4 gün işləyib çıxır, qalanını B bitirir. B neçə gün işləyər?", "9", ["6", "11", "10", "5"]),
+    ("Siniflərin orta balı: A sinfi (20 şagird) — 70, B sinfi (30 şagird) — 80. Ümumi orta bal neçədir?", "76", ["75", "74", "78", "77"]),
+], tid="k2")
+LEVELS2 = {"beginner": (BEGIN_C + K2_BEGIN, BEGIN_O), "intermediate": (MID_C + K2_MID, MID_O), "advanced": (ADV_C + K2_ADV, ADV_O)}

@@ -463,3 +463,107 @@ BEGIN_C += K_BEGIN
 MID_C += K_MID
 ADV_C += K_ADV
 LEVELS = {"beginner": (BEGIN_C, BEGIN_O), "intermediate": (MID_C, MID_O), "advanced": (ADV_C, ADV_O)}
+
+
+# ======================= 2-ci dəst =======================
+def m2_replace(r):
+    w = r.choice(["banana", "kitabxana", "alma-armud", "proqramlasdirma", "abracadabra"])
+    a = r.choice(sorted(set(w) - {"-"}))
+    b = r.choice(["*", "#", "xx"])
+    code = cs(f'string s = "{w}";\nstring t = s.Replace("{a}", "{b}");\n{W}(t + " " + (t.Length - s.Length));')
+    run = jv(f'String s = "{w}";\nString t = s.replace("{a}", "{b}");\n{P}(t + " " + (t.length() - s.length()));')
+    return out(code, run)
+
+
+def m2_digits(r):
+    n = r.randint(1000, 99999)
+    k = r.randint(0, 1)
+    if k == 0:
+        body = f"int n = {n}, rev = 0;\nwhile (n > 0)\n{{\n    rev = rev * 10 + n % 10;\n    n /= 10;\n}}\n{{W}}(rev % 1000);"
+    else:
+        body = f"int n = {n}, p = 1;\nwhile (n > 0)\n{{\n    int d = n % 10;\n    if (d != 0) p *= d;\n    n /= 10;\n}}\n{{W}}(p);"
+    return out(cs(body.replace("{W}", W)), jv(body.replace("{W}", P)))
+
+
+def m2_foreach(r):
+    xs = r.sample(range(1, 30), 6)
+    m = r.choice([3, 4, 5])
+    code = cs(f"int[] a = {{ {', '.join(map(str, xs))} }};\nint s = 0;\nforeach (int x in a)\n{{\n    if (x % {m} == 0) continue;\n    if (x > 25) break;\n    s += x;\n}}\n{W}(s);")
+    run = jv(f"int[] a = {{ {', '.join(map(str, xs))} }};\nint s = 0;\nfor (int x : a) {{\n    if (x % {m} == 0) continue;\n    if (x > 25) break;\n    s += x;\n}}\n{P}(s);")
+    return out(code, run)
+
+
+def a2_struct_param(r):
+    a, b = r.randint(1, 9), r.randint(1, 9)
+    pre = "struct P\n{\n    public int X;\n}\n\nclass C\n{\n    public int X;\n}"
+    members = f"static void Inc(P p, C c)\n{{\n    p.X += {b};\n    c.X += {b};\n}}\n\nstatic void IncRef(ref P p)\n{{\n    p.X *= 2;\n}}"
+    code = cs(f"var p = new P {{ X = {a} }};\nvar c = new C {{ X = {a} }};\nInc(p, c);\nIncRef(ref p);\n{W}(p.X + \" \" + c.X);", members, pre=pre)
+    ans = f"{2 * a} {a + b}"
+    return out(code, jv(f'{P}("{ans}");'), extra=[f"{2 * (a + b)} {a + b}", f"{a} {a + b}", f"{2 * a} {a}", f"{a + b} {a + b}", f"{2 * (a + b)} {2 * (a + b)}"],
+               why="struct metoda surət kimi ötürülür (ref olmadan dəyişiklik itir), class isə istinad kimi.")
+
+
+def a2_aggregate(r):
+    xs = r.sample(range(1, 9), 4)
+    k = r.randint(0, 1)
+    if k == 0:
+        code = cs(f"int[] a = {{ {', '.join(map(str, xs))} }};\nint r = a.Aggregate(1, (acc, x) => acc * x - 1);\n{W}(r);", using=("System", "System.Linq"))
+        acc = 1
+        for x in xs:
+            acc = acc * x - 1
+    else:
+        code = cs(f"int[] a = {{ {', '.join(map(str, xs))} }};\nint r = a.Aggregate((acc, x) => acc * 10 + x);\n{W}(r);", using=("System", "System.Linq"))
+        acc = xs[0]
+        for x in xs[1:]:
+            acc = acc * 10 + x
+    return out(code, jv(f"{P}({acc});"), why="Aggregate elementləri soldan sağa toplayıcı funksiya ilə birləşdirir; başlanğıc dəyər verilməyibsə, ilk element götürülür.")
+
+
+def a2_string_ops(r):
+    ws = r.sample(["kiwi", "apple", "fig", "banana", "plum", "cherry", "date", "pear"], 5)
+    n = r.randint(3, 5)
+    code = cs(f"string[] w = {{ {', '.join(chr(34) + x + chr(34) for x in ws)} }};\nvar q = w.Where(x => x.Length > {n - 1}).Select(x => x.Substring(0, 2));\n{W}(string.Join(\"-\", q));",
+              using=("System", "System.Linq"))
+    ans = "-".join(x[:2] for x in ws if len(x) > n - 1)
+    if not ans:
+        raise Bad
+    return out(code, jv(f'{P}("{ans}");'))
+
+
+K2_BEGIN = mcqs([
+    ("C#-da tək sətirlik şərh necə yazılır?", "// şərh", ["# şərh", "<!-- şərh -->", "-- şərh", "' şərh"]),
+    ("Hansı tip həqiqi (kəsr) ədəd saxlayır?", "double", ["int", "char", "bool", "string"]),
+    ("Math.Max(4, 9) nəyə bərabərdir?", "9", ["4", "13", "4.9", "true"]),
+    ("Sətri böyük hərflərə çevirən metod hansıdır?", "ToUpper()", ["Upper()", "toUpperCase()", "Capitalize()", "MakeUpper()"]),
+    ("int x = 17 / 5; ifadəsindən sonra x nəyə bərabərdir?", "3", ["3.4", "4", "2", "xəta verir"]),
+    ("«və» məntiqi operatoru necə yazılır?", "&&", ["and", "&", "||", "AND"]),
+    ("Sinif hansı açar sözlə təyin olunur?", "class", ["struct-only", "object", "type", "define"]),
+    ("Hansı dövr kolleksiyanın elementlərini indekssiz gəzir?", "foreach", ["for", "while", "do-while", "switch"]),
+    ("Massiv necə elan olunur?", "int[] a = new int[5];", ["int a[5];", "array<int> a = 5;", "int a = new int[5];", "int[5] a;"]),
+    ("Konsolda kursoru yeni sətrə keçirmədən yazan metod hansıdır?", "Console.Write()", ["Console.WriteLine()", "Console.Print()", "Console.Out()", "Console.Line()"]),
+], tid="k2")
+K2_MID = mcqs([
+    ("Dictionary-də açarın olub-olmadığını yoxlayan metod hansıdır?", "ContainsKey()", ["HasKey()", "Exists()", "KeyExists()", "Find()"]),
+    ("string.IsNullOrEmpty(s) nəyi yoxlayır?", "sətrin null və ya boş olmasını", ["sətrin yalnız boşluqlardan ibarət olmasını", "sətrin rəqəm olmasını", "sətrin uzunluğunun 1 olmasını", "sətrin böyük hərfli olmasını"]),
+    ("Hansı LINQ metodu elementləri artan sırada düzür?", "OrderBy()", ["SortBy()", "OrderByDescending()", "Arrange()", "GroupBy()"]),
+    ("Hansı LINQ metodu ilk elementi, yoxdursa defolt dəyəri qaytarır?", "FirstOrDefault()", ["First()", "Single()", "Take(1)", "ElementAt(0)"]),
+    ("override açar sözü nə üçün istifadə olunur?", "baza sinfin virtual metodunu alt sinifdə yenidən təyin etmək üçün", ["yeni metod əlavə etmək üçün", "metodu statik etmək üçün", "sinfi abstrakt etmək üçün", "metodu gizlətmək üçün"]),
+    ("interface ilə abstract class arasındakı əsas fərqlərdən biri hansıdır?", "sinif bir neçə interfeysi implement edə bilər, amma yalnız bir sinifdən miras ala bilər", ["interfeysdə metod ola bilməz", "abstrakt sinifdən obyekt yaratmaq olar", "fərq yoxdur", "interfeys sahələr saxlayır"]),
+    ("StringBuilder-in string-dən üstünlüyü nədir?", "çoxlu dəyişikliklərdə hər dəfə yeni obyekt yaratmır", ["daha az metodu var", "dəyişdirilə bilməz", "yalnız rəqəmləri saxlayır", "thread-təhlükəsizdir və sürətlidir həmişə"]),
+    ("Hansı ifadə istisnanı tutmaq üçündür?", "try { } catch (Exception e) { }", ["try { } except { }", "catch { } try { }", "on error { }", "try { } handle { }"]),
+    ("readonly sahə haqqında hansı doğrudur?", "dəyəri yalnız elanda və ya konstruktorda verilə bilər", ["heç vaxt dəyər ala bilməz", "istənilən metodda dəyişdirilə bilər", "yalnız statik ola bilər", "const ilə eynidir"]),
+    ("namespace nə üçün istifadə olunur?", "tipləri məntiqi qruplaşdırmaq və ad toqquşmalarının qarşısını almaq üçün", ["proqramı sürətləndirmək üçün", "yaddaşı idarə etmək üçün", "istisnaları tutmaq üçün", "faylları birləşdirmək üçün"]),
+], tid="k2")
+K2_ADV = mcqs([
+    ("Task.Run nə edir?", "işi thread hovuzunda asinxron icra üçün planlaşdırır", ["yeni proses yaradır", "işi sinxron icra edir", "thread-i dayandırır", "metodu kompilyasiya edir"]),
+    ("ConfigureAwait(false) nə üçün istifadə olunur?", "await-dən sonra davamın ilkin sinxronizasiya kontekstində işləməsini tələb etməmək üçün", ["tapşırığı ləğv etmək üçün", "tapşırığı sinxron etmək üçün", "istisnaları gizlətmək üçün", "tapşırığı təkrar işlətmək üçün"]),
+    ("IDisposable interfeysi hansı metodu tələb edir?", "Dispose()", ["Close()", "Finalize()", "Free()", "Release()"]),
+    ("Span<T> tipinin əsas üstünlüyü nədir?", "yaddaşın ardıcıl hissəsini yeni ayrılma etmədən təhlükəsiz təqdim edir", ["avtomatik paralel işləyir", "elementləri sıralayır", "verilənlər bazasına yazır", "obyektləri seriallaşdırır"]),
+    ("event açar sözü delegate ilə müqayisədə nəyi məhdudlaşdırır?", "xaricdən yalnız += və -= ilə abunə olmağa icazə verir, birbaşa çağırmağa yox", ["delegate-in tipini", "metodların sayını", "sinfin varisliyini", "heç nəyi"]),
+    ("Pattern matching-də is ifadəsi ilə hansı yoxlama aparıla bilər?", "obj is string s && s.Length > 0", ["obj typeof string", "obj == typeof(string)", "obj as string == true", "obj.is(string)"]),
+    ("init aksessoru (C# 9) nə imkan verir?", "xassəyə yalnız obyekt yaradılarkən dəyər vermək", ["xassəni yalnız statik etmək", "xassəni hesablanan etmək", "xassəni gizlətmək", "xassəyə istənilən vaxt dəyər vermək"]),
+    ("Generic constraint where T : class nəyi tələb edir?", "T istinad tipi olmalıdır", ["T dəyər tipi olmalıdır", "T-nin parametrsiz konstruktoru olmalıdır", "T string olmalıdır", "T interfeys olmalıdır"]),
+], tid="k2")
+LEVELS2 = {"beginner": (BEGIN_C + K2_BEGIN, BEGIN_O),
+           "intermediate": (MID_C + [("rep", m2_replace), ("dig", m2_digits), ("fe", m2_foreach)] + K2_MID, MID_O + [("rep", m2_replace), ("dig", m2_digits), ("fe", m2_foreach)]),
+           "advanced": (ADV_C + [("sp", a2_struct_param), ("agg", a2_aggregate), ("so", a2_string_ops)] + K2_ADV, ADV_O + [("agg", a2_aggregate), ("so", a2_string_ops)])}

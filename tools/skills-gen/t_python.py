@@ -590,3 +590,41 @@ MID_C += K_MID
 ADV_C += K_ADV
 
 LEVELS = {"beginner": (BEGIN_C, BEGIN_O), "intermediate": (MID_C, MID_O), "advanced": (ADV_C, ADV_O)}
+
+
+# ======================= 2-ci dəst: əlavə bilik sualları =======================
+K2_BEGIN = mcqs([
+    ("Python-da tam ədəd bölməsinin qalığını hansı operator verir?", "%", ["//", "/", "**", "mod"]),
+    ("len(\"salam\") ifadəsinin qiyməti nədir?", "5", ["4", "6", "\"salam\"", "xəta verir"]),
+    ("Hansı ifadə siyahı (list) yaradır?", "[1, 2, 3]", ["(1, 2, 3)", "{1, 2, 3}", "<1, 2, 3>", "list: 1, 2, 3"]),
+    ("Python-da «və» məntiqi operatoru necə yazılır?", "and", ["&&", "&", "AND()", "with"]),
+    ("Hansı funksiya ədədin mütləq qiymətini qaytarır?", "abs()", ["fabs_int()", "mod()", "absolute()", "positive()"]),
+    ("str(5) + str(3) ifadəsinin nəticəsi nədir?", "\"53\"", ["8", "\"8\"", "53 (tam ədəd)", "xəta verir"]),
+    ("Şərt doğru olduqca təkrarlanan dövr hansı açar sözlə yazılır?", "while", ["for", "repeat", "loop", "until"]),
+    ("Hansı ifadə x dəyişəninin 10-dan böyük və 20-dən kiçik olmasını yoxlayır?", "10 < x < 20", ["10 < x > 20", "x > 10 or x < 20", "x in 10..20", "10 <> x <> 20"]),
+    ("max([3, 9, 2]) ifadəsinin qiyməti nədir?", "9", ["3", "2", "[9]", "14"]),
+    ("Sətri kiçik hərflərə çevirən metod hansıdır?", "lower()", ["small()", "downcase()", "toLower()", "lowercase()"]),
+], tid="k2")
+K2_MID = mcqs([
+    ("Lüğətin bütün (açar, dəyər) cütlərini qaytaran metod hansıdır?", "items()", ["keys()", "values()", "pairs()", "entries()"]),
+    ("Siyahıdan dəyəri 5 olan ilk elementi silən metod hansıdır?", "a.remove(5)", ["a.pop(5)", "a.delete(5)", "del a[5]", "a.discard(5)"]),
+    ("sorted() funksiyası ilə list.sort() metodunun fərqi nədir?", "sorted yeni siyahı qaytarır, sort isə siyahını yerində dəyişir və None qaytarır", ["fərq yoxdur", "sort yeni siyahı qaytarır", "sorted yalnız ədədləri sıralayır", "sort yalnız sətirləri sıralayır"]),
+    ("Hansı ifadə {\"a\": 1} lüğətində \"b\" açarı yoxdursa 0 qaytarır?", "d.get(\"b\", 0)", ["d[\"b\"] or 0", "d.find(\"b\")", "d.value(\"b\", 0)", "d.get(0, \"b\")"]),
+    ("set([1, 2, 2, 3]) ifadəsinin elementlərinin sayı neçədir?", "3", ["4", "2", "1", "xəta verir"]),
+    ("Funksiya içində qlobal dəyişəni dəyişmək üçün hansı açar söz istifadə olunur?", "global", ["nonlocal", "static", "extern", "public"]),
+    ("Hansı ifadə \"a,b,c\" sətrini [\"a\", \"b\", \"c\"] siyahısına çevirir?", "\"a,b,c\".split(\",\")", ["\"a,b,c\".join(\",\")", "list(\"a,b,c\")", "\"a,b,c\".strip(\",\")", "\"a,b,c\".partition(\",\")"]),
+    ("enumerate([\"x\", \"y\"]) dövrdə hansı cütləri verir?", "(0, \"x\"), (1, \"y\")", ["(\"x\", 0), (\"y\", 1)", "(1, \"x\"), (2, \"y\")", "\"x\", \"y\"", "(0, 1)"]),
+    ("raise açar sözü nə edir?", "istisna (xəta) yaradır", ["xətanı tutur", "funksiyadan qayıdır", "dövrü dayandırır", "dəyişəni artırır"]),
+    ("Modulun yalnız bir funksiyasını idxal edən yazılış hansıdır?", "from math import sqrt", ["import sqrt from math", "include math.sqrt", "using math.sqrt", "import math(sqrt)"]),
+], tid="k2")
+K2_ADV = mcqs([
+    ("__name__ == \"__main__\" şərti nəyi yoxlayır?", "faylın modul kimi idxal olunmayıb birbaşa işə salındığını", ["funksiyanın adını", "sinfin əsas sinif olduğunu", "proqramın xətasız işlədiyini", "Python versiyasını"]),
+    ("Dekorator nədir?", "funksiyanı arqument kimi alıb davranışını genişləndirən funksiya", ["sinfin xüsusi atributu", "modulun şərhi", "dəyişənin tipi", "istisna növü"]),
+    ("yield from ifadəsi nə edir?", "başqa generatorun bütün dəyərlərini ardıcıl ötürür", ["generatoru dayandırır", "generatoru siyahıya çevirir", "funksiyadan dəyər qaytarıb bitir", "istisna yaradır"]),
+    ("__slots__ atributu sinifdə nə üçün istifadə olunur?", "obyektlərin atributlarını məhdudlaşdırıb yaddaşa qənaət etmək üçün", ["metodları gizlətmək üçün", "varisliyi qadağan etmək üçün", "statik metodlar yaratmaq üçün", "sinfi abstrakt etmək üçün"]),
+    ("Abstrakt sinif yaratmaq üçün hansı modul istifadə olunur?", "abc", ["abstract", "typing", "functools", "collections"]),
+    ("collections.Counter(\"aab\") obyektində \"a\" açarının dəyəri nədir?", "2", ["1", "3", "\"aa\"", "0"]),
+    ("async def ilə təyin olunmuş funksiya çağırılanda dərhal nə qaytarır?", "korutin (coroutine) obyekti", ["funksiyanın nəticəsini", "None", "thread obyektini", "generator siyahısını"]),
+    ("dataclass dekoratoru nə edir?", "sahələrə görə __init__, __repr__ və __eq__ metodlarını avtomatik yaradır", ["sinfi verilənlər bazasına yazır", "sinfi dəyişməz edir (həmişə)", "metodları statik edir", "sinfi JSON-a çevirir"]),
+], tid="k2")
+LEVELS2 = {"beginner": (BEGIN_C + K2_BEGIN, BEGIN_O), "intermediate": (MID_C + K2_MID, MID_O), "advanced": (ADV_C + K2_ADV, ADV_O)}

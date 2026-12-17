@@ -481,3 +481,37 @@ ADV_C = [("seq", tpl(c_seq, level=2)), ("tt", tpl(c_truth_count, level=2)), ("eq
 ADV_O = [("seq", tpl(c_seq, level=2, closed=False)), ("tt", tpl(c_truth_count, level=2, closed=False)), ("ev", tpl(c_eval, closed=False)),
          ("kk", tpl(c_knights, n=3, closed=False)), ("pig", tpl(c_pigeon, level=2, closed=False))]
 LEVELS = {"beginner": (BEGIN_C, BEGIN_O), "intermediate": (MID_C, MID_O), "advanced": (ADV_C, ADV_O)}
+
+
+# ======================= 2-ci dəst =======================
+K2_BEGIN = mcqs([
+    ("«Bütün güllər çiçəkdir. Bəzi çiçəklər tez solur.» Hansı nəticə mütləq doğrudur?", "Heç biri mütləq çıxmır", ["Bəzi güllər tez solur.", "Bütün güllər tez solur.", "Heç bir gül tez solmur.", "Bütün çiçəklər güldür."]),
+    ("Əgər «p» yalan, «q» doğrudursa, «p → q» ifadəsinin qiyməti nədir?", "doğru", ["yalan", "müəyyən deyil", "həm doğru, həm yalan", "p-dən asılıdır"]),
+    ("«Hər tələbə imtahan verdi» müddəasının inkarı hansıdır?", "Ən azı bir tələbə imtahan vermədi.", ["Heç bir tələbə imtahan vermədi.", "Bəzi tələbələr imtahan verdi.", "Bütün tələbələr imtahan vermədi.", "Tələbələr imtahandan keçmədi."]),
+    ("Bir sinifdə Aynur Nərmindən uzundur, Nərmin isə Ləmandan uzundur. Ən qısa kimdir?", "Ləman", ["Aynur", "Nərmin", "Nərmin və Ləman eyni boydadır", "müəyyən etmək olmaz"]),
+    ("Saat 12:00-dan başlayaraq 100 saat sonra saat neçəni göstərəcək (12 saatlıq siferblat)?", "4:00", ["12:00", "8:00", "10:00", "2:00"]),
+    ("2, 4, 8, 16 ardıcıllığında hər hədd əvvəlkindən necə alınır?", "2-yə vurmaqla", ["2 əlavə etməklə", "kvadrata yüksəltməklə", "4 əlavə etməklə", "3-ə vurmaqla"]),
+    ("Hansı ifadə «p və ya q» ifadəsinin yalan olduğu yeganə halı göstərir?", "p yalan, q yalan", ["p doğru, q yalan", "p yalan, q doğru", "p doğru, q doğru", "belə hal yoxdur"]),
+    ("Bir ayda 5 bazar günü ola bilərmi?", "bəli, 29, 30 və ya 31 günlük ayda mümkündür", ["xeyr, heç vaxt", "yalnız fevralda", "yalnız 31 günlük ayda", "yalnız uzun ildə"]),
+], tid="k2")
+K2_MID = mcqs([
+    ("«Əgər yağış yağarsa, oyun ləğv olunur. Oyun ləğv olundu.» Hansı nəticə mütləq doğrudur?", "Heç biri mütləq çıxmır", ["Yağış yağdı.", "Yağış yağmadı.", "Oyun keçirildi.", "Yağış yağacaq."]),
+    ("p ↔ q ifadəsi nə vaxt doğrudur?", "p və q eyni qiymət alanda", ["yalnız hər ikisi doğru olanda", "yalnız p doğru olanda", "p və q fərqli olanda", "həmişə"]),
+    ("Bir ailədə hər qızın qardaşı qədər bacısı, hər oğlanın isə qardaşından iki dəfə çox bacısı var. Ailədə neçə uşaq var?", "7", ["5", "6", "8", "4"]),
+    ("Üç qutu var: «alma», «armud», «qarışıq» yazısı ilə; bütün yazılar səhvdir. Hansı qutudan bir meyvə çıxarmaq bütün qutuları düzgün adlandırmağa imkan verir?", "«qarışıq» yazılı qutudan", ["«alma» yazılı qutudan", "«armud» yazılı qutudan", "hər hansı qutudan", "mümkün deyil"]),
+    ("¬p ∨ q ifadəsi hansına ekvivalentdir?", "p → q", ["q → p", "p ∧ ¬q", "¬(p → q)", "p ↔ q"]),
+    ("8 eyni görünüşlü topdan biri ağırdır. Tərəzidə minimum neçə çəki ilə onu mütləq tapmaq olar?", "2", ["3", "1", "4", "7"]),
+    ("Saat 9:00-da əqrəblər arasındakı kiçik bucaq neçə dərəcədir?", "90", ["270", "45", "180", "120"]),
+    ("«Bəzi A-lar B deyil» müddəası ilə hansı müddəa ziddiyyət təşkil edir (biri doğrudursa, digəri yalandır)?", "Bütün A-lar B-dir.", ["Heç bir A B deyil.", "Bəzi A-lar B-dir.", "Bəzi B-lər A deyil.", "Bütün B-lər A-dır."]),
+], tid="k2")
+K2_ADV = mcqs([
+    ("Üç tanrının biri həmişə doğru, biri həmişə yalan danışır, biri isə təsadüfi cavab verir. Bu, hansı məşhur məsələdir?", "«Ən çətin məntiq tapmacası» (Boolos)", ["Monty Hall məsələsi", "Eynşteyn tapmacası", "Hanoy qüllələri", "Dirixle prinsipi"]),
+    ("(p → q) ∧ (q → r) olduqda hansı mütləq doğrudur?", "p → r", ["r → p", "q → p", "p ∧ r", "¬p → ¬r"]),
+    ("2 ağ və 3 qara papaqdan üçü üç nəfərin başına qoyulub. Hər kəs digər ikisinin papağını görür, öz papağını görmür. Birinci «papağımın rəngini bilmirəm», sonra ikinci də «bilmirəm» deyir. Üçüncünün papağı hansı rəngdədir?", "qara", ["ağ", "müəyyən etmək olmaz", "ya ağ, ya qara — ehtimal 50%", "ağ — çünki birinci də ağ papaqdadır"]),
+    ("¬(p ↔ q) ifadəsi hansına ekvivalentdir?", "p ⊕ q (istisna edən «və ya»)", ["p ∧ q", "¬p ∧ ¬q", "p → q", "p ∨ q"]),
+    ("100 qapı bağlıdır. 1-ci keçiddə hamısı, 2-cidə hər 2-ci, 3-cüdə hər 3-cü qapının vəziyyəti dəyişdirilir və s. (100 keçid). Sonda neçə qapı açıq qalır?", "10", ["50", "0", "1", "25"]),
+    ("Ardıcıllıq: 1, 11, 21, 1211, 111221, ... Növbəti hədd hansıdır?", "312211", ["111222", "1112221", "13112221", "221111"]),
+    ("Hansı ifadə tavtologiyadır?", "(p ∧ (p → q)) → q", ["(p → q) → p", "(p ∨ q) → p", "p → (p ∧ q)", "(q → p) → (p → q)"]),
+    ("Natural ədəd 4-ə bölünürsə, cütdür. Hansı müddəa da mütləq doğrudur?", "Ədəd təkdirsə, 4-ə bölünmür.", ["Ədəd cütdürsə, 4-ə bölünür.", "Ədəd 4-ə bölünmürsə, təkdir.", "Ədəd təkdirsə, 4-ə bölünür.", "Ədəd 2-yə bölünürsə, 4-ə də bölünür."]),
+], tid="k2")
+LEVELS2 = {"beginner": (BEGIN_C + K2_BEGIN, BEGIN_O), "intermediate": (MID_C + K2_MID, MID_O), "advanced": (ADV_C + K2_ADV, ADV_O)}

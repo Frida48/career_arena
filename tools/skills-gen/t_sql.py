@@ -464,3 +464,41 @@ BEGIN_C += K_BEGIN
 MID_C += K_MID
 ADV_C += K_ADV
 LEVELS = {"beginner": (BEGIN_C, BEGIN_O), "intermediate": (MID_C, MID_O), "advanced": (ADV_C, ADV_O)}
+
+
+# ======================= 2-ci dəst: əlavə bilik sualları =======================
+K2_BEGIN = mcqs([
+    ("Bütün sütunları seçmək üçün SELECT-dən sonra hansı simvol yazılır?", "*", ["%", "ALL()", "#", "&"]),
+    ("Yeni cədvəl yaradan əmr hansıdır?", "CREATE TABLE", ["NEW TABLE", "MAKE TABLE", "ADD TABLE", "INSERT TABLE"]),
+    ("Sütuna ləqəb (alias) vermək üçün hansı açar söz istifadə olunur?", "AS", ["IS", "TO", "NAME", "ALIAS"]),
+    ("ORDER BY-da azalan sıra hansı açar sözlə göstərilir?", "DESC", ["DOWN", "REVERSE", "ASC", "LOWER"]),
+    ("Nəticədəki sətirlərin sayını məhdudlaşdırmaq üçün (PostgreSQL, MySQL, SQLite) hansı ifadə istifadə olunur?", "LIMIT", ["TOP ONLY", "MAX ROWS", "FIRST", "COUNT"]),
+    ("Dəyərin siyahıdakı dəyərlərdən biri olmasını yoxlayan operator hansıdır?", "IN", ["BETWEEN", "LIKE", "EXISTS", "ANY OF"]),
+    ("Ədədi sütunun orta qiymətini hansı funksiya hesablayır?", "AVG()", ["MEAN()", "AVERAGE()", "MID()", "MEDIAN()"]),
+    ("Şərtlərin hər ikisinin doğru olmasını tələb edən operator hansıdır?", "AND", ["OR", "NOT", "XOR", "ALSO"]),
+    ("NOT NULL məhdudiyyəti nə deməkdir?", "sütunda boş (NULL) dəyər ola bilməz", ["sütun unikal olmalıdır", "sütun açar olmalıdır", "sütun yalnız ədəd saxlayır", "sütunun defolt dəyəri var"]),
+    ("Cədvəldə hər sətri unikal müəyyən edən sütun necə adlanır?", "birincili açar (PRIMARY KEY)", ["xarici açar", "indeks", "görünüş (view)", "trigger"]),
+], tid="k2")
+K2_MID = mcqs([
+    ("INNER JOIN nəyi qaytarır?", "hər iki cədvəldə şərtə uyğun gələn sətirləri", ["sol cədvəlin bütün sətirlərini", "sağ cədvəlin bütün sətirlərini", "iki cədvəlin bütün kombinasiyalarını", "uyğun gəlməyən sətirləri"]),
+    ("COALESCE(a, b, c) nə qaytarır?", "NULL olmayan ilk dəyəri", ["ən böyük dəyəri", "dəyərlərin cəmini", "son dəyəri", "NULL dəyərlərin sayını"]),
+    ("Görünüş (VIEW) nədir?", "saxlanılan sorğu əsasında virtual cədvəl", ["cədvəlin fiziki surəti", "indeks növü", "istifadəçi hüququ", "tranzaksiya növü"]),
+    ("UNIQUE məhdudiyyəti nəyi təmin edir?", "sütundakı dəyərlərin təkrarlanmamasını", ["sütunun boş olmamasını", "sütunun indeksə çevrilməsini", "sütunun avtomatik artmasını", "sütunun xarici açar olmasını"]),
+    ("Alt sorğu (subquery) harada istifadə oluna bilər?", "WHERE, FROM və SELECT hissələrində", ["yalnız WHERE-də", "yalnız FROM-da", "yalnız ORDER BY-da", "heç yerdə"]),
+    ("CASE ifadəsi nə üçündür?", "şərtə görə fərqli dəyər qaytarmaq üçün", ["cədvəl yaratmaq üçün", "sətirləri silmək üçün", "tranzaksiya başlatmaq üçün", "indeks yaratmaq üçün"]),
+    ("CROSS JOIN nəyi qaytarır?", "iki cədvəlin sətirlərinin bütün kombinasiyalarını", ["yalnız uyğun gələn sətirləri", "sol cədvəli", "unikal sətirləri", "NULL sətirləri"]),
+    ("DEFAULT məhdudiyyəti nə edir?", "dəyər verilmədikdə sütuna avtomatik dəyər yazır", ["sütunu silir", "sütunu unikal edir", "sütunu boş saxlamağı qadağan edir", "sütunu indeksləyir"]),
+    ("ON DELETE CASCADE nə edir?", "valideyn sətir silinəndə ona istinad edən sətirləri də silir", ["silinməni qadağan edir", "istinad edən sətirlərdə NULL yazır", "cədvəli silir", "heç nə etmir"]),
+    ("Sətir funksiyası UPPER('baki') nə qaytarır?", "'BAKI'", ["'Baki'", "'baki'", "4", "NULL"]),
+], tid="k2")
+K2_ADV = mcqs([
+    ("Ümumi cədvəl ifadəsi (CTE) hansı açar sözlə başlayır?", "WITH", ["CTE", "DEFINE", "TEMP", "AS TABLE"]),
+    ("Phantom read nədir?", "eyni sorğu tranzaksiya daxilində təkrarlananda yeni sətirlərin görünməsi", ["təsdiqlənməmiş dəyişikliyin oxunması", "eyni sətrin fərqli dəyərinin oxunması", "indeksin pozulması", "cədvəlin silinməsi"]),
+    ("Optimistic locking adətən necə həyata keçirilir?", "versiya sütunu ilə: yeniləmədə versiyanın dəyişmədiyi yoxlanılır", ["bütün cədvəli kilidləməklə", "tranzaksiyaları qadağan etməklə", "indeksləri silməklə", "yalnız oxuma rejimi ilə"]),
+    ("Covering index nədir?", "sorğunun ehtiyac duyduğu bütün sütunları ehtiva edən və cədvələ müraciət tələb etməyən indeks", ["bütün cədvəlləri əhatə edən indeks", "yalnız birincili açar indeksi", "unikal indeks", "silinmiş indeks"]),
+    ("Deadlock-un verilənlər bazasında tipik həlli nədir?", "tranzaksiyalardan biri ləğv edilir (rollback) və təkrar edilə bilər", ["hər iki tranzaksiya sonsuz gözləyir", "server yenidən başladılır", "cədvəl silinir", "indeks yenidən qurulur"]),
+    ("Partisiyalama (partitioning) nə üçün istifadə olunur?", "böyük cədvəli məntiqi hissələrə bölərək sorğu və idarəetməni asanlaşdırmaq üçün", ["cədvəli şifrələmək üçün", "cədvəlin surətini çıxarmaq üçün", "istifadəçiləri qruplaşdırmaq üçün", "NULL dəyərləri silmək üçün"]),
+    ("Trigger nədir?", "cədvəldə müəyyən hadisə (INSERT, UPDATE, DELETE) baş verəndə avtomatik işləyən prosedur", ["sorğunu sürətləndirən indeks", "istifadəçi rolu", "cədvəl növü", "ehtiyat nüsxə"]),
+    ("Denormalizasiya nə vaxt məqsədəuyğun ola bilər?", "oxuma sürətini artırmaq üçün təkrarlanmanı qəbul etdikdə", ["həmişə — normallaşdırma zərərlidir", "yazma əməliyyatlarını sürətləndirmək üçün mütləq", "məlumat bütövlüyünü artırmaq üçün", "heç vaxt"]),
+], tid="k2")
+LEVELS2 = {"beginner": (BEGIN_C + K2_BEGIN, BEGIN_O), "intermediate": (MID_C + K2_MID, MID_O), "advanced": (ADV_C + K2_ADV, ADV_O)}

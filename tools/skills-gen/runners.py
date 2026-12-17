@@ -236,15 +236,17 @@ def run_sqlite(progs):
 def _pg_ensure():
     data = os.path.join(TMP, "pgdata")
     sock = os.path.join(TMP, "pgsock")
-    if not os.path.exists(os.path.join(TMP, "pg.ready")):
+    su = lambda cmd, chk=True: subprocess.run(["su", "postgres", "-s", "/bin/bash", "-c", cmd], check=chk, capture_output=True)
+    if not os.path.exists(os.path.join(data, "PG_VERSION")):
         os.makedirs(TMP, exist_ok=True)
         shutil.rmtree(data, ignore_errors=True)
         os.makedirs(sock, exist_ok=True)
         subprocess.run(["chown", "-R", "postgres", TMP], check=True)
-        su = lambda cmd: subprocess.run(["su", "postgres", "-s", "/bin/bash", "-c", cmd], check=True, capture_output=True)
         su(f"{PG}/initdb -D {data} -E UTF8 --locale=C.UTF-8")
+    if su(f"{PG}/pg_ctl -D {data} status", chk=False).returncode != 0:
+        os.makedirs(sock, exist_ok=True)
+        subprocess.run(["chown", "-R", "postgres", TMP], check=True)
         su(f"{PG}/pg_ctl -D {data} -o '-k {sock} -p 5498' -l {TMP}/pg.log start -w")
-        open(os.path.join(TMP, "pg.ready"), "w").write("1")
     return sock
 
 

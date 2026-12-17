@@ -393,3 +393,70 @@ BEGIN_C += K_BEGIN
 MID_C += K_MID
 ADV_C += K_ADV
 LEVELS = {"beginner": (BEGIN_C, BEGIN_O), "intermediate": (MID_C, MID_O), "advanced": (ADV_C, ADV_O)}
+
+
+# ======================= 2-ci dəst =======================
+def a2_stack_queue(r):
+    vals = r.sample(range(1, 20), 5)
+    k = r.randint(0, 1)
+    if k == 0:
+        body = "stack<int> s;\n" + "".join(f"s.push({v});\n" for v in vals) + "s.pop();\nint t = s.top();\ns.pop();\ncout << t + s.top() << \" \" << s.size() << endl;"
+        inc = ("iostream", "stack")
+    else:
+        body = "queue<int> q;\n" + "".join(f"q.push({v});\n" for v in vals) + "q.pop();\nint t = q.front();\nq.pop();\ncout << t + q.front() << \" \" << q.back() << endl;"
+        inc = ("iostream", "queue")
+    return out(prog(body, inc=inc), why="stack LIFO (son daxil olan ilk çıxır), queue FIFO (ilk daxil olan ilk çıxır) prinsipi ilə işləyir.")
+
+
+def a2_string_ops(r):
+    w = r.choice(WORDS)
+    k = r.randint(0, 1)
+    if k == 0:
+        body = f'string s = "{w}";\nreverse(s.begin(), s.end());\ns.erase(0, 2);\ncout << s << " " << s.size() << endl;'
+    else:
+        body = f'string s = "{w}";\nint c = count(s.begin(), s.end(), \'{r.choice(sorted(set(w)))}\');\ns.replace(0, 1, "XY");\ncout << s << " " << c << endl;'
+    return out(prog(body, inc=("iostream", "string", "algorithm")))
+
+
+def m2_bits_loop(r):
+    n = r.randint(5, 200)
+    return out(prog(f"int n = {n}, c = 0;\nwhile (n) {{\n    c += n & 1;\n    n >>= 1;\n}}\ncout << c << endl;"), why="Dövr ədədin ikilik yazılışındakı 1-lərin sayını hesablayır.")
+
+
+K2_BEGIN = mcqs([
+    ("Klaviaturadan məlumat oxumaq üçün hansı obyekt istifadə olunur?", "cin", ["cout", "input", "scanf_obj", "read"]),
+    ("cin ilə oxuyarkən hansı operator istifadə olunur?", ">>", ["<<", "->", "::", "=>"]),
+    ("int a = 7 % 3; ifadəsindən sonra a nəyə bərabərdir?", "1", ["2", "0", "3", "2.33"]),
+    ("Hansı operator «bərabərdir» müqayisəsidir?", "==", ["=", "===", ":=", "eq"]),
+    ("Dövrü dərhal dayandıran açar söz hansıdır?", "break", ["continue", "exit", "stop", "return_loop"]),
+    ("Funksiya heç nə qaytarmırsa, qaytarma tipi nə yazılır?", "void", ["null", "empty", "none", "int"]),
+    ("std::string sinfi hansı başlıq faylında elan olunub?", "<string>", ["<str>", "<cstring.h>", "<text>", "<iostream.h>"]),
+    ("sizeof(char) neçədir?", "1", ["2", "4", "8", "0"]),
+    ("Hansı ifadə x-i 1 artırır?", "x++", ["x+", "++x++", "x =+ 1", "x =+= 1"]),
+    ("Massivin elementlərini sadalayan dövr necə yazılır (C++11)?", "for (int x : a)", ["for (x in a)", "foreach (int x in a)", "for each x of a", "for (int x = a)"]),
+], tid="k2")
+K2_MID = mcqs([
+    ("Funksiyanın standart (defolt) arqumenti harada göstərilir?", "funksiya elanında parametrə = dəyər yazmaqla", ["funksiyanın gövdəsində", "main funksiyasında", "#define ilə", "çağırışda"]),
+    ("inline funksiyanın məqsədi nədir?", "kompilyatora çağırış yerinə funksiyanın kodunu qoymağı təklif etmək", ["funksiyanı virtual etmək", "funksiyanı statik etmək", "funksiyanı ayrıca thread-də işlətmək", "funksiyanı gizlətmək"]),
+    ("friend funksiya nəyə çıxış əldə edir?", "sinfin private və protected üzvlərinə", ["yalnız public üzvlərə", "yalnız statik üzvlərə", "bütün siniflərin üzvlərinə", "heç nəyə"]),
+    ("std::vector-un sonundan elementi silən metod hansıdır?", "pop_back()", ["pop()", "remove_back()", "erase_last()", "pop_front()"]),
+    ("Kopyalama konstruktoru hansı imzaya malikdir?", "T(const T& other)", ["T(T other)", "T(T* other)", "void T(const T&)", "T& T()"]),
+    ("Operatorun yüklənməsi (operator overloading) nədir?", "operatorların istifadəçi tiplər üçün yenidən təyin olunması", ["yeni operatorların icad edilməsi", "operatorların silinməsi", "operatorların prioritetinin dəyişdirilməsi", "makroların istifadəsi"]),
+    ("nullptr nədir?", "heç bir obyektə işarə etməyən göstərici dəyəri", ["0 tam ədədi", "boş sətir", "silinmiş obyekt", "xəta kodu"]),
+    ("std::pair<int, string> p; p.second nəyə müraciət edir?", "string tipli ikinci elementə", ["int tipli birinci elementə", "cütün ölçüsünə", "növbəti cütə", "heç nəyə"]),
+    ("Statik sinif üzvü haqqında hansı doğrudur?", "sinfin bütün obyektləri üçün bir nüsxədir", ["hər obyektin öz nüsxəsi var", "yalnız konstruktorda istifadə olunur", "dəyişdirilə bilməz", "yalnız private ola bilər"]),
+    ("auto açar sözü nə edir?", "dəyişənin tipini başlanğıc dəyərdən kompilyatorun çıxarmasını təmin edir", ["dəyişəni avtomatik silir", "dəyişəni qlobal edir", "dəyişəni sabit edir", "yaddaşı avtomatik ayırır"]),
+], tid="k2")
+K2_ADV = mcqs([
+    ("constexpr ilə elan olunan funksiya haqqında hansı doğrudur?", "şərait uyğun olduqda kompilyasiya zamanı hesablana bilər", ["həmişə icra zamanı hesablanır", "virtual olmalıdır", "heç nə qaytara bilməz", "yalnız makro ola bilər"]),
+    ("std::shared_ptr obyekti nə vaxt silir?", "ona işarə edən son shared_ptr məhv olanda", ["ilk shared_ptr məhv olanda", "proqram bitəndə", "heç vaxt", "reset çağırılmadan dərhal"]),
+    ("std::weak_ptr nə üçün istifadə olunur?", "shared_ptr-lər arasında dövri istinadların qarşısını almaq üçün", ["obyekti dərhal silmək üçün", "massiv saxlamaq üçün", "thread yaratmaq üçün", "göstəricini sabit etmək üçün"]),
+    ("Move konstruktorunun imzası hansıdır?", "T(T&& other)", ["T(const T& other)", "T(T* other)", "T(move T other)", "T(&T other)"]),
+    ("noexcept nəyi bildirir?", "funksiyanın istisna atmayacağını", ["funksiyanın heç nə qaytarmadığını", "funksiyanın virtual olduğunu", "funksiyanın sürətli olduğunu", "funksiyanın inline olduğunu"]),
+    ("Şablonun ixtisaslaşdırılması (template specialization) nədir?", "müəyyən tip üçün şablonun ayrıca reallaşdırılması", ["şablonun silinməsi", "şablonun icra zamanı yaradılması", "şablonun makroya çevrilməsi", "şablonun virtual edilməsi"]),
+    ("std::unique_lock və std::mutex nə üçün birlikdə istifadə olunur?", "thread-lər arasında paylaşılan məlumata girişi sinxronlaşdırmaq üçün", ["faylları kilidləmək üçün", "yaddaşı azad etmək üçün", "istisnaları tutmaq üçün", "göstəriciləri müqayisə etmək üçün"]),
+    ("Virtual funksiyalar cədvəli (vtable) nə üçündür?", "icra zamanı virtual funksiyanın düzgün versiyasının seçilməsi üçün", ["statik üzvlərin saxlanması üçün", "şablonların yaradılması üçün", "yaddaşın idarə edilməsi üçün", "istisnaların ötürülməsi üçün"]),
+], tid="k2")
+LEVELS2 = {"beginner": (BEGIN_C + K2_BEGIN, BEGIN_O),
+           "intermediate": (MID_C + [("bits", m2_bits_loop)] + K2_MID, MID_O + [("bits", m2_bits_loop)]),
+           "advanced": (ADV_C + [("sq", a2_stack_queue), ("str", a2_string_ops)] + K2_ADV, ADV_O + [("sq", a2_stack_queue), ("str", a2_string_ops)])}
