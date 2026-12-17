@@ -1485,7 +1485,7 @@
       "id": "cpp-2-b-q5-19",
       "level": "beginner",
       "type": "single",
-      "text": "Hansı dövr şərti sonda yoxlayır?",
+      "text": "C++-da hansı dövr şərti sonda yoxlayır?",
       "options": [
        "do-while",
        "for",

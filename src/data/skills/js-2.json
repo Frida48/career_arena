@@ -934,7 +934,7 @@
       "id": "js-2-b-q4-02",
       "level": "beginner",
       "type": "single",
-      "text": "Sətrin uzunluğunu hansı xassə verir?",
+      "text": "JavaScript-də sətrin uzunluğunu hansı xassə verir?",
       "options": [
        "len()",
        "count",

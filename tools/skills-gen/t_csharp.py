@@ -429,7 +429,7 @@ K_BEGIN = mcqs([
     ("Sətrin uzunluğunu hansı xassə verir?", "Length", ["Size", "Count()", "length()", "Len"]),
     ("Sətri tam ədədə çevirən metod hansıdır?", "int.Parse()", ["int.ToString()", "Convert.ToStr()", "parseInt()", "int.Read()"]),
     ("C# kodu .NET-də əvvəlcə nəyə kompilyasiya olunur?", "IL (aralıq dil) koduna", ["birbaşa maşın koduna", "JavaScript-ə", "Java bayt-koduna", "HTML-ə"]),
-    ("Massivin elementlərinin sayını hansı xassə verir?", "Length", ["Count", "Size", "length()", "Items"]),
+    ("C#-da massivin elementlərinin sayını hansı xassə verir?", "Length", ["Count", "Size", "length()", "Items"]),
     ("Sabit (dəyişməyən) dəyər hansı açar sözlə elan olunur?", "const", ["final", "static", "let", "fixed"]),
     ("bool tipinin dəyərləri hansılardır?", "true və false", ["yes və no", "1 və 0 sətirləri", "T və F", "on və off"]),
     ("Kolleksiyanın hər elementi üzərində dövr üçün hansı açar söz istifadə olunur?", "foreach", ["forall", "each", "loop", "iterate"]),
@@ -444,8 +444,8 @@ K_MID = mcqs([
     ("List<T> ilə massiv arasındakı əsas fərq nədir?", "List-in ölçüsü dinamik dəyişir", ["massiv generic ola bilməz", "List indeksləmə dəstəkləmir", "massivin ölçüsü avtomatik artır", "fərq yoxdur"]),
     ("Nullable dəyər tipi necə elan olunur?", "int? x;", ["int x = null!;", "nullable int x;", "int! x;", "Nullable x;"]),
     ("private giriş modifikatoru nə deməkdir?", "üzvə yalnız həmin sinfin içindən müraciət oluna bilər", ["üzvə hər yerdən müraciət olunur", "üzv yalnız alt siniflərdə görünür", "üzv yalnız eyni layihədə görünür", "üzv statik olur"]),
-    ("abstract sinif haqqında hansı doğrudur?", "ondan birbaşa obyekt yaratmaq olmaz", ["bütün metodları abstrakt olmalıdır", "konstruktoru ola bilməz", "miras alına bilməz", "interfeys ilə eynidir"]),
-    ("Metodun eyni adla, fərqli parametrlərlə təkrar təyin olunması necə adlanır?", "overloading", ["overriding", "hiding", "boxing", "casting"]),
+    ("C#-da abstract sinif haqqında hansı doğrudur?", "ondan birbaşa obyekt yaratmaq olmaz", ["bütün metodları abstrakt olmalıdır", "konstruktoru ola bilməz", "miras alına bilməz", "interfeys ilə eynidir"]),
+    ("C#-da metodun eyni adla, fərqli parametrlərlə təkrar təyin olunması necə adlanır?", "overloading", ["overriding", "hiding", "boxing", "casting"]),
 ])
 K_ADV = mcqs([
     ("async metodda await nə edir?", "tapşırıq bitənə qədər thread-i bloklamadan metodun icrasını dayandırır", ["thread-i tam bloklayır", "yeni proses yaradır", "tapşırığı ləğv edir", "metodu sinxron edir"]),
@@ -539,7 +539,7 @@ K2_BEGIN = mcqs([
     ("«və» məntiqi operatoru necə yazılır?", "&&", ["and", "&", "||", "AND"]),
     ("Sinif hansı açar sözlə təyin olunur?", "class", ["struct-only", "object", "type", "define"]),
     ("Hansı dövr kolleksiyanın elementlərini indekssiz gəzir?", "foreach", ["for", "while", "do-while", "switch"]),
-    ("Massiv necə elan olunur?", "int[] a = new int[5];", ["int a[5];", "array<int> a = 5;", "int a = new int[5];", "int[5] a;"]),
+    ("C#-da massiv necə elan olunur?", "int[] a = new int[5];", ["int a[5];", "array<int> a = 5;", "int a = new int[5];", "int[5] a;"]),
     ("Konsolda kursoru yeni sətrə keçirmədən yazan metod hansıdır?", "Console.Write()", ["Console.WriteLine()", "Console.Print()", "Console.Out()", "Console.Line()"]),
 ], tid="k2")
 K2_MID = mcqs([

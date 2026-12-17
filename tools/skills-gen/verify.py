@@ -106,6 +106,12 @@ def main():
                     lang = q.get("lang")
                     if lang in ("python", "js", "java", "cpp", "sql") and q.get("code"):
                         jobs.append(q)
+    allk = {}
+    for tr, ks in track_keys.items():
+        for k in ks:
+            if k in allk:
+                errors.append(f"{tr} və {allk[k]}: eyni sual iki trekdə var: {k[0][:60]}")
+            allk[k] = tr
     print(f"Struktur yoxlandı: {len(files)} fayl, {n} sual, {len(errors)} xəta")
 
     # ---- kod sualları ----

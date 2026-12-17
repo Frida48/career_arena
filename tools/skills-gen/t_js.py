@@ -481,7 +481,7 @@ K2_BEGIN = mcqs([
     ("Massivin əvvəlinə element əlavə edən metod hansıdır?", "unshift()", ["shift()", "push()", "prepend()", "insert()"]),
     ("\"5\" * 2 ifadəsinin nəticəsi nədir?", "10", ["\"55\"", "\"52\"", "NaN", "xəta verir"]),
     ("Math.round(2.5) nəyə bərabərdir?", "3", ["2", "2.5", "2.0", "NaN"]),
-    ("Sətrin uzunluğunu hansı xassə verir?", "length", ["size", "count", "len()", "length()"]),
+    ("JavaScript-də sətrin uzunluğunu hansı xassə verir?", "length", ["size", "count", "len()", "length()"]),
     ("«və» məntiqi operatoru JavaScript-də necə yazılır?", "&&", ["and", "&", "AND", "||"]),
     ("Hansı ifadə istifadəçiyə xəbərdarlıq pəncərəsi göstərir?", "alert(\"Salam\")", ["console.log(\"Salam\")", "print(\"Salam\")", "msg(\"Salam\")", "window.print(\"Salam\")"]),
     ("typeof \"salam\" ifadəsinin nəticəsi nədir?", "\"string\"", ["\"text\"", "\"char\"", "\"object\"", "\"String\""]),

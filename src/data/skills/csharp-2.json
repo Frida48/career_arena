@@ -1239,7 +1239,7 @@
       "id": "csharp-2-b-q5-02",
       "level": "beginner",
       "type": "single",
-      "text": "Massivin elementlərinin sayını hansı xassə verir?",
+      "text": "C#-da massivin elementlərinin sayını hansı xassə verir?",
       "options": [
        "Length",
        "Size",
@@ -1504,7 +1504,7 @@
       "id": "csharp-2-b-q5-20",
       "level": "beginner",
       "type": "single",
-      "text": "Massiv necə elan olunur?",
+      "text": "C#-da massiv necə elan olunur?",
       "options": [
        "int a = new int[5];",
        "int[] a = new int[5];",
@@ -2468,7 +2468,7 @@
       "id": "csharp-2-i-q4-03",
       "level": "intermediate",
       "type": "single",
-      "text": "abstract sinif haqqında hansı doğrudur?",
+      "text": "C#-da abstract sinif haqqında hansı doğrudur?",
       "options": [
        "ondan birbaşa obyekt yaratmaq olmaz",
        "miras alına bilməz",

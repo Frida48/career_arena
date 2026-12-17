@@ -359,7 +359,7 @@ K_BEGIN = mcqs([
     ("Hansı tip həqiqi (kəsr) ədəd saxlayır?", "double", ["int", "long", "char", "bool"]),
     ("Massivin ilk elementinin indeksi neçədir?", "0", ["1", "-1", "massivin ölçüsünə bərabər", "istənilən"]),
     ("«::» operatoru necə adlanır?", "görünmə sahəsi (scope resolution) operatoru", ["istinad operatoru", "göstərici operatoru", "müqayisə operatoru", "mənimsətmə operatoru"]),
-    ("Hansı dövr şərti sonda yoxlayır?", "do-while", ["while", "for", "range-based for", "switch"]),
+    ("C++-da hansı dövr şərti sonda yoxlayır?", "do-while", ["while", "for", "range-based for", "switch"]),
     ("using namespace std; sətri nə edir?", "std adlar fəzasındakı adları std:: yazmadan istifadəyə imkan verir", ["standart kitabxananı yükləyir", "proqramı sürətləndirir", "bütün başlıq fayllarını qoşur", "main funksiyasını elan edir"]),
     ("bool tipinin mümkün dəyərləri hansılardır?", "true və false", ["0 və 1 sətirləri", "yes və no", "T və F", "on və off"]),
     ("Şərh (comment) hansı formada yazılır?", "// və ya /* */", ["# və ya ##", "<!-- -->", "-- və ya ;;", "' və ya REM"]),

@@ -1550,7 +1550,7 @@
       "id": "csharp-i-q1-02",
       "level": "intermediate",
       "type": "single",
-      "text": "Metodun eyni adla, fərqli parametrlərlə təkrar təyin olunması necə adlanır?",
+      "text": "C#-da metodun eyni adla, fərqli parametrlərlə təkrar təyin olunması necə adlanır?",
       "options": [
        "casting",
        "overriding",
