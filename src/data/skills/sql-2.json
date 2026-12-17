@@ -1,6 +1,7 @@
 {
  "track": "sql",
  "name": "SQL",
+ "category": "languages",
  "set": 2,
  "levels": [
   {

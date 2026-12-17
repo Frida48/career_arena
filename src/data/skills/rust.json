@@ -1,6 +1,7 @@
 {
  "track": "rust",
  "name": "Rust",
+ "category": "languages",
  "set": 1,
  "levels": [
   {

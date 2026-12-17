@@ -74,11 +74,14 @@ tools/question-gen/        # sual bankının generatorları və validator (bax: 
 
 ## Bacarıq testləri
 
-Proqramlaşdırma dilləri, İT bacarıqları, məntiq və analitik düşünmə üzrə ayrıca bank: `src/data/skills/` (yükləyici `index.ts`).
-22 trek, **9600 sual**:
+Ayrıca bank: `src/data/skills/` (yükləyici `index.ts`). 22 trek, **9600 sual**, iki bölmədə (`SKILL_CATEGORIES`):
 
-- Python, JavaScript, Java, C++, C#, SQL, HTML, CSS, Məntiq, Analitik düşünmə — iki dəst (`<trek>.json` və `<trek>-2.json`), 6000 sual;
-- Go, Rust, PHP, TypeScript, Verilənlər strukturu və alqoritmlər, OOP, Git, Linux, Şəbəkələr, Docker, Excel, Cloud və DevOps — bir dəst, 3600 sual.
+- **Proqramlaşdırma dilləri** (12 trek): Python, JavaScript, TypeScript, Java, C++, C#, Go, Rust, PHP, SQL, HTML, CSS;
+- **İT bacarıqları** (10 trek): Verilənlər strukturu və alqoritmlər, OOP, Git, Linux, Şəbəkələr, Docker, Cloud və DevOps,
+  Excel, Məntiq, Analitik düşünmə.
+
+Python, JavaScript, Java, C++, C#, SQL, HTML, CSS, Məntiq və Analitik düşünmədə iki dəst var (`<trek>.json` və
+`<trek>-2.json`), qalan treklərdə bir dəst. Hər JSON faylında `category` sahəsi var: `languages` və ya `it`.
 
 Hər dəstdə hər trek 3 səviyyə (başlanğıc, orta, irəli) × 5 quiz × 20 sualdır. Başlanğıc və orta səviyyədə hər
 quizdə 15 qapalı (5 variant) və 5 açıq sual, irəli səviyyədə 10 qapalı və 10 açıq sual var. Heç bir sual təkrarlanmır.

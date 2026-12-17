@@ -1,6 +1,7 @@
 {
  "track": "ts",
  "name": "TypeScript",
+ "category": "languages",
  "set": 1,
  "levels": [
   {

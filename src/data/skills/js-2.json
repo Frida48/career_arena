@@ -1,6 +1,7 @@
 {
  "track": "js",
  "name": "JavaScript",
+ "category": "languages",
  "set": 2,
  "levels": [
   {

@@ -34,6 +34,14 @@ def prior_keys(tid, set_no):
     return keys
 
 
+# Bacarıq testləri iki bölməyə ayrılır: proqramlaşdırma dilləri və İT bacarıqları
+LANGUAGES = ["python", "js", "ts", "java", "cpp", "csharp", "go", "rust", "php", "sql", "html", "css"]
+
+
+def category(tid):
+    return "languages" if tid in LANGUAGES else "it"
+
+
 def main(only, set_no):
     os.makedirs(OUT, exist_ok=True)
     for tid, name, mod in TRACKS:
@@ -43,6 +51,7 @@ def main(only, set_no):
         m = importlib.import_module(mod)
         levels = getattr(m, "LEVELS2", m.LEVELS) if set_no == 2 else m.LEVELS
         data = build_track(tid, name, levels, seed=SEEDS[set_no], used=prior_keys(tid, set_no), set_no=set_no)
+        data = {k2: v for k, v in data.items() for k2, v in ([(k, v), ("category", category(tid))] if k == "name" else [(k, v)])}
         fn = f"{tid}.json" if set_no == 1 else f"{tid}-{set_no}.json"
         with open(os.path.join(OUT, fn), "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=1)

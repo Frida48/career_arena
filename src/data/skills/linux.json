@@ -1,6 +1,7 @@
 {
  "track": "linux",
  "name": "Linux",
+ "category": "it",
  "set": 1,
  "levels": [
   {

@@ -1,6 +1,7 @@
 {
  "track": "php",
  "name": "PHP",
+ "category": "languages",
  "set": 1,
  "levels": [
   {

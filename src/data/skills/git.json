@@ -1,6 +1,7 @@
 {
  "track": "git",
  "name": "Git",
+ "category": "it",
  "set": 1,
  "levels": [
   {

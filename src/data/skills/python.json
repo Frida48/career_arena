@@ -1,6 +1,7 @@
 {
  "track": "python",
  "name": "Python",
+ "category": "languages",
  "levels": [
   {
    "level": "beginner",

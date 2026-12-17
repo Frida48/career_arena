@@ -1,6 +1,7 @@
 {
  "track": "html",
  "name": "HTML",
+ "category": "languages",
  "levels": [
   {
    "level": "beginner",

@@ -1,6 +1,7 @@
 {
  "track": "java",
  "name": "Java",
+ "category": "languages",
  "levels": [
   {
    "level": "beginner",

@@ -1,6 +1,7 @@
 {
  "track": "go",
  "name": "Go",
+ "category": "languages",
  "set": 1,
  "levels": [
   {

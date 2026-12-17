@@ -1,6 +1,7 @@
 {
  "track": "docker",
  "name": "Docker",
+ "category": "it",
  "set": 1,
  "levels": [
   {

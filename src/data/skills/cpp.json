@@ -1,6 +1,7 @@
 {
  "track": "cpp",
  "name": "C++",
+ "category": "languages",
  "levels": [
   {
    "level": "beginner",

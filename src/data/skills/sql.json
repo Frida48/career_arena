@@ -1,6 +1,7 @@
 {
  "track": "sql",
  "name": "SQL",
+ "category": "languages",
  "levels": [
   {
    "level": "beginner",

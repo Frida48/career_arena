@@ -1,6 +1,7 @@
 {
  "track": "python",
  "name": "Python",
+ "category": "languages",
  "set": 2,
  "levels": [
   {

@@ -7,6 +7,10 @@
 - Go, Rust, PHP, TypeScript, Verilənlər strukturu və alqoritmlər (`dsa`), OOP (`oop`), Git, Linux, Şəbəkələr (`network`),
   Docker, Excel, Cloud və DevOps (`devops`) — bir dəst: `<trek>.json` (3600 sual).
 
+Treklər iki bölməyə ayrılır (JSON-da `category`): `languages` — Proqramlaşdırma dilləri (Python, JavaScript, TypeScript,
+Java, C++, C#, Go, Rust, PHP, SQL, HTML, CSS) və `it` — İT bacarıqları (DSA, OOP, Git, Linux, Şəbəkələr, Docker,
+Cloud və DevOps, Excel, Məntiq, Analitik düşünmə). Bölgü `gen.py`-dakı `LANGUAGES` siyahısı ilə təyin olunur.
+
 Heç bir sual nə trek daxilində, nə də treklər arasında təkrarlanmır (`verify.py` bunu yoxlayır).
 
 | Səviyyə | Qapalı (5 variant) | Açıq (cavab yazılır) |
