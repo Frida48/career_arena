@@ -1,0 +1,4411 @@
+{
+ "track": "dsa",
+ "name": "Verilənlər strukturu və alqoritmlər",
+ "set": 1,
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "dsa-b-q1-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "stack = []\nstack.append(3)\nstack.append(4)\nstack.append(5)\nstack.append(6)\nstack.pop()\nstack.append(8)\nprint(stack[-1], len(stack))",
+      "lang": "python",
+      "options": [
+       "9 4",
+       "8 3",
+       "8 4",
+       "8 5",
+       "7 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yığın (stack) LIFO prinsipi ilə işləyir: son daxil olan ilk çıxır. Düzgün cavab: 8 4"
+     },
+     {
+      "id": "dsa-b-q1-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [5, 18, 27, 33, 38, 45, 46, 68, 69, 75, 78, 80]\nt = 69\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "answer": "2",
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 2"
+     },
+     {
+      "id": "dsa-b-q1-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [3, 2, 5, 2, 5, 5, 4, 3, 1, 1]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "options": [
+       "6 3",
+       "5 2",
+       "5 3",
+       "5 4",
+       "4 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 5 3"
+     },
+     {
+      "id": "dsa-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "from collections import deque\nq = deque()\nq.append(2)\nq.append(18)\nq.append(14)\nq.append(5)\nq.append(10)\nfor _ in range(1):\n    q.popleft()\nprint(q[0], len(q))",
+      "lang": "python",
+      "options": [
+       "18 5",
+       "18 4",
+       "2 4",
+       "19 4",
+       "17 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Növbə (queue) FIFO prinsipi ilə işləyir: ilk daxil olan ilk çıxır. Düzgün cavab: 18 4"
+     },
+     {
+      "id": "dsa-b-q1-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «128» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = [21, 27, 9, 28, 23, 20]\ns = 0\nfor i in range(___):\n    s += a[i]\nprint(s)",
+      "lang": "python",
+      "options": [
+       "len(a) - 1",
+       "6",
+       "1, 6",
+       "5",
+       "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "dsa-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [10, 15, 27, 28, 38, 29, 34, 7]\nt = 99\nsteps = 0\nfound = -1\nfor i, x in enumerate(a):\n    steps += 1\n    if x == t:\n        found = i\n        break\nprint(found, steps)",
+      "lang": "python",
+      "options": [
+       "-1 9",
+       "0 8",
+       "-2 8",
+       "-1 8",
+       "-1 7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Xətti axtarış elementləri bir-bir yoxlayır; tapılmasa bütün massiv yoxlanır. Düzgün cavab: -1 8"
+     },
+     {
+      "id": "dsa-b-q1-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [10, 5, 7, 1, 18, 2]\ni, j = 0, len(a) - 1\nwhile i < j:\n    a[i], a[j] = a[j], a[i]\n    i += 1\n    j -= 1\nprint(a[1], a[-2])",
+      "lang": "python",
+      "options": [
+       "18 4",
+       "19 5",
+       "18 6",
+       "17 5",
+       "18 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "İki göstərici üsulu: uclardan mərkəzə doğru dəyişdirmə massivi tərsinə çevirir. Düzgün cavab: 18 5"
+     },
+     {
+      "id": "dsa-b-q1-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [2, 28, 33, 42, 44, 45, 58, 97]\nt = 33\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "answer": "3",
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [2, 13, 16, 50, 61, 75, 78, 85]\nt = 75\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "options": [
+       "3",
+       "0",
+       "1",
+       "4",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 2"
+     },
+     {
+      "id": "dsa-b-q1-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [7, 17, 19, 35, 39, 50, 55, 64, 66, 71, 77, 79, 83, 86, 87]\nt = 71\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "answer": "3",
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [11, 4, 16, 5, 15, 14]\ni, j = 0, len(a) - 1\nwhile i < j:\n    a[i], a[j] = a[j], a[i]\n    i += 1\n    j -= 1\nprint(a[1], a[-2])",
+      "lang": "python",
+      "options": [
+       "15 3",
+       "14 4",
+       "16 4",
+       "15 4",
+       "15 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "İki göstərici üsulu: uclardan mərkəzə doğru dəyişdirmə massivi tərsinə çevirir. Düzgün cavab: 15 4"
+     },
+     {
+      "id": "dsa-b-q1-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [-17, -2, 20, 7, -19, 23, -20]\nbest = a[0]\nidx = 0\nfor i in range(1, len(a)):\n    if a[i] > best:\n        best = a[i]\n        idx = i\nprint(best, idx)",
+      "lang": "python",
+      "options": [
+       "24 5",
+       "23 5",
+       "22 5",
+       "-20 6",
+       "23 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 23 5"
+     },
+     {
+      "id": "dsa-b-q1-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [2, 13, 60, 65, 74, 78, 81, 85, 97]\nt = 74\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "answer": "1",
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 1"
+     },
+     {
+      "id": "dsa-b-q1-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "from collections import deque\nq = deque()\nq.append(15)\nq.append(7)\nq.append(4)\nq.append(2)\nq.append(13)\nfor _ in range(1):\n    q.popleft()\nprint(q[0], len(q))",
+      "lang": "python",
+      "options": [
+       "8 4",
+       "7 4",
+       "6 4",
+       "15 4",
+       "7 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Növbə (queue) FIFO prinsipi ilə işləyir: ilk daxil olan ilk çıxır. Düzgün cavab: 7 4"
+     },
+     {
+      "id": "dsa-b-q1-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «111» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = [24, 13, 2, 15, 29, 28]\ns = 0\nfor i in range(___):\n    s += a[i]\nprint(s)",
+      "lang": "python",
+      "options": [
+       "0",
+       "6",
+       "len(a) - 1",
+       "5",
+       "1, 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "dsa-b-q1-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [2, 8, 27, 29, 36, 60, 69, 72, 75, 81, 82]\nt = 72\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [2, 3, 5, 3, 5, 4, 2, 4, 4, 4]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "options": [
+       "4 3",
+       "5 4",
+       "4 4",
+       "4 5",
+       "3 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 4 4"
+     },
+     {
+      "id": "dsa-b-q1-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Çeşidlənməmiş massivdə xətti axtarışın ən pis hal mürəkkəbliyi nədir?",
+      "options": [
+       "O(2ⁿ)",
+       "O(1)",
+       "O(log n)",
+       "O(n²)",
+       "O(n)"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: O(n)"
+     },
+     {
+      "id": "dsa-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [16, 20, 31, 41, 54, 59, 79, 94]\nt = 59\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "options": [
+       "0",
+       "3",
+       "4",
+       "2",
+       "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 2"
+     },
+     {
+      "id": "dsa-b-q1-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [21, 3, -15, 20, 42, 29, 10]\nbest = a[0]\nidx = 0\nfor i in range(1, len(a)):\n    if a[i] > best:\n        best = a[i]\n        idx = i\nprint(best, idx)",
+      "lang": "python",
+      "options": [
+       "41 4",
+       "42 5",
+       "42 4",
+       "43 4",
+       "-15 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 42 4"
+     }
+    ],
+    [
+     {
+      "id": "dsa-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "from collections import deque\nq = deque()\nq.append(19)\nq.append(7)\nq.append(12)\nq.append(18)\nq.append(13)\nfor _ in range(1):\n    q.popleft()\nprint(q[0], len(q))",
+      "lang": "python",
+      "options": [
+       "7 4",
+       "8 4",
+       "6 4",
+       "19 4",
+       "7 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Növbə (queue) FIFO prinsipi ilə işləyir: ilk daxil olan ilk çıxır. Düzgün cavab: 7 4"
+     },
+     {
+      "id": "dsa-b-q2-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [9, 14, 11, 15, 19, 16]\ni, j = 0, len(a) - 1\nwhile i < j:\n    a[i], a[j] = a[j], a[i]\n    i += 1\n    j -= 1\nprint(a[1], a[-2])",
+      "lang": "python",
+      "options": [
+       "19 15",
+       "18 14",
+       "20 14",
+       "19 14",
+       "19 13"
+      ],
+      "correctIndex": 3,
+      "explanation": "İki göstərici üsulu: uclardan mərkəzə doğru dəyişdirmə massivi tərsinə çevirir. Düzgün cavab: 19 14"
+     },
+     {
+      "id": "dsa-b-q2-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [5, 4, 5, 5, 5, 2, 2, 3, 1, 1]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "answer": "5 4",
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 5 4"
+     },
+     {
+      "id": "dsa-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Çeşidlənmiş massivdə ikili axtarışın mürəkkəbliyi nədir?",
+      "options": [
+       "O(1)",
+       "O(log n)",
+       "O(n)",
+       "O(n²)",
+       "O(n log n)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: O(log n)"
+     },
+     {
+      "id": "dsa-b-q2-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "from collections import deque\nq = deque()\nq.append(9)\nq.append(19)\nq.append(3)\nq.append(14)\nq.append(18)\nfor _ in range(2):\n    q.popleft()\nprint(q[0], len(q))",
+      "lang": "python",
+      "options": [
+       "3 3",
+       "9 3",
+       "3 4",
+       "4 3",
+       "2 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Növbə (queue) FIFO prinsipi ilə işləyir: ilk daxil olan ilk çıxır. Düzgün cavab: 3 3"
+     },
+     {
+      "id": "dsa-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [13, 20, 32, 35, 39, 48, 44, 5]\nt = 99\nsteps = 0\nfound = -1\nfor i, x in enumerate(a):\n    steps += 1\n    if x == t:\n        found = i\n        break\nprint(found, steps)",
+      "lang": "python",
+      "options": [
+       "-1 7",
+       "-1 8",
+       "-2 8",
+       "0 8",
+       "-1 9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Xətti axtarış elementləri bir-bir yoxlayır; tapılmasa bütün massiv yoxlanır. Düzgün cavab: -1 8"
+     },
+     {
+      "id": "dsa-b-q2-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [1, 4, 1, 1, 5, 1, 2, 5, 1, 5]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "answer": "1 5",
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 1 5"
+     },
+     {
+      "id": "dsa-b-q2-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [6, 16, 17, 15, 7, 11]\ni, j = 0, len(a) - 1\nwhile i < j:\n    a[i], a[j] = a[j], a[i]\n    i += 1\n    j -= 1\nprint(a[1], a[-2])",
+      "lang": "python",
+      "options": [
+       "7 16",
+       "8 16",
+       "7 17",
+       "7 15",
+       "6 16"
+      ],
+      "correctIndex": 0,
+      "explanation": "İki göstərici üsulu: uclardan mərkəzə doğru dəyişdirmə massivi tərsinə çevirir. Düzgün cavab: 7 16"
+     },
+     {
+      "id": "dsa-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "stack = []\nstack.append(1)\nstack.pop()\nstack.append(3)\nstack.pop()\nstack.append(5)\nstack.append(6)\nprint(stack[-1], len(stack))",
+      "lang": "python",
+      "options": [
+       "7 2",
+       "6 3",
+       "5 2",
+       "6 2",
+       "6 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Yığın (stack) LIFO prinsipi ilə işləyir: son daxil olan ilk çıxır. Düzgün cavab: 6 2"
+     },
+     {
+      "id": "dsa-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [4, 3, 3, 2, 3, 5, 3, 4, 1, 3]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "options": [
+       "4 5",
+       "2 5",
+       "3 6",
+       "3 5",
+       "3 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 3 5"
+     },
+     {
+      "id": "dsa-b-q2-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [12, 17, 18, 29, 35, 43, 48, 50, 59, 76, 77, 91, 93, 98]\nt = 59\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "options": [
+       "3",
+       "2",
+       "4",
+       "1",
+       "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-b-q2-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [2, 48, 18, 34, 43, 30, 13, 17]\nt = 99\nsteps = 0\nfound = -1\nfor i, x in enumerate(a):\n    steps += 1\n    if x == t:\n        found = i\n        break\nprint(found, steps)",
+      "lang": "python",
+      "options": [
+       "-1 7",
+       "-1 8",
+       "-2 8",
+       "-1 9",
+       "0 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Xətti axtarış elementləri bir-bir yoxlayır; tapılmasa bütün massiv yoxlanır. Düzgün cavab: -1 8"
+     },
+     {
+      "id": "dsa-b-q2-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [30, -5, 29, 5, -14, 24, -7]\nbest = a[0]\nidx = 0\nfor i in range(1, len(a)):\n    if a[i] > best:\n        best = a[i]\n        idx = i\nprint(best, idx)",
+      "lang": "python",
+      "options": [
+       "30 0",
+       "29 0",
+       "30 1",
+       "-14 4",
+       "31 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 30 0"
+     },
+     {
+      "id": "dsa-b-q2-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «63» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = [15, 26, 22, 2, 13, 4]\ns = 0\nfor i in range(___):\n    s += a[i]\nprint(s)",
+      "lang": "python",
+      "options": [
+       "3",
+       "1, 3",
+       "4",
+       "2",
+       "len(a) - 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-b-q2-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [1, 4, 3, 1, 3, 5, 3, 2, 1, 5]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "answer": "1 3",
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 1 3"
+     },
+     {
+      "id": "dsa-b-q2-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "stack = []\nstack.append(3)\nstack.append(4)\nstack.append(5)\nstack.pop()\nstack.append(7)\nprint(stack[-1], len(stack))",
+      "lang": "python",
+      "options": [
+       "7 4",
+       "7 2",
+       "7 3",
+       "6 3",
+       "8 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yığın (stack) LIFO prinsipi ilə işləyir: son daxil olan ilk çıxır. Düzgün cavab: 7 3"
+     },
+     {
+      "id": "dsa-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [3, 3, 2, 5, 2, 3, 1, 1, 3, 1]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "options": [
+       "3 4",
+       "4 4",
+       "3 3",
+       "2 4",
+       "3 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 3 4"
+     },
+     {
+      "id": "dsa-b-q2-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «21» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = [5, 3, 13, 11, 15, 24]\ns = 0\nfor i in range(___):\n    s += a[i]\nprint(s)",
+      "lang": "python",
+      "options": [
+       "len(a) - 1",
+       "1, 3",
+       "3",
+       "4",
+       "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-b-q2-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [1, 1, 1, 2, 4, 3, 3, 5, 2, 3]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "answer": "1 3",
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 1 3"
+     },
+     {
+      "id": "dsa-b-q2-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [1, 4, 2, 5, 3, 4, 2, 2, 4, 4]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "answer": "4 4",
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 4 4"
+     }
+    ],
+    [
+     {
+      "id": "dsa-b-q3-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [28, 49, 41, 45, 39, 8, 4, 16]\nt = 8\nsteps = 0\nfound = -1\nfor i, x in enumerate(a):\n    steps += 1\n    if x == t:\n        found = i\n        break\nprint(found, steps)",
+      "lang": "python",
+      "options": [
+       "5 7",
+       "4 6",
+       "5 5",
+       "6 6",
+       "5 6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Xətti axtarış elementləri bir-bir yoxlayır; tapılmasa bütün massiv yoxlanır. Düzgün cavab: 5 6"
+     },
+     {
+      "id": "dsa-b-q3-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "stack = []\nstack.append(2)\nstack.pop()\nstack.append(4)\nstack.append(5)\nstack.append(6)\nstack.pop()\nstack.pop()\nprint(stack[-1], len(stack))",
+      "lang": "python",
+      "options": [
+       "4 1",
+       "6 1",
+       "4 2",
+       "5 1",
+       "3 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yığın (stack) LIFO prinsipi ilə işləyir: son daxil olan ilk çıxır. Düzgün cavab: 4 1"
+     },
+     {
+      "id": "dsa-b-q3-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [36, 17, 49, 25, 1, 34, 43, 18]\nt = 43\nsteps = 0\nfound = -1\nfor i, x in enumerate(a):\n    steps += 1\n    if x == t:\n        found = i\n        break\nprint(found, steps)",
+      "lang": "python",
+      "answer": "6 7",
+      "explanation": "Xətti axtarış elementləri bir-bir yoxlayır; tapılmasa bütün massiv yoxlanır. Düzgün cavab: 6 7"
+     },
+     {
+      "id": "dsa-b-q3-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [11, 27, 28, 30, 37, 67, 76, 84, 97]\nt = 11\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "options": [
+       "5",
+       "3",
+       "2",
+       "4",
+       "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-b-q3-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [6, 14, 18, 16, 9, 10]\ni, j = 0, len(a) - 1\nwhile i < j:\n    a[i], a[j] = a[j], a[i]\n    i += 1\n    j -= 1\nprint(a[1], a[-2])",
+      "lang": "python",
+      "options": [
+       "8 14",
+       "9 13",
+       "9 14",
+       "10 14",
+       "9 15"
+      ],
+      "correctIndex": 2,
+      "explanation": "İki göstərici üsulu: uclardan mərkəzə doğru dəyişdirmə massivi tərsinə çevirir. Düzgün cavab: 9 14"
+     },
+     {
+      "id": "dsa-b-q3-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [45, 29, 15, 16, 21, 14, 44, 43]\nt = 29\nsteps = 0\nfound = -1\nfor i, x in enumerate(a):\n    steps += 1\n    if x == t:\n        found = i\n        break\nprint(found, steps)",
+      "lang": "python",
+      "answer": "1 2",
+      "explanation": "Xətti axtarış elementləri bir-bir yoxlayır; tapılmasa bütün massiv yoxlanır. Düzgün cavab: 1 2"
+     },
+     {
+      "id": "dsa-b-q3-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «106» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = [10, 5, 14, 28, 25, 24]\ns = 0\nfor i in range(___):\n    s += a[i]\nprint(s)",
+      "lang": "python",
+      "options": [
+       "0",
+       "len(a) - 1",
+       "5",
+       "6",
+       "1, 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "dsa-b-q3-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "from collections import deque\nq = deque()\nq.append(3)\nq.append(1)\nq.append(13)\nq.append(19)\nq.append(16)\nfor _ in range(1):\n    q.popleft()\nprint(q[0], len(q))",
+      "lang": "python",
+      "options": [
+       "0 4",
+       "1 4",
+       "3 4",
+       "2 4",
+       "1 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Növbə (queue) FIFO prinsipi ilə işləyir: ilk daxil olan ilk çıxır. Düzgün cavab: 1 4"
+     },
+     {
+      "id": "dsa-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [14, 4, 19, 8, 12, 15]\ni, j = 0, len(a) - 1\nwhile i < j:\n    a[i], a[j] = a[j], a[i]\n    i += 1\n    j -= 1\nprint(a[1], a[-2])",
+      "lang": "python",
+      "options": [
+       "13 4",
+       "12 4",
+       "11 4",
+       "12 3",
+       "12 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "İki göstərici üsulu: uclardan mərkəzə doğru dəyişdirmə massivi tərsinə çevirir. Düzgün cavab: 12 4"
+     },
+     {
+      "id": "dsa-b-q3-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [3, 45, 32, 40, 47, 26, 0]\nbest = a[0]\nidx = 0\nfor i in range(1, len(a)):\n    if a[i] > best:\n        best = a[i]\n        idx = i\nprint(best, idx)",
+      "lang": "python",
+      "options": [
+       "47 5",
+       "46 4",
+       "0 6",
+       "47 4",
+       "48 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 47 4"
+     },
+     {
+      "id": "dsa-b-q3-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əlaqəli siyahının (linked list) massivdən üstünlüyü nədir?",
+      "options": [
+       "ikili axtarış mümkündür",
+       "indekslə müraciət O(1)-dir",
+       "daha az yaddaş tutur",
+       "elementlər yaddaşda ardıcıl yerləşir",
+       "əvvələ element əlavə etmək O(1)-dir"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: əvvələ element əlavə etmək O(1)-dir"
+     },
+     {
+      "id": "dsa-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [22, 24, 34, 49, 38, 15, 42, 20]\nt = 20\nsteps = 0\nfound = -1\nfor i, x in enumerate(a):\n    steps += 1\n    if x == t:\n        found = i\n        break\nprint(found, steps)",
+      "lang": "python",
+      "options": [
+       "7 9",
+       "7 8",
+       "8 8",
+       "7 7",
+       "6 8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Xətti axtarış elementləri bir-bir yoxlayır; tapılmasa bütün massiv yoxlanır. Düzgün cavab: 7 8"
+     },
+     {
+      "id": "dsa-b-q3-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [48, 39, 36, 12, 27, 38, 34, 16]\nt = 39\nsteps = 0\nfound = -1\nfor i, x in enumerate(a):\n    steps += 1\n    if x == t:\n        found = i\n        break\nprint(found, steps)",
+      "lang": "python",
+      "answer": "1 2",
+      "explanation": "Xətti axtarış elementləri bir-bir yoxlayır; tapılmasa bütün massiv yoxlanır. Düzgün cavab: 1 2"
+     },
+     {
+      "id": "dsa-b-q3-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Brauzerdə «Geri» düyməsinin işləməsi üçün hansı strukturdan istifadə etmək təbiidir?",
+      "options": [
+       "hash cədvəl",
+       "yığın (stack)",
+       "qraf",
+       "ikili axtarış ağacı",
+       "növbə (queue)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: yığın (stack)"
+     },
+     {
+      "id": "dsa-b-q3-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [34, 11, 14, 7, 43, 32, 36, 38]\nt = 38\nsteps = 0\nfound = -1\nfor i, x in enumerate(a):\n    steps += 1\n    if x == t:\n        found = i\n        break\nprint(found, steps)",
+      "lang": "python",
+      "answer": "7 8",
+      "explanation": "Xətti axtarış elementləri bir-bir yoxlayır; tapılmasa bütün massiv yoxlanır. Düzgün cavab: 7 8"
+     },
+     {
+      "id": "dsa-b-q3-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «63» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = [9, 17, 14, 7, 12, 4]\ns = 0\nfor i in range(___):\n    s += a[i]\nprint(s)",
+      "lang": "python",
+      "options": [
+       "len(a) - 1",
+       "5",
+       "0",
+       "6",
+       "1, 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "dsa-b-q3-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [7, 17, 21, 37, 15, 42, 4, 38]\nt = 4\nsteps = 0\nfound = -1\nfor i, x in enumerate(a):\n    steps += 1\n    if x == t:\n        found = i\n        break\nprint(found, steps)",
+      "lang": "python",
+      "answer": "6 7",
+      "explanation": "Xətti axtarış elementləri bir-bir yoxlayır; tapılmasa bütün massiv yoxlanır. Düzgün cavab: 6 7"
+     },
+     {
+      "id": "dsa-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "stack = []\nstack.append(2)\nstack.append(3)\nstack.append(4)\nstack.append(5)\nstack.append(6)\nstack.append(7)\nprint(stack[-1], len(stack))",
+      "lang": "python",
+      "options": [
+       "7 5",
+       "8 6",
+       "7 6",
+       "7 7",
+       "6 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yığın (stack) LIFO prinsipi ilə işləyir: son daxil olan ilk çıxır. Düzgün cavab: 7 6"
+     },
+     {
+      "id": "dsa-b-q3-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [3, 15, 47, 48, 49, 58, 67, 72]\nt = 49\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "options": [
+       "2",
+       "1",
+       "3",
+       "5",
+       "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [4, 2, 1, 5, 5, 5, 2, 3, 2, 4]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "options": [
+       "2 4",
+       "3 3",
+       "1 3",
+       "2 3",
+       "2 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 2 3"
+     }
+    ],
+    [
+     {
+      "id": "dsa-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [1, 3, 1, 2, 3, 1, 5, 2, 5, 3]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "options": [
+       "2 3",
+       "0 3",
+       "1 3",
+       "1 2",
+       "1 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 1 3"
+     },
+     {
+      "id": "dsa-b-q4-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [5, 9, 15, 18, 28, 34, 39, 50, 60, 68, 74, 75, 79, 83, 84]\nt = 9\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "options": [
+       "3",
+       "1",
+       "4",
+       "2",
+       "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "from collections import deque\nq = deque()\nq.append(17)\nq.append(15)\nq.append(4)\nq.append(9)\nq.append(1)\nfor _ in range(1):\n    q.popleft()\nprint(q[0], len(q))",
+      "lang": "python",
+      "options": [
+       "16 4",
+       "17 4",
+       "15 4",
+       "15 5",
+       "14 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Növbə (queue) FIFO prinsipi ilə işləyir: ilk daxil olan ilk çıxır. Düzgün cavab: 15 4"
+     },
+     {
+      "id": "dsa-b-q4-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "stack = []\nstack.append(5)\nstack.append(6)\nstack.append(7)\nstack.append(8)\nstack.append(9)\nstack.append(10)\nstack.append(11)\nprint(stack[-1], len(stack))",
+      "lang": "python",
+      "options": [
+       "11 7",
+       "10 7",
+       "11 8",
+       "11 6",
+       "12 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yığın (stack) LIFO prinsipi ilə işləyir: son daxil olan ilk çıxır. Düzgün cavab: 11 7"
+     },
+     {
+      "id": "dsa-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [-7, 9, 2, -2, 38, 1, -1]\nbest = a[0]\nidx = 0\nfor i in range(1, len(a)):\n    if a[i] > best:\n        best = a[i]\n        idx = i\nprint(best, idx)",
+      "lang": "python",
+      "options": [
+       "39 4",
+       "-7 0",
+       "38 5",
+       "37 4",
+       "38 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 38 4"
+     },
+     {
+      "id": "dsa-b-q4-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «41» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = [12, 29, 11, 9, 18, 25]\ns = 0\nfor i in range(___):\n    s += a[i]\nprint(s)",
+      "lang": "python",
+      "options": [
+       "2",
+       "1, 2",
+       "1",
+       "len(a) - 1",
+       "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "dsa-b-q4-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "from collections import deque\nq = deque()\nq.append(15)\nq.append(16)\nq.append(2)\nq.append(5)\nq.append(6)\nfor _ in range(3):\n    q.popleft()\nprint(q[0], len(q))",
+      "lang": "python",
+      "answer": "5 2",
+      "explanation": "Növbə (queue) FIFO prinsipi ilə işləyir: ilk daxil olan ilk çıxır. Düzgün cavab: 5 2"
+     },
+     {
+      "id": "dsa-b-q4-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "from collections import deque\nq = deque()\nq.append(18)\nq.append(19)\nq.append(8)\nq.append(9)\nq.append(16)\nfor _ in range(2):\n    q.popleft()\nprint(q[0], len(q))",
+      "lang": "python",
+      "answer": "8 3",
+      "explanation": "Növbə (queue) FIFO prinsipi ilə işləyir: ilk daxil olan ilk çıxır. Düzgün cavab: 8 3"
+     },
+     {
+      "id": "dsa-b-q4-09",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "from collections import deque\nq = deque()\nq.append(10)\nq.append(18)\nq.append(17)\nq.append(5)\nq.append(14)\nfor _ in range(1):\n    q.popleft()\nprint(q[0], len(q))",
+      "lang": "python",
+      "answer": "18 4",
+      "explanation": "Növbə (queue) FIFO prinsipi ilə işləyir: ilk daxil olan ilk çıxır. Düzgün cavab: 18 4"
+     },
+     {
+      "id": "dsa-b-q4-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [40, 15, 1, 8, 46, 30, -15]\nbest = a[0]\nidx = 0\nfor i in range(1, len(a)):\n    if a[i] > best:\n        best = a[i]\n        idx = i\nprint(best, idx)",
+      "lang": "python",
+      "options": [
+       "47 4",
+       "46 5",
+       "46 4",
+       "-15 6",
+       "45 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 46 4"
+     },
+     {
+      "id": "dsa-b-q4-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [5, 1, 5, 4, 1, 3, 1, 3, 3, 4]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "options": [
+       "2 3",
+       "1 4",
+       "0 3",
+       "1 3",
+       "1 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 1 3"
+     },
+     {
+      "id": "dsa-b-q4-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Yığın (stack) hansı prinsiplə işləyir?",
+      "options": [
+       "təsadüfi",
+       "FIFO — ilk daxil olan ilk çıxır",
+       "prioritetə görə",
+       "LIFO — son daxil olan ilk çıxır",
+       "əlifba sırası ilə"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: LIFO — son daxil olan ilk çıxır"
+     },
+     {
+      "id": "dsa-b-q4-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [29, 17, 8, 32, 49, 46, 7, 27]\nt = 7\nsteps = 0\nfound = -1\nfor i, x in enumerate(a):\n    steps += 1\n    if x == t:\n        found = i\n        break\nprint(found, steps)",
+      "lang": "python",
+      "options": [
+       "7 7",
+       "6 6",
+       "6 8",
+       "6 7",
+       "5 7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Xətti axtarış elementləri bir-bir yoxlayır; tapılmasa bütün massiv yoxlanır. Düzgün cavab: 6 7"
+     },
+     {
+      "id": "dsa-b-q4-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [1, 2, 8, 10, 14, 19, 21, 29, 40, 51, 53, 69, 73, 80, 85]\nt = 85\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "options": [
+       "6",
+       "3",
+       "4",
+       "2",
+       "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Rekursiyada mütləq olmalı olan şərt necə adlanır?",
+      "options": [
+       "qlobal sayğac",
+       "istisna halı",
+       "başlanğıc dəyişən",
+       "dövr şərti",
+       "baza (dayanma) halı"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: baza (dayanma) halı"
+     },
+     {
+      "id": "dsa-b-q4-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "from collections import deque\nq = deque()\nq.append(5)\nq.append(13)\nq.append(4)\nq.append(14)\nq.append(9)\nfor _ in range(3):\n    q.popleft()\nprint(q[0], len(q))",
+      "lang": "python",
+      "answer": "14 2",
+      "explanation": "Növbə (queue) FIFO prinsipi ilə işləyir: ilk daxil olan ilk çıxır. Düzgün cavab: 14 2"
+     },
+     {
+      "id": "dsa-b-q4-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [37, 12, 7, 11, 32, 1, 41, 4]\nt = 32\nsteps = 0\nfound = -1\nfor i, x in enumerate(a):\n    steps += 1\n    if x == t:\n        found = i\n        break\nprint(found, steps)",
+      "lang": "python",
+      "options": [
+       "4 5",
+       "4 4",
+       "4 6",
+       "5 5",
+       "3 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Xətti axtarış elementləri bir-bir yoxlayır; tapılmasa bütün massiv yoxlanır. Düzgün cavab: 4 5"
+     },
+     {
+      "id": "dsa-b-q4-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "from collections import deque\nq = deque()\nq.append(18)\nq.append(16)\nq.append(10)\nq.append(11)\nq.append(12)\nfor _ in range(3):\n    q.popleft()\nprint(q[0], len(q))",
+      "lang": "python",
+      "answer": "11 2",
+      "explanation": "Növbə (queue) FIFO prinsipi ilə işləyir: ilk daxil olan ilk çıxır. Düzgün cavab: 11 2"
+     },
+     {
+      "id": "dsa-b-q4-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "stack = []\nstack.append(3)\nstack.append(4)\nstack.pop()\nstack.append(6)\nstack.pop()\nprint(stack[-1], len(stack))",
+      "lang": "python",
+      "options": [
+       "4 1",
+       "3 1",
+       "6 1",
+       "2 1",
+       "3 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yığın (stack) LIFO prinsipi ilə işləyir: son daxil olan ilk çıxır. Düzgün cavab: 3 1"
+     },
+     {
+      "id": "dsa-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [12, 15, 16, 13, 9, 18]\ni, j = 0, len(a) - 1\nwhile i < j:\n    a[i], a[j] = a[j], a[i]\n    i += 1\n    j -= 1\nprint(a[1], a[-2])",
+      "lang": "python",
+      "options": [
+       "9 16",
+       "9 14",
+       "10 15",
+       "9 15",
+       "8 15"
+      ],
+      "correctIndex": 3,
+      "explanation": "İki göstərici üsulu: uclardan mərkəzə doğru dəyişdirmə massivi tərsinə çevirir. Düzgün cavab: 9 15"
+     }
+    ],
+    [
+     {
+      "id": "dsa-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [1, 2, 4, 1, 4, 2, 4, 2, 2, 4]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "options": [
+       "1 4",
+       "2 3",
+       "2 4",
+       "2 5",
+       "3 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 2 4"
+     },
+     {
+      "id": "dsa-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Massivdə indekslə elementə müraciətin mürəkkəbliyi nədir?",
+      "options": [
+       "O(n)",
+       "O(n²)",
+       "O(log n)",
+       "O(1)",
+       "O(n log n)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: O(1)"
+     },
+     {
+      "id": "dsa-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "stack = []\nstack.append(5)\nstack.pop()\nstack.append(7)\nstack.pop()\nstack.append(9)\nstack.append(10)\nstack.pop()\nprint(stack[-1], len(stack))",
+      "lang": "python",
+      "options": [
+       "9 0",
+       "9 2",
+       "9 1",
+       "8 1",
+       "10 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yığın (stack) LIFO prinsipi ilə işləyir: son daxil olan ilk çıxır. Düzgün cavab: 9 1"
+     },
+     {
+      "id": "dsa-b-q5-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [11, 16, 20, 39, 43, 48, 61, 81, 94]\nt = 48\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "options": [
+       "4",
+       "3",
+       "1",
+       "2",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «45» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = [9, 11, 20, 5, 23, 10]\ns = 0\nfor i in range(___):\n    s += a[i]\nprint(s)",
+      "lang": "python",
+      "options": [
+       "5",
+       "len(a) - 1",
+       "4",
+       "1, 4",
+       "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-b-q5-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [5, 3, 3, 2, 5, 3, 1, 2, 5, 3]\ncnt = {}\nfor x in a:\n    cnt[x] = cnt.get(x, 0) + 1\nbest = max(cnt, key=lambda k: (cnt[k], -k))\nprint(best, cnt[best])",
+      "lang": "python",
+      "options": [
+       "3 5",
+       "4 4",
+       "3 4",
+       "3 3",
+       "2 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lüğət (hash cədvəl) ilə tezliklər bir keçiddə sayılır. Düzgün cavab: 3 4"
+     },
+     {
+      "id": "dsa-b-q5-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [20, 29, 26, 35, 7, 21, -10]\nbest = a[0]\nidx = 0\nfor i in range(1, len(a)):\n    if a[i] > best:\n        best = a[i]\n        idx = i\nprint(best, idx)",
+      "lang": "python",
+      "options": [
+       "35 3",
+       "34 3",
+       "-10 6",
+       "36 3",
+       "35 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 35 3"
+     },
+     {
+      "id": "dsa-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [-13, -14, 16, -19, -11, -20, 21]\nbest = a[0]\nidx = 0\nfor i in range(1, len(a)):\n    if a[i] > best:\n        best = a[i]\n        idx = i\nprint(best, idx)",
+      "lang": "python",
+      "options": [
+       "21 6",
+       "20 6",
+       "-20 5",
+       "21 7",
+       "22 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 21 6"
+     },
+     {
+      "id": "dsa-b-q5-09",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "stack = []\nstack.append(5)\nstack.append(6)\nstack.pop()\nstack.append(8)\nstack.pop()\nstack.append(10)\nstack.pop()\nprint(stack[-1], len(stack))",
+      "lang": "python",
+      "answer": "5 1",
+      "explanation": "Yığın (stack) LIFO prinsipi ilə işləyir: son daxil olan ilk çıxır. Düzgün cavab: 5 1"
+     },
+     {
+      "id": "dsa-b-q5-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [6, 10, 20, 45, 51, 65, 67, 68, 74, 78, 87, 99]\nt = 10\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "options": [
+       "6",
+       "2",
+       "3",
+       "5",
+       "4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-b-q5-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "stack = []\nstack.append(3)\nstack.append(4)\nstack.append(5)\nstack.pop()\nstack.append(7)\nstack.append(8)\nstack.append(9)\nprint(stack[-1], len(stack))",
+      "lang": "python",
+      "answer": "9 5",
+      "explanation": "Yığın (stack) LIFO prinsipi ilə işləyir: son daxil olan ilk çıxır. Düzgün cavab: 9 5"
+     },
+     {
+      "id": "dsa-b-q5-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «65» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "a = [6, 12, 25, 22, 1, 9]\ns = 0\nfor i in range(___):\n    s += a[i]\nprint(s)",
+      "lang": "python",
+      "options": [
+       "1, 4",
+       "4",
+       "5",
+       "3",
+       "len(a) - 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-b-q5-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [31, 17, 45, 32, 44, 9, 30, 46]\nt = 32\nsteps = 0\nfound = -1\nfor i, x in enumerate(a):\n    steps += 1\n    if x == t:\n        found = i\n        break\nprint(found, steps)",
+      "lang": "python",
+      "options": [
+       "3 3",
+       "3 4",
+       "3 5",
+       "4 4",
+       "2 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Xətti axtarış elementləri bir-bir yoxlayır; tapılmasa bütün massiv yoxlanır. Düzgün cavab: 3 4"
+     },
+     {
+      "id": "dsa-b-q5-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "stack = []\nstack.append(2)\nstack.append(3)\nstack.append(4)\nstack.pop()\nstack.pop()\nstack.pop()\nstack.append(8)\nprint(stack[-1], len(stack))",
+      "lang": "python",
+      "answer": "8 1",
+      "explanation": "Yığın (stack) LIFO prinsipi ilə işləyir: son daxil olan ilk çıxır. Düzgün cavab: 8 1"
+     },
+     {
+      "id": "dsa-b-q5-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "from collections import deque\nq = deque()\nq.append(8)\nq.append(16)\nq.append(12)\nq.append(10)\nq.append(15)\nfor _ in range(3):\n    q.popleft()\nprint(q[0], len(q))",
+      "lang": "python",
+      "options": [
+       "10 3",
+       "8 2",
+       "9 2",
+       "10 2",
+       "11 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Növbə (queue) FIFO prinsipi ilə işləyir: ilk daxil olan ilk çıxır. Düzgün cavab: 10 2"
+     },
+     {
+      "id": "dsa-b-q5-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "stack = []\nstack.append(5)\nstack.pop()\nstack.append(7)\nstack.pop()\nstack.append(9)\nprint(stack[-1], len(stack))",
+      "lang": "python",
+      "answer": "9 1",
+      "explanation": "Yığın (stack) LIFO prinsipi ilə işləyir: son daxil olan ilk çıxır. Düzgün cavab: 9 1"
+     },
+     {
+      "id": "dsa-b-q5-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Növbə (queue) hansı prinsiplə işləyir?",
+      "options": [
+       "FIFO — ilk daxil olan ilk çıxır",
+       "ən kiçik element birinci",
+       "LIFO — son daxil olan ilk çıxır",
+       "ən böyük element birinci",
+       "təsadüfi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: FIFO — ilk daxil olan ilk çıxır"
+     },
+     {
+      "id": "dsa-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "a = [17, 5, 14, 13, 6, 16]\ni, j = 0, len(a) - 1\nwhile i < j:\n    a[i], a[j] = a[j], a[i]\n    i += 1\n    j -= 1\nprint(a[1], a[-2])",
+      "lang": "python",
+      "options": [
+       "5 5",
+       "6 6",
+       "6 5",
+       "7 5",
+       "6 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "İki göstərici üsulu: uclardan mərkəzə doğru dəyişdirmə massivi tərsinə çevirir. Düzgün cavab: 6 5"
+     },
+     {
+      "id": "dsa-b-q5-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "stack = []\nstack.append(4)\nstack.append(5)\nstack.pop()\nstack.append(7)\nstack.pop()\nstack.append(9)\nprint(stack[-1], len(stack))",
+      "lang": "python",
+      "answer": "9 2",
+      "explanation": "Yığın (stack) LIFO prinsipi ilə işləyir: son daxil olan ilk çıxır. Düzgün cavab: 9 2"
+     },
+     {
+      "id": "dsa-b-q5-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "from collections import deque\nq = deque()\nq.append(19)\nq.append(1)\nq.append(5)\nq.append(7)\nq.append(10)\nfor _ in range(1):\n    q.popleft()\nprint(q[0], len(q))",
+      "lang": "python",
+      "options": [
+       "1 4",
+       "2 4",
+       "0 4",
+       "19 4",
+       "1 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Növbə (queue) FIFO prinsipi ilə işləyir: ilk daxil olan ilk çıxır. Düzgün cavab: 1 4"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "dsa-i-q1-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 11\ntable = [None] * m\nfor k in [25, 64, 97, 57, 17]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(17))",
+      "lang": "python",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "dsa-i-q1-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "calls = 0\n\ndef fib(n):\n    global calls\n    calls += 1\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\n\nprint(fib(6), calls)",
+      "lang": "python",
+      "answer": "8 25",
+      "explanation": "Sadə rekursiv Fibonaççi eyni alt məsələləri dəfələrlə hesablayır — çağırış sayı eksponensial artır. Düzgün cavab: 8 25"
+     },
+     {
+      "id": "dsa-i-q1-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qabarcıq (bubble) çeşidləməsinin 2 keçidindən sonra massiv necə olacaq? Proqram nə çap edir?",
+      "code": "a = [26, 3, 34, 29, 11, 40]\nn = len(a)\nfor p in range(2):\n    for j in range(n - 1 - p):\n        if a[j] > a[j + 1]:\n            a[j], a[j + 1] = a[j + 1], a[j]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[4, 26, 11, 29, 34, 40]",
+       "[3, 26, 11, 29, 34, 40]",
+       "[3, 26, 29, 11, 34, 40]",
+       "[34, 29, 26, 40, 11, 3]",
+       "[3, 11, 26, 29, 34, 40]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər keçiddən sonra hələ yerləşməmiş ən böyük element sona çıxır. Düzgün cavab: [3, 26, 11, 29, 34, 40]"
+     },
+     {
+      "id": "dsa-i-q1-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qabarcıq (bubble) çeşidləməsinin 3 keçidindən sonra massiv necə olacaq? Proqram nə çap edir?",
+      "code": "a = [26, 6, 42, 15, 2, 38]\nn = len(a)\nfor p in range(3):\n    for j in range(n - 1 - p):\n        if a[j] > a[j + 1]:\n            a[j], a[j + 1] = a[j + 1], a[j]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[6, 15, 2, 26, 38, 42]",
+       "[42, 26, 38, 15, 6, 2]",
+       "[2, 6, 15, 26, 38, 42]",
+       "[6, 2, 15, 26, 38, 42]",
+       "[7, 2, 15, 26, 38, 42]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər keçiddən sonra hələ yerləşməmiş ən böyük element sona çıxır. Düzgün cavab: [6, 2, 15, 26, 38, 42]"
+     },
+     {
+      "id": "dsa-i-q1-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ağac preorder (kök–sol–sağ) gəzildikdə hansı ardıcıllıq alınır?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef walk(n, out):\n    if n:\n        out.append(n.v)\n        walk(n.l, out)\n        walk(n.r, out)\n\nroot = None\nfor v in [39, 49, 38, 24, 2, 33, 48]:\n    root = insert(root, v)\nres = []\nwalk(root, res)\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[39, 38, 24, 2, 33, 49, 48]",
+       "[39, 49, 48, 38, 24, 33, 2]",
+       "[39, 39, 24, 2, 33, 49, 48]",
+       "[2, 24, 33, 38, 39, 48, 49]",
+       "[40, 38, 24, 2, 33, 49, 48]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: [39, 38, 24, 2, 33, 49, 48]"
+     },
+     {
+      "id": "dsa-i-q1-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Seçmə (selection) çeşidləməsinin 2 addımından sonra massiv necə olacaq?",
+      "code": "a = [29, 19, 15, 30, 14, 26]\nfor i in range(2):\n    m = i\n    for j in range(i + 1, len(a)):\n        if a[j] < a[m]:\n            m = j\n    a[i], a[m] = a[m], a[i]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[14, 15, 19, 30, 29, 26]",
+       "[14, 15, 20, 30, 29, 26]",
+       "[15, 15, 19, 30, 29, 26]",
+       "[30, 29, 15, 19, 14, 26]",
+       "[14, 16, 19, 30, 29, 26]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər addımda qalan hissənin ən kiçik elementi öz yerinə qoyulur. Düzgün cavab: [14, 15, 19, 30, 29, 26]"
+     },
+     {
+      "id": "dsa-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Alınan ikili axtarış ağacının hündürlüyü (kökdən ən uzaq yarpağa qədər düyün sayı) neçədir?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef height(n):\n    if n is None:\n        return 0\n    return 1 + max(height(n.l), height(n.r))\n\nroot = None\nfor v in [41, 48, 10, 28, 3, 18, 19]:\n    root = insert(root, v)\nprint(height(root))",
+      "lang": "python",
+      "options": [
+       "3",
+       "7",
+       "4",
+       "6",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-i-q1-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Seçmə (selection) çeşidləməsinin 2 addımından sonra massiv necə olacaq?",
+      "code": "a = [35, 6, 33, 42, 23, 11]\nfor i in range(2):\n    m = i\n    for j in range(i + 1, len(a)):\n        if a[j] < a[m]:\n            m = j\n    a[i], a[m] = a[m], a[i]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[42, 35, 33, 6, 23, 11]",
+       "[6, 11, 33, 42, 23, 35]",
+       "[7, 11, 33, 42, 23, 35]",
+       "[6, 11, 23, 42, 33, 35]",
+       "[6, 12, 33, 42, 23, 35]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər addımda qalan hissənin ən kiçik elementi öz yerinə qoyulur. Düzgün cavab: [6, 11, 33, 42, 23, 35]"
+     },
+     {
+      "id": "dsa-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 7\ntable = [None] * m\nfor k in [85, 77, 39, 40, 36]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(36))",
+      "lang": "python",
+      "options": [
+       "4",
+       "0",
+       "1",
+       "3",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "dsa-i-q1-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 7\ntable = [None] * m\nfor k in [79, 25, 67, 45, 24]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(24))",
+      "lang": "python",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "dsa-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Daxiletmə (insertion) çeşidləməsi i = 2 addımına qədər işlədikdən sonra massiv necə olacaq?",
+      "code": "a = [46, 43, 29, 36, 9, 24]\nfor i in range(1, 3):\n    key = a[i]\n    j = i - 1\n    while j >= 0 and a[j] > key:\n        a[j + 1] = a[j]\n        j -= 1\n    a[j + 1] = key\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[29, 43, 47, 36, 9, 24]",
+       "[29, 43, 46, 36, 9, 24]",
+       "[29, 44, 46, 36, 9, 24]",
+       "[29, 36, 43, 46, 9, 24]",
+       "[30, 43, 46, 36, 9, 24]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [29, 43, 46, 36, 9, 24]"
+     },
+     {
+      "id": "dsa-i-q1-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class N:\n    def __init__(self, v, nxt=None):\n        self.v, self.next = v, nxt\n\nhead = None\nhead = N(19, head)\nhead = N(8, head)\nhead = N(4, head)\nhead = N(1, head)\nhead = N(15, head)\nprev, cur = None, head\nwhile cur:\n    cur.next, prev, cur = prev, cur, cur.next\nhead = prev\nres = []\nwhile head:\n    res.append(head.v)\n    head = head.next\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[19, 8, 5, 1, 15]",
+       "[20, 8, 4, 1, 15]",
+       "[19, 9, 4, 1, 15]",
+       "[19, 8, 4, 1, 15]",
+       "[19, 8, 4, 2, 15]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər yeni düyün başa əlavə olunur (siyahı tərs qurulur), sonra siyahı tərsinə çevrilir. Düzgün cavab: [19, 8, 4, 1, 15]"
+     },
+     {
+      "id": "dsa-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Birləşdirmə (merge sort) çeşidləməsinin mürəkkəbliyi nədir?",
+      "options": [
+       "O(log n)",
+       "O(n²)",
+       "O(n)",
+       "O(n log n)",
+       "O(2ⁿ)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: O(n log n)"
+     },
+     {
+      "id": "dsa-i-q1-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class N:\n    def __init__(self, v, nxt=None):\n        self.v, self.next = v, nxt\n\nhead = None\nhead = N(1, head)\nhead = N(10, head)\nhead = N(14, head)\nhead = N(11, head)\nhead = N(12, head)\nprev, cur = None, head\nwhile cur:\n    cur.next, prev, cur = prev, cur, cur.next\nhead = prev\nres = []\nwhile head:\n    res.append(head.v)\n    head = head.next\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[1, 11, 14, 11, 12]",
+       "[2, 10, 14, 11, 12]",
+       "[1, 10, 15, 11, 12]",
+       "[1, 10, 14, 12, 12]",
+       "[1, 10, 14, 11, 12]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər yeni düyün başa əlavə olunur (siyahı tərs qurulur), sonra siyahı tərsinə çevrilir. Düzgün cavab: [1, 10, 14, 11, 12]"
+     },
+     {
+      "id": "dsa-i-q1-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Qrafda eninə axtarış (BFS) zamanı təpələr hansı ardıcıllıqla ziyarət olunur?",
+      "code": "from collections import deque\ng = {'A': ['B', 'C', 'F'], 'B': ['A'], 'C': ['A', 'D', 'E'], 'D': ['C'], 'E': ['C'], 'F': ['A']}\nseen = {'A'}\nq = deque(['A'])\norder = []\nwhile q:\n    u = q.popleft()\n    order.append(u)\n    for v in g[u]:\n        if v not in seen:\n            seen.add(v)\n            q.append(v)\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "ABCFDE",
+      "explanation": "Düzgün cavab: ABCFDE"
+     },
+     {
+      "id": "dsa-i-q1-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Daxiletmə (insertion) çeşidləməsi i = 2 addımına qədər işlədikdən sonra massiv necə olacaq?",
+      "code": "a = [41, 6, 40, 12, 34, 17]\nfor i in range(1, 3):\n    key = a[i]\n    j = i - 1\n    while j >= 0 and a[j] > key:\n        a[j + 1] = a[j]\n        j -= 1\n    a[j + 1] = key\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[6, 12, 40, 41, 34, 17]",
+       "[7, 40, 41, 12, 34, 17]",
+       "[6, 40, 42, 12, 34, 17]",
+       "[6, 41, 41, 12, 34, 17]",
+       "[6, 40, 41, 12, 34, 17]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: [6, 40, 41, 12, 34, 17]"
+     },
+     {
+      "id": "dsa-i-q1-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 7\ntable = [None] * m\nfor k in [10, 56, 97, 33, 40]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(40))",
+      "lang": "python",
+      "options": [
+       "2",
+       "1",
+       "0",
+       "-1",
+       "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "dsa-i-q1-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 7\ntable = [None] * m\nfor k in [32, 27, 78, 17, 82]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(82))",
+      "lang": "python",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Quicksort-un ən pis hal mürəkkəbliyi nədir?",
+      "options": [
+       "O(n³)",
+       "O(n)",
+       "O(log n)",
+       "O(n²)",
+       "O(n log n)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: O(n²)"
+     },
+     {
+      "id": "dsa-i-q1-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "calls = 0\n\ndef fib(n):\n    global calls\n    calls += 1\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\n\nprint(fib(7), calls)",
+      "lang": "python",
+      "options": [
+       "13 41",
+       "14 41",
+       "13 42",
+       "13 40",
+       "12 41"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sadə rekursiv Fibonaççi eyni alt məsələləri dəfələrlə hesablayır — çağırış sayı eksponensial artır. Düzgün cavab: 13 41"
+     }
+    ],
+    [
+     {
+      "id": "dsa-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Seçmə (selection) çeşidləməsinin 2 addımından sonra massiv necə olacaq?",
+      "code": "a = [33, 48, 14, 6, 1, 21]\nfor i in range(2):\n    m = i\n    for j in range(i + 1, len(a)):\n        if a[j] < a[m]:\n            m = j\n    a[i], a[m] = a[m], a[i]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[1, 6, 14, 48, 33, 21]",
+       "[1, 7, 14, 48, 33, 21]",
+       "[2, 6, 14, 48, 33, 21]",
+       "[1, 6, 15, 48, 33, 21]",
+       "[48, 33, 14, 6, 1, 21]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər addımda qalan hissənin ən kiçik elementi öz yerinə qoyulur. Düzgün cavab: [1, 6, 14, 48, 33, 21]"
+     },
+     {
+      "id": "dsa-i-q2-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "calls = 0\n\ndef fib(n):\n    global calls\n    calls += 1\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\n\nprint(fib(8), calls)",
+      "lang": "python",
+      "options": [
+       "20 67",
+       "22 67",
+       "21 67",
+       "21 68",
+       "21 66"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sadə rekursiv Fibonaççi eyni alt məsələləri dəfələrlə hesablayır — çağırış sayı eksponensial artır. Düzgün cavab: 21 67"
+     },
+     {
+      "id": "dsa-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Daxiletmə (insertion) çeşidləməsi i = 1 addımına qədər işlədikdən sonra massiv necə olacaq?",
+      "code": "a = [28, 27, 15, 43, 40, 47]\nfor i in range(1, 2):\n    key = a[i]\n    j = i - 1\n    while j >= 0 and a[j] > key:\n        a[j + 1] = a[j]\n        j -= 1\n    a[j + 1] = key\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[27, 28, 16, 43, 40, 47]",
+       "[28, 28, 15, 43, 40, 47]",
+       "[27, 28, 15, 43, 40, 47]",
+       "[15, 27, 28, 43, 40, 47]",
+       "[27, 29, 15, 43, 40, 47]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: [27, 28, 15, 43, 40, 47]"
+     },
+     {
+      "id": "dsa-i-q2-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İkili axtarış ağacının (BST) inorder gəzintisi nəyi verir?",
+      "options": [
+       "elementləri azalan sırada",
+       "yalnız yarpaqları",
+       "kökü və yarpaqları",
+       "elementləri əlavə olunma sırasında",
+       "elementləri artan sırada"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: elementləri artan sırada"
+     },
+     {
+      "id": "dsa-i-q2-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Alınan ikili axtarış ağacının hündürlüyü (kökdən ən uzaq yarpağa qədər düyün sayı) neçədir?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef height(n):\n    if n is None:\n        return 0\n    return 1 + max(height(n.l), height(n.r))\n\nroot = None\nfor v in [56, 54, 35, 43, 33, 45, 17]:\n    root = insert(root, v)\nprint(height(root))",
+      "lang": "python",
+      "options": [
+       "4",
+       "6",
+       "3",
+       "7",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-i-q2-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Daxiletmə (insertion) çeşidləməsi i = 3 addımına qədər işlədikdən sonra massiv necə olacaq?",
+      "code": "a = [40, 11, 20, 3, 16, 24]\nfor i in range(1, 4):\n    key = a[i]\n    j = i - 1\n    while j >= 0 and a[j] > key:\n        a[j + 1] = a[j]\n        j -= 1\n    a[j + 1] = key\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[3, 11, 16, 20, 40, 24]",
+       "[3, 11, 20, 40, 16, 24]",
+       "[3, 12, 20, 40, 16, 24]",
+       "[4, 11, 20, 40, 16, 24]",
+       "[3, 11, 21, 40, 16, 24]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [3, 11, 20, 40, 16, 24]"
+     },
+     {
+      "id": "dsa-i-q2-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Seçmə (selection) çeşidləməsinin 2 addımından sonra massiv necə olacaq?",
+      "code": "a = [30, 44, 31, 47, 15, 2]\nfor i in range(2):\n    m = i\n    for j in range(i + 1, len(a)):\n        if a[j] < a[m]:\n            m = j\n    a[i], a[m] = a[m], a[i]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[2, 15, 31, 47, 44, 30]",
+       "[2, 15, 30, 47, 44, 31]",
+       "[2, 16, 31, 47, 44, 30]",
+       "[47, 44, 31, 30, 15, 2]",
+       "[3, 15, 31, 47, 44, 30]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər addımda qalan hissənin ən kiçik elementi öz yerinə qoyulur. Düzgün cavab: [2, 15, 31, 47, 44, 30]"
+     },
+     {
+      "id": "dsa-i-q2-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Qrafda eninə axtarış (BFS) zamanı təpələr hansı ardıcıllıqla ziyarət olunur?",
+      "code": "from collections import deque\ng = {'A': ['B', 'C', 'G'], 'B': ['A', 'D', 'E'], 'C': ['A', 'F'], 'D': ['B', 'E'], 'E': ['B', 'D'], 'F': ['C'], 'G': ['A']}\nseen = {'D'}\nq = deque(['D'])\norder = []\nwhile q:\n    u = q.popleft()\n    order.append(u)\n    for v in g[u]:\n        if v not in seen:\n            seen.add(v)\n            q.append(v)\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "DBEACGF",
+      "explanation": "Düzgün cavab: DBEACGF"
+     },
+     {
+      "id": "dsa-i-q2-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Qrafda eninə axtarış (BFS) zamanı təpələr hansı ardıcıllıqla ziyarət olunur?",
+      "code": "from collections import deque\ng = {'A': ['B', 'C', 'D', 'E'], 'B': ['A', 'D'], 'C': ['A', 'F'], 'D': ['A', 'B', 'G'], 'E': ['A'], 'F': ['C'], 'G': ['D']}\nseen = {'G'}\nq = deque(['G'])\norder = []\nwhile q:\n    u = q.popleft()\n    order.append(u)\n    for v in g[u]:\n        if v not in seen:\n            seen.add(v)\n            q.append(v)\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "GDABCEF",
+      "explanation": "Düzgün cavab: GDABCEF"
+     },
+     {
+      "id": "dsa-i-q2-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Qrafda eninə axtarış (BFS) zamanı təpələr hansı ardıcıllıqla ziyarət olunur?",
+      "code": "from collections import deque\ng = {'A': ['B', 'C'], 'B': ['A', 'D', 'E'], 'C': ['A', 'F'], 'D': ['B', 'F'], 'E': ['B'], 'F': ['C', 'D']}\nseen = {'F'}\nq = deque(['F'])\norder = []\nwhile q:\n    u = q.popleft()\n    order.append(u)\n    for v in g[u]:\n        if v not in seen:\n            seen.add(v)\n            q.append(v)\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "FCDABE",
+      "explanation": "Düzgün cavab: FCDABE"
+     },
+     {
+      "id": "dsa-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class N:\n    def __init__(self, v, nxt=None):\n        self.v, self.next = v, nxt\n\nhead = None\nhead = N(2, head)\nhead = N(15, head)\nhead = N(13, head)\nhead = N(16, head)\nhead = N(6, head)\nprev, cur = None, head\nwhile cur:\n    cur.next, prev, cur = prev, cur, cur.next\nhead = prev\nres = []\nwhile head:\n    res.append(head.v)\n    head = head.next\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[2, 15, 14, 16, 6]",
+       "[2, 15, 13, 16, 6]",
+       "[2, 16, 13, 16, 6]",
+       "[3, 15, 13, 16, 6]",
+       "[2, 15, 13, 17, 6]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər yeni düyün başa əlavə olunur (siyahı tərs qurulur), sonra siyahı tərsinə çevrilir. Düzgün cavab: [2, 15, 13, 16, 6]"
+     },
+     {
+      "id": "dsa-i-q2-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class N:\n    def __init__(self, v, nxt=None):\n        self.v, self.next = v, nxt\n\nhead = None\nhead = N(1, head)\nhead = N(12, head)\nhead = N(6, head)\nhead = N(13, head)\nhead = N(8, head)\nprev, cur = None, head\nwhile cur:\n    cur.next, prev, cur = prev, cur, cur.next\nhead = prev\nres = []\nwhile head:\n    res.append(head.v)\n    head = head.next\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[1, 13, 6, 13, 8]",
+       "[1, 12, 7, 13, 8]",
+       "[1, 12, 6, 14, 8]",
+       "[2, 12, 6, 13, 8]",
+       "[1, 12, 6, 13, 8]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər yeni düyün başa əlavə olunur (siyahı tərs qurulur), sonra siyahı tərsinə çevrilir. Düzgün cavab: [1, 12, 6, 13, 8]"
+     },
+     {
+      "id": "dsa-i-q2-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [21, 23, 58, 75, 83, 84, 86, 92]\nt = 23\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "answer": "2",
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 2"
+     },
+     {
+      "id": "dsa-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 11\ntable = [None] * m\nfor k in [38, 72, 22, 67, 37]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(37))",
+      "lang": "python",
+      "options": [
+       "5",
+       "2",
+       "6",
+       "3",
+       "4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-i-q2-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 7\ntable = [None] * m\nfor k in [33, 95, 20, 90, 55]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(55))",
+      "lang": "python",
+      "options": [
+       "2",
+       "-1",
+       "0",
+       "3",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "dsa-i-q2-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ağac postorder (sol–sağ–kök) gəzildikdə hansı ardıcıllıq alınır?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef walk(n, out):\n    if n:\n        walk(n.l, out)\n        walk(n.r, out)\n        out.append(n.v)\n\nroot = None\nfor v in [18, 46, 28, 26, 6, 12, 39]:\n    root = insert(root, v)\nres = []\nwalk(root, res)\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[12, 6, 26, 39, 28, 46, 18]",
+       "[13, 6, 26, 39, 28, 46, 18]",
+       "[12, 7, 26, 39, 28, 46, 18]",
+       "[39, 26, 28, 46, 12, 6, 18]",
+       "[46, 39, 28, 26, 18, 12, 6]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: [12, 6, 26, 39, 28, 46, 18]"
+     },
+     {
+      "id": "dsa-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qabarcıq (bubble) çeşidləməsinin 3 keçidindən sonra massiv necə olacaq? Proqram nə çap edir?",
+      "code": "a = [41, 4, 34, 45, 9, 31]\nn = len(a)\nfor p in range(3):\n    for j in range(n - 1 - p):\n        if a[j] > a[j + 1]:\n            a[j], a[j + 1] = a[j + 1], a[j]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[4, 34, 9, 31, 41, 45]",
+       "[4, 9, 31, 34, 41, 45]",
+       "[45, 41, 34, 31, 9, 4]",
+       "[5, 9, 31, 34, 41, 45]",
+       "[4, 10, 31, 34, 41, 45]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər keçiddən sonra hələ yerləşməmiş ən böyük element sona çıxır. Düzgün cavab: [4, 9, 31, 34, 41, 45]"
+     },
+     {
+      "id": "dsa-i-q2-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Qrafda eninə axtarış (BFS) zamanı təpələr hansı ardıcıllıqla ziyarət olunur?",
+      "code": "from collections import deque\ng = {'A': ['B', 'F'], 'B': ['A', 'C', 'D', 'E'], 'C': ['B', 'D'], 'D': ['B', 'C'], 'E': ['B'], 'F': ['A']}\nseen = {'C'}\nq = deque(['C'])\norder = []\nwhile q:\n    u = q.popleft()\n    order.append(u)\n    for v in g[u]:\n        if v not in seen:\n            seen.add(v)\n            q.append(v)\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "CBDAEF",
+      "explanation": "Düzgün cavab: CBDAEF"
+     },
+     {
+      "id": "dsa-i-q2-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qabarcıq (bubble) çeşidləməsinin 3 keçidindən sonra massiv necə olacaq? Proqram nə çap edir?",
+      "code": "a = [38, 16, 2, 42, 10, 41]\nn = len(a)\nfor p in range(3):\n    for j in range(n - 1 - p):\n        if a[j] > a[j + 1]:\n            a[j], a[j + 1] = a[j + 1], a[j]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[3, 10, 16, 38, 41, 42]",
+       "[42, 38, 41, 16, 10, 2]",
+       "[2, 11, 16, 38, 41, 42]",
+       "[2, 10, 16, 38, 41, 42]",
+       "[2, 16, 10, 38, 41, 42]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər keçiddən sonra hələ yerləşməmiş ən böyük element sona çıxır. Düzgün cavab: [2, 10, 16, 38, 41, 42]"
+     },
+     {
+      "id": "dsa-i-q2-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Çəkisiz qrafda iki təpə arasında ən qısa yolu (kənar sayına görə) hansı alqoritm tapır?",
+      "options": [
+       "Binary search",
+       "BFS",
+       "Bubble sort",
+       "DFS",
+       "Kruskal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: BFS"
+     }
+    ],
+    [
+     {
+      "id": "dsa-i-q3-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "calls = 0\n\ndef fib(n):\n    global calls\n    calls += 1\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\n\nprint(fib(5), calls)",
+      "lang": "python",
+      "options": [
+       "6 15",
+       "5 15",
+       "4 15",
+       "5 14",
+       "5 16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sadə rekursiv Fibonaççi eyni alt məsələləri dəfələrlə hesablayır — çağırış sayı eksponensial artır. Düzgün cavab: 5 15"
+     },
+     {
+      "id": "dsa-i-q3-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Daxiletmə (insertion) çeşidləməsi i = 3 addımına qədər işlədikdən sonra massiv necə olacaq?",
+      "code": "a = [3, 49, 5, 16, 25, 40]\nfor i in range(1, 4):\n    key = a[i]\n    j = i - 1\n    while j >= 0 and a[j] > key:\n        a[j + 1] = a[j]\n        j -= 1\n    a[j + 1] = key\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[3, 6, 16, 49, 25, 40]",
+       "[3, 5, 16, 25, 49, 40]",
+       "[3, 5, 16, 49, 25, 40]",
+       "[3, 5, 17, 49, 25, 40]",
+       "[4, 5, 16, 49, 25, 40]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: [3, 5, 16, 49, 25, 40]"
+     },
+     {
+      "id": "dsa-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qabarcıq (bubble) çeşidləməsinin 3 keçidindən sonra massiv necə olacaq? Proqram nə çap edir?",
+      "code": "a = [37, 31, 41, 14, 17, 33]\nn = len(a)\nfor p in range(3):\n    for j in range(n - 1 - p):\n        if a[j] > a[j + 1]:\n            a[j], a[j + 1] = a[j + 1], a[j]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[41, 37, 33, 31, 17, 14]",
+       "[14, 18, 31, 33, 37, 41]",
+       "[14, 17, 31, 33, 37, 41]",
+       "[15, 17, 31, 33, 37, 41]",
+       "[31, 14, 17, 33, 37, 41]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər keçiddən sonra hələ yerləşməmiş ən böyük element sona çıxır. Düzgün cavab: [14, 17, 31, 33, 37, 41]"
+     },
+     {
+      "id": "dsa-i-q3-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Seçmə (selection) çeşidləməsinin 1 addımından sonra massiv necə olacaq?",
+      "code": "a = [26, 28, 23, 6, 1, 45]\nfor i in range(1):\n    m = i\n    for j in range(i + 1, len(a)):\n        if a[j] < a[m]:\n            m = j\n    a[i], a[m] = a[m], a[i]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[1, 28, 23, 6, 26, 45]",
+       "[1, 29, 23, 6, 26, 45]",
+       "[2, 28, 23, 6, 26, 45]",
+       "[45, 28, 23, 6, 1, 26]",
+       "[1, 6, 23, 28, 26, 45]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər addımda qalan hissənin ən kiçik elementi öz yerinə qoyulur. Düzgün cavab: [1, 28, 23, 6, 26, 45]"
+     },
+     {
+      "id": "dsa-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 7\ntable = [None] * m\nfor k in [44, 73, 19, 71, 25]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(25))",
+      "lang": "python",
+      "options": [
+       "5",
+       "4",
+       "6",
+       "3",
+       "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-i-q3-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qabarcıq (bubble) çeşidləməsinin 1 keçidindən sonra massiv necə olacaq? Proqram nə çap edir?",
+      "code": "a = [30, 16, 25, 3, 26, 33]\nn = len(a)\nfor p in range(1):\n    for j in range(n - 1 - p):\n        if a[j] > a[j + 1]:\n            a[j], a[j + 1] = a[j + 1], a[j]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[16, 3, 25, 26, 30, 33]",
+       "[16, 26, 3, 26, 30, 33]",
+       "[30, 25, 16, 26, 33, 3]",
+       "[16, 25, 3, 26, 30, 33]",
+       "[17, 25, 3, 26, 30, 33]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər keçiddən sonra hələ yerləşməmiş ən böyük element sona çıxır. Düzgün cavab: [16, 25, 3, 26, 30, 33]"
+     },
+     {
+      "id": "dsa-i-q3-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qrafı qonşuluq siyahısı ilə saxlamağın yaddaş tələbi nədir?",
+      "options": [
+       "O(V²)",
+       "O(V + E)",
+       "O(1)",
+       "O(E²)",
+       "O(V·E)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: O(V + E)"
+     },
+     {
+      "id": "dsa-i-q3-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [13, 34, 39, 40, 57, 81, 82, 86, 92]\nt = 40\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-i-q3-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class N:\n    def __init__(self, v, nxt=None):\n        self.v, self.next = v, nxt\n\nhead = None\nhead = N(7, head)\nhead = N(17, head)\nhead = N(11, head)\nhead = N(19, head)\nhead = N(5, head)\nprev, cur = None, head\nwhile cur:\n    cur.next, prev, cur = prev, cur, cur.next\nhead = prev\nres = []\nwhile head:\n    res.append(head.v)\n    head = head.next\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[7, 17, 11, 20, 5]",
+       "[7, 18, 11, 19, 5]",
+       "[7, 17, 11, 19, 5]",
+       "[8, 17, 11, 19, 5]",
+       "[7, 17, 12, 19, 5]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər yeni düyün başa əlavə olunur (siyahı tərs qurulur), sonra siyahı tərsinə çevrilir. Düzgün cavab: [7, 17, 11, 19, 5]"
+     },
+     {
+      "id": "dsa-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Daxiletmə (insertion) çeşidləməsi i = 1 addımına qədər işlədikdən sonra massiv necə olacaq?",
+      "code": "a = [16, 38, 11, 17, 41, 24]\nfor i in range(1, 2):\n    key = a[i]\n    j = i - 1\n    while j >= 0 and a[j] > key:\n        a[j + 1] = a[j]\n        j -= 1\n    a[j + 1] = key\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[16, 38, 12, 17, 41, 24]",
+       "[17, 38, 11, 17, 41, 24]",
+       "[16, 39, 11, 17, 41, 24]",
+       "[11, 16, 38, 17, 41, 24]",
+       "[16, 38, 11, 17, 41, 24]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: [16, 38, 11, 17, 41, 24]"
+     },
+     {
+      "id": "dsa-i-q3-11",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Alınan ikili axtarış ağacının hündürlüyü (kökdən ən uzaq yarpağa qədər düyün sayı) neçədir?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef height(n):\n    if n is None:\n        return 0\n    return 1 + max(height(n.l), height(n.r))\n\nroot = None\nfor v in [56, 2, 49, 28, 24, 40, 34]:\n    root = insert(root, v)\nprint(height(root))",
+      "lang": "python",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "dsa-i-q3-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [1, 3, 8, 10, 15, 24, 35, 47, 56, 84, 86]\nt = 3\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-i-q3-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [1, 3, 7, 14, 27, 30, 41, 52, 65, 71, 76, 87, 88, 89, 93]\nt = 7\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-i-q3-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Alınan ikili axtarış ağacının hündürlüyü (kökdən ən uzaq yarpağa qədər düyün sayı) neçədir?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef height(n):\n    if n is None:\n        return 0\n    return 1 + max(height(n.l), height(n.r))\n\nroot = None\nfor v in [32, 12, 7, 43, 55, 34, 40]:\n    root = insert(root, v)\nprint(height(root))",
+      "lang": "python",
+      "options": [
+       "6",
+       "3",
+       "5",
+       "7",
+       "4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class N:\n    def __init__(self, v, nxt=None):\n        self.v, self.next = v, nxt\n\nhead = None\nhead = N(18, head)\nhead = N(10, head)\nhead = N(13, head)\nhead = N(19, head)\nhead = N(6, head)\nprev, cur = None, head\nwhile cur:\n    cur.next, prev, cur = prev, cur, cur.next\nhead = prev\nres = []\nwhile head:\n    res.append(head.v)\n    head = head.next\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[18, 10, 14, 19, 6]",
+       "[18, 10, 13, 20, 6]",
+       "[18, 10, 13, 19, 6]",
+       "[19, 10, 13, 19, 6]",
+       "[18, 11, 13, 19, 6]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər yeni düyün başa əlavə olunur (siyahı tərs qurulur), sonra siyahı tərsinə çevrilir. Düzgün cavab: [18, 10, 13, 19, 6]"
+     },
+     {
+      "id": "dsa-i-q3-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Bu ikili axtarış neçə addımda (dövrün neçə iterasiyasında) bitir? Proqram nə çap edir?",
+      "code": "a = [13, 17, 18, 22, 39, 43, 54, 55, 58, 72, 76, 79, 85, 94, 98]\nt = 54\nlo, hi, steps = 0, len(a) - 1, 0\nwhile lo <= hi:\n    steps += 1\n    mid = (lo + hi) // 2\n    if a[mid] == t:\n        break\n    elif a[mid] < t:\n        lo = mid + 1\n    else:\n        hi = mid - 1\nprint(steps)",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Hər addımda axtarış sahəsi təxminən yarıya enir. Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-i-q3-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Seçmə (selection) çeşidləməsinin 3 addımından sonra massiv necə olacaq?",
+      "code": "a = [5, 31, 14, 22, 32, 10]\nfor i in range(3):\n    m = i\n    for j in range(i + 1, len(a)):\n        if a[j] < a[m]:\n            m = j\n    a[i], a[m] = a[m], a[i]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[32, 31, 22, 14, 5, 10]",
+       "[5, 10, 14, 22, 32, 31]",
+       "[5, 11, 14, 22, 32, 31]",
+       "[6, 10, 14, 22, 32, 31]",
+       "[5, 10, 15, 22, 32, 31]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər addımda qalan hissənin ən kiçik elementi öz yerinə qoyulur. Düzgün cavab: [5, 10, 14, 22, 32, 31]"
+     },
+     {
+      "id": "dsa-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sabit (stable) çeşidləmə nə deməkdir?",
+      "options": [
+       "massiv dəyişdirilmir",
+       "alqoritm həmişə O(n log n)-dir",
+       "bərabər açarlı elementlərin ilkin nisbi sırası saxlanılır",
+       "əlavə yaddaş istifadə olunmur",
+       "təkrarlar silinir"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: bərabər açarlı elementlərin ilkin nisbi sırası saxlanılır"
+     },
+     {
+      "id": "dsa-i-q3-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ağac preorder (kök–sol–sağ) gəzildikdə hansı ardıcıllıq alınır?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef walk(n, out):\n    if n:\n        out.append(n.v)\n        walk(n.l, out)\n        walk(n.r, out)\n\nroot = None\nfor v in [5, 21, 32, 30, 11, 44, 10]:\n    root = insert(root, v)\nres = []\nwalk(root, res)\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[5, 10, 11, 21, 30, 32, 44]",
+       "[5, 21, 32, 44, 30, 11, 10]",
+       "[5, 21, 11, 10, 32, 30, 44]",
+       "[5, 22, 11, 10, 32, 30, 44]",
+       "[6, 21, 11, 10, 32, 30, 44]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: [5, 21, 11, 10, 32, 30, 44]"
+     },
+     {
+      "id": "dsa-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 11\ntable = [None] * m\nfor k in [41, 60, 28, 91, 93]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(93))",
+      "lang": "python",
+      "options": [
+       "6",
+       "7",
+       "5",
+       "8",
+       "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 7"
+     }
+    ],
+    [
+     {
+      "id": "dsa-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Seçmə (selection) çeşidləməsinin 2 addımından sonra massiv necə olacaq?",
+      "code": "a = [16, 4, 7, 24, 26, 1]\nfor i in range(2):\n    m = i\n    for j in range(i + 1, len(a)):\n        if a[j] < a[m]:\n            m = j\n    a[i], a[m] = a[m], a[i]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[1, 4, 7, 24, 26, 16]",
+       "[1, 4, 8, 24, 26, 16]",
+       "[1, 5, 7, 24, 26, 16]",
+       "[26, 24, 7, 4, 16, 1]",
+       "[2, 4, 7, 24, 26, 16]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər addımda qalan hissənin ən kiçik elementi öz yerinə qoyulur. Düzgün cavab: [1, 4, 7, 24, 26, 16]"
+     },
+     {
+      "id": "dsa-i-q4-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 7\ntable = [None] * m\nfor k in [79, 54, 78, 51, 48]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(48))",
+      "lang": "python",
+      "options": [
+       "4",
+       "5",
+       "6",
+       "7",
+       "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "dsa-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Seçmə (selection) çeşidləməsinin 2 addımından sonra massiv necə olacaq?",
+      "code": "a = [9, 43, 41, 14, 27, 22]\nfor i in range(2):\n    m = i\n    for j in range(i + 1, len(a)):\n        if a[j] < a[m]:\n            m = j\n    a[i], a[m] = a[m], a[i]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[10, 14, 41, 43, 27, 22]",
+       "[9, 15, 41, 43, 27, 22]",
+       "[9, 14, 41, 43, 27, 22]",
+       "[43, 41, 9, 14, 27, 22]",
+       "[9, 14, 22, 43, 27, 41]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər addımda qalan hissənin ən kiçik elementi öz yerinə qoyulur. Düzgün cavab: [9, 14, 41, 43, 27, 22]"
+     },
+     {
+      "id": "dsa-i-q4-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Qrafda dərinə axtarış (DFS) zamanı təpələr hansı ardıcıllıqla ziyarət olunur?",
+      "code": "g = {'A': ['B', 'D'], 'B': ['A', 'C'], 'C': ['B'], 'D': ['A', 'E', 'F'], 'E': ['D'], 'F': ['D']}\nseen = set()\norder = []\n\ndef dfs(u):\n    seen.add(u)\n    order.append(u)\n    for v in g[u]:\n        if v not in seen:\n            dfs(v)\n\ndfs('C')\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "CBADEF",
+      "explanation": "Düzgün cavab: CBADEF"
+     },
+     {
+      "id": "dsa-i-q4-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Alınan ikili axtarış ağacının hündürlüyü (kökdən ən uzaq yarpağa qədər düyün sayı) neçədir?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef height(n):\n    if n is None:\n        return 0\n    return 1 + max(height(n.l), height(n.r))\n\nroot = None\nfor v in [34, 19, 32, 26, 18, 52, 23]:\n    root = insert(root, v)\nprint(height(root))",
+      "lang": "python",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ağac postorder (sol–sağ–kök) gəzildikdə hansı ardıcıllıq alınır?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef walk(n, out):\n    if n:\n        walk(n.l, out)\n        walk(n.r, out)\n        out.append(n.v)\n\nroot = None\nfor v in [22, 21, 28, 11, 53, 50, 54]:\n    root = insert(root, v)\nres = []\nwalk(root, res)\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[54, 53, 50, 28, 22, 21, 11]",
+       "[54, 50, 53, 28, 11, 21, 22]",
+       "[12, 21, 50, 54, 53, 28, 22]",
+       "[11, 22, 50, 54, 53, 28, 22]",
+       "[11, 21, 50, 54, 53, 28, 22]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: [11, 21, 50, 54, 53, 28, 22]"
+     },
+     {
+      "id": "dsa-i-q4-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Tarazlanmış ikili axtarış ağacında axtarışın mürəkkəbliyi nədir?",
+      "options": [
+       "O(n²)",
+       "O(n)",
+       "O(log n)",
+       "O(√n)",
+       "O(1)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: O(log n)"
+     },
+     {
+      "id": "dsa-i-q4-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ağac postorder (sol–sağ–kök) gəzildikdə hansı ardıcıllıq alınır?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef walk(n, out):\n    if n:\n        walk(n.l, out)\n        walk(n.r, out)\n        out.append(n.v)\n\nroot = None\nfor v in [47, 20, 57, 32, 48, 16, 55]:\n    root = insert(root, v)\nres = []\nwalk(root, res)\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[17, 32, 20, 55, 48, 57, 47]",
+       "[16, 32, 20, 55, 48, 57, 47]",
+       "[16, 33, 20, 55, 48, 57, 47]",
+       "[55, 48, 57, 32, 16, 20, 47]",
+       "[57, 55, 48, 47, 32, 20, 16]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [16, 32, 20, 55, 48, 57, 47]"
+     },
+     {
+      "id": "dsa-i-q4-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qabarcıq çeşidləməsinin ən pis hal mürəkkəbliyi nədir?",
+      "options": [
+       "O(n)",
+       "O(1)",
+       "O(n log n)",
+       "O(n²)",
+       "O(log n)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: O(n²)"
+     },
+     {
+      "id": "dsa-i-q4-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Alınan ikili axtarış ağacının hündürlüyü (kökdən ən uzaq yarpağa qədər düyün sayı) neçədir?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef height(n):\n    if n is None:\n        return 0\n    return 1 + max(height(n.l), height(n.r))\n\nroot = None\nfor v in [49, 34, 41, 47, 4, 46, 14]:\n    root = insert(root, v)\nprint(height(root))",
+      "lang": "python",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Daxiletmə (insertion) çeşidləməsi i = 1 addımına qədər işlədikdən sonra massiv necə olacaq?",
+      "code": "a = [15, 18, 40, 25, 22, 12]\nfor i in range(1, 2):\n    key = a[i]\n    j = i - 1\n    while j >= 0 and a[j] > key:\n        a[j + 1] = a[j]\n        j -= 1\n    a[j + 1] = key\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[15, 19, 40, 25, 22, 12]",
+       "[16, 18, 40, 25, 22, 12]",
+       "[15, 18, 40, 26, 22, 12]",
+       "[15, 18, 40, 25, 22, 12]",
+       "[15, 18, 41, 25, 22, 12]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: [15, 18, 40, 25, 22, 12]"
+     },
+     {
+      "id": "dsa-i-q4-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class N:\n    def __init__(self, v, nxt=None):\n        self.v, self.next = v, nxt\n\nhead = None\nhead = N(12, head)\nhead = N(14, head)\nhead = N(11, head)\nhead = N(15, head)\nhead = N(1, head)\nprev, cur = None, head\nwhile cur:\n    cur.next, prev, cur = prev, cur, cur.next\nhead = prev\nres = []\nwhile head:\n    res.append(head.v)\n    head = head.next\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[12, 14, 12, 15, 1]",
+       "[12, 14, 11, 16, 1]",
+       "[12, 15, 11, 15, 1]",
+       "[12, 14, 11, 15, 1]",
+       "[13, 14, 11, 15, 1]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər yeni düyün başa əlavə olunur (siyahı tərs qurulur), sonra siyahı tərsinə çevrilir. Düzgün cavab: [12, 14, 11, 15, 1]"
+     },
+     {
+      "id": "dsa-i-q4-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class N:\n    def __init__(self, v, nxt=None):\n        self.v, self.next = v, nxt\n\nhead = None\nhead = N(13, head)\nhead = N(6, head)\nhead = N(3, head)\nhead = N(19, head)\nhead = N(2, head)\nprev, cur = None, head\nwhile cur:\n    cur.next, prev, cur = prev, cur, cur.next\nhead = prev\nres = []\nwhile head:\n    res.append(head.v)\n    head = head.next\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[13, 6, 3, 19, 2]",
+       "[14, 6, 3, 19, 2]",
+       "[13, 6, 4, 19, 2]",
+       "[13, 7, 3, 19, 2]",
+       "[13, 6, 3, 20, 2]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər yeni düyün başa əlavə olunur (siyahı tərs qurulur), sonra siyahı tərsinə çevrilir. Düzgün cavab: [13, 6, 3, 19, 2]"
+     },
+     {
+      "id": "dsa-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 7\ntable = [None] * m\nfor k in [72, 67, 68, 11, 92]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(92))",
+      "lang": "python",
+      "options": [
+       "2",
+       "1",
+       "0",
+       "3",
+       "-1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "dsa-i-q4-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Alınan ikili axtarış ağacının hündürlüyü (kökdən ən uzaq yarpağa qədər düyün sayı) neçədir?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef height(n):\n    if n is None:\n        return 0\n    return 1 + max(height(n.l), height(n.r))\n\nroot = None\nfor v in [51, 2, 6, 42, 36, 58, 18]:\n    root = insert(root, v)\nprint(height(root))",
+      "lang": "python",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "dsa-i-q4-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Alınan ikili axtarış ağacının hündürlüyü (kökdən ən uzaq yarpağa qədər düyün sayı) neçədir?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef height(n):\n    if n is None:\n        return 0\n    return 1 + max(height(n.l), height(n.r))\n\nroot = None\nfor v in [28, 40, 44, 19, 23, 42, 57]:\n    root = insert(root, v)\nprint(height(root))",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-i-q4-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qabarcıq (bubble) çeşidləməsinin 3 keçidindən sonra massiv necə olacaq? Proqram nə çap edir?",
+      "code": "a = [16, 22, 7, 20, 4, 42]\nn = len(a)\nfor p in range(3):\n    for j in range(n - 1 - p):\n        if a[j] > a[j + 1]:\n            a[j], a[j + 1] = a[j + 1], a[j]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[7, 4, 16, 20, 22, 42]",
+       "[7, 16, 4, 20, 22, 42]",
+       "[8, 4, 16, 20, 22, 42]",
+       "[22, 20, 42, 16, 7, 4]",
+       "[4, 7, 16, 20, 22, 42]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər keçiddən sonra hələ yerləşməmiş ən böyük element sona çıxır. Düzgün cavab: [7, 4, 16, 20, 22, 42]"
+     },
+     {
+      "id": "dsa-i-q4-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Daxiletmə (insertion) çeşidləməsi i = 3 addımına qədər işlədikdən sonra massiv necə olacaq?",
+      "code": "a = [15, 18, 44, 14, 10, 43]\nfor i in range(1, 4):\n    key = a[i]\n    j = i - 1\n    while j >= 0 and a[j] > key:\n        a[j + 1] = a[j]\n        j -= 1\n    a[j + 1] = key\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[14, 15, 18, 44, 10, 43]",
+       "[15, 15, 18, 44, 10, 43]",
+       "[10, 14, 15, 18, 44, 43]",
+       "[14, 16, 18, 44, 10, 43]",
+       "[14, 15, 19, 44, 10, 43]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: [14, 15, 18, 44, 10, 43]"
+     },
+     {
+      "id": "dsa-i-q4-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Seçmə (selection) çeşidləməsinin 2 addımından sonra massiv necə olacaq?",
+      "code": "a = [29, 38, 35, 44, 36, 41]\nfor i in range(2):\n    m = i\n    for j in range(i + 1, len(a)):\n        if a[j] < a[m]:\n            m = j\n    a[i], a[m] = a[m], a[i]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[29, 35, 36, 44, 38, 41]",
+       "[44, 41, 35, 29, 36, 38]",
+       "[29, 35, 38, 44, 36, 41]",
+       "[29, 36, 38, 44, 36, 41]",
+       "[30, 35, 38, 44, 36, 41]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər addımda qalan hissənin ən kiçik elementi öz yerinə qoyulur. Düzgün cavab: [29, 35, 38, 44, 36, 41]"
+     },
+     {
+      "id": "dsa-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qabarcıq (bubble) çeşidləməsinin 1 keçidindən sonra massiv necə olacaq? Proqram nə çap edir?",
+      "code": "a = [30, 23, 49, 7, 2, 4]\nn = len(a)\nfor p in range(1):\n    for j in range(n - 1 - p):\n        if a[j] > a[j + 1]:\n            a[j], a[j + 1] = a[j + 1], a[j]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[24, 30, 7, 2, 4, 49]",
+       "[23, 30, 7, 2, 49, 4]",
+       "[23, 7, 2, 4, 30, 49]",
+       "[30, 49, 23, 7, 4, 2]",
+       "[23, 30, 7, 2, 4, 49]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər keçiddən sonra hələ yerləşməmiş ən böyük element sona çıxır. Düzgün cavab: [23, 30, 7, 2, 4, 49]"
+     }
+    ],
+    [
+     {
+      "id": "dsa-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class N:\n    def __init__(self, v, nxt=None):\n        self.v, self.next = v, nxt\n\nhead = None\nhead = N(11, head)\nhead = N(7, head)\nhead = N(16, head)\nhead = N(4, head)\nhead = N(17, head)\nprev, cur = None, head\nwhile cur:\n    cur.next, prev, cur = prev, cur, cur.next\nhead = prev\nres = []\nwhile head:\n    res.append(head.v)\n    head = head.next\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[11, 7, 16, 5, 17]",
+       "[11, 8, 16, 4, 17]",
+       "[12, 7, 16, 4, 17]",
+       "[11, 7, 17, 4, 17]",
+       "[11, 7, 16, 4, 17]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər yeni düyün başa əlavə olunur (siyahı tərs qurulur), sonra siyahı tərsinə çevrilir. Düzgün cavab: [11, 7, 16, 4, 17]"
+     },
+     {
+      "id": "dsa-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ağac postorder (sol–sağ–kök) gəzildikdə hansı ardıcıllıq alınır?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef walk(n, out):\n    if n:\n        walk(n.l, out)\n        walk(n.r, out)\n        out.append(n.v)\n\nroot = None\nfor v in [56, 48, 51, 19, 37, 16, 42]:\n    root = insert(root, v)\nres = []\nwalk(root, res)\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[16, 43, 37, 19, 51, 48, 56]",
+       "[51, 42, 37, 16, 19, 48, 56]",
+       "[16, 42, 37, 19, 51, 48, 56]",
+       "[17, 42, 37, 19, 51, 48, 56]",
+       "[56, 51, 48, 42, 37, 19, 16]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: [16, 42, 37, 19, 51, 48, 56]"
+     },
+     {
+      "id": "dsa-i-q5-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ağac preorder (kök–sol–sağ) gəzildikdə hansı ardıcıllıq alınır?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef walk(n, out):\n    if n:\n        out.append(n.v)\n        walk(n.l, out)\n        walk(n.r, out)\n\nroot = None\nfor v in [45, 21, 24, 30, 26, 13, 19]:\n    root = insert(root, v)\nres = []\nwalk(root, res)\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[46, 21, 13, 19, 24, 30, 26]",
+       "[45, 21, 13, 19, 24, 30, 26]",
+       "[45, 21, 24, 30, 26, 13, 19]",
+       "[45, 22, 13, 19, 24, 30, 26]",
+       "[13, 19, 21, 24, 26, 30, 45]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [45, 21, 13, 19, 24, 30, 26]"
+     },
+     {
+      "id": "dsa-i-q5-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Heap (yığın) strukturunda minimum elementi tapmaq (min-heap) neçə vaxt alır?",
+      "options": [
+       "O(n)",
+       "O(n²)",
+       "O(1)",
+       "O(log n)",
+       "O(n log n)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: O(1)"
+     },
+     {
+      "id": "dsa-i-q5-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Qrafda dərinə axtarış (DFS) zamanı təpələr hansı ardıcıllıqla ziyarət olunur?",
+      "code": "g = {'A': ['B', 'C', 'E'], 'B': ['A', 'C'], 'C': ['A', 'B', 'D'], 'D': ['C'], 'E': ['A']}\nseen = set()\norder = []\n\ndef dfs(u):\n    seen.add(u)\n    order.append(u)\n    for v in g[u]:\n        if v not in seen:\n            dfs(v)\n\ndfs('D')\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "DCABE",
+      "explanation": "Düzgün cavab: DCABE"
+     },
+     {
+      "id": "dsa-i-q5-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Qrafda dərinə axtarış (DFS) zamanı təpələr hansı ardıcıllıqla ziyarət olunur?",
+      "code": "g = {'A': ['B', 'C', 'G'], 'B': ['A', 'F'], 'C': ['A', 'D', 'E'], 'D': ['C'], 'E': ['C'], 'F': ['B'], 'G': ['A']}\nseen = set()\norder = []\n\ndef dfs(u):\n    seen.add(u)\n    order.append(u)\n    for v in g[u]:\n        if v not in seen:\n            dfs(v)\n\ndfs('C')\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "CABFGDE",
+      "explanation": "Düzgün cavab: CABFGDE"
+     },
+     {
+      "id": "dsa-i-q5-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Daxiletmə (insertion) çeşidləməsi i = 2 addımına qədər işlədikdən sonra massiv necə olacaq?",
+      "code": "a = [23, 8, 14, 46, 16, 9]\nfor i in range(1, 3):\n    key = a[i]\n    j = i - 1\n    while j >= 0 and a[j] > key:\n        a[j + 1] = a[j]\n        j -= 1\n    a[j + 1] = key\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[8, 14, 24, 46, 16, 9]",
+       "[9, 14, 23, 46, 16, 9]",
+       "[8, 15, 23, 46, 16, 9]",
+       "[8, 14, 23, 46, 16, 9]",
+       "[8, 14, 23, 47, 16, 9]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: [8, 14, 23, 46, 16, 9]"
+     },
+     {
+      "id": "dsa-i-q5-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Qrafda dərinə axtarış (DFS) zamanı təpələr hansı ardıcıllıqla ziyarət olunur?",
+      "code": "g = {'A': ['B', 'C'], 'B': ['A'], 'C': ['A', 'D', 'E'], 'D': ['C'], 'E': ['C']}\nseen = set()\norder = []\n\ndef dfs(u):\n    seen.add(u)\n    order.append(u)\n    for v in g[u]:\n        if v not in seen:\n            dfs(v)\n\ndfs('E')\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "ECABD",
+      "explanation": "Düzgün cavab: ECABD"
+     },
+     {
+      "id": "dsa-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Seçmə (selection) çeşidləməsinin 3 addımından sonra massiv necə olacaq?",
+      "code": "a = [4, 23, 12, 33, 14, 6]\nfor i in range(3):\n    m = i\n    for j in range(i + 1, len(a)):\n        if a[j] < a[m]:\n            m = j\n    a[i], a[m] = a[m], a[i]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[4, 6, 12, 33, 14, 23]",
+       "[4, 7, 12, 33, 14, 23]",
+       "[5, 6, 12, 33, 14, 23]",
+       "[4, 6, 12, 14, 33, 23]",
+       "[33, 23, 14, 4, 12, 6]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər addımda qalan hissənin ən kiçik elementi öz yerinə qoyulur. Düzgün cavab: [4, 6, 12, 33, 14, 23]"
+     },
+     {
+      "id": "dsa-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 7\ntable = [None] * m\nfor k in [51, 50, 98, 35, 43]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(43))",
+      "lang": "python",
+      "options": [
+       "3",
+       "2",
+       "4",
+       "6",
+       "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class N:\n    def __init__(self, v, nxt=None):\n        self.v, self.next = v, nxt\n\nhead = None\nhead = N(16, head)\nhead = N(17, head)\nhead = N(19, head)\nhead = N(8, head)\nhead = N(15, head)\nprev, cur = None, head\nwhile cur:\n    cur.next, prev, cur = prev, cur, cur.next\nhead = prev\nres = []\nwhile head:\n    res.append(head.v)\n    head = head.next\nprint(res)",
+      "lang": "python",
+      "options": [
+       "[17, 17, 19, 8, 15]",
+       "[16, 18, 19, 8, 15]",
+       "[16, 17, 19, 9, 15]",
+       "[16, 17, 19, 8, 15]",
+       "[16, 17, 20, 8, 15]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər yeni düyün başa əlavə olunur (siyahı tərs qurulur), sonra siyahı tərsinə çevrilir. Düzgün cavab: [16, 17, 19, 8, 15]"
+     },
+     {
+      "id": "dsa-i-q5-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 7\ntable = [None] * m\nfor k in [46, 70, 16, 85, 95]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(95))",
+      "lang": "python",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-i-q5-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qabarcıq (bubble) çeşidləməsinin 1 keçidindən sonra massiv necə olacaq? Proqram nə çap edir?",
+      "code": "a = [1, 13, 48, 40, 41, 20]\nn = len(a)\nfor p in range(1):\n    for j in range(n - 1 - p):\n        if a[j] > a[j + 1]:\n            a[j], a[j + 1] = a[j + 1], a[j]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[1, 13, 40, 41, 20, 48]",
+       "[1, 13, 40, 41, 48, 20]",
+       "[1, 13, 40, 20, 41, 48]",
+       "[13, 48, 40, 41, 20, 1]",
+       "[2, 13, 40, 41, 20, 48]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər keçiddən sonra hələ yerləşməmiş ən böyük element sona çıxır. Düzgün cavab: [1, 13, 40, 41, 20, 48]"
+     },
+     {
+      "id": "dsa-i-q5-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Qrafda dərinə axtarış (DFS) zamanı təpələr hansı ardıcıllıqla ziyarət olunur?",
+      "code": "g = {'A': ['B', 'C', 'G'], 'B': ['A'], 'C': ['A', 'D', 'E', 'F'], 'D': ['C'], 'E': ['C'], 'F': ['C'], 'G': ['A']}\nseen = set()\norder = []\n\ndef dfs(u):\n    seen.add(u)\n    order.append(u)\n    for v in g[u]:\n        if v not in seen:\n            dfs(v)\n\ndfs('A')\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "ABCDEFG",
+      "explanation": "Düzgün cavab: ABCDEFG"
+     },
+     {
+      "id": "dsa-i-q5-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Alınan ikili axtarış ağacının hündürlüyü (kökdən ən uzaq yarpağa qədər düyün sayı) neçədir?",
+      "code": "class Node:\n    def __init__(self, v):\n        self.v, self.l, self.r = v, None, None\n\ndef insert(root, v):\n    if root is None:\n        return Node(v)\n    if v < root.v:\n        root.l = insert(root.l, v)\n    else:\n        root.r = insert(root.r, v)\n    return root\n\ndef height(n):\n    if n is None:\n        return 0\n    return 1 + max(height(n.l), height(n.r))\n\nroot = None\nfor v in [23, 52, 6, 21, 14, 7, 38]:\n    root = insert(root, v)\nprint(height(root))",
+      "lang": "python",
+      "options": [
+       "4",
+       "5",
+       "7",
+       "6",
+       "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-i-q5-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Daxiletmə (insertion) çeşidləməsi i = 2 addımına qədər işlədikdən sonra massiv necə olacaq?",
+      "code": "a = [45, 22, 37, 18, 16, 42]\nfor i in range(1, 3):\n    key = a[i]\n    j = i - 1\n    while j >= 0 and a[j] > key:\n        a[j + 1] = a[j]\n        j -= 1\n    a[j + 1] = key\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[22, 37, 46, 18, 16, 42]",
+       "[23, 37, 45, 18, 16, 42]",
+       "[22, 37, 45, 18, 16, 42]",
+       "[18, 22, 37, 45, 16, 42]",
+       "[22, 38, 45, 18, 16, 42]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: [22, 37, 45, 18, 16, 42]"
+     },
+     {
+      "id": "dsa-i-q5-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "BFS hansı struktur üzərində qurulur?",
+      "options": [
+       "heap",
+       "massiv sıralaması",
+       "yığın (stack)",
+       "növbə (queue)",
+       "hash cədvəl"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: növbə (queue)"
+     },
+     {
+      "id": "dsa-i-q5-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Xətti yoxlama (linear probing) ilə hash cədvəlinə yerləşdirmədən sonra son açar hansı indeksdə olacaq?",
+      "code": "m = 7\ntable = [None] * m\nfor k in [65, 68, 61, 76, 96]:\n    i = k % m\n    while table[i] is not None:\n        i = (i + 1) % m\n    table[i] = k\nprint(table.index(96))",
+      "lang": "python",
+      "options": [
+       "0",
+       "3",
+       "2",
+       "4",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "dsa-i-q5-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "calls = 0\n\ndef fib(n):\n    global calls\n    calls += 1\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\n\nprint(fib(4), calls)",
+      "lang": "python",
+      "options": [
+       "3 9",
+       "3 8",
+       "4 9",
+       "3 10",
+       "2 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sadə rekursiv Fibonaççi eyni alt məsələləri dəfələrlə hesablayır — çağırış sayı eksponensial artır. Düzgün cavab: 3 9"
+     },
+     {
+      "id": "dsa-i-q5-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Qabarcıq (bubble) çeşidləməsinin 2 keçidindən sonra massiv necə olacaq? Proqram nə çap edir?",
+      "code": "a = [19, 11, 6, 4, 25, 18]\nn = len(a)\nfor p in range(2):\n    for j in range(n - 1 - p):\n        if a[j] > a[j + 1]:\n            a[j], a[j + 1] = a[j + 1], a[j]\nprint(a)",
+      "lang": "python",
+      "options": [
+       "[4, 6, 11, 18, 19, 25]",
+       "[19, 11, 25, 18, 6, 4]",
+       "[6, 4, 11, 18, 19, 25]",
+       "[7, 4, 11, 18, 19, 25]",
+       "[11, 6, 4, 19, 18, 25]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər keçiddən sonra hələ yerləşməmiş ən böyük element sona çıxır. Düzgün cavab: [6, 4, 11, 18, 19, 25]"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "dsa-a-q1-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram neçə əməliyyat saydığını çap edir? (c-nin son qiyməti)",
+      "code": "n = 2\nc = 0\nfor i in range(n):\n    for j in range(i, n):\n        c += 1\nprint(c)",
+      "lang": "python",
+      "answer": "3",
+      "explanation": "Ölçünün iki dəfə artması log n, iç-içə dövrlər isə n·log n və ya n² qədər addım verir. Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-a-q1-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Məbləği verilmiş sikkələrlə neçə üsulla toplamaq olar (sıra nəzərə alınmır)?",
+      "code": "coins = [1, 3, 10]\namt = 13\nways = [1] + [0] * amt\nfor c in coins:\n    for x in range(c, amt + 1):\n        ways[x] += ways[x - c]\nprint(ways[amt])",
+      "lang": "python",
+      "answer": "7",
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "dsa-a-q1-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Birləşdirmələrdən sonra neçə ayrı komponent (çoxluq) qalır?",
+      "code": "n = 8\nparent = list(range(n))\n\ndef find(x):\n    while parent[x] != x:\n        parent[x] = parent[parent[x]]\n        x = parent[x]\n    return x\n\nfor a, b in [(2, 7), (5, 6), (1, 6), (7, 5), (5, 1), (6, 0)]:\n    parent[find(a)] = find(b)\nprint(len({find(x) for x in range(n)}))",
+      "lang": "python",
+      "options": [
+       "1",
+       "4",
+       "5",
+       "3",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-a-q1-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import heapq\nh = []\nfor x in [17, 29, 27, 40, 36, 30, 18]:\n    heapq.heappush(h, x)\nfor _ in range(3):\n    heapq.heappop(h)\nprint(h[0], len(h))",
+      "lang": "python",
+      "answer": "29 4",
+      "explanation": "heapq minimum-yığındır: heappop həmişə ən kiçik elementi çıxarır, h[0] isə ən kiçiyidir. Düzgün cavab: 29 4"
+     },
+     {
+      "id": "dsa-a-q1-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram neçə əməliyyat saydığını çap edir? (c-nin son qiyməti)",
+      "code": "n = 32\nc = 0\ni = 1\nwhile i < n:\n    i *= 2\n    c += 1\nprint(c)",
+      "lang": "python",
+      "options": [
+       "5",
+       "6",
+       "4",
+       "3",
+       "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ölçünün iki dəfə artması log n, iç-içə dövrlər isə n·log n və ya n² qədər addım verir. Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-a-q1-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import heapq\nh = []\nfor x in [16, 29, 30, 48, 13, 26, 43]:\n    heapq.heappush(h, x)\nfor _ in range(3):\n    heapq.heappop(h)\nprint(h[0], len(h))",
+      "lang": "python",
+      "options": [
+       "29 5",
+       "29 3",
+       "30 4",
+       "28 4",
+       "29 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "heapq minimum-yığındır: heappop həmişə ən kiçik elementi çıxarır, h[0] isə ən kiçiyidir. Düzgün cavab: 29 4"
+     },
+     {
+      "id": "dsa-a-q1-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "0/1 bel çantası məsələsində (hər əşya ən çox bir dəfə) maksimal dəyər neçədir?",
+      "code": "w = [6, 3, 6, 3]\nv = [10, 8, 13, 3]\ncap = 6\ndp = [0] * (cap + 1)\nfor i in range(len(w)):\n    for c in range(cap, w[i] - 1, -1):\n        dp[c] = max(dp[c], dp[c - w[i]] + v[i])\nprint(dp[cap])",
+      "lang": "python",
+      "options": [
+       "16",
+       "14",
+       "13",
+       "15",
+       "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tutum azalan istiqamətdə gəzilir ki, hər əşya yalnız bir dəfə götürülsün; artan istiqamət əşyanın təkrar götürülməsinə imkan verir. Düzgün cavab: 13"
+     },
+     {
+      "id": "dsa-a-q1-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "«aeecdd» sətrini «cedb» sətrinə çevirmək üçün minimum redaktə məsafəsi (Levenştein) neçədir?",
+      "code": "a, b = 'aeecdd', 'cedb'\nm, n = len(a), len(b)\ndp = [[0] * (n + 1) for _ in range(m + 1)]\nfor i in range(m + 1):\n    dp[i][0] = i\nfor j in range(n + 1):\n    dp[0][j] = j\nfor i in range(1, m + 1):\n    for j in range(1, n + 1):\n        cost = 0 if a[i - 1] == b[j - 1] else 1\n        dp[i][j] = min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost)\nprint(dp[m][n])",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q1-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Pilləkən məsələsi (1 və ya 2 addım) üçün proqramın «21» çap etməsi üçün ___ yerinə nə yazılmalıdır?",
+      "code": "dp = [0] * (7 + 1)\ndp[0] = dp[1] = 1\nfor i in range(2, 7 + 1):\n    dp[i] = dp[i - 1] + ___\nprint(dp[7])",
+      "lang": "python",
+      "options": [
+       "dp[i - 2]",
+       "dp[i - 1]",
+       "i - 2",
+       "dp[i - 2] + 1",
+       "dp[i]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: dp[i - 2]"
+     },
+     {
+      "id": "dsa-a-q1-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "0/1 bel çantası məsələsində (hər əşya ən çox bir dəfə) maksimal dəyər neçədir?",
+      "code": "w = [1, 4, 3, 6]\nv = [7, 9, 12, 13]\ncap = 8\ndp = [0] * (cap + 1)\nfor i in range(len(w)):\n    for c in range(cap, w[i] - 1, -1):\n        dp[c] = max(dp[c], dp[c - w[i]] + v[i])\nprint(dp[cap])",
+      "lang": "python",
+      "answer": "28",
+      "explanation": "Tutum azalan istiqamətdə gəzilir ki, hər əşya yalnız bir dəfə götürülsün; artan istiqamət əşyanın təkrar götürülməsinə imkan verir. Düzgün cavab: 28"
+     },
+     {
+      "id": "dsa-a-q1-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Trie (prefiks ağacı) nə üçün səmərəlidir?",
+      "options": [
+       "matrisləri vurmaq üçün",
+       "ədədləri çeşidləmək üçün",
+       "qrafda ən qısa yol üçün",
+       "faylları sıxmaq üçün",
+       "sətirləri prefiksə görə axtarmaq və avtomatik tamamlamaq üçün"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: sətirləri prefiksə görə axtarmaq və avtomatik tamamlamaq üçün"
+     },
+     {
+      "id": "dsa-a-q1-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Məbləği verilmiş sikkələrlə neçə üsulla toplamaq olar (sıra nəzərə alınmır)?",
+      "code": "coins = [1, 5, 10]\namt = 20\nways = [1] + [0] * amt\nfor c in coins:\n    for x in range(c, amt + 1):\n        ways[x] += ways[x - c]\nprint(ways[amt])",
+      "lang": "python",
+      "options": [
+       "8",
+       "7",
+       "10",
+       "9",
+       "11"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "dsa-a-q1-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "«AACCC» və «DDDDB» sətirlərinin ən uzun ortaq alt ardıcıllığının (LCS) uzunluğu neçədir? Proqram nə çap edir?",
+      "code": "a, b = 'AACCC', 'DDDDB'\ndp = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]\nfor i in range(1, len(a) + 1):\n    for j in range(1, len(b) + 1):\n        if a[i - 1] == b[j - 1]:\n            dp[i][j] = dp[i - 1][j - 1] + 1\n        else:\n            dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])\nprint(dp[len(a)][len(b)])",
+      "lang": "python",
+      "options": [
+       "2",
+       "-1",
+       "0",
+       "1",
+       "-2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 0"
+     },
+     {
+      "id": "dsa-a-q1-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Birləşdirmələrdən sonra neçə ayrı komponent (çoxluq) qalır?",
+      "code": "n = 9\nparent = list(range(n))\n\ndef find(x):\n    while parent[x] != x:\n        parent[x] = parent[parent[x]]\n        x = parent[x]\n    return x\n\nfor a, b in [(8, 4), (4, 2), (0, 3), (5, 6), (1, 8), (7, 1)]:\n    parent[find(a)] = find(b)\nprint(len({find(x) for x in range(n)}))",
+      "lang": "python",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-a-q1-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Deykstra alqoritmi ilə A-dan E-yə ən qısa məsafə neçədir? Proqram nə çap edir?",
+      "code": "import heapq\ng = {'A': [('B', 7), ('C', 9), ('D', 2)], 'B': [('A', 7), ('C', 8), ('D', 4), ('E', 8), ('C', 2)], 'C': [('B', 8), ('E', 7), ('B', 2), ('A', 9)], 'D': [('B', 4), ('A', 2)], 'E': [('B', 8), ('C', 7)]}\ndist = {v: float('inf') for v in g}\ndist['A'] = 0\npq = [(0, 'A')]\nwhile pq:\n    d, u = heapq.heappop(pq)\n    if d > dist[u]:\n        continue\n    for v, w in g[u]:\n        if d + w < dist[v]:\n            dist[v] = d + w\n            heapq.heappush(pq, (dist[v], v))\nprint(dist['E'])",
+      "lang": "python",
+      "options": [
+       "15",
+       "14",
+       "12",
+       "16",
+       "13"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 14"
+     },
+     {
+      "id": "dsa-a-q1-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Kan alqoritmi ilə topoloji sıralama (hər addımda əlifbaca ən kiçik təpə seçilir) hansı ardıcıllığı verir?",
+      "code": "import heapq\nedges = [('D', 'A'), ('D', 'B'), ('D', 'C'), ('E', 'A'), ('E', 'F'), ('F', 'A')]\nnodes = ['A', 'B', 'C', 'D', 'E', 'F']\nindeg = {v: 0 for v in nodes}\nadj = {v: [] for v in nodes}\nfor a, b in edges:\n    adj[a].append(b)\n    indeg[b] += 1\npq = [v for v in nodes if indeg[v] == 0]\nheapq.heapify(pq)\norder = []\nwhile pq:\n    u = heapq.heappop(pq)\n    order.append(u)\n    for v in adj[u]:\n        indeg[v] -= 1\n        if indeg[v] == 0:\n            heapq.heappush(pq, v)\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "DBCEFA",
+      "explanation": "Düzgün cavab: DBCEFA"
+     },
+     {
+      "id": "dsa-a-q1-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "«beeedd» sətrini «baadea» sətrinə çevirmək üçün minimum redaktə məsafəsi (Levenştein) neçədir?",
+      "code": "a, b = 'beeedd', 'baadea'\nm, n = len(a), len(b)\ndp = [[0] * (n + 1) for _ in range(m + 1)]\nfor i in range(m + 1):\n    dp[i][0] = i\nfor j in range(n + 1):\n    dp[0][j] = j\nfor i in range(1, m + 1):\n    for j in range(1, n + 1):\n        cost = 0 if a[i - 1] == b[j - 1] else 1\n        dp[i][j] = min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost)\nprint(dp[m][n])",
+      "lang": "python",
+      "options": [
+       "5",
+       "4",
+       "6",
+       "3",
+       "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-a-q1-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Deykstra alqoritmi ilə A-dan E-yə ən qısa məsafə neçədir? Proqram nə çap edir?",
+      "code": "import heapq\ng = {'A': [('B', 1), ('C', 9), ('E', 6), ('B', 6)], 'B': [('A', 1), ('D', 5), ('D', 8), ('A', 6)], 'C': [('A', 9), ('E', 2)], 'D': [('B', 5), ('B', 8)], 'E': [('A', 6), ('C', 2)]}\ndist = {v: float('inf') for v in g}\ndist['A'] = 0\npq = [(0, 'A')]\nwhile pq:\n    d, u = heapq.heappop(pq)\n    if d > dist[u]:\n        continue\n    for v, w in g[u]:\n        if d + w < dist[v]:\n            dist[v] = d + w\n            heapq.heappush(pq, (dist[v], v))\nprint(dist['E'])",
+      "lang": "python",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "dsa-a-q1-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "«AACCD» və «DBACADC» sətirlərinin ən uzun ortaq alt ardıcıllığının (LCS) uzunluğu neçədir? Proqram nə çap edir?",
+      "code": "a, b = 'AACCD', 'DBACADC'\ndp = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]\nfor i in range(1, len(a) + 1):\n    for j in range(1, len(b) + 1):\n        if a[i - 1] == b[j - 1]:\n            dp[i][j] = dp[i - 1][j - 1] + 1\n        else:\n            dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])\nprint(dp[len(a)][len(b)])",
+      "lang": "python",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-a-q1-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "0/1 bel çantası məsələsində (hər əşya ən çox bir dəfə) maksimal dəyər neçədir?",
+      "code": "w = [6, 2, 4, 2]\nv = [8, 12, 9, 12]\ncap = 12\ndp = [0] * (cap + 1)\nfor i in range(len(w)):\n    for c in range(cap, w[i] - 1, -1):\n        dp[c] = max(dp[c], dp[c - w[i]] + v[i])\nprint(dp[cap])",
+      "lang": "python",
+      "answer": "33",
+      "explanation": "Tutum azalan istiqamətdə gəzilir ki, hər əşya yalnız bir dəfə götürülsün; artan istiqamət əşyanın təkrar götürülməsinə imkan verir. Düzgün cavab: 33"
+     }
+    ],
+    [
+     {
+      "id": "dsa-a-q2-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Pilləkən məsələsi (1 və ya 2 addım) üçün proqramın «55» çap etməsi üçün ___ yerinə nə yazılmalıdır?",
+      "code": "dp = [0] * (9 + 1)\ndp[0] = dp[1] = 1\nfor i in range(2, 9 + 1):\n    dp[i] = dp[i - 1] + ___\nprint(dp[9])",
+      "lang": "python",
+      "options": [
+       "dp[i]",
+       "dp[i - 2] + 1",
+       "i - 2",
+       "dp[i - 1]",
+       "dp[i - 2]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: dp[i - 2]"
+     },
+     {
+      "id": "dsa-a-q2-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import heapq\nh = []\nfor x in [14, 5, 17, 46, 22, 43, 30]:\n    heapq.heappush(h, x)\nfor _ in range(2):\n    heapq.heappop(h)\nprint(h[0], len(h))",
+      "lang": "python",
+      "answer": "17 5",
+      "explanation": "heapq minimum-yığındır: heappop həmişə ən kiçik elementi çıxarır, h[0] isə ən kiçiyidir. Düzgün cavab: 17 5"
+     },
+     {
+      "id": "dsa-a-q2-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Birləşdirmələrdən sonra neçə ayrı komponent (çoxluq) qalır?",
+      "code": "n = 7\nparent = list(range(n))\n\ndef find(x):\n    while parent[x] != x:\n        parent[x] = parent[parent[x]]\n        x = parent[x]\n    return x\n\nfor a, b in [(6, 3), (6, 1), (4, 5), (1, 0), (5, 6), (6, 1)]:\n    parent[find(a)] = find(b)\nprint(len({find(x) for x in range(n)}))",
+      "lang": "python",
+      "options": [
+       "0",
+       "1",
+       "3",
+       "2",
+       "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "dsa-a-q2-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "«bebbe» sətrini «cbdca» sətrinə çevirmək üçün minimum redaktə məsafəsi (Levenştein) neçədir?",
+      "code": "a, b = 'bebbe', 'cbdca'\nm, n = len(a), len(b)\ndp = [[0] * (n + 1) for _ in range(m + 1)]\nfor i in range(m + 1):\n    dp[i][0] = i\nfor j in range(n + 1):\n    dp[0][j] = j\nfor i in range(1, m + 1):\n    for j in range(1, n + 1):\n        cost = 0 if a[i - 1] == b[j - 1] else 1\n        dp[i][j] = min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost)\nprint(dp[m][n])",
+      "lang": "python",
+      "options": [
+       "3",
+       "7",
+       "6",
+       "5",
+       "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-a-q2-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram neçə əməliyyat saydığını çap edir? (c-nin son qiyməti)",
+      "code": "n = 8\nc = 0\ni = 1\nwhile i < n:\n    i *= 2\n    c += 1\nprint(c)",
+      "lang": "python",
+      "answer": "3",
+      "explanation": "Ölçünün iki dəfə artması log n, iç-içə dövrlər isə n·log n və ya n² qədər addım verir. Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-a-q2-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Məbləği toplamaq üçün minimum neçə sikkə lazımdır?",
+      "code": "coins = [2, 3, 7]\namt = 9\nINF = float('inf')\nbest = [0] + [INF] * amt\nfor x in range(1, amt + 1):\n    for c in coins:\n        if c <= x:\n            best[x] = min(best[x], best[x - c] + 1)\nprint(best[amt])",
+      "lang": "python",
+      "options": [
+       "4",
+       "2",
+       "3",
+       "1",
+       "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "dsa-a-q2-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import heapq\nh = []\nfor x in [27, 24, 37, 32, 46, 40, 16]:\n    heapq.heappush(h, x)\nfor _ in range(3):\n    heapq.heappop(h)\nprint(h[0], len(h))",
+      "lang": "python",
+      "options": [
+       "31 4",
+       "32 3",
+       "32 4",
+       "32 5",
+       "33 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "heapq minimum-yığındır: heappop həmişə ən kiçik elementi çıxarır, h[0] isə ən kiçiyidir. Düzgün cavab: 32 4"
+     },
+     {
+      "id": "dsa-a-q2-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Məbləği verilmiş sikkələrlə neçə üsulla toplamaq olar (sıra nəzərə alınmır)?",
+      "code": "coins = [1, 5, 7]\namt = 15\nways = [1] + [0] * amt\nfor c in coins:\n    for x in range(c, amt + 1):\n        ways[x] += ways[x - c]\nprint(ways[amt])",
+      "lang": "python",
+      "answer": "7",
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "dsa-a-q2-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kəsişən intervallar birləşdirildikdən sonra neçə interval qalır və onların ümumi uzunluğu nə qədərdir?",
+      "code": "iv = [(5, 9), (9, 11), (11, 15), (4, 5), (1, 4)]\niv.sort()\nmerged = [list(iv[0])]\nfor s, e in iv[1:]:\n    if s <= merged[-1][1]:\n        merged[-1][1] = max(merged[-1][1], e)\n    else:\n        merged.append([s, e])\nprint(len(merged), sum(e - s for s, e in merged))",
+      "lang": "python",
+      "options": [
+       "1 14",
+       "0 14",
+       "1 13",
+       "2 14",
+       "1 15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 1 14"
+     },
+     {
+      "id": "dsa-a-q2-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Kan alqoritmi ilə topoloji sıralama (hər addımda əlifbaca ən kiçik təpə seçilir) hansı ardıcıllığı verir?",
+      "code": "import heapq\nedges = [('A', 'C'), ('A', 'E'), ('B', 'A'), ('D', 'C'), ('D', 'E')]\nnodes = ['A', 'B', 'C', 'D', 'E']\nindeg = {v: 0 for v in nodes}\nadj = {v: [] for v in nodes}\nfor a, b in edges:\n    adj[a].append(b)\n    indeg[b] += 1\npq = [v for v in nodes if indeg[v] == 0]\nheapq.heapify(pq)\norder = []\nwhile pq:\n    u = heapq.heappop(pq)\n    order.append(u)\n    for v in adj[u]:\n        indeg[v] -= 1\n        if indeg[v] == 0:\n            heapq.heappush(pq, v)\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "BADCE",
+      "explanation": "Düzgün cavab: BADCE"
+     },
+     {
+      "id": "dsa-a-q2-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "«DDDDADD» və «DADCDDC» sətirlərinin ən uzun ortaq alt ardıcıllığının (LCS) uzunluğu neçədir? Proqram nə çap edir?",
+      "code": "a, b = 'DDDDADD', 'DADCDDC'\ndp = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]\nfor i in range(1, len(a) + 1):\n    for j in range(1, len(b) + 1):\n        if a[i - 1] == b[j - 1]:\n            dp[i][j] = dp[i - 1][j - 1] + 1\n        else:\n            dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])\nprint(dp[len(a)][len(b)])",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q2-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "«CBAADCA» və «ADCADA» sətirlərinin ən uzun ortaq alt ardıcıllığının (LCS) uzunluğu neçədir? Proqram nə çap edir?",
+      "code": "a, b = 'CBAADCA', 'ADCADA'\ndp = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]\nfor i in range(1, len(a) + 1):\n    for j in range(1, len(b) + 1):\n        if a[i - 1] == b[j - 1]:\n            dp[i][j] = dp[i - 1][j - 1] + 1\n        else:\n            dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])\nprint(dp[len(a)][len(b)])",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q2-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Deykstra alqoritmi ilə A-dan F-yə ən qısa məsafə neçədir? Proqram nə çap edir?",
+      "code": "import heapq\ng = {'A': [('B', 2), ('C', 2), ('E', 6)], 'B': [('A', 2), ('F', 6)], 'C': [('A', 2), ('D', 5)], 'D': [('C', 5), ('F', 8), ('E', 5)], 'E': [('A', 6), ('D', 5)], 'F': [('B', 6), ('D', 8)]}\ndist = {v: float('inf') for v in g}\ndist['A'] = 0\npq = [(0, 'A')]\nwhile pq:\n    d, u = heapq.heappop(pq)\n    if d > dist[u]:\n        continue\n    for v, w in g[u]:\n        if d + w < dist[v]:\n            dist[v] = d + w\n            heapq.heappush(pq, (dist[v], v))\nprint(dist['F'])",
+      "lang": "python",
+      "answer": "8",
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "dsa-a-q2-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "«ADCDADD» və «CBCDB» sətirlərinin ən uzun ortaq alt ardıcıllığının (LCS) uzunluğu neçədir? Proqram nə çap edir?",
+      "code": "a, b = 'ADCDADD', 'CBCDB'\ndp = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]\nfor i in range(1, len(a) + 1):\n    for j in range(1, len(b) + 1):\n        if a[i - 1] == b[j - 1]:\n            dp[i][j] = dp[i - 1][j - 1] + 1\n        else:\n            dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])\nprint(dp[len(a)][len(b)])",
+      "lang": "python",
+      "options": [
+       "3",
+       "1",
+       "2",
+       "4",
+       "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "dsa-a-q2-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Dinamik proqramlaşdırmanın əsas şərtləri hansılardır?",
+      "options": [
+       "yalnız rekursiya",
+       "acgöz seçim xassəsi",
+       "sabit yaddaş",
+       "üst-üstə düşən alt məsələlər və optimal alt struktur",
+       "çeşidlənmiş giriş"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: üst-üstə düşən alt məsələlər və optimal alt struktur"
+     },
+     {
+      "id": "dsa-a-q2-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Birləşdirmələrdən sonra neçə ayrı komponent (çoxluq) qalır?",
+      "code": "n = 8\nparent = list(range(n))\n\ndef find(x):\n    while parent[x] != x:\n        parent[x] = parent[parent[x]]\n        x = parent[x]\n    return x\n\nfor a, b in [(6, 1), (0, 1), (0, 6)]:\n    parent[find(a)] = find(b)\nprint(len({find(x) for x in range(n)}))",
+      "lang": "python",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "dsa-a-q2-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "«bbbdd» sətrini «daebd» sətrinə çevirmək üçün minimum redaktə məsafəsi (Levenştein) neçədir?",
+      "code": "a, b = 'bbbdd', 'daebd'\nm, n = len(a), len(b)\ndp = [[0] * (n + 1) for _ in range(m + 1)]\nfor i in range(m + 1):\n    dp[i][0] = i\nfor j in range(n + 1):\n    dp[0][j] = j\nfor i in range(1, m + 1):\n    for j in range(1, n + 1):\n        cost = 0 if a[i - 1] == b[j - 1] else 1\n        dp[i][j] = min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost)\nprint(dp[m][n])",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q2-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "0/1 bel çantası məsələsində (hər əşya ən çox bir dəfə) maksimal dəyər neçədir?",
+      "code": "w = [1, 4, 4, 6]\nv = [8, 3, 4, 6]\ncap = 6\ndp = [0] * (cap + 1)\nfor i in range(len(w)):\n    for c in range(cap, w[i] - 1, -1):\n        dp[c] = max(dp[c], dp[c - w[i]] + v[i])\nprint(dp[cap])",
+      "lang": "python",
+      "answer": "12",
+      "explanation": "Tutum azalan istiqamətdə gəzilir ki, hər əşya yalnız bir dəfə götürülsün; artan istiqamət əşyanın təkrar götürülməsinə imkan verir. Düzgün cavab: 12"
+     },
+     {
+      "id": "dsa-a-q2-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Deykstra alqoritmi ilə A-dan F-yə ən qısa məsafə neçədir? Proqram nə çap edir?",
+      "code": "import heapq\ng = {'A': [('B', 6), ('C', 2), ('E', 1), ('F', 8), ('B', 6), ('B', 3)], 'B': [('A', 6), ('D', 5), ('A', 6), ('A', 3)], 'C': [('A', 2)], 'D': [('B', 5)], 'E': [('A', 1), ('F', 6)], 'F': [('A', 8), ('E', 6)]}\ndist = {v: float('inf') for v in g}\ndist['A'] = 0\npq = [(0, 'A')]\nwhile pq:\n    d, u = heapq.heappop(pq)\n    if d > dist[u]:\n        continue\n    for v, w in g[u]:\n        if d + w < dist[v]:\n            dist[v] = d + w\n            heapq.heappush(pq, (dist[v], v))\nprint(dist['F'])",
+      "lang": "python",
+      "options": [
+       "6",
+       "9",
+       "8",
+       "7",
+       "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "dsa-a-q2-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram neçə əməliyyat saydığını çap edir? (c-nin son qiyməti)",
+      "code": "n = 64\nc = 0\ni = 1\nwhile i < n:\n    i *= 2\n    c += 1\nprint(c)",
+      "lang": "python",
+      "options": [
+       "4",
+       "5",
+       "8",
+       "7",
+       "6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Ölçünün iki dəfə artması log n, iç-içə dövrlər isə n·log n və ya n² qədər addım verir. Düzgün cavab: 6"
+     }
+    ],
+    [
+     {
+      "id": "dsa-a-q3-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "«cabed» sətrini «cdaaa» sətrinə çevirmək üçün minimum redaktə məsafəsi (Levenştein) neçədir?",
+      "code": "a, b = 'cabed', 'cdaaa'\nm, n = len(a), len(b)\ndp = [[0] * (n + 1) for _ in range(m + 1)]\nfor i in range(m + 1):\n    dp[i][0] = i\nfor j in range(n + 1):\n    dp[0][j] = j\nfor i in range(1, m + 1):\n    for j in range(1, n + 1):\n        cost = 0 if a[i - 1] == b[j - 1] else 1\n        dp[i][j] = min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost)\nprint(dp[m][n])",
+      "lang": "python",
+      "options": [
+       "4",
+       "6",
+       "3",
+       "5",
+       "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q3-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Kan alqoritmi ilə topoloji sıralama (hər addımda əlifbaca ən kiçik təpə seçilir) hansı ardıcıllığı verir?",
+      "code": "import heapq\nedges = [('A', 'B'), ('A', 'D'), ('A', 'E'), ('A', 'F'), ('B', 'D'), ('B', 'E'), ('B', 'F'), ('C', 'E')]\nnodes = ['A', 'B', 'C', 'D', 'E', 'F']\nindeg = {v: 0 for v in nodes}\nadj = {v: [] for v in nodes}\nfor a, b in edges:\n    adj[a].append(b)\n    indeg[b] += 1\npq = [v for v in nodes if indeg[v] == 0]\nheapq.heapify(pq)\norder = []\nwhile pq:\n    u = heapq.heappop(pq)\n    order.append(u)\n    for v in adj[u]:\n        indeg[v] -= 1\n        if indeg[v] == 0:\n            heapq.heappush(pq, v)\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "ABCDEF",
+      "explanation": "Düzgün cavab: ABCDEF"
+     },
+     {
+      "id": "dsa-a-q3-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Deykstra alqoritmi ilə A-dan F-yə ən qısa məsafə neçədir? Proqram nə çap edir?",
+      "code": "import heapq\ng = {'A': [('B', 7), ('C', 9), ('F', 3)], 'B': [('A', 7), ('D', 4), ('C', 4)], 'C': [('A', 9), ('B', 4)], 'D': [('B', 4), ('E', 2), ('F', 3)], 'E': [('D', 2)], 'F': [('A', 3), ('D', 3)]}\ndist = {v: float('inf') for v in g}\ndist['A'] = 0\npq = [(0, 'A')]\nwhile pq:\n    d, u = heapq.heappop(pq)\n    if d > dist[u]:\n        continue\n    for v, w in g[u]:\n        if d + w < dist[v]:\n            dist[v] = d + w\n            heapq.heappush(pq, (dist[v], v))\nprint(dist['F'])",
+      "lang": "python",
+      "options": [
+       "5",
+       "4",
+       "3",
+       "1",
+       "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-a-q3-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import heapq\nh = []\nfor x in [44, 23, 21, 3, 2, 18, 22]:\n    heapq.heappush(h, x)\nfor _ in range(2):\n    heapq.heappop(h)\nprint(h[0], len(h))",
+      "lang": "python",
+      "options": [
+       "19 5",
+       "18 4",
+       "18 5",
+       "18 6",
+       "17 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "heapq minimum-yığındır: heappop həmişə ən kiçik elementi çıxarır, h[0] isə ən kiçiyidir. Düzgün cavab: 18 5"
+     },
+     {
+      "id": "dsa-a-q3-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Məbləği verilmiş sikkələrlə neçə üsulla toplamaq olar (sıra nəzərə alınmır)?",
+      "code": "coins = [1, 5, 7]\namt = 19\nways = [1] + [0] * amt\nfor c in coins:\n    for x in range(c, amt + 1):\n        ways[x] += ways[x - c]\nprint(ways[amt])",
+      "lang": "python",
+      "answer": "9",
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "dsa-a-q3-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Birləşdirmələrdən sonra neçə ayrı komponent (çoxluq) qalır?",
+      "code": "n = 7\nparent = list(range(n))\n\ndef find(x):\n    while parent[x] != x:\n        parent[x] = parent[parent[x]]\n        x = parent[x]\n    return x\n\nfor a, b in [(4, 5), (3, 0), (0, 4), (6, 5), (5, 0)]:\n    parent[find(a)] = find(b)\nprint(len({find(x) for x in range(n)}))",
+      "lang": "python",
+      "options": [
+       "4",
+       "3",
+       "5",
+       "1",
+       "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-a-q3-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Deykstra alqoritmi ilə A-dan E-yə ən qısa məsafə neçədir? Proqram nə çap edir?",
+      "code": "import heapq\ng = {'A': [('B', 4), ('E', 8), ('C', 6), ('E', 7)], 'B': [('A', 4), ('C', 2), ('D', 7)], 'C': [('B', 2), ('D', 7), ('A', 6)], 'D': [('C', 7), ('B', 7)], 'E': [('A', 8), ('A', 7)]}\ndist = {v: float('inf') for v in g}\ndist['A'] = 0\npq = [(0, 'A')]\nwhile pq:\n    d, u = heapq.heappop(pq)\n    if d > dist[u]:\n        continue\n    for v, w in g[u]:\n        if d + w < dist[v]:\n            dist[v] = d + w\n            heapq.heappush(pq, (dist[v], v))\nprint(dist['E'])",
+      "lang": "python",
+      "answer": "7",
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "dsa-a-q3-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Məbləği toplamaq üçün minimum neçə sikkə lazımdır?",
+      "code": "coins = [3, 7, 10]\namt = 18\nINF = float('inf')\nbest = [0] + [INF] * amt\nfor x in range(1, amt + 1):\n    for c in coins:\n        if c <= x:\n            best[x] = min(best[x], best[x - c] + 1)\nprint(best[amt])",
+      "lang": "python",
+      "options": [
+       "7",
+       "8",
+       "5",
+       "6",
+       "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "dsa-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Birləşdirmələrdən sonra neçə ayrı komponent (çoxluq) qalır?",
+      "code": "n = 8\nparent = list(range(n))\n\ndef find(x):\n    while parent[x] != x:\n        parent[x] = parent[parent[x]]\n        x = parent[x]\n    return x\n\nfor a, b in [(4, 1), (5, 6), (0, 5), (2, 4)]:\n    parent[find(a)] = find(b)\nprint(len({find(x) for x in range(n)}))",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q3-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import heapq\nh = []\nfor x in [45, 34, 24, 44, 2, 20, 10]:\n    heapq.heappush(h, x)\nfor _ in range(3):\n    heapq.heappop(h)\nprint(h[0], len(h))",
+      "lang": "python",
+      "answer": "24 4",
+      "explanation": "heapq minimum-yığındır: heappop həmişə ən kiçik elementi çıxarır, h[0] isə ən kiçiyidir. Düzgün cavab: 24 4"
+     },
+     {
+      "id": "dsa-a-q3-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Minimal örtücü ağacı (MST) hansı alqoritm tapır?",
+      "options": [
+       "Topoloji sıralama",
+       "Deykstra",
+       "Kruskal və ya Prim",
+       "BFS",
+       "Floyd–Warshall"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: Kruskal və ya Prim"
+     },
+     {
+      "id": "dsa-a-q3-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "0/1 bel çantası məsələsində (hər əşya ən çox bir dəfə) maksimal dəyər neçədir?",
+      "code": "w = [2, 2, 5, 3]\nv = [10, 14, 14, 10]\ncap = 7\ndp = [0] * (cap + 1)\nfor i in range(len(w)):\n    for c in range(cap, w[i] - 1, -1):\n        dp[c] = max(dp[c], dp[c - w[i]] + v[i])\nprint(dp[cap])",
+      "lang": "python",
+      "options": [
+       "42",
+       "34",
+       "35",
+       "33",
+       "36"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tutum azalan istiqamətdə gəzilir ki, hər əşya yalnız bir dəfə götürülsün; artan istiqamət əşyanın təkrar götürülməsinə imkan verir. Düzgün cavab: 34"
+     },
+     {
+      "id": "dsa-a-q3-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "«cdcd» sətrini «bbedbe» sətrinə çevirmək üçün minimum redaktə məsafəsi (Levenştein) neçədir?",
+      "code": "a, b = 'cdcd', 'bbedbe'\nm, n = len(a), len(b)\ndp = [[0] * (n + 1) for _ in range(m + 1)]\nfor i in range(m + 1):\n    dp[i][0] = i\nfor j in range(n + 1):\n    dp[0][j] = j\nfor i in range(1, m + 1):\n    for j in range(1, n + 1):\n        cost = 0 if a[i - 1] == b[j - 1] else 1\n        dp[i][j] = min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost)\nprint(dp[m][n])",
+      "lang": "python",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-a-q3-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Deykstra alqoritmi ilə A-dan F-yə ən qısa məsafə neçədir? Proqram nə çap edir?",
+      "code": "import heapq\ng = {'A': [('B', 2), ('C', 5), ('E', 6), ('B', 1)], 'B': [('A', 2), ('A', 1)], 'C': [('A', 5), ('D', 9), ('F', 5)], 'D': [('C', 9), ('E', 4), ('F', 3)], 'E': [('D', 4), ('F', 1), ('A', 6)], 'F': [('E', 1), ('D', 3), ('C', 5)]}\ndist = {v: float('inf') for v in g}\ndist['A'] = 0\npq = [(0, 'A')]\nwhile pq:\n    d, u = heapq.heappop(pq)\n    if d > dist[u]:\n        continue\n    for v, w in g[u]:\n        if d + w < dist[v]:\n            dist[v] = d + w\n            heapq.heappush(pq, (dist[v], v))\nprint(dist['F'])",
+      "lang": "python",
+      "answer": "7",
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "dsa-a-q3-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram neçə əməliyyat saydığını çap edir? (c-nin son qiyməti)",
+      "code": "n = 32\nc = 0\nfor i in range(n):\n    j = 1\n    while j < n:\n        j *= 2\n        c += 1\nprint(c)",
+      "lang": "python",
+      "options": [
+       "159",
+       "162",
+       "158",
+       "160",
+       "161"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ölçünün iki dəfə artması log n, iç-içə dövrlər isə n·log n və ya n² qədər addım verir. Düzgün cavab: 160"
+     },
+     {
+      "id": "dsa-a-q3-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "0/1 bel çantası məsələsində (hər əşya ən çox bir dəfə) maksimal dəyər neçədir?",
+      "code": "w = [3, 3, 6, 6]\nv = [2, 8, 12, 6]\ncap = 6\ndp = [0] * (cap + 1)\nfor i in range(len(w)):\n    for c in range(cap, w[i] - 1, -1):\n        dp[c] = max(dp[c], dp[c - w[i]] + v[i])\nprint(dp[cap])",
+      "lang": "python",
+      "answer": "12",
+      "explanation": "Tutum azalan istiqamətdə gəzilir ki, hər əşya yalnız bir dəfə götürülsün; artan istiqamət əşyanın təkrar götürülməsinə imkan verir. Düzgün cavab: 12"
+     },
+     {
+      "id": "dsa-a-q3-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Kan alqoritmi ilə topoloji sıralama (hər addımda əlifbaca ən kiçik təpə seçilir) hansı ardıcıllığı verir?",
+      "code": "import heapq\nedges = [('A', 'B'), ('B', 'C'), ('E', 'B'), ('F', 'C'), ('F', 'D')]\nnodes = ['A', 'B', 'C', 'D', 'E', 'F']\nindeg = {v: 0 for v in nodes}\nadj = {v: [] for v in nodes}\nfor a, b in edges:\n    adj[a].append(b)\n    indeg[b] += 1\npq = [v for v in nodes if indeg[v] == 0]\nheapq.heapify(pq)\norder = []\nwhile pq:\n    u = heapq.heappop(pq)\n    order.append(u)\n    for v in adj[u]:\n        indeg[v] -= 1\n        if indeg[v] == 0:\n            heapq.heappush(pq, v)\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "AEBFCD",
+      "explanation": "Düzgün cavab: AEBFCD"
+     },
+     {
+      "id": "dsa-a-q3-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kəsişən intervallar birləşdirildikdən sonra neçə interval qalır və onların ümumi uzunluğu nə qədərdir?",
+      "code": "iv = [(17, 18), (3, 8), (10, 11), (18, 22), (5, 7)]\niv.sort()\nmerged = [list(iv[0])]\nfor s, e in iv[1:]:\n    if s <= merged[-1][1]:\n        merged[-1][1] = max(merged[-1][1], e)\n    else:\n        merged.append([s, e])\nprint(len(merged), sum(e - s for s, e in merged))",
+      "lang": "python",
+      "options": [
+       "3 11",
+       "3 12",
+       "3 10",
+       "4 11",
+       "2 11"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 11"
+     },
+     {
+      "id": "dsa-a-q3-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "«CABDC» və «BBDADD» sətirlərinin ən uzun ortaq alt ardıcıllığının (LCS) uzunluğu neçədir? Proqram nə çap edir?",
+      "code": "a, b = 'CABDC', 'BBDADD'\ndp = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]\nfor i in range(1, len(a) + 1):\n    for j in range(1, len(b) + 1):\n        if a[i - 1] == b[j - 1]:\n            dp[i][j] = dp[i - 1][j - 1] + 1\n        else:\n            dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])\nprint(dp[len(a)][len(b)])",
+      "lang": "python",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "dsa-a-q3-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Pilləkən məsələsi (1 və ya 2 addım) üçün proqramın «34» çap etməsi üçün ___ yerinə nə yazılmalıdır?",
+      "code": "dp = [0] * (8 + 1)\ndp[0] = dp[1] = 1\nfor i in range(2, 8 + 1):\n    dp[i] = dp[i - 1] + ___\nprint(dp[8])",
+      "lang": "python",
+      "options": [
+       "dp[i - 2] + 1",
+       "i - 2",
+       "dp[i]",
+       "dp[i - 2]",
+       "dp[i - 1]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: dp[i - 2]"
+     }
+    ],
+    [
+     {
+      "id": "dsa-a-q4-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Birləşdirmələrdən sonra neçə ayrı komponent (çoxluq) qalır?",
+      "code": "n = 9\nparent = list(range(n))\n\ndef find(x):\n    while parent[x] != x:\n        parent[x] = parent[parent[x]]\n        x = parent[x]\n    return x\n\nfor a, b in [(4, 0), (3, 5), (8, 3), (5, 1), (0, 8), (3, 5)]:\n    parent[find(a)] = find(b)\nprint(len({find(x) for x in range(n)}))",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q4-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import heapq\nh = []\nfor x in [48, 4, 2, 46, 27, 21, 41]:\n    heapq.heappush(h, x)\nfor _ in range(2):\n    heapq.heappop(h)\nprint(h[0], len(h))",
+      "lang": "python",
+      "answer": "21 5",
+      "explanation": "heapq minimum-yığındır: heappop həmişə ən kiçik elementi çıxarır, h[0] isə ən kiçiyidir. Düzgün cavab: 21 5"
+     },
+     {
+      "id": "dsa-a-q4-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "«cebaa» sətrini «beddcb» sətrinə çevirmək üçün minimum redaktə məsafəsi (Levenştein) neçədir?",
+      "code": "a, b = 'cebaa', 'beddcb'\nm, n = len(a), len(b)\ndp = [[0] * (n + 1) for _ in range(m + 1)]\nfor i in range(m + 1):\n    dp[i][0] = i\nfor j in range(n + 1):\n    dp[0][j] = j\nfor i in range(1, m + 1):\n    for j in range(1, n + 1):\n        cost = 0 if a[i - 1] == b[j - 1] else 1\n        dp[i][j] = min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost)\nprint(dp[m][n])",
+      "lang": "python",
+      "options": [
+       "7",
+       "6",
+       "3",
+       "5",
+       "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-a-q4-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Deykstra alqoritmi ilə A-dan E-yə ən qısa məsafə neçədir? Proqram nə çap edir?",
+      "code": "import heapq\ng = {'A': [('B', 2), ('D', 6), ('E', 2), ('D', 8)], 'B': [('A', 2), ('C', 6), ('E', 4)], 'C': [('B', 6)], 'D': [('A', 6), ('A', 8)], 'E': [('B', 4), ('A', 2)]}\ndist = {v: float('inf') for v in g}\ndist['A'] = 0\npq = [(0, 'A')]\nwhile pq:\n    d, u = heapq.heappop(pq)\n    if d > dist[u]:\n        continue\n    for v, w in g[u]:\n        if d + w < dist[v]:\n            dist[v] = d + w\n            heapq.heappush(pq, (dist[v], v))\nprint(dist['E'])",
+      "lang": "python",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "dsa-a-q4-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Məbləği toplamaq üçün minimum neçə sikkə lazımdır?",
+      "code": "coins = [1, 3, 7]\namt = 18\nINF = float('inf')\nbest = [0] + [INF] * amt\nfor x in range(1, amt + 1):\n    for c in coins:\n        if c <= x:\n            best[x] = min(best[x], best[x - c] + 1)\nprint(best[amt])",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q4-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "0/1 bel çantası məsələsində (hər əşya ən çox bir dəfə) maksimal dəyər neçədir?",
+      "code": "w = [4, 1, 4, 4]\nv = [14, 12, 13, 7]\ncap = 12\ndp = [0] * (cap + 1)\nfor i in range(len(w)):\n    for c in range(cap, w[i] - 1, -1):\n        dp[c] = max(dp[c], dp[c - w[i]] + v[i])\nprint(dp[cap])",
+      "lang": "python",
+      "answer": "39",
+      "explanation": "Tutum azalan istiqamətdə gəzilir ki, hər əşya yalnız bir dəfə götürülsün; artan istiqamət əşyanın təkrar götürülməsinə imkan verir. Düzgün cavab: 39"
+     },
+     {
+      "id": "dsa-a-q4-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "«aaede» sətrini «deeedb» sətrinə çevirmək üçün minimum redaktə məsafəsi (Levenştein) neçədir?",
+      "code": "a, b = 'aaede', 'deeedb'\nm, n = len(a), len(b)\ndp = [[0] * (n + 1) for _ in range(m + 1)]\nfor i in range(m + 1):\n    dp[i][0] = i\nfor j in range(n + 1):\n    dp[0][j] = j\nfor i in range(1, m + 1):\n    for j in range(1, n + 1):\n        cost = 0 if a[i - 1] == b[j - 1] else 1\n        dp[i][j] = min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost)\nprint(dp[m][n])",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q4-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Deykstra alqoritmi ilə A-dan E-yə ən qısa məsafə neçədir? Proqram nə çap edir?",
+      "code": "import heapq\ng = {'A': [('B', 3), ('D', 4), ('B', 8)], 'B': [('A', 3), ('C', 4), ('E', 2), ('A', 8)], 'C': [('B', 4), ('D', 4), ('D', 4)], 'D': [('A', 4), ('E', 3), ('C', 4), ('C', 4)], 'E': [('D', 3), ('B', 2)]}\ndist = {v: float('inf') for v in g}\ndist['A'] = 0\npq = [(0, 'A')]\nwhile pq:\n    d, u = heapq.heappop(pq)\n    if d > dist[u]:\n        continue\n    for v, w in g[u]:\n        if d + w < dist[v]:\n            dist[v] = d + w\n            heapq.heappush(pq, (dist[v], v))\nprint(dist['E'])",
+      "lang": "python",
+      "options": [
+       "4",
+       "6",
+       "3",
+       "7",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-a-q4-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kəsişən intervallar birləşdirildikdən sonra neçə interval qalır və onların ümumi uzunluğu nə qədərdir?",
+      "code": "iv = [(3, 6), (1, 3), (10, 12), (7, 12), (11, 13)]\niv.sort()\nmerged = [list(iv[0])]\nfor s, e in iv[1:]:\n    if s <= merged[-1][1]:\n        merged[-1][1] = max(merged[-1][1], e)\n    else:\n        merged.append([s, e])\nprint(len(merged), sum(e - s for s, e in merged))",
+      "lang": "python",
+      "options": [
+       "2 12",
+       "3 11",
+       "2 10",
+       "1 11",
+       "2 11"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 2 11"
+     },
+     {
+      "id": "dsa-a-q4-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "0/1 bel çantası məsələsində (hər əşya ən çox bir dəfə) maksimal dəyər neçədir?",
+      "code": "w = [3, 3, 4, 6]\nv = [8, 12, 11, 3]\ncap = 9\ndp = [0] * (cap + 1)\nfor i in range(len(w)):\n    for c in range(cap, w[i] - 1, -1):\n        dp[c] = max(dp[c], dp[c - w[i]] + v[i])\nprint(dp[cap])",
+      "lang": "python",
+      "options": [
+       "25",
+       "36",
+       "24",
+       "23",
+       "22"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tutum azalan istiqamətdə gəzilir ki, hər əşya yalnız bir dəfə götürülsün; artan istiqamət əşyanın təkrar götürülməsinə imkan verir. Düzgün cavab: 23"
+     },
+     {
+      "id": "dsa-a-q4-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "«bbdd» sətrini «bbeeba» sətrinə çevirmək üçün minimum redaktə məsafəsi (Levenştein) neçədir?",
+      "code": "a, b = 'bbdd', 'bbeeba'\nm, n = len(a), len(b)\ndp = [[0] * (n + 1) for _ in range(m + 1)]\nfor i in range(m + 1):\n    dp[i][0] = i\nfor j in range(n + 1):\n    dp[0][j] = j\nfor i in range(1, m + 1):\n    for j in range(1, n + 1):\n        cost = 0 if a[i - 1] == b[j - 1] else 1\n        dp[i][j] = min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost)\nprint(dp[m][n])",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q4-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import heapq\nh = []\nfor x in [44, 49, 3, 29, 7, 12, 21]:\n    heapq.heappush(h, x)\nfor _ in range(3):\n    heapq.heappop(h)\nprint(h[0], len(h))",
+      "lang": "python",
+      "options": [
+       "22 4",
+       "20 4",
+       "21 5",
+       "21 3",
+       "21 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "heapq minimum-yığındır: heappop həmişə ən kiçik elementi çıxarır, h[0] isə ən kiçiyidir. Düzgün cavab: 21 4"
+     },
+     {
+      "id": "dsa-a-q4-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Kan alqoritmi ilə topoloji sıralama (hər addımda əlifbaca ən kiçik təpə seçilir) hansı ardıcıllığı verir?",
+      "code": "import heapq\nedges = [('A', 'C'), ('B', 'A'), ('B', 'C'), ('B', 'D'), ('E', 'B')]\nnodes = ['A', 'B', 'C', 'D', 'E']\nindeg = {v: 0 for v in nodes}\nadj = {v: [] for v in nodes}\nfor a, b in edges:\n    adj[a].append(b)\n    indeg[b] += 1\npq = [v for v in nodes if indeg[v] == 0]\nheapq.heapify(pq)\norder = []\nwhile pq:\n    u = heapq.heappop(pq)\n    order.append(u)\n    for v in adj[u]:\n        indeg[v] -= 1\n        if indeg[v] == 0:\n            heapq.heappush(pq, v)\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "EBACD",
+      "explanation": "Düzgün cavab: EBACD"
+     },
+     {
+      "id": "dsa-a-q4-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Məbləği toplamaq üçün minimum neçə sikkə lazımdır?",
+      "code": "coins = [1, 2, 10]\namt = 9\nINF = float('inf')\nbest = [0] + [INF] * amt\nfor x in range(1, amt + 1):\n    for c in coins:\n        if c <= x:\n            best[x] = min(best[x], best[x - c] + 1)\nprint(best[amt])",
+      "lang": "python",
+      "options": [
+       "5",
+       "4",
+       "6",
+       "7",
+       "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-a-q4-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram neçə əməliyyat saydığını çap edir? (c-nin son qiyməti)",
+      "code": "n = 64\nc = 0\nfor i in range(n):\n    j = 1\n    while j < n:\n        j *= 2\n        c += 1\nprint(c)",
+      "lang": "python",
+      "options": [
+       "386",
+       "382",
+       "384",
+       "385",
+       "383"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ölçünün iki dəfə artması log n, iç-içə dövrlər isə n·log n və ya n² qədər addım verir. Düzgün cavab: 384"
+     },
+     {
+      "id": "dsa-a-q4-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "«CADAA» və «BBACD» sətirlərinin ən uzun ortaq alt ardıcıllığının (LCS) uzunluğu neçədir? Proqram nə çap edir?",
+      "code": "a, b = 'CADAA', 'BBACD'\ndp = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]\nfor i in range(1, len(a) + 1):\n    for j in range(1, len(b) + 1):\n        if a[i - 1] == b[j - 1]:\n            dp[i][j] = dp[i - 1][j - 1] + 1\n        else:\n            dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])\nprint(dp[len(a)][len(b)])",
+      "lang": "python",
+      "options": [
+       "4",
+       "2",
+       "0",
+       "3",
+       "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "dsa-a-q4-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Birləşdirmələrdən sonra neçə ayrı komponent (çoxluq) qalır?",
+      "code": "n = 6\nparent = list(range(n))\n\ndef find(x):\n    while parent[x] != x:\n        parent[x] = parent[parent[x]]\n        x = parent[x]\n    return x\n\nfor a, b in [(2, 1), (1, 5), (5, 1)]:\n    parent[find(a)] = find(b)\nprint(len({find(x) for x in range(n)}))",
+      "lang": "python",
+      "options": [
+       "3",
+       "2",
+       "6",
+       "5",
+       "4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q4-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Birləşdirmələrdən sonra neçə ayrı komponent (çoxluq) qalır?",
+      "code": "n = 6\nparent = list(range(n))\n\ndef find(x):\n    while parent[x] != x:\n        parent[x] = parent[parent[x]]\n        x = parent[x]\n    return x\n\nfor a, b in [(2, 3), (2, 1), (0, 3), (0, 1), (1, 2), (3, 1)]:\n    parent[find(a)] = find(b)\nprint(len({find(x) for x in range(n)}))",
+      "lang": "python",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Pilləkən məsələsi (1 və ya 2 addım) üçün proqramın «8» çap etməsi üçün ___ yerinə nə yazılmalıdır?",
+      "code": "dp = [0] * (5 + 1)\ndp[0] = dp[1] = 1\nfor i in range(2, 5 + 1):\n    dp[i] = dp[i - 1] + ___\nprint(dp[5])",
+      "lang": "python",
+      "options": [
+       "dp[i - 2]",
+       "i - 2",
+       "dp[i - 1]",
+       "dp[i - 2] + 1",
+       "dp[i]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: dp[i - 2]"
+     },
+     {
+      "id": "dsa-a-q4-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "«CDBCCC» və «CDBAC» sətirlərinin ən uzun ortaq alt ardıcıllığının (LCS) uzunluğu neçədir? Proqram nə çap edir?",
+      "code": "a, b = 'CDBCCC', 'CDBAC'\ndp = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]\nfor i in range(1, len(a) + 1):\n    for j in range(1, len(b) + 1):\n        if a[i - 1] == b[j - 1]:\n            dp[i][j] = dp[i - 1][j - 1] + 1\n        else:\n            dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])\nprint(dp[len(a)][len(b)])",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     }
+    ],
+    [
+     {
+      "id": "dsa-a-q5-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Məbləği verilmiş sikkələrlə neçə üsulla toplamaq olar (sıra nəzərə alınmır)?",
+      "code": "coins = [1, 2, 10]\namt = 20\nways = [1] + [0] * amt\nfor c in coins:\n    for x in range(c, amt + 1):\n        ways[x] += ways[x - c]\nprint(ways[amt])",
+      "lang": "python",
+      "answer": "18",
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "dsa-a-q5-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import heapq\nh = []\nfor x in [31, 26, 21, 35, 27, 11, 3]:\n    heapq.heappush(h, x)\nfor _ in range(2):\n    heapq.heappop(h)\nprint(h[0], len(h))",
+      "lang": "python",
+      "answer": "21 5",
+      "explanation": "heapq minimum-yığındır: heappop həmişə ən kiçik elementi çıxarır, h[0] isə ən kiçiyidir. Düzgün cavab: 21 5"
+     },
+     {
+      "id": "dsa-a-q5-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "0/1 bel çantası məsələsində (hər əşya ən çox bir dəfə) maksimal dəyər neçədir?",
+      "code": "w = [6, 4, 3, 3]\nv = [8, 7, 11, 5]\ncap = 12\ndp = [0] * (cap + 1)\nfor i in range(len(w)):\n    for c in range(cap, w[i] - 1, -1):\n        dp[c] = max(dp[c], dp[c - w[i]] + v[i])\nprint(dp[cap])",
+      "lang": "python",
+      "answer": "24",
+      "explanation": "Tutum azalan istiqamətdə gəzilir ki, hər əşya yalnız bir dəfə götürülsün; artan istiqamət əşyanın təkrar götürülməsinə imkan verir. Düzgün cavab: 24"
+     },
+     {
+      "id": "dsa-a-q5-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "«dcebe» sətrini «bdbcd» sətrinə çevirmək üçün minimum redaktə məsafəsi (Levenştein) neçədir?",
+      "code": "a, b = 'dcebe', 'bdbcd'\nm, n = len(a), len(b)\ndp = [[0] * (n + 1) for _ in range(m + 1)]\nfor i in range(m + 1):\n    dp[i][0] = i\nfor j in range(n + 1):\n    dp[0][j] = j\nfor i in range(1, m + 1):\n    for j in range(1, n + 1):\n        cost = 0 if a[i - 1] == b[j - 1] else 1\n        dp[i][j] = min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost)\nprint(dp[m][n])",
+      "lang": "python",
+      "options": [
+       "6",
+       "4",
+       "5",
+       "7",
+       "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "dsa-a-q5-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Deykstra alqoritmi ilə A-dan F-yə ən qısa məsafə neçədir? Proqram nə çap edir?",
+      "code": "import heapq\ng = {'A': [('B', 5), ('C', 6), ('F', 7), ('E', 8)], 'B': [('A', 5), ('D', 6), ('F', 7)], 'C': [('A', 6), ('E', 3)], 'D': [('B', 6), ('E', 6)], 'E': [('D', 6), ('F', 3), ('A', 8), ('C', 3)], 'F': [('E', 3), ('A', 7), ('B', 7)]}\ndist = {v: float('inf') for v in g}\ndist['A'] = 0\npq = [(0, 'A')]\nwhile pq:\n    d, u = heapq.heappop(pq)\n    if d > dist[u]:\n        continue\n    for v, w in g[u]:\n        if d + w < dist[v]:\n            dist[v] = d + w\n            heapq.heappush(pq, (dist[v], v))\nprint(dist['F'])",
+      "lang": "python",
+      "options": [
+       "5",
+       "8",
+       "6",
+       "7",
+       "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "dsa-a-q5-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import heapq\nh = []\nfor x in [9, 17, 33, 24, 1, 10, 6]:\n    heapq.heappush(h, x)\nfor _ in range(3):\n    heapq.heappop(h)\nprint(h[0], len(h))",
+      "lang": "python",
+      "answer": "10 4",
+      "explanation": "heapq minimum-yığındır: heappop həmişə ən kiçik elementi çıxarır, h[0] isə ən kiçiyidir. Düzgün cavab: 10 4"
+     },
+     {
+      "id": "dsa-a-q5-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Kan alqoritmi ilə topoloji sıralama (hər addımda əlifbaca ən kiçik təpə seçilir) hansı ardıcıllığı verir?",
+      "code": "import heapq\nedges = [('D', 'B'), ('E', 'B'), ('F', 'D')]\nnodes = ['A', 'B', 'C', 'D', 'E', 'F']\nindeg = {v: 0 for v in nodes}\nadj = {v: [] for v in nodes}\nfor a, b in edges:\n    adj[a].append(b)\n    indeg[b] += 1\npq = [v for v in nodes if indeg[v] == 0]\nheapq.heapify(pq)\norder = []\nwhile pq:\n    u = heapq.heappop(pq)\n    order.append(u)\n    for v in adj[u]:\n        indeg[v] -= 1\n        if indeg[v] == 0:\n            heapq.heappush(pq, v)\nprint(''.join(order))",
+      "lang": "python",
+      "answer": "ACEFDB",
+      "explanation": "Düzgün cavab: ACEFDB"
+     },
+     {
+      "id": "dsa-a-q5-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Birləşdirmələrdən sonra neçə ayrı komponent (çoxluq) qalır?",
+      "code": "n = 6\nparent = list(range(n))\n\ndef find(x):\n    while parent[x] != x:\n        parent[x] = parent[parent[x]]\n        x = parent[x]\n    return x\n\nfor a, b in [(4, 2), (0, 2), (3, 4), (2, 5), (1, 3)]:\n    parent[find(a)] = find(b)\nprint(len({find(x) for x in range(n)}))",
+      "lang": "python",
+      "answer": "1",
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "dsa-a-q5-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Məbləği verilmiş sikkələrlə neçə üsulla toplamaq olar (sıra nəzərə alınmır)?",
+      "code": "coins = [1, 3, 7]\namt = 12\nways = [1] + [0] * amt\nfor c in coins:\n    for x in range(c, amt + 1):\n        ways[x] += ways[x - c]\nprint(ways[amt])",
+      "lang": "python",
+      "answer": "7",
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "dsa-a-q5-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Məbləği toplamaq üçün minimum neçə sikkə lazımdır?",
+      "code": "coins = [1, 3, 5]\namt = 15\nINF = float('inf')\nbest = [0] + [INF] * amt\nfor x in range(1, amt + 1):\n    for c in coins:\n        if c <= x:\n            best[x] = min(best[x], best[x - c] + 1)\nprint(best[amt])",
+      "lang": "python",
+      "options": [
+       "1",
+       "4",
+       "2",
+       "3",
+       "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-a-q5-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "«BACBCCB» və «ACDCC» sətirlərinin ən uzun ortaq alt ardıcıllığının (LCS) uzunluğu neçədir? Proqram nə çap edir?",
+      "code": "a, b = 'BACBCCB', 'ACDCC'\ndp = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]\nfor i in range(1, len(a) + 1):\n    for j in range(1, len(b) + 1):\n        if a[i - 1] == b[j - 1]:\n            dp[i][j] = dp[i - 1][j - 1] + 1\n        else:\n            dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])\nprint(dp[len(a)][len(b)])",
+      "lang": "python",
+      "options": [
+       "3",
+       "2",
+       "5",
+       "6",
+       "4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q5-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "«edba» sətrini «cadcc» sətrinə çevirmək üçün minimum redaktə məsafəsi (Levenştein) neçədir?",
+      "code": "a, b = 'edba', 'cadcc'\nm, n = len(a), len(b)\ndp = [[0] * (n + 1) for _ in range(m + 1)]\nfor i in range(m + 1):\n    dp[i][0] = i\nfor j in range(n + 1):\n    dp[0][j] = j\nfor i in range(1, m + 1):\n    for j in range(1, n + 1):\n        cost = 0 if a[i - 1] == b[j - 1] else 1\n        dp[i][j] = min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost)\nprint(dp[m][n])",
+      "lang": "python",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q5-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram neçə əməliyyat saydığını çap edir? (c-nin son qiyməti)",
+      "code": "n = 16\nc = 0\ni = 1\nwhile i < n:\n    i *= 2\n    c += 1\nprint(c)",
+      "lang": "python",
+      "options": [
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ölçünün iki dəfə artması log n, iç-içə dövrlər isə n·log n və ya n² qədər addım verir. Düzgün cavab: 4"
+     },
+     {
+      "id": "dsa-a-q5-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Memoizasiya nədir?",
+      "options": [
+       "qrafı gəzmək",
+       "rekursiyanı dövrə çevirmək",
+       "yaddaşı azad etmək",
+       "massivi çeşidləmək",
+       "hesablanmış nəticələri yadda saxlayıb təkrar hesablamamaq"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: hesablanmış nəticələri yadda saxlayıb təkrar hesablamamaq"
+     },
+     {
+      "id": "dsa-a-q5-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Pilləkən məsələsi (1 və ya 2 addım) üçün proqramın «13» çap etməsi üçün ___ yerinə nə yazılmalıdır?",
+      "code": "dp = [0] * (6 + 1)\ndp[0] = dp[1] = 1\nfor i in range(2, 6 + 1):\n    dp[i] = dp[i - 1] + ___\nprint(dp[6])",
+      "lang": "python",
+      "options": [
+       "dp[i - 1]",
+       "i - 2",
+       "dp[i - 2]",
+       "dp[i - 2] + 1",
+       "dp[i]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: dp[i - 2]"
+     },
+     {
+      "id": "dsa-a-q5-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "0/1 bel çantası məsələsində (hər əşya ən çox bir dəfə) maksimal dəyər neçədir?",
+      "code": "w = [5, 5, 6, 6]\nv = [9, 9, 6, 12]\ncap = 12\ndp = [0] * (cap + 1)\nfor i in range(len(w)):\n    for c in range(cap, w[i] - 1, -1):\n        dp[c] = max(dp[c], dp[c - w[i]] + v[i])\nprint(dp[cap])",
+      "lang": "python",
+      "options": [
+       "21",
+       "23",
+       "22",
+       "20",
+       "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tutum azalan istiqamətdə gəzilir ki, hər əşya yalnız bir dəfə götürülsün; artan istiqamət əşyanın təkrar götürülməsinə imkan verir. Düzgün cavab: 21"
+     },
+     {
+      "id": "dsa-a-q5-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "«ACDACC» və «CBCDB» sətirlərinin ən uzun ortaq alt ardıcıllığının (LCS) uzunluğu neçədir? Proqram nə çap edir?",
+      "code": "a, b = 'ACDACC', 'CBCDB'\ndp = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]\nfor i in range(1, len(a) + 1):\n    for j in range(1, len(b) + 1):\n        if a[i - 1] == b[j - 1]:\n            dp[i][j] = dp[i - 1][j - 1] + 1\n        else:\n            dp[i][j] = max(dp[i - 1][j], dp[i][j - 1])\nprint(dp[len(a)][len(b)])",
+      "lang": "python",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "dsa-a-q5-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Deykstra alqoritmi ilə A-dan E-yə ən qısa məsafə neçədir? Proqram nə çap edir?",
+      "code": "import heapq\ng = {'A': [('B', 4), ('D', 9), ('C', 2), ('E', 3)], 'B': [('A', 4), ('C', 4)], 'C': [('B', 4), ('E', 8), ('A', 2)], 'D': [('A', 9)], 'E': [('C', 8), ('A', 3)]}\ndist = {v: float('inf') for v in g}\ndist['A'] = 0\npq = [(0, 'A')]\nwhile pq:\n    d, u = heapq.heappop(pq)\n    if d > dist[u]:\n        continue\n    for v, w in g[u]:\n        if d + w < dist[v]:\n            dist[v] = d + w\n            heapq.heappush(pq, (dist[v], v))\nprint(dist['E'])",
+      "lang": "python",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "dsa-a-q5-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "import heapq\nh = []\nfor x in [6, 25, 45, 46, 1, 18, 19]:\n    heapq.heappush(h, x)\nfor _ in range(2):\n    heapq.heappop(h)\nprint(h[0], len(h))",
+      "lang": "python",
+      "options": [
+       "18 5",
+       "17 5",
+       "18 6",
+       "19 5",
+       "18 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "heapq minimum-yığındır: heappop həmişə ən kiçik elementi çıxarır, h[0] isə ən kiçiyidir. Düzgün cavab: 18 5"
+     },
+     {
+      "id": "dsa-a-q5-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kəsişən intervallar birləşdirildikdən sonra neçə interval qalır və onların ümumi uzunluğu nə qədərdir?",
+      "code": "iv = [(6, 8), (12, 13), (7, 9), (5, 8), (17, 22)]\niv.sort()\nmerged = [list(iv[0])]\nfor s, e in iv[1:]:\n    if s <= merged[-1][1]:\n        merged[-1][1] = max(merged[-1][1], e)\n    else:\n        merged.append([s, e])\nprint(len(merged), sum(e - s for s, e in merged))",
+      "lang": "python",
+      "options": [
+       "3 10",
+       "4 10",
+       "2 10",
+       "3 11",
+       "3 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 10"
+     }
+    ]
+   ]
+  }
+ ]
+}

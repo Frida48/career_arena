@@ -1,0 +1,4409 @@
+{
+ "track": "rust",
+ "name": "Rust",
+ "set": 1,
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "rust-b-q1-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 28 / 5;\n    let y = 28 as f64 / 5 as f64;\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "6 5.6",
+       "5 5.6",
+       "5 5",
+       "5.6 5.6",
+       "5 6.6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tam ədədlərin bölünməsi tamdır; as f64 ilə həqiqi ədədə çevirmək lazımdır. Düzgün cavab: 5 5.6"
+     },
+     {
+      "id": "rust-b-q1-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Rust-da funksiya hansı açar sözlə təyin olunur?",
+      "options": [
+       "fn",
+       "def",
+       "func",
+       "fun",
+       "function"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: fn"
+     },
+     {
+      "id": "rust-b-q1-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 18;\n    let b = 7;\n    println!(\"{}\", a % b + 2);\n}",
+      "lang": "rust",
+      "options": [
+       "0",
+       "128",
+       "13",
+       "6",
+       "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "rust-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![22, 25, 21, 11, 29];\n    let s: i32 = v.iter().sum();\n    println!(\"{} {:?}\", s, &v[1..3]);\n}",
+      "lang": "rust",
+      "options": [
+       "108 [25, 21]",
+       "108 [25, 22]",
+       "107 [25, 21]",
+       "109 [25, 21]",
+       "108 [26, 21]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 108 [25, 21]"
+     },
+     {
+      "id": "rust-b-q1-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut n = 64;\n    let mut k = 0;\n    while n > 0 {\n        n /= 2;\n        k += 1;\n    }\n    println!(\"{}\", k);\n}",
+      "lang": "rust",
+      "answer": "7",
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "rust-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 23;\n    let s = if x > 14 { \"A\" } else if x > 4 { \"B\" } else if x == 4 { \"C\" } else { \"D\" };\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "B",
+       "C",
+       "AB",
+       "A",
+       "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rust-da if ifadədir və dəyər qaytarır. Düzgün cavab: A"
+     },
+     {
+      "id": "rust-b-q1-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 12;\n    let b = 3;\n    println!(\"{}\", a / b + 2);\n}",
+      "lang": "rust",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "rust-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 35;\n    let b = 9;\n    println!(\"{}\", a % b + 5);\n}",
+      "lang": "rust",
+      "options": [
+       "7",
+       "13",
+       "8",
+       "31",
+       "320"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "rust-b-q1-09",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 1;\n    x += 5;\n    let x = x * 2;\n    let y = {\n        let x = x + 1;\n        x * 10\n    };\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "answer": "12 130",
+      "explanation": "let ilə eyni adda yeni dəyişən köhnəsini kölgələyir (shadowing); blok son ifadənin dəyərini qaytarır. Düzgün cavab: 12 130"
+     },
+     {
+      "id": "rust-b-q1-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «4» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let (a, b) = (19, 5);\n    println!(\"{}\", a ___ b);\n}",
+      "lang": "rust",
+      "options": [
+       "*",
+       "-",
+       "%",
+       "+",
+       "/"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "rust-b-q1-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut v = vec![15, 29, 3, 28, 2];\n    v.push(33);\n    v.remove(0);\n    println!(\"{} {}\", v.len(), v[0]);\n}",
+      "lang": "rust",
+      "answer": "5 29",
+      "explanation": "Düzgün cavab: 5 29"
+     },
+     {
+      "id": "rust-b-q1-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 6;\n    x += 4;\n    x *= 4;\n    x %= 7;\n    println!(\"{}\", x);\n}",
+      "lang": "rust",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "rust-b-q1-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 25 / 2;\n    let y = 25 as f64 / 2 as f64;\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "12 12",
+       "12 13.5",
+       "12 12.5",
+       "12.5 12.5",
+       "13 12.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tam ədədlərin bölünməsi tamdır; as f64 ilə həqiqi ədədə çevirmək lazımdır. Düzgün cavab: 12 12.5"
+     },
+     {
+      "id": "rust-b-q1-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = String::from(\"alma\");\n    println!(\"{} {}\", &s[0..4], s.len());\n}",
+      "lang": "rust",
+      "options": [
+       "alma 3",
+       "lma 4",
+       "alma 6",
+       "alma 5",
+       "alma 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: alma 4"
+     },
+     {
+      "id": "rust-b-q1-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 8;\n    x += 1;\n    let x = x * 2;\n    let y = {\n        let x = x + 1;\n        x * 10\n    };\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "18 190",
+       "19 190",
+       "18 189",
+       "18 191",
+       "17 190"
+      ],
+      "correctIndex": 0,
+      "explanation": "let ilə eyni adda yeni dəyişən köhnəsini kölgələyir (shadowing); blok son ifadənin dəyərini qaytarır. Düzgün cavab: 18 190"
+     },
+     {
+      "id": "rust-b-q1-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Rust layihələrini və paketlərini idarə edən alət hansıdır?",
+      "options": [
+       "make",
+       "pip",
+       "rustup only",
+       "cargo",
+       "npm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: cargo"
+     },
+     {
+      "id": "rust-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut t = 0;\n    for i in 1..=10 {\n        t += i;\n    }\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "56",
+       "44",
+       "54",
+       "45",
+       "55"
+      ],
+      "correctIndex": 4,
+      "explanation": "a..b son ədədi daxil etmir, a..=b isə daxil edir. Düzgün cavab: 55"
+     },
+     {
+      "id": "rust-b-q1-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «1» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let (a, b) = (17, 4);\n    println!(\"{}\", a ___ b);\n}",
+      "lang": "rust",
+      "options": [
+       "+",
+       "%",
+       "/",
+       "*",
+       "-"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "rust-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 9;\n    x += 5;\n    let x = x * 2;\n    let y = {\n        let x = x + 1;\n        x * 10\n    };\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "28 289",
+       "27 290",
+       "28 290",
+       "28 291",
+       "29 290"
+      ],
+      "correctIndex": 2,
+      "explanation": "let ilə eyni adda yeni dəyişən köhnəsini kölgələyir (shadowing); blok son ifadənin dəyərini qaytarır. Düzgün cavab: 28 290"
+     },
+     {
+      "id": "rust-b-q1-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = String::from(\"server\");\n    println!(\"{} {}\", &s[0..4], s.len());\n}",
+      "lang": "rust",
+      "options": [
+       "serv 6",
+       "serv 7",
+       "serv 5",
+       "erv 6",
+       "serve 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: serv 6"
+     }
+    ],
+    [
+     {
+      "id": "rust-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 11 / 2;\n    let y = 11 as f64 / 2 as f64;\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "5 5.5",
+       "5.5 5.5",
+       "5 6.5",
+       "6 5.5",
+       "5 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tam ədədlərin bölünməsi tamdır; as f64 ilə həqiqi ədədə çevirmək lazımdır. Düzgün cavab: 5 5.5"
+     },
+     {
+      "id": "rust-b-q2-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = String::from(\"qelem\");\n    println!(\"{} {}\", &s[1..4], s.len());\n}",
+      "lang": "rust",
+      "options": [
+       "elem 5",
+       "ele 6",
+       "ele 4",
+       "le 5",
+       "ele 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: ele 5"
+     },
+     {
+      "id": "rust-b-q2-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 21 / 5;\n    let y = 21 as f64 / 5 as f64;\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "4.2 4.2",
+       "4 5.2",
+       "5 4.2",
+       "4 4.2",
+       "4 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tam ədədlərin bölünməsi tamdır; as f64 ilə həqiqi ədədə çevirmək lazımdır. Düzgün cavab: 4 4.2"
+     },
+     {
+      "id": "rust-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «24» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let (a, b) = (21, 3);\n    println!(\"{}\", a ___ b);\n}",
+      "lang": "rust",
+      "options": [
+       "+",
+       "/",
+       "*",
+       "-",
+       "%"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "rust-b-q2-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = String::from(\"rust\");\n    println!(\"{} {}\", &s[0..3], s.len());\n}",
+      "lang": "rust",
+      "options": [
+       "rus 5",
+       "us 4",
+       "rus 3",
+       "rus 4",
+       "rust 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: rus 4"
+     },
+     {
+      "id": "rust-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "cargo run əmri nə edir?",
+      "options": [
+       "layihəni kompilyasiya edib işə salır",
+       "asılılıqları silir",
+       "paketi dərc edir",
+       "kodu formatlayır",
+       "yalnız testləri işlədir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: layihəni kompilyasiya edib işə salır"
+     },
+     {
+      "id": "rust-b-q2-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![14, 10, 7, 4, 5];\n    let s: i32 = v.iter().sum();\n    println!(\"{} {:?}\", s, &v[1..3]);\n}",
+      "lang": "rust",
+      "options": [
+       "39 [10, 7]",
+       "40 [11, 7]",
+       "40 [10, 8]",
+       "40 [10, 7]",
+       "41 [10, 7]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 40 [10, 7]"
+     },
+     {
+      "id": "rust-b-q2-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «133» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let (a, b) = (19, 7);\n    println!(\"{}\", a ___ b);\n}",
+      "lang": "rust",
+      "options": [
+       "-",
+       "/",
+       "+",
+       "*",
+       "%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "rust-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut t = 0;\n    for i in 2..11 {\n        t += i;\n    }\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "55",
+       "53",
+       "52",
+       "65",
+       "54"
+      ],
+      "correctIndex": 4,
+      "explanation": "a..b son ədədi daxil etmir, a..=b isə daxil edir. Düzgün cavab: 54"
+     },
+     {
+      "id": "rust-b-q2-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut t = 0;\n    for i in 0..7 {\n        t += i;\n    }\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "answer": "21",
+      "explanation": "a..b son ədədi daxil etmir, a..=b isə daxil edir. Düzgün cavab: 21"
+     },
+     {
+      "id": "rust-b-q2-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 25;\n    let s = if x > 18 { \"A\" } else if x > 2 { \"B\" } else if x == 2 { \"C\" } else { \"D\" };\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "D",
+       "C",
+       "B",
+       "A",
+       "AB"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rust-da if ifadədir və dəyər qaytarır. Düzgün cavab: A"
+     },
+     {
+      "id": "rust-b-q2-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 1;\n    x += 2;\n    let x = x * 2;\n    let y = {\n        let x = x + 1;\n        x * 10\n    };\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "6 71",
+       "5 70",
+       "6 69",
+       "6 70",
+       "7 70"
+      ],
+      "correctIndex": 3,
+      "explanation": "let ilə eyni adda yeni dəyişən köhnəsini kölgələyir (shadowing); blok son ifadənin dəyərini qaytarır. Düzgün cavab: 6 70"
+     },
+     {
+      "id": "rust-b-q2-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut n = 31;\n    let mut k = 0;\n    while n > 0 {\n        n /= 3;\n        k += 1;\n    }\n    println!(\"{}\", k);\n}",
+      "lang": "rust",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "rust-b-q2-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 2;\n    x += 7;\n    let x = x * 2;\n    let y = {\n        let x = x + 1;\n        x * 10\n    };\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "18 190",
+       "18 189",
+       "17 190",
+       "18 191",
+       "19 190"
+      ],
+      "correctIndex": 0,
+      "explanation": "let ilə eyni adda yeni dəyişən köhnəsini kölgələyir (shadowing); blok son ifadənin dəyərini qaytarır. Düzgün cavab: 18 190"
+     },
+     {
+      "id": "rust-b-q2-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut v = vec![22, 24, 21, 18, 12];\n    v.push(59);\n    v.remove(0);\n    println!(\"{} {}\", v.len(), v[0]);\n}",
+      "lang": "rust",
+      "answer": "5 24",
+      "explanation": "Düzgün cavab: 5 24"
+     },
+     {
+      "id": "rust-b-q2-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 16;\n    let b = 7;\n    println!(\"{}\", a * b + 2);\n}",
+      "lang": "rust",
+      "answer": "114",
+      "explanation": "Düzgün cavab: 114"
+     },
+     {
+      "id": "rust-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 8;\n    let b = 6;\n    println!(\"{}\", a % b + 5);\n}",
+      "lang": "rust",
+      "options": [
+       "9",
+       "8",
+       "7",
+       "6",
+       "53"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "rust-b-q2-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![21, 6, 11, 13, 5];\n    let s: i32 = v.iter().sum();\n    println!(\"{} {:?}\", s, &v[1..3]);\n}",
+      "lang": "rust",
+      "options": [
+       "55 [6, 11]",
+       "56 [6, 11]",
+       "56 [6, 12]",
+       "56 [7, 11]",
+       "57 [6, 11]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 56 [6, 11]"
+     },
+     {
+      "id": "rust-b-q2-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 7;\n    x += 5;\n    x *= 3;\n    x %= 7;\n    println!(\"{}\", x);\n}",
+      "lang": "rust",
+      "answer": "1",
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "rust-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 22;\n    let s = if x > 16 { \"A\" } else if x > 7 { \"B\" } else if x == 7 { \"C\" } else { \"D\" };\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "A",
+       "B",
+       "AB",
+       "C",
+       "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rust-da if ifadədir və dəyər qaytarır. Düzgün cavab: A"
+     }
+    ],
+    [
+     {
+      "id": "rust-b-q3-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut t = 0;\n    for i in 1..=6 {\n        t += i;\n    }\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "22",
+       "14",
+       "21",
+       "15",
+       "20"
+      ],
+      "correctIndex": 2,
+      "explanation": "a..b son ədədi daxil etmir, a..=b isə daxil edir. Düzgün cavab: 21"
+     },
+     {
+      "id": "rust-b-q3-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 21 / 2;\n    let y = 21 as f64 / 2 as f64;\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "10.5 10.5",
+       "10 10.5",
+       "10 10",
+       "10 11.5",
+       "11 10.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tam ədədlərin bölünməsi tamdır; as f64 ilə həqiqi ədədə çevirmək lazımdır. Düzgün cavab: 10 10.5"
+     },
+     {
+      "id": "rust-b-q3-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut v = vec![6, 15, 1, 20, 10];\n    v.push(36);\n    v.remove(0);\n    println!(\"{} {}\", v.len(), v[0]);\n}",
+      "lang": "rust",
+      "answer": "5 15",
+      "explanation": "Düzgün cavab: 5 15"
+     },
+     {
+      "id": "rust-b-q3-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Rust-da null dəyərinin əvəzinə adətən nə istifadə olunur?",
+      "options": [
+       "nil",
+       "Null<T>",
+       "void",
+       "None tipi tək başına",
+       "Option<T>"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: Option<T>"
+     },
+     {
+      "id": "rust-b-q3-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 16;\n    let b = 8;\n    println!(\"{}\", a * b + 5);\n}",
+      "lang": "rust",
+      "answer": "133",
+      "explanation": "Düzgün cavab: 133"
+     },
+     {
+      "id": "rust-b-q3-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 33;\n    let b = 3;\n    println!(\"{}\", a / b + 2);\n}",
+      "lang": "rust",
+      "options": [
+       "6",
+       "2",
+       "101",
+       "32",
+       "13"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "rust-b-q3-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 5;\n    x += 8;\n    let x = x * 2;\n    let y = {\n        let x = x + 1;\n        x * 10\n    };\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "answer": "26 270",
+      "explanation": "let ilə eyni adda yeni dəyişən köhnəsini kölgələyir (shadowing); blok son ifadənin dəyərini qaytarır. Düzgün cavab: 26 270"
+     },
+     {
+      "id": "rust-b-q3-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 12;\n    let s = if x > 11 { \"A\" } else if x > 3 { \"B\" } else if x == 3 { \"C\" } else { \"D\" };\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "AB",
+       "A",
+       "C",
+       "D",
+       "B"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rust-da if ifadədir və dəyər qaytarır. Düzgün cavab: A"
+     },
+     {
+      "id": "rust-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «27» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let (a, b) = (23, 4);\n    println!(\"{}\", a ___ b);\n}",
+      "lang": "rust",
+      "options": [
+       "/",
+       "%",
+       "-",
+       "+",
+       "*"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "rust-b-q3-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![25, 28, 4, 24, 26];\n    let s: i32 = v.iter().sum();\n    println!(\"{} {:?}\", s, &v[1..3]);\n}",
+      "lang": "rust",
+      "options": [
+       "107 [29, 4]",
+       "107 [28, 4]",
+       "107 [28, 5]",
+       "106 [28, 4]",
+       "108 [28, 4]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 107 [28, 4]"
+     },
+     {
+      "id": "rust-b-q3-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 2;\n    x += 2;\n    let x = x * 2;\n    let y = {\n        let x = x + 1;\n        x * 10\n    };\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "7 90",
+       "8 90",
+       "9 90",
+       "8 91",
+       "8 89"
+      ],
+      "correctIndex": 1,
+      "explanation": "let ilə eyni adda yeni dəyişən köhnəsini kölgələyir (shadowing); blok son ifadənin dəyərini qaytarır. Düzgün cavab: 8 90"
+     },
+     {
+      "id": "rust-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «78» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let (a, b) = (26, 3);\n    println!(\"{}\", a ___ b);\n}",
+      "lang": "rust",
+      "options": [
+       "%",
+       "+",
+       "-",
+       "*",
+       "/"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "rust-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![19, 7, 16, 28, 5];\n    let s: i32 = v.iter().sum();\n    println!(\"{} {:?}\", s, &v[1..3]);\n}",
+      "lang": "rust",
+      "options": [
+       "75 [7, 17]",
+       "76 [7, 16]",
+       "74 [7, 16]",
+       "75 [8, 16]",
+       "75 [7, 16]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 75 [7, 16]"
+     },
+     {
+      "id": "rust-b-q3-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut t = 0;\n    for i in 2..=6 {\n        t += i;\n    }\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "20",
+       "21",
+       "12",
+       "14",
+       "19"
+      ],
+      "correctIndex": 0,
+      "explanation": "a..b son ədədi daxil etmir, a..=b isə daxil edir. Düzgün cavab: 20"
+     },
+     {
+      "id": "rust-b-q3-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = String::from(\"dunya\");\n    println!(\"{} {}\", &s[0..3], s.len());\n}",
+      "lang": "rust",
+      "options": [
+       "dun 4",
+       "duny 5",
+       "un 5",
+       "dun 5",
+       "dun 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: dun 5"
+     },
+     {
+      "id": "rust-b-q3-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 25;\n    let b = 4;\n    println!(\"{}\", a * b + 9);\n}",
+      "lang": "rust",
+      "options": [
+       "15",
+       "109",
+       "10",
+       "325",
+       "30"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 109"
+     },
+     {
+      "id": "rust-b-q3-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut n = 88;\n    let mut k = 0;\n    while n > 0 {\n        n /= 3;\n        k += 1;\n    }\n    println!(\"{}\", k);\n}",
+      "lang": "rust",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "rust-b-q3-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut t = 0;\n    for i in 3..8 {\n        t += i;\n    }\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "answer": "25",
+      "explanation": "a..b son ədədi daxil etmir, a..=b isə daxil edir. Düzgün cavab: 25"
+     },
+     {
+      "id": "rust-b-q3-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = -5;\n    let s = if x > 18 { \"A\" } else if x > 9 { \"B\" } else if x == 9 { \"C\" } else { \"D\" };\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "C",
+       "AB",
+       "B",
+       "A",
+       "D"
+      ],
+      "correctIndex": 4,
+      "explanation": "Rust-da if ifadədir və dəyər qaytarır. Düzgün cavab: D"
+     },
+     {
+      "id": "rust-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = String::from(\"qelem\");\n    println!(\"{} {}\", &s[2..5], s.len());\n}",
+      "lang": "rust",
+      "options": [
+       "em 5",
+       "lem 4",
+       "lem 7",
+       "lem 5",
+       "lem 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: lem 5"
+     }
+    ],
+    [
+     {
+      "id": "rust-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 17 / 5;\n    let y = 17 as f64 / 5 as f64;\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "3 3",
+       "4 3.4",
+       "3 3.4",
+       "3.4 3.4",
+       "3 4.4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tam ədədlərin bölünməsi tamdır; as f64 ilə həqiqi ədədə çevirmək lazımdır. Düzgün cavab: 3 3.4"
+     },
+     {
+      "id": "rust-b-q4-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 34;\n    let b = 6;\n    println!(\"{}\", a * b + 3);\n}",
+      "lang": "rust",
+      "answer": "207",
+      "explanation": "Düzgün cavab: 207"
+     },
+     {
+      "id": "rust-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 1;\n    x += 6;\n    let x = x * 2;\n    let y = {\n        let x = x + 1;\n        x * 10\n    };\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "13 150",
+       "15 150",
+       "14 150",
+       "14 151",
+       "14 149"
+      ],
+      "correctIndex": 2,
+      "explanation": "let ilə eyni adda yeni dəyişən köhnəsini kölgələyir (shadowing); blok son ifadənin dəyərini qaytarır. Düzgün cavab: 14 150"
+     },
+     {
+      "id": "rust-b-q4-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 4;\n    x += 4;\n    let x = x * 2;\n    let y = {\n        let x = x + 1;\n        x * 10\n    };\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "answer": "16 170",
+      "explanation": "let ilə eyni adda yeni dəyişən köhnəsini kölgələyir (shadowing); blok son ifadənin dəyərini qaytarır. Düzgün cavab: 16 170"
+     },
+     {
+      "id": "rust-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «19» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let (a, b) = (22, 3);\n    println!(\"{}\", a ___ b);\n}",
+      "lang": "rust",
+      "options": [
+       "*",
+       "-",
+       "%",
+       "/",
+       "+"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: -"
+     },
+     {
+      "id": "rust-b-q4-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut t = 0;\n    for i in 0..=8 {\n        t += i;\n    }\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "answer": "36",
+      "explanation": "a..b son ədədi daxil etmir, a..=b isə daxil edir. Düzgün cavab: 36"
+     },
+     {
+      "id": "rust-b-q4-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = String::from(\"qelem\");\n    println!(\"{} {}\", &s[1..5], s.len());\n}",
+      "lang": "rust",
+      "options": [
+       "lem 5",
+       "elem 5",
+       "elem 6",
+       "elem 7",
+       "elem 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: elem 5"
+     },
+     {
+      "id": "rust-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 2;\n    let s = if x > 17 { \"A\" } else if x > 3 { \"B\" } else if x == 3 { \"C\" } else { \"D\" };\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "AB",
+       "D",
+       "A",
+       "B",
+       "C"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rust-da if ifadədir və dəyər qaytarır. Düzgün cavab: D"
+     },
+     {
+      "id": "rust-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 30;\n    let b = 7;\n    println!(\"{}\", a % b + 9);\n}",
+      "lang": "rust",
+      "options": [
+       "219",
+       "14",
+       "32",
+       "11",
+       "13"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 11"
+     },
+     {
+      "id": "rust-b-q4-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 30;\n    let b = 5;\n    println!(\"{}\", a % b + 3);\n}",
+      "lang": "rust",
+      "options": [
+       "28",
+       "6",
+       "3",
+       "9",
+       "153"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "rust-b-q4-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 19;\n    let s = if x > 19 { \"A\" } else if x > 10 { \"B\" } else if x == 10 { \"C\" } else { \"D\" };\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "D",
+       "A",
+       "AB",
+       "C",
+       "B"
+      ],
+      "correctIndex": 4,
+      "explanation": "Rust-da if ifadədir və dəyər qaytarır. Düzgün cavab: B"
+     },
+     {
+      "id": "rust-b-q4-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut t = 0;\n    for i in 3..=9 {\n        t += i;\n    }\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "33",
+       "43",
+       "42",
+       "30",
+       "41"
+      ],
+      "correctIndex": 2,
+      "explanation": "a..b son ədədi daxil etmir, a..=b isə daxil edir. Düzgün cavab: 42"
+     },
+     {
+      "id": "rust-b-q4-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut n = 61;\n    let mut k = 0;\n    while n > 0 {\n        n /= 2;\n        k += 1;\n    }\n    println!(\"{}\", k);\n}",
+      "lang": "rust",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "rust-b-q4-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Rust-da dəyişən defolt olaraq necədir?",
+      "options": [
+       "göstərici",
+       "dəyişdirilə bilməz (immutable)",
+       "statik",
+       "dəyişdirilə bilən",
+       "qlobal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: dəyişdirilə bilməz (immutable)"
+     },
+     {
+      "id": "rust-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut t = 0;\n    for i in 3..6 {\n        t += i;\n    }\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "9",
+       "12",
+       "11",
+       "13",
+       "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "a..b son ədədi daxil etmir, a..=b isə daxil edir. Düzgün cavab: 12"
+     },
+     {
+      "id": "rust-b-q4-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 9;\n    x += 9;\n    x *= 5;\n    x %= 7;\n    println!(\"{}\", x);\n}",
+      "lang": "rust",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "rust-b-q4-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut v = vec![10, 19, 4, 15, 21];\n    v.push(55);\n    v.remove(0);\n    println!(\"{} {}\", v.len(), v[0]);\n}",
+      "lang": "rust",
+      "options": [
+       "6 19",
+       "4 19",
+       "5 18",
+       "5 19",
+       "5 20"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 5 19"
+     },
+     {
+      "id": "rust-b-q4-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ekrana yazıb yeni sətrə keçən makro hansıdır?",
+      "options": [
+       "console.log",
+       "write",
+       "println!",
+       "print",
+       "echo!"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: println!"
+     },
+     {
+      "id": "rust-b-q4-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![25, 5, 27, 11, 28];\n    let s: i32 = v.iter().sum();\n    println!(\"{} {:?}\", s, &v[1..3]);\n}",
+      "lang": "rust",
+      "options": [
+       "96 [6, 27]",
+       "95 [5, 27]",
+       "96 [5, 28]",
+       "96 [5, 27]",
+       "97 [5, 27]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 96 [5, 27]"
+     },
+     {
+      "id": "rust-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 17 / 8;\n    let y = 17 as f64 / 8 as f64;\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "3 2.125",
+       "2 2",
+       "2 3.125",
+       "2.125 2.125",
+       "2 2.125"
+      ],
+      "correctIndex": 4,
+      "explanation": "Tam ədədlərin bölünməsi tamdır; as f64 ilə həqiqi ədədə çevirmək lazımdır. Düzgün cavab: 2 2.125"
+     }
+    ],
+    [
+     {
+      "id": "rust-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = String::from(\"server\");\n    println!(\"{} {}\", &s[4..6], s.len());\n}",
+      "lang": "rust",
+      "options": [
+       "er 6",
+       "er 7",
+       "er 8",
+       "r 6",
+       "er 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: er 6"
+     },
+     {
+      "id": "rust-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = -2;\n    let s = if x > 17 { \"A\" } else if x > 8 { \"B\" } else if x == 8 { \"C\" } else { \"D\" };\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "B",
+       "AB",
+       "D",
+       "A",
+       "C"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rust-da if ifadədir və dəyər qaytarır. Düzgün cavab: D"
+     },
+     {
+      "id": "rust-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "32 bitlik işarəli tam ədəd tipi hansıdır?",
+      "options": [
+       "int32",
+       "i32",
+       "f32",
+       "int",
+       "u32"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: i32"
+     },
+     {
+      "id": "rust-b-q5-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 33;\n    let b = 7;\n    println!(\"{}\", a % b + 4);\n}",
+      "lang": "rust",
+      "options": [
+       "0",
+       "9",
+       "30",
+       "235",
+       "8"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "rust-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «6» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let (a, b) = (11, 5);\n    println!(\"{}\", a ___ b);\n}",
+      "lang": "rust",
+      "options": [
+       "-",
+       "+",
+       "*",
+       "%",
+       "/"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: -"
+     },
+     {
+      "id": "rust-b-q5-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Rust-da tək sətirlik şərh necə yazılır?",
+      "options": [
+       "; şərh",
+       "// şərh",
+       "# şərh",
+       "<!-- şərh -->",
+       "-- şərh"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: // şərh"
+     },
+     {
+      "id": "rust-b-q5-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 8;\n    x += 7;\n    x *= 3;\n    x %= 7;\n    println!(\"{}\", x);\n}",
+      "lang": "rust",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "rust-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «16» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let (a, b) = (12, 4);\n    println!(\"{}\", a ___ b);\n}",
+      "lang": "rust",
+      "options": [
+       "/",
+       "-",
+       "%",
+       "*",
+       "+"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "rust-b-q5-09",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 25;\n    let b = 5;\n    println!(\"{}\", a / b + 8);\n}",
+      "lang": "rust",
+      "answer": "13",
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "rust-b-q5-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut t = 0;\n    for i in 0..10 {\n        t += i;\n    }\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "answer": "45",
+      "explanation": "a..b son ədədi daxil etmir, a..=b isə daxil edir. Düzgün cavab: 45"
+     },
+     {
+      "id": "rust-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 23 / 8;\n    let y = 23 as f64 / 8 as f64;\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "2 3.875",
+       "2.875 2.875",
+       "2 2",
+       "3 2.875",
+       "2 2.875"
+      ],
+      "correctIndex": 4,
+      "explanation": "Tam ədədlərin bölünməsi tamdır; as f64 ilə həqiqi ədədə çevirmək lazımdır. Düzgün cavab: 2 2.875"
+     },
+     {
+      "id": "rust-b-q5-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 9;\n    x += 6;\n    let x = x * 2;\n    let y = {\n        let x = x + 1;\n        x * 10\n    };\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "29 310",
+       "31 310",
+       "30 311",
+       "30 310",
+       "30 309"
+      ],
+      "correctIndex": 3,
+      "explanation": "let ilə eyni adda yeni dəyişən köhnəsini kölgələyir (shadowing); blok son ifadənin dəyərini qaytarır. Düzgün cavab: 30 310"
+     },
+     {
+      "id": "rust-b-q5-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 5;\n    x += 3;\n    let x = x * 2;\n    let y = {\n        let x = x + 1;\n        x * 10\n    };\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "answer": "16 170",
+      "explanation": "let ilə eyni adda yeni dəyişən köhnəsini kölgələyir (shadowing); blok son ifadənin dəyərini qaytarır. Düzgün cavab: 16 170"
+     },
+     {
+      "id": "rust-b-q5-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut x = 5;\n    x += 2;\n    let x = x * 2;\n    let y = {\n        let x = x + 1;\n        x * 10\n    };\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "15 150",
+       "14 151",
+       "14 149",
+       "14 150",
+       "13 150"
+      ],
+      "correctIndex": 3,
+      "explanation": "let ilə eyni adda yeni dəyişən köhnəsini kölgələyir (shadowing); blok son ifadənin dəyərini qaytarır. Düzgün cavab: 14 150"
+     },
+     {
+      "id": "rust-b-q5-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut v = vec![24, 13, 6, 1, 27];\n    v.push(47);\n    v.remove(0);\n    println!(\"{} {}\", v.len(), v[0]);\n}",
+      "lang": "rust",
+      "options": [
+       "5 12",
+       "4 13",
+       "5 13",
+       "6 13",
+       "5 14"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5 13"
+     },
+     {
+      "id": "rust-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x = 27 / 8;\n    let y = 27 as f64 / 8 as f64;\n    println!(\"{} {}\", x, y);\n}",
+      "lang": "rust",
+      "options": [
+       "3 3.375",
+       "4 3.375",
+       "3 4.375",
+       "3.375 3.375",
+       "3 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tam ədədlərin bölünməsi tamdır; as f64 ilə həqiqi ədədə çevirmək lazımdır. Düzgün cavab: 3 3.375"
+     },
+     {
+      "id": "rust-b-q5-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut v = vec![11, 10, 3, 9, 16];\n    v.push(35);\n    v.remove(0);\n    println!(\"{} {}\", v.len(), v[0]);\n}",
+      "lang": "rust",
+      "answer": "5 10",
+      "explanation": "Düzgün cavab: 5 10"
+     },
+     {
+      "id": "rust-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut t = 0;\n    for i in 1..=7 {\n        t += i;\n    }\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "28",
+       "29",
+       "20",
+       "21",
+       "27"
+      ],
+      "correctIndex": 0,
+      "explanation": "a..b son ədədi daxil etmir, a..=b isə daxil edir. Düzgün cavab: 28"
+     },
+     {
+      "id": "rust-b-q5-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut t = 0;\n    for i in 1..=11 {\n        t += i;\n    }\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "55",
+       "66",
+       "54",
+       "65",
+       "67"
+      ],
+      "correctIndex": 1,
+      "explanation": "a..b son ədədi daxil etmir, a..=b isə daxil edir. Düzgün cavab: 66"
+     },
+     {
+      "id": "rust-b-q5-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let a = 11;\n    let b = 2;\n    println!(\"{}\", a * b + 1);\n}",
+      "lang": "rust",
+      "options": [
+       "10",
+       "33",
+       "6",
+       "2",
+       "23"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 23"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "rust-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = \"gül\";\n    println!(\"{} {}\", s.len(), s.chars().count());\n}",
+      "lang": "rust",
+      "options": [
+       "5 3",
+       "4 3",
+       "4 4",
+       "4 2",
+       "3 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "len() baytların, chars().count() isə simvolların sayıdır (UTF-8). Düzgün cavab: 4 3"
+     },
+     {
+      "id": "rust-i-q1-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = \"üzüm\";\n    println!(\"{} {}\", s.len(), s.chars().count());\n}",
+      "lang": "rust",
+      "options": [
+       "6 5",
+       "5 4",
+       "6 3",
+       "7 4",
+       "6 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "len() baytların, chars().count() isə simvolların sayıdır (UTF-8). Düzgün cavab: 6 4"
+     },
+     {
+      "id": "rust-i-q1-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = \"şəhər\";\n    println!(\"{} {}\", s.len(), s.chars().count());\n}",
+      "lang": "rust",
+      "options": [
+       "8 4",
+       "8 6",
+       "9 5",
+       "7 5",
+       "8 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "len() baytların, chars().count() isə simvolların sayıdır (UTF-8). Düzgün cavab: 8 5"
+     },
+     {
+      "id": "rust-i-q1-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn take_len(s: &String) -> usize {\n    s.len()\n}\n\nfn main() {\n    let s = String::from(\"server\");\n    let n = take_len(&s);\n    let t = s.clone() + \"!\";\n    println!(\"{} {} {}\", s, n, t);\n}",
+      "lang": "rust",
+      "options": [
+       "server 8 server!",
+       "server 5 server!",
+       "server 4 server!",
+       "server 6 server!",
+       "server 7 server!"
+      ],
+      "correctIndex": 3,
+      "explanation": "& ilə ötürmə sahibliyi vermir (borrow); dəyərlə ötürmədə sahiblik funksiyaya keçir. Düzgün cavab: server 6 server!"
+     },
+     {
+      "id": "rust-i-q1-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(3), Shape::Rect(3, 7), Shape::Circle(7)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "answer": "177",
+      "explanation": "Düzgün cavab: 177"
+     },
+     {
+      "id": "rust-i-q1-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = \"Gəncə\";\n    println!(\"{} {}\", s.len(), s.chars().count());\n}",
+      "lang": "rust",
+      "options": [
+       "8 5",
+       "7 4",
+       "7 6",
+       "7 5",
+       "6 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "len() baytların, chars().count() isə simvolların sayıdır (UTF-8). Düzgün cavab: 7 5"
+     },
+     {
+      "id": "rust-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(7), Shape::Rect(7, 8), Shape::Circle(8)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "297",
+       "298",
+       "296",
+       "295",
+       "299"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 297"
+     },
+     {
+      "id": "rust-i-q1-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(6), Shape::Rect(6, 6), Shape::Circle(6)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "answer": "180",
+      "explanation": "Düzgün cavab: 180"
+     },
+     {
+      "id": "rust-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Copy trait-i olan tiplər (məs. i32) mənimsədiləndə nə baş verir?",
+      "options": [
+       "kompilyasiya xətası",
+       "istinad yaradılır",
+       "dəyər silinir",
+       "sahiblik köçür və köhnə dəyişən etibarsız olur",
+       "dəyər surətlənir, köhnə dəyişən istifadə oluna bilir"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: dəyər surətlənir, köhnə dəyişən istifadə oluna bilir"
+     },
+     {
+      "id": "rust-i-q1-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![25, 19, 16, 7, 3];\n    let r = v.iter().position(|&x| x == 99);\n    match r {\n        Some(i) => println!(\"tapıldı {}\", i),\n        None => println!(\"yoxdur\"),\n    }\n}",
+      "lang": "rust",
+      "options": [
+       "tapıldı 1",
+       "tapıldı 3",
+       "tapıldı 2",
+       "tapıldı 0",
+       "yoxdur"
+      ],
+      "correctIndex": 4,
+      "explanation": "position Option<usize> qaytarır: tapılmasa None. Düzgün cavab: yoxdur"
+     },
+     {
+      "id": "rust-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Eyni anda neçə dəyişkən istinad (&mut) ola bilər?",
+      "options": [
+       "yalnız bir",
+       "istənilən sayda",
+       "iki",
+       "heç biri",
+       "dəyişməz istinadlarla birlikdə istənilən sayda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: yalnız bir"
+     },
+     {
+      "id": "rust-i-q1-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 8, h: 4 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "answer": "32 45",
+      "explanation": "Düzgün cavab: 32 45"
+     },
+     {
+      "id": "rust-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![13, 4, 14, 8, 3, 12];\n    let r: Vec<i32> = v.iter().filter(|&&x| x % 3 == 0).map(|x| x * x).collect();\n    println!(\"{:?}\", r);\n}",
+      "lang": "rust",
+      "options": [
+       "[169, 16, 196, 64]",
+       "[10, 144]",
+       "[9, 145]",
+       "[9, 144]",
+       "[6, 24]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: [9, 144]"
+     },
+     {
+      "id": "rust-i-q1-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "? operatoru nə edir?",
+      "options": [
+       "Err (və ya None) olduqda funksiyadan dərhal xətanı qaytarır",
+       "dəyəri çap edir",
+       "panic yaradır",
+       "dəyəri klonlayır",
+       "dəyəri null edir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Err (və ya None) olduqda funksiyadan dərhal xətanı qaytarır"
+     },
+     {
+      "id": "rust-i-q1-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![7, 6, 5, 8];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "7658",
+      "explanation": "Düzgün cavab: 7658"
+     },
+     {
+      "id": "rust-i-q1-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "clone() metodu nə edir?",
+      "options": [
+       "dəyəri çap edir",
+       "istinad yaradır",
+       "sahibliyi köçürür",
+       "dəyərin dərin surətini yaradır",
+       "dəyəri silir"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: dəyərin dərin surətini yaradır"
+     },
+     {
+      "id": "rust-i-q1-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 1, h: 7 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "answer": "7 16",
+      "explanation": "Düzgün cavab: 7 16"
+     },
+     {
+      "id": "rust-i-q1-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "impl bloku nə üçündür?",
+      "options": [
+       "dəyişən elan etmək üçün",
+       "thread yaratmaq üçün",
+       "makro yaratmaq üçün",
+       "tip üçün metodlar və trait reallaşdırmaları təyin etmək üçün",
+       "modul idxal etmək üçün"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: tip üçün metodlar və trait reallaşdırmaları təyin etmək üçün"
+     },
+     {
+      "id": "rust-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = \"çay\";\n    println!(\"{} {}\", s.len(), s.chars().count());\n}",
+      "lang": "rust",
+      "options": [
+       "4 2",
+       "4 3",
+       "3 3",
+       "4 4",
+       "5 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "len() baytların, chars().count() isə simvolların sayıdır (UTF-8). Düzgün cavab: 4 3"
+     },
+     {
+      "id": "rust-i-q1-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let s = \"Bakı\";\n    println!(\"{} {}\", s.len(), s.chars().count());\n}",
+      "lang": "rust",
+      "options": [
+       "4 4",
+       "6 4",
+       "5 4",
+       "5 5",
+       "5 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "len() baytların, chars().count() isə simvolların sayıdır (UTF-8). Düzgün cavab: 5 4"
+     }
+    ],
+    [
+     {
+      "id": "rust-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(4), Shape::Rect(4, 9), Shape::Circle(9)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "296",
+       "293",
+       "297",
+       "294",
+       "295"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 295"
+     },
+     {
+      "id": "rust-i-q2-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «17» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let v = vec![3, 6, 5, 1, 17];\n    println!(\"{}\", v.___);\n}",
+      "lang": "rust",
+      "options": [
+       "iter().min().unwrap()",
+       "len()",
+       "iter().max().unwrap()",
+       "first().unwrap()",
+       "iter().sum::<i32>()"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: iter().max().unwrap()"
+     },
+     {
+      "id": "rust-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn take_len(s: &String) -> usize {\n    s.len()\n}\n\nfn main() {\n    let s = String::from(\"kitab\");\n    let n = take_len(&s);\n    let t = s.clone() + \"!\";\n    println!(\"{} {} {}\", s, n, t);\n}",
+      "lang": "rust",
+      "options": [
+       "kitab 7 kitab!",
+       "kitab 3 kitab!",
+       "kitab 5 kitab!",
+       "kitab 6 kitab!",
+       "kitab 4 kitab!"
+      ],
+      "correctIndex": 2,
+      "explanation": "& ilə ötürmə sahibliyi vermir (borrow); dəyərlə ötürmədə sahiblik funksiyaya keçir. Düzgün cavab: kitab 5 kitab!"
+     },
+     {
+      "id": "rust-i-q2-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(8), Shape::Rect(8, 6), Shape::Circle(6)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "answer": "220",
+      "explanation": "Düzgün cavab: 220"
+     },
+     {
+      "id": "rust-i-q2-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 7, h: 1 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "options": [
+       "7 17",
+       "7 15",
+       "8 16",
+       "6 16",
+       "7 16"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 7 16"
+     },
+     {
+      "id": "rust-i-q2-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 7, h: 5 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "answer": "35 48",
+      "explanation": "Düzgün cavab: 35 48"
+     },
+     {
+      "id": "rust-i-q2-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![17, 15, 29, 1, 14];\n    let r = v.iter().position(|&x| x == 99);\n    match r {\n        Some(i) => println!(\"tapıldı {}\", i),\n        None => println!(\"yoxdur\"),\n    }\n}",
+      "lang": "rust",
+      "options": [
+       "tapıldı 3",
+       "tapıldı 1",
+       "tapıldı 0",
+       "tapıldı 2",
+       "yoxdur"
+      ],
+      "correctIndex": 4,
+      "explanation": "position Option<usize> qaytarır: tapılmasa None. Düzgün cavab: yoxdur"
+     },
+     {
+      "id": "rust-i-q2-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![18, 12, 19, 28, 27];\n    let r = v.iter().position(|&x| x == 19);\n    match r {\n        Some(i) => println!(\"tapıldı {}\", i),\n        None => println!(\"yoxdur\"),\n    }\n}",
+      "lang": "rust",
+      "options": [
+       "tapıldı 3",
+       "tapıldı 1",
+       "tapıldı 0",
+       "yoxdur",
+       "tapıldı 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "position Option<usize> qaytarır: tapılmasa None. Düzgün cavab: tapıldı 2"
+     },
+     {
+      "id": "rust-i-q2-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Result<T, E> tipi nə üçün istifadə olunur?",
+      "options": [
+       "iki dəyəri birlikdə saxlamaq üçün",
+       "yaddaş ayırmaq üçün",
+       "dövr üçün",
+       "thread yaratmaq üçün",
+       "uğurlu nəticəni (Ok) və ya xətanı (Err) qaytarmaq üçün"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: uğurlu nəticəni (Ok) və ya xətanı (Err) qaytarmaq üçün"
+     },
+     {
+      "id": "rust-i-q2-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(3), Shape::Rect(3, 5), Shape::Circle(5)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "97",
+       "101",
+       "98",
+       "99",
+       "100"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 99"
+     },
+     {
+      "id": "rust-i-q2-11",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![7, 1, 2, 8];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "7128",
+      "explanation": "Düzgün cavab: 7128"
+     },
+     {
+      "id": "rust-i-q2-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(6), Shape::Rect(6, 2), Shape::Circle(2)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "62",
+       "61",
+       "58",
+       "60",
+       "59"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 60"
+     },
+     {
+      "id": "rust-i-q2-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(3), Shape::Rect(3, 8), Shape::Circle(8)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "225",
+       "227",
+       "226",
+       "223",
+       "224"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 225"
+     },
+     {
+      "id": "rust-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![16, 23, 26, 25, 15];\n    let r = v.iter().position(|&x| x == 26);\n    match r {\n        Some(i) => println!(\"tapıldı {}\", i),\n        None => println!(\"yoxdur\"),\n    }\n}",
+      "lang": "rust",
+      "options": [
+       "yoxdur",
+       "tapıldı 3",
+       "tapıldı 1",
+       "tapıldı 0",
+       "tapıldı 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "position Option<usize> qaytarır: tapılmasa None. Düzgün cavab: tapıldı 2"
+     },
+     {
+      "id": "rust-i-q2-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(5), Shape::Rect(5, 2), Shape::Circle(2)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "answer": "47",
+      "explanation": "Düzgün cavab: 47"
+     },
+     {
+      "id": "rust-i-q2-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(8), Shape::Rect(8, 5), Shape::Circle(5)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "179",
+       "181",
+       "180",
+       "178",
+       "177"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 179"
+     },
+     {
+      "id": "rust-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![17, 16, 26, 25, 18];\n    let r = v.iter().position(|&x| x == 99);\n    match r {\n        Some(i) => println!(\"tapıldı {}\", i),\n        None => println!(\"yoxdur\"),\n    }\n}",
+      "lang": "rust",
+      "options": [
+       "tapıldı 1",
+       "tapıldı 2",
+       "yoxdur",
+       "tapıldı 3",
+       "tapıldı 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "position Option<usize> qaytarır: tapılmasa None. Düzgün cavab: yoxdur"
+     },
+     {
+      "id": "rust-i-q2-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(2), Shape::Rect(2, 4), Shape::Circle(4)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "61",
+       "58",
+       "59",
+       "60",
+       "62"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 60"
+     },
+     {
+      "id": "rust-i-q2-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![7, 6, 2, 4];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "7624",
+      "explanation": "Düzgün cavab: 7624"
+     },
+     {
+      "id": "rust-i-q2-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![7, 27, 1, 6, 28];\n    let r = v.iter().position(|&x| x == 1);\n    match r {\n        Some(i) => println!(\"tapıldı {}\", i),\n        None => println!(\"yoxdur\"),\n    }\n}",
+      "lang": "rust",
+      "options": [
+       "tapıldı 0",
+       "tapıldı 3",
+       "tapıldı 2",
+       "tapıldı 1",
+       "yoxdur"
+      ],
+      "correctIndex": 2,
+      "explanation": "position Option<usize> qaytarır: tapılmasa None. Düzgün cavab: tapıldı 2"
+     }
+    ],
+    [
+     {
+      "id": "rust-i-q3-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let v = vec![8, 1, 17, 2, 13];\n    println!(\"{}\", v.___);\n}",
+      "lang": "rust",
+      "options": [
+       "iter().max().unwrap()",
+       "len()",
+       "iter().sum::<i32>()",
+       "iter().min().unwrap()",
+       "first().unwrap()"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: len()"
+     },
+     {
+      "id": "rust-i-q3-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let v = vec![4, 5, 3, 17, 19];\n    println!(\"{}\", v.___);\n}",
+      "lang": "rust",
+      "options": [
+       "iter().min().unwrap()",
+       "iter().sum::<i32>()",
+       "len()",
+       "first().unwrap()",
+       "iter().max().unwrap()"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: len()"
+     },
+     {
+      "id": "rust-i-q3-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 6, h: 1 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "answer": "6 14",
+      "explanation": "Düzgün cavab: 6 14"
+     },
+     {
+      "id": "rust-i-q3-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let v = vec![7, 5, 2, 10, 12];\n    println!(\"{}\", v.___);\n}",
+      "lang": "rust",
+      "options": [
+       "len()",
+       "first().unwrap()",
+       "iter().max().unwrap()",
+       "iter().sum::<i32>()",
+       "iter().min().unwrap()"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: len()"
+     },
+     {
+      "id": "rust-i-q3-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(5), Shape::Rect(5, 6), Shape::Circle(6)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "answer": "163",
+      "explanation": "Düzgün cavab: 163"
+     },
+     {
+      "id": "rust-i-q3-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn take_len(s: &String) -> usize {\n    s.len()\n}\n\nfn main() {\n    let s = String::from(\"qelem\");\n    let n = take_len(&s);\n    let t = s.clone() + \"!\";\n    println!(\"{} {} {}\", s, n, t);\n}",
+      "lang": "rust",
+      "options": [
+       "qelem 5 qelem!",
+       "qelem 6 qelem!",
+       "qelem 4 qelem!",
+       "qelem 7 qelem!",
+       "qelem 3 qelem!"
+      ],
+      "correctIndex": 0,
+      "explanation": "& ilə ötürmə sahibliyi vermir (borrow); dəyərlə ötürmədə sahiblik funksiyaya keçir. Düzgün cavab: qelem 5 qelem!"
+     },
+     {
+      "id": "rust-i-q3-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «34» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let v = vec![5, 1, 7, 13, 8];\n    println!(\"{}\", v.___);\n}",
+      "lang": "rust",
+      "options": [
+       "first().unwrap()",
+       "iter().max().unwrap()",
+       "iter().sum::<i32>()",
+       "len()",
+       "iter().min().unwrap()"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: iter().sum::<i32>()"
+     },
+     {
+      "id": "rust-i-q3-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 3, h: 3 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "answer": "9 16",
+      "explanation": "Düzgün cavab: 9 16"
+     },
+     {
+      "id": "rust-i-q3-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![5, 7, 8, 4];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "5784",
+      "explanation": "Düzgün cavab: 5784"
+     },
+     {
+      "id": "rust-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 9, h: 1 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "options": [
+       "9 19",
+       "9 20",
+       "9 21",
+       "8 20",
+       "10 20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 9 20"
+     },
+     {
+      "id": "rust-i-q3-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(6), Shape::Rect(6, 8), Shape::Circle(8)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "276",
+       "278",
+       "277",
+       "274",
+       "275"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 276"
+     },
+     {
+      "id": "rust-i-q3-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn take_len(s: &String) -> usize {\n    s.len()\n}\n\nfn main() {\n    let s = String::from(\"rust\");\n    let n = take_len(&s);\n    let t = s.clone() + \"!\";\n    println!(\"{} {} {}\", s, n, t);\n}",
+      "lang": "rust",
+      "options": [
+       "rust 3 rust!",
+       "rust 5 rust!",
+       "rust 4 rust!",
+       "rust 2 rust!",
+       "rust 6 rust!"
+      ],
+      "correctIndex": 2,
+      "explanation": "& ilə ötürmə sahibliyi vermir (borrow); dəyərlə ötürmədə sahiblik funksiyaya keçir. Düzgün cavab: rust 4 rust!"
+     },
+     {
+      "id": "rust-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn take_len(s: &String) -> usize {\n    s.len()\n}\n\nfn main() {\n    let s = String::from(\"masa\");\n    let n = take_len(&s);\n    let t = s.clone() + \"!\";\n    println!(\"{} {} {}\", s, n, t);\n}",
+      "lang": "rust",
+      "options": [
+       "masa 5 masa!",
+       "masa 6 masa!",
+       "masa 4 masa!",
+       "masa 3 masa!",
+       "masa 2 masa!"
+      ],
+      "correctIndex": 2,
+      "explanation": "& ilə ötürmə sahibliyi vermir (borrow); dəyərlə ötürmədə sahiblik funksiyaya keçir. Düzgün cavab: masa 4 masa!"
+     },
+     {
+      "id": "rust-i-q3-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![4, 9, 26, 15, 2];\n    let r = v.iter().position(|&x| x == 26);\n    match r {\n        Some(i) => println!(\"tapıldı {}\", i),\n        None => println!(\"yoxdur\"),\n    }\n}",
+      "lang": "rust",
+      "options": [
+       "tapıldı 0",
+       "yoxdur",
+       "tapıldı 1",
+       "tapıldı 3",
+       "tapıldı 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "position Option<usize> qaytarır: tapılmasa None. Düzgün cavab: tapıldı 2"
+     },
+     {
+      "id": "rust-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn take_len(s: &String) -> usize {\n    s.len()\n}\n\nfn main() {\n    let s = String::from(\"proqram\");\n    let n = take_len(&s);\n    let t = s.clone() + \"!\";\n    println!(\"{} {} {}\", s, n, t);\n}",
+      "lang": "rust",
+      "options": [
+       "proqram 5 proqram!",
+       "proqram 9 proqram!",
+       "proqram 8 proqram!",
+       "proqram 6 proqram!",
+       "proqram 7 proqram!"
+      ],
+      "correctIndex": 4,
+      "explanation": "& ilə ötürmə sahibliyi vermir (borrow); dəyərlə ötürmədə sahiblik funksiyaya keçir. Düzgün cavab: proqram 7 proqram!"
+     },
+     {
+      "id": "rust-i-q3-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «64» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let v = vec![18, 16, 19, 2, 9];\n    println!(\"{}\", v.___);\n}",
+      "lang": "rust",
+      "options": [
+       "iter().min().unwrap()",
+       "first().unwrap()",
+       "iter().max().unwrap()",
+       "iter().sum::<i32>()",
+       "len()"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: iter().sum::<i32>()"
+     },
+     {
+      "id": "rust-i-q3-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![6, 8, 7, 13, 10, 12];\n    let r: Vec<i32> = v.iter().filter(|&&x| x % 3 == 0).map(|x| x * x).collect();\n    println!(\"{:?}\", r);\n}",
+      "lang": "rust",
+      "options": [
+       "[36, 145]",
+       "[12, 24]",
+       "[36, 144]",
+       "[37, 144]",
+       "[64, 49, 169, 100]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: [36, 144]"
+     },
+     {
+      "id": "rust-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «19» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let v = vec![4, 19, 3, 12, 17];\n    println!(\"{}\", v.___);\n}",
+      "lang": "rust",
+      "options": [
+       "iter().sum::<i32>()",
+       "iter().max().unwrap()",
+       "first().unwrap()",
+       "iter().min().unwrap()",
+       "len()"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: iter().max().unwrap()"
+     },
+     {
+      "id": "rust-i-q3-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![8, 6, 5, 1];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "8651",
+      "explanation": "Düzgün cavab: 8651"
+     },
+     {
+      "id": "rust-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn take_len(s: &String) -> usize {\n    s.len()\n}\n\nfn main() {\n    let s = String::from(\"telefon\");\n    let n = take_len(&s);\n    let t = s.clone() + \"!\";\n    println!(\"{} {} {}\", s, n, t);\n}",
+      "lang": "rust",
+      "options": [
+       "telefon 7 telefon!",
+       "telefon 5 telefon!",
+       "telefon 8 telefon!",
+       "telefon 9 telefon!",
+       "telefon 6 telefon!"
+      ],
+      "correctIndex": 0,
+      "explanation": "& ilə ötürmə sahibliyi vermir (borrow); dəyərlə ötürmədə sahiblik funksiyaya keçir. Düzgün cavab: telefon 7 telefon!"
+     }
+    ],
+    [
+     {
+      "id": "rust-i-q4-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 3, h: 6 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "answer": "18 28",
+      "explanation": "Düzgün cavab: 18 28"
+     },
+     {
+      "id": "rust-i-q4-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let r: Result<i32, _> = \"1x\".parse::<i32>();\n    let v = r.unwrap_or(-1);\n    println!(\"{}\", v * 2);\n}",
+      "lang": "rust",
+      "options": [
+       "-4",
+       "-3",
+       "-2",
+       "0",
+       "-1"
+      ],
+      "correctIndex": 2,
+      "explanation": "parse uğursuz olarsa Err qaytarır, unwrap_or isə bu halda verilmiş dəyəri istifadə edir. Düzgün cavab: -2"
+     },
+     {
+      "id": "rust-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let r: Result<i32, _> = \"-3\".parse::<i32>();\n    let v = r.unwrap_or(-1);\n    println!(\"{}\", v * 2);\n}",
+      "lang": "rust",
+      "options": [
+       "-5",
+       "-8",
+       "-7",
+       "-4",
+       "-6"
+      ],
+      "correctIndex": 4,
+      "explanation": "parse uğursuz olarsa Err qaytarır, unwrap_or isə bu halda verilmiş dəyəri istifadə edir. Düzgün cavab: -6"
+     },
+     {
+      "id": "rust-i-q4-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «52» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let v = vec![11, 19, 14, 5, 3];\n    println!(\"{}\", v.___);\n}",
+      "lang": "rust",
+      "options": [
+       "len()",
+       "iter().min().unwrap()",
+       "iter().sum::<i32>()",
+       "iter().max().unwrap()",
+       "first().unwrap()"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: iter().sum::<i32>()"
+     },
+     {
+      "id": "rust-i-q4-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let r: Result<i32, _> = \"7\".parse::<i32>();\n    let v = r.unwrap_or(-1);\n    println!(\"{}\", v * 2);\n}",
+      "lang": "rust",
+      "options": [
+       "13",
+       "15",
+       "16",
+       "14",
+       "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "parse uğursuz olarsa Err qaytarır, unwrap_or isə bu halda verilmiş dəyəri istifadə edir. Düzgün cavab: 14"
+     },
+     {
+      "id": "rust-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "String və &str arasındakı əsas fərq nədir?",
+      "options": [
+       "fərq yoxdur",
+       "String sahibli və böyüyə bilən, &str isə sətir dilimi (istinad) dir",
+       "&str dəyişdirilə bilər",
+       "String yalnız ASCII saxlayır",
+       "&str heap-də saxlanılır həmişə"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: String sahibli və böyüyə bilən, &str isə sətir dilimi (istinad) dir"
+     },
+     {
+      "id": "rust-i-q4-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let r: Result<i32, _> = \"abc\".parse::<i32>();\n    let v = r.unwrap_or(-1);\n    println!(\"{}\", v * 2);\n}",
+      "lang": "rust",
+      "options": [
+       "-3",
+       "-4",
+       "0",
+       "-2",
+       "-1"
+      ],
+      "correctIndex": 3,
+      "explanation": "parse uğursuz olarsa Err qaytarır, unwrap_or isə bu halda verilmiş dəyəri istifadə edir. Düzgün cavab: -2"
+     },
+     {
+      "id": "rust-i-q4-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "use std::collections::HashMap;\n\nfn main() {\n    let mut m = HashMap::new();\n    for ch in \"kakadu\".chars() {\n        *m.entry(ch).or_insert(0) += 1;\n    }\n    let mx = m.values().max().unwrap();\n    println!(\"{} {}\", m.len(), mx);\n}",
+      "lang": "rust",
+      "options": [
+       "4 3",
+       "5 2",
+       "4 1",
+       "4 2",
+       "3 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "entry(...).or_insert(0) açar yoxdursa 0 ilə yaradır və dəyərə dəyişkən istinad qaytarır. Düzgün cavab: 4 2"
+     },
+     {
+      "id": "rust-i-q4-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![2, 7, 5, 4];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "2754",
+      "explanation": "Düzgün cavab: 2754"
+     },
+     {
+      "id": "rust-i-q4-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![2, 11, 9, 4, 3, 8];\n    let r: Vec<i32> = v.iter().filter(|&&x| x % 3 == 0).map(|x| x * x).collect();\n    println!(\"{:?}\", r);\n}",
+      "lang": "rust",
+      "options": [
+       "[4, 121, 16, 64]",
+       "[81, 9]",
+       "[82, 9]",
+       "[18, 6]",
+       "[81, 10]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [81, 9]"
+     },
+     {
+      "id": "rust-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "use std::collections::HashMap;\n\nfn main() {\n    let mut m = HashMap::new();\n    for ch in \"abracadabra\".chars() {\n        *m.entry(ch).or_insert(0) += 1;\n    }\n    let mx = m.values().max().unwrap();\n    println!(\"{} {}\", m.len(), mx);\n}",
+      "lang": "rust",
+      "options": [
+       "5 6",
+       "6 5",
+       "4 5",
+       "5 4",
+       "5 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "entry(...).or_insert(0) açar yoxdursa 0 ilə yaradır və dəyərə dəyişkən istinad qaytarır. Düzgün cavab: 5 5"
+     },
+     {
+      "id": "rust-i-q4-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn take_len(s: &String) -> usize {\n    s.len()\n}\n\nfn main() {\n    let s = String::from(\"dunya\");\n    let n = take_len(&s);\n    let t = s.clone() + \"!\";\n    println!(\"{} {} {}\", s, n, t);\n}",
+      "lang": "rust",
+      "options": [
+       "dunya 5 dunya!",
+       "dunya 7 dunya!",
+       "dunya 4 dunya!",
+       "dunya 6 dunya!",
+       "dunya 3 dunya!"
+      ],
+      "correctIndex": 0,
+      "explanation": "& ilə ötürmə sahibliyi vermir (borrow); dəyərlə ötürmədə sahiblik funksiyaya keçir. Düzgün cavab: dunya 5 dunya!"
+     },
+     {
+      "id": "rust-i-q4-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(6), Shape::Rect(6, 7), Shape::Circle(7)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "answer": "225",
+      "explanation": "Düzgün cavab: 225"
+     },
+     {
+      "id": "rust-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let r: Result<i32, _> = \"42\".parse::<i32>();\n    let v = r.unwrap_or(-1);\n    println!(\"{}\", v * 2);\n}",
+      "lang": "rust",
+      "options": [
+       "85",
+       "83",
+       "84",
+       "86",
+       "82"
+      ],
+      "correctIndex": 2,
+      "explanation": "parse uğursuz olarsa Err qaytarır, unwrap_or isə bu halda verilmiş dəyəri istifadə edir. Düzgün cavab: 84"
+     },
+     {
+      "id": "rust-i-q4-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(4), Shape::Rect(4, 4), Shape::Circle(4)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "options": [
+       "82",
+       "80",
+       "78",
+       "81",
+       "79"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 80"
+     },
+     {
+      "id": "rust-i-q4-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "use std::collections::HashMap;\n\nfn main() {\n    let mut m = HashMap::new();\n    for ch in \"mississippi\".chars() {\n        *m.entry(ch).or_insert(0) += 1;\n    }\n    let mx = m.values().max().unwrap();\n    println!(\"{} {}\", m.len(), mx);\n}",
+      "lang": "rust",
+      "options": [
+       "4 3",
+       "3 4",
+       "5 4",
+       "4 4",
+       "4 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "entry(...).or_insert(0) açar yoxdursa 0 ilə yaradır və dəyərə dəyişkən istinad qaytarır. Düzgün cavab: 4 4"
+     },
+     {
+      "id": "rust-i-q4-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "use std::collections::HashMap;\n\nfn main() {\n    let mut m = HashMap::new();\n    for ch in \"programming\".chars() {\n        *m.entry(ch).or_insert(0) += 1;\n    }\n    let mx = m.values().max().unwrap();\n    println!(\"{} {}\", m.len(), mx);\n}",
+      "lang": "rust",
+      "options": [
+       "8 1",
+       "8 2",
+       "8 3",
+       "9 2",
+       "7 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "entry(...).or_insert(0) açar yoxdursa 0 ilə yaradır və dəyərə dəyişkən istinad qaytarır. Düzgün cavab: 8 2"
+     },
+     {
+      "id": "rust-i-q4-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 2, h: 4 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "answer": "8 15",
+      "explanation": "Düzgün cavab: 8 15"
+     },
+     {
+      "id": "rust-i-q4-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "use std::collections::HashMap;\n\nfn main() {\n    let mut m = HashMap::new();\n    for ch in \"banana\".chars() {\n        *m.entry(ch).or_insert(0) += 1;\n    }\n    let mx = m.values().max().unwrap();\n    println!(\"{} {}\", m.len(), mx);\n}",
+      "lang": "rust",
+      "options": [
+       "3 2",
+       "2 3",
+       "3 4",
+       "4 3",
+       "3 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "entry(...).or_insert(0) açar yoxdursa 0 ilə yaradır və dəyərə dəyişkən istinad qaytarır. Düzgün cavab: 3 3"
+     },
+     {
+      "id": "rust-i-q4-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(2), Shape::Rect(2, 3), Shape::Circle(3)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "answer": "37",
+      "explanation": "Düzgün cavab: 37"
+     }
+    ],
+    [
+     {
+      "id": "rust-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![1, 12, 5, 6, 4, 2];\n    let r: Vec<i32> = v.iter().filter(|&&x| x % 2 == 0).map(|x| x * x).collect();\n    println!(\"{:?}\", r);\n}",
+      "lang": "rust",
+      "options": [
+       "[145, 36, 16, 4]",
+       "[144, 37, 16, 4]",
+       "[24, 12, 8, 4]",
+       "[144, 36, 16, 4]",
+       "[1, 25]"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: [144, 36, 16, 4]"
+     },
+     {
+      "id": "rust-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 9, h: 4 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "options": [
+       "36 49",
+       "36 50",
+       "36 51",
+       "35 50",
+       "37 50"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 36 50"
+     },
+     {
+      "id": "rust-i-q5-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 6, h: 6 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "options": [
+       "35 49",
+       "36 50",
+       "36 49",
+       "36 48",
+       "37 49"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 36 49"
+     },
+     {
+      "id": "rust-i-q5-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![8, 6, 5, 3];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "8653",
+      "explanation": "Düzgün cavab: 8653"
+     },
+     {
+      "id": "rust-i-q5-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "fn main() {\n    let v = vec![16, 10, 6, 2, 8];\n    println!(\"{}\", v.___);\n}",
+      "lang": "rust",
+      "options": [
+       "first().unwrap()",
+       "iter().min().unwrap()",
+       "iter().max().unwrap()",
+       "len()",
+       "iter().sum::<i32>()"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: len()"
+     },
+     {
+      "id": "rust-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![6, 11, 3, 2, 9, 4];\n    let r: Vec<i32> = v.iter().filter(|&&x| x % 3 == 0).map(|x| x * x).collect();\n    println!(\"{:?}\", r);\n}",
+      "lang": "rust",
+      "options": [
+       "[121, 4, 16]",
+       "[12, 6, 18]",
+       "[36, 9, 81]",
+       "[37, 9, 81]",
+       "[36, 10, 81]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: [36, 9, 81]"
+     },
+     {
+      "id": "rust-i-q5-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 9, h: 7 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "options": [
+       "63 79",
+       "63 81",
+       "64 80",
+       "62 80",
+       "63 80"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 63 80"
+     },
+     {
+      "id": "rust-i-q5-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Rust-da sahiblik (ownership) qaydasına görə hər dəyərin neçə sahibi ola bilər?",
+      "options": [
+       "istənilən sayda",
+       "iki",
+       "üç",
+       "eyni anda yalnız bir",
+       "heç biri"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: eyni anda yalnız bir"
+     },
+     {
+      "id": "rust-i-q5-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![4, 2, 6, 7];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "4267",
+      "explanation": "Düzgün cavab: 4267"
+     },
+     {
+      "id": "rust-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 1, h: 3 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "options": [
+       "3 9",
+       "3 7",
+       "3 8",
+       "4 8",
+       "2 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3 8"
+     },
+     {
+      "id": "rust-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![10, 15, 23, 16, 9];\n    let r = v.iter().position(|&x| x == 99);\n    match r {\n        Some(i) => println!(\"tapıldı {}\", i),\n        None => println!(\"yoxdur\"),\n    }\n}",
+      "lang": "rust",
+      "options": [
+       "tapıldı 3",
+       "tapıldı 0",
+       "yoxdur",
+       "tapıldı 1",
+       "tapıldı 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "position Option<usize> qaytarır: tapılmasa None. Düzgün cavab: yoxdur"
+     },
+     {
+      "id": "rust-i-q5-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(9), Shape::Rect(9, 6), Shape::Circle(6)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "answer": "243",
+      "explanation": "Düzgün cavab: 243"
+     },
+     {
+      "id": "rust-i-q5-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Shape {\n    Circle(u32),\n    Square(u32),\n    Rect(u32, u32),\n}\n\nfn area(s: &Shape) -> u32 {\n    match s {\n        Shape::Circle(r) => 3 * r * r,\n        Shape::Square(a) => a * a,\n        Shape::Rect(w, h) => w * h,\n    }\n}\n\nfn main() {\n    let v = vec![Shape::Square(2), Shape::Rect(2, 6), Shape::Circle(6)];\n    let t: u32 = v.iter().map(area).sum();\n    println!(\"{}\", t);\n}",
+      "lang": "rust",
+      "answer": "124",
+      "explanation": "Düzgün cavab: 124"
+     },
+     {
+      "id": "rust-i-q5-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 4, h: 3 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "options": [
+       "12 19",
+       "12 21",
+       "13 20",
+       "11 20",
+       "12 20"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 12 20"
+     },
+     {
+      "id": "rust-i-q5-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![9, 3, 2, 10, 8, 11];\n    let r: Vec<i32> = v.iter().filter(|&&x| x % 3 == 0).map(|x| x * x).collect();\n    println!(\"{:?}\", r);\n}",
+      "lang": "rust",
+      "options": [
+       "[81, 10]",
+       "[82, 9]",
+       "[81, 9]",
+       "[4, 100, 64, 121]",
+       "[18, 6]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: [81, 9]"
+     },
+     {
+      "id": "rust-i-q5-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![12, 8, 4, 13, 7, 11];\n    let r: Vec<i32> = v.iter().filter(|&&x| x % 2 == 0).map(|x| x * x).collect();\n    println!(\"{:?}\", r);\n}",
+      "lang": "rust",
+      "options": [
+       "[145, 64, 16]",
+       "[144, 64, 16]",
+       "[24, 16, 8]",
+       "[169, 49, 121]",
+       "[144, 65, 16]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [144, 64, 16]"
+     },
+     {
+      "id": "rust-i-q5-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![12, 2, 4, 1, 10, 6];\n    let r: Vec<i32> = v.iter().filter(|&&x| x % 2 == 0).map(|x| x * x).collect();\n    println!(\"{:?}\", r);\n}",
+      "lang": "rust",
+      "options": [
+       "[1]",
+       "[144, 4, 16, 100, 36]",
+       "[24, 4, 8, 20, 12]",
+       "[144, 5, 16, 100, 36]",
+       "[145, 4, 16, 100, 36]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [144, 4, 16, 100, 36]"
+     },
+     {
+      "id": "rust-i-q5-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![8, 11, 1, 13, 10, 3];\n    let r: Vec<i32> = v.iter().filter(|&&x| x % 2 == 0).map(|x| x * x).collect();\n    println!(\"{:?}\", r);\n}",
+      "lang": "rust",
+      "options": [
+       "[64, 101]",
+       "[64, 100]",
+       "[65, 100]",
+       "[121, 1, 169, 9]",
+       "[16, 20]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: [64, 100]"
+     },
+     {
+      "id": "rust-i-q5-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 3, h: 1 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "options": [
+       "3 9",
+       "3 7",
+       "2 8",
+       "3 8",
+       "4 8"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3 8"
+     },
+     {
+      "id": "rust-i-q5-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "struct Rect {\n    w: u32,\n    h: u32,\n}\n\nimpl Rect {\n    fn area(&self) -> u32 {\n        self.w * self.h\n    }\n    fn grow(&mut self, d: u32) {\n        self.w += d;\n        self.h += d;\n    }\n}\n\nfn main() {\n    let mut r = Rect { w: 7, h: 8 };\n    let before = r.area();\n    r.grow(1);\n    println!(\"{} {}\", before, r.area());\n}",
+      "lang": "rust",
+      "answer": "56 72",
+      "explanation": "Düzgün cavab: 56 72"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "rust-a-q1-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(8)), Box::new(Rc(8, 9))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "answer": "S64R",
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S64R"
+     },
+     {
+      "id": "rust-a-q1-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Box<T> nə üçün istifadə olunur?",
+      "options": [
+       "dəyəri heap-də saxlamaq üçün sahibli göstərici",
+       "istinad sayını saxlamaq üçün",
+       "thread-lər arasında paylaşmaq üçün",
+       "dəyəri kopyalamaq üçün",
+       "dəyəri dəyişməz etmək üçün"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: dəyəri heap-də saxlamaq üçün sahibli göstərici"
+     },
+     {
+      "id": "rust-a-q1-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(7)), Box::new(Rc(7, 3))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "answer": "S49R",
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S49R"
+     },
+     {
+      "id": "rust-a-q1-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 37 >> 2);\n}",
+      "lang": "rust",
+      "answer": "9",
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "rust-a-q1-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x: u8 = 250;\n    println!(\"{:?}\", x.checked_add(10));\n}",
+      "lang": "rust",
+      "options": [
+       "None",
+       "4",
+       "255",
+       "Some(4)",
+       "260"
+      ],
+      "correctIndex": 0,
+      "explanation": "wrapping_* modul üzrə dövr edir, checked_* daşmada None qaytarır, saturating_* isə tipin həddində dayanır. Düzgün cavab: None"
+     },
+     {
+      "id": "rust-a-q1-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 47 >> 3);\n}",
+      "lang": "rust",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "rust-a-q1-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![6, 15, 18, 2, 1, 7];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "options": [
+       "24 18",
+       "25 18",
+       "24 17",
+       "23 18",
+       "24 19"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 24 18"
+     },
+     {
+      "id": "rust-a-q1-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 58 ^ 13);\n}",
+      "lang": "rust",
+      "answer": "55",
+      "explanation": "Düzgün cavab: 55"
+     },
+     {
+      "id": "rust-a-q1-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn f(n: u64) -> u64 {\n    match n {\n        0 | 1 => n,\n        _ => f(n - 1) + f(n - 2),\n    }\n}\n\nfn main() {\n    println!(\"{}\", f(13));\n}",
+      "lang": "rust",
+      "options": [
+       "232",
+       "231",
+       "233",
+       "235",
+       "234"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 233"
+     },
+     {
+      "id": "rust-a-q1-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "unsafe blokda nə etmək olar?",
+      "options": [
+       "sahiblik qaydalarını ləğv etmək",
+       "tipləri yoxlamamaq",
+       "kompilyasiyanı sürətləndirmək",
+       "borc yoxlayıcısını tamamilə söndürmək",
+       "xam göstəriciləri istifadə etmək, unsafe funksiyaları çağırmaq və s."
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: xam göstəriciləri istifadə etmək, unsafe funksiyaları çağırmaq və s."
+     },
+     {
+      "id": "rust-a-q1-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(9)), Box::new(Rc(9, 3))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "answer": "S81R",
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S81R"
+     },
+     {
+      "id": "rust-a-q1-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![1, 19, 16, 11, 9, 18];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "answer": "48 16",
+      "explanation": "Düzgün cavab: 48 16"
+     },
+     {
+      "id": "rust-a-q1-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![1, 4, 5, 3];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "1453",
+      "explanation": "Düzgün cavab: 1453"
+     },
+     {
+      "id": "rust-a-q1-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![7, 10, 16, 13, 12, 15];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "answer": "38 16",
+      "explanation": "Düzgün cavab: 38 16"
+     },
+     {
+      "id": "rust-a-q1-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 35 | 1);\n}",
+      "lang": "rust",
+      "options": [
+       "33",
+       "36",
+       "35",
+       "34",
+       "37"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 35"
+     },
+     {
+      "id": "rust-a-q1-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 35 << 1);\n}",
+      "lang": "rust",
+      "options": [
+       "69",
+       "71",
+       "70",
+       "72",
+       "68"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 70"
+     },
+     {
+      "id": "rust-a-q1-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut c = 1;\n    let mut inc = || { c += 2; c };\n    inc();\n    let x = inc();\n    println!(\"{} {}\", x, c);\n}",
+      "lang": "rust",
+      "options": [
+       "4 5",
+       "5 4",
+       "5 5",
+       "5 6",
+       "6 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "FnMut closure tutduğu dəyişəni dəyişir; closure istifadə olunduqdan sonra c yenidən oxuna bilər. Düzgün cavab: 5 5"
+     },
+     {
+      "id": "rust-a-q1-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(7)), Box::new(Rc(7, 4))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "S49R",
+       "S47R",
+       "S50R",
+       "S48R",
+       "S51R"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S49R"
+     },
+     {
+      "id": "rust-a-q1-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn f(n: u64) -> u64 {\n    match n {\n        0 | 1 => n,\n        _ => f(n - 1) + f(n - 2),\n    }\n}\n\nfn main() {\n    println!(\"{}\", f(6));\n}",
+      "lang": "rust",
+      "options": [
+       "10",
+       "6",
+       "9",
+       "8",
+       "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "rust-a-q1-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn f(n: u64) -> u64 {\n    match n {\n        0 | 1 => n,\n        _ => f(n - 1) + f(n - 2),\n    }\n}\n\nfn main() {\n    println!(\"{}\", f(17));\n}",
+      "lang": "rust",
+      "answer": "1597",
+      "explanation": "Düzgün cavab: 1597"
+     }
+    ],
+    [
+     {
+      "id": "rust-a-q2-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "use std::rc::Rc;\n\nfn main() {\n    let a = Rc::new(5);\n    let b0 = Rc::clone(&a);\n    let b1 = Rc::clone(&a);\n    {\n        let _c = Rc::clone(&a);\n        print!(\"{} \", Rc::strong_count(&a));\n    }\n    println!(\"{}\", Rc::strong_count(&a));\n}",
+      "lang": "rust",
+      "options": [
+       "4 2",
+       "3 3",
+       "5 3",
+       "4 4",
+       "4 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Rc istinad sayğacı saxlayır; blokdan çıxan surət sayğacı azaldır. Düzgün cavab: 4 3"
+     },
+     {
+      "id": "rust-a-q2-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 56 << 1);\n}",
+      "lang": "rust",
+      "options": [
+       "111",
+       "110",
+       "112",
+       "114",
+       "113"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 112"
+     },
+     {
+      "id": "rust-a-q2-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![6, 8, 2, 1];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "6821",
+      "explanation": "Düzgün cavab: 6821"
+     },
+     {
+      "id": "rust-a-q2-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Rc<T> ilə Arc<T> arasındakı fərq nədir?",
+      "options": [
+       "Rc heap istifadə etmir",
+       "Rc thread-təhlükəsizdir",
+       "fərq yoxdur",
+       "Arc atomar sayğac istifadə edir və thread-lər arasında təhlükəsizdir",
+       "Arc dəyəri dəyişdirməyə imkan verir"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: Arc atomar sayğac istifadə edir və thread-lər arasında təhlükəsizdir"
+     },
+     {
+      "id": "rust-a-q2-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 54 & 8);\n}",
+      "lang": "rust",
+      "answer": "0",
+      "explanation": "Düzgün cavab: 0"
+     },
+     {
+      "id": "rust-a-q2-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(6)), Box::new(Rc(6, 2))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "answer": "S36R",
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S36R"
+     },
+     {
+      "id": "rust-a-q2-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 19 >> 2);\n}",
+      "lang": "rust",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "rust-a-q2-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut c = 4;\n    let mut inc = || { c += 2; c };\n    inc();\n    let x = inc();\n    println!(\"{} {}\", x, c);\n}",
+      "lang": "rust",
+      "options": [
+       "8 8",
+       "8 9",
+       "8 7",
+       "9 8",
+       "7 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "FnMut closure tutduğu dəyişəni dəyişir; closure istifadə olunduqdan sonra c yenidən oxuna bilər. Düzgün cavab: 8 8"
+     },
+     {
+      "id": "rust-a-q2-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut c = 4;\n    let mut inc = || { c += 3; c };\n    inc();\n    let x = inc();\n    println!(\"{} {}\", x, c);\n}",
+      "lang": "rust",
+      "options": [
+       "11 10",
+       "9 10",
+       "10 11",
+       "10 10",
+       "10 9"
+      ],
+      "correctIndex": 3,
+      "explanation": "FnMut closure tutduğu dəyişəni dəyişir; closure istifadə olunduqdan sonra c yenidən oxuna bilər. Düzgün cavab: 10 10"
+     },
+     {
+      "id": "rust-a-q2-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![16, 14, 8, 17, 13, 7];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "answer": "38 17",
+      "explanation": "Düzgün cavab: 38 17"
+     },
+     {
+      "id": "rust-a-q2-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![4, 3, 19, 7, 5, 16];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "options": [
+       "26 20",
+       "26 19",
+       "25 19",
+       "26 18",
+       "27 19"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 26 19"
+     },
+     {
+      "id": "rust-a-q2-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x: u8 = 250;\n    println!(\"{}\", x.saturating_add(10));\n}",
+      "lang": "rust",
+      "options": [
+       "None",
+       "260",
+       "255",
+       "Some(4)",
+       "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "wrapping_* modul üzrə dövr edir, checked_* daşmada None qaytarır, saturating_* isə tipin həddində dayanır. Düzgün cavab: 255"
+     },
+     {
+      "id": "rust-a-q2-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![3, 1, 5, 4];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "3154",
+      "explanation": "Düzgün cavab: 3154"
+     },
+     {
+      "id": "rust-a-q2-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(9)), Box::new(Rc(9, 9))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "answer": "S81R",
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S81R"
+     },
+     {
+      "id": "rust-a-q2-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(7)), Box::new(Rc(7, 9))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "S48R",
+       "S50R",
+       "S51R",
+       "S47R",
+       "S49R"
+      ],
+      "correctIndex": 4,
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S49R"
+     },
+     {
+      "id": "rust-a-q2-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(2)), Box::new(Rc(2, 5))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "answer": "S4R",
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S4R"
+     },
+     {
+      "id": "rust-a-q2-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 6 | 15);\n}",
+      "lang": "rust",
+      "answer": "15",
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "rust-a-q2-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut c = 2;\n    let mut inc = || { c += 3; c };\n    inc();\n    let x = inc();\n    println!(\"{} {}\", x, c);\n}",
+      "lang": "rust",
+      "answer": "8 8",
+      "explanation": "FnMut closure tutduğu dəyişəni dəyişir; closure istifadə olunduqdan sonra c yenidən oxuna bilər. Düzgün cavab: 8 8"
+     },
+     {
+      "id": "rust-a-q2-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn f(n: u64) -> u64 {\n    match n {\n        0 | 1 => n,\n        _ => f(n - 1) + f(n - 2),\n    }\n}\n\nfn main() {\n    println!(\"{}\", f(12));\n}",
+      "lang": "rust",
+      "options": [
+       "144",
+       "145",
+       "143",
+       "146",
+       "142"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 144"
+     },
+     {
+      "id": "rust-a-q2-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(3)), Box::new(Rc(3, 9))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "S11R",
+       "S10R",
+       "S9R",
+       "S7R",
+       "S8R"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S9R"
+     }
+    ],
+    [
+     {
+      "id": "rust-a-q3-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut c = 1;\n    let mut inc = || { c += 4; c };\n    inc();\n    let x = inc();\n    println!(\"{} {}\", x, c);\n}",
+      "lang": "rust",
+      "options": [
+       "9 9",
+       "10 9",
+       "8 9",
+       "9 8",
+       "9 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "FnMut closure tutduğu dəyişəni dəyişir; closure istifadə olunduqdan sonra c yenidən oxuna bilər. Düzgün cavab: 9 9"
+     },
+     {
+      "id": "rust-a-q3-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![3, 6, 12, 7, 9, 14];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "answer": "27 12",
+      "explanation": "Düzgün cavab: 27 12"
+     },
+     {
+      "id": "rust-a-q3-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "use std::rc::Rc;\n\nfn main() {\n    let a = Rc::new(5);\n    let b0 = Rc::clone(&a);\n    let b1 = Rc::clone(&a);\n    let b2 = Rc::clone(&a);\n    {\n        let _c = Rc::clone(&a);\n        print!(\"{} \", Rc::strong_count(&a));\n    }\n    println!(\"{}\", Rc::strong_count(&a));\n}",
+      "lang": "rust",
+      "options": [
+       "6 4",
+       "5 3",
+       "4 4",
+       "5 4",
+       "5 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rc istinad sayğacı saxlayır; blokdan çıxan surət sayğacı azaldır. Düzgün cavab: 5 4"
+     },
+     {
+      "id": "rust-a-q3-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![4, 8, 1, 7];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "4817",
+      "explanation": "Düzgün cavab: 4817"
+     },
+     {
+      "id": "rust-a-q3-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 30 >> 2);\n}",
+      "lang": "rust",
+      "options": [
+       "5",
+       "7",
+       "9",
+       "8",
+       "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "rust-a-q3-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![7, 13, 9, 11, 4, 17];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "answer": "41 11",
+      "explanation": "Düzgün cavab: 41 11"
+     },
+     {
+      "id": "rust-a-q3-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Mutex<T>-in lock() metodu nə qaytarır?",
+      "options": [
+       "heç nə",
+       "LockResult içində MutexGuard — scope-dan çıxanda kilid avtomatik açılır",
+       "bool",
+       "T dəyərini birbaşa",
+       "thread identifikatoru"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: LockResult içində MutexGuard — scope-dan çıxanda kilid avtomatik açılır"
+     },
+     {
+      "id": "rust-a-q3-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 39 ^ 15);\n}",
+      "lang": "rust",
+      "answer": "40",
+      "explanation": "Düzgün cavab: 40"
+     },
+     {
+      "id": "rust-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(8)), Box::new(Rc(8, 5))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "answer": "S64R",
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S64R"
+     },
+     {
+      "id": "rust-a-q3-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın kompilyasiya olunub «[1, 2, 3]» çap etməsi üçün ___ yerinə hansı açar söz yazılmalıdır?",
+      "code": "fn main() {\n    let ___ v = vec![1, 2];\n    v.push(3);\n    println!(\"{:?}\", v);\n}",
+      "lang": "rust",
+      "options": [
+       "static",
+       "var",
+       "const",
+       "mut",
+       "ref"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: mut"
+     },
+     {
+      "id": "rust-a-q3-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut c = 2;\n    let mut inc = || { c += 4; c };\n    inc();\n    let x = inc();\n    println!(\"{} {}\", x, c);\n}",
+      "lang": "rust",
+      "answer": "10 10",
+      "explanation": "FnMut closure tutduğu dəyişəni dəyişir; closure istifadə olunduqdan sonra c yenidən oxuna bilər. Düzgün cavab: 10 10"
+     },
+     {
+      "id": "rust-a-q3-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn f(n: u64) -> u64 {\n    match n {\n        0 | 1 => n,\n        _ => f(n - 1) + f(n - 2),\n    }\n}\n\nfn main() {\n    println!(\"{}\", f(18));\n}",
+      "lang": "rust",
+      "options": [
+       "2583",
+       "2584",
+       "2585",
+       "2582",
+       "2586"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2584"
+     },
+     {
+      "id": "rust-a-q3-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![7, 3, 1, 2];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "7312",
+      "explanation": "Düzgün cavab: 7312"
+     },
+     {
+      "id": "rust-a-q3-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 20 >> 3);\n}",
+      "lang": "rust",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "rust-a-q3-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 33 ^ 12);\n}",
+      "lang": "rust",
+      "answer": "45",
+      "explanation": "Düzgün cavab: 45"
+     },
+     {
+      "id": "rust-a-q3-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 51 | 1);\n}",
+      "lang": "rust",
+      "options": [
+       "52",
+       "49",
+       "51",
+       "53",
+       "50"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 51"
+     },
+     {
+      "id": "rust-a-q3-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn f(n: u64) -> u64 {\n    match n {\n        0 | 1 => n,\n        _ => f(n - 1) + f(n - 2),\n    }\n}\n\nfn main() {\n    println!(\"{}\", f(15));\n}",
+      "lang": "rust",
+      "options": [
+       "612",
+       "609",
+       "608",
+       "611",
+       "610"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 610"
+     },
+     {
+      "id": "rust-a-q3-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![17, 3, 1, 15, 12, 13];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "options": [
+       "31 14",
+       "31 15",
+       "30 15",
+       "32 15",
+       "31 16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 31 15"
+     },
+     {
+      "id": "rust-a-q3-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(7)), Box::new(Rc(7, 8))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "S50R",
+       "S48R",
+       "S47R",
+       "S51R",
+       "S49R"
+      ],
+      "correctIndex": 4,
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S49R"
+     },
+     {
+      "id": "rust-a-q3-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![3, 2, 7, 4];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "3274",
+      "explanation": "Düzgün cavab: 3274"
+     }
+    ],
+    [
+     {
+      "id": "rust-a-q4-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![2, 6, 1, 4];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "2614",
+      "explanation": "Düzgün cavab: 2614"
+     },
+     {
+      "id": "rust-a-q4-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![10, 2, 19, 12, 1, 13];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "options": [
+       "27 20",
+       "26 19",
+       "27 18",
+       "27 19",
+       "28 19"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 27 19"
+     },
+     {
+      "id": "rust-a-q4-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 17 >> 2);\n}",
+      "lang": "rust",
+      "options": [
+       "5",
+       "6",
+       "4",
+       "2",
+       "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "rust-a-q4-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![6, 7, 1, 2];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "6712",
+      "explanation": "Düzgün cavab: 6712"
+     },
+     {
+      "id": "rust-a-q4-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![17, 15, 5, 6, 18, 7];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "answer": "28 18",
+      "explanation": "Düzgün cavab: 28 18"
+     },
+     {
+      "id": "rust-a-q4-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let x: u8 = 250;\n    println!(\"{}\", x.wrapping_add(10));\n}",
+      "lang": "rust",
+      "options": [
+       "255",
+       "Some(4)",
+       "4",
+       "260",
+       "None"
+      ],
+      "correctIndex": 2,
+      "explanation": "wrapping_* modul üzrə dövr edir, checked_* daşmada None qaytarır, saturating_* isə tipin həddində dayanır. Düzgün cavab: 4"
+     },
+     {
+      "id": "rust-a-q4-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 36 << 2);\n}",
+      "lang": "rust",
+      "answer": "144",
+      "explanation": "Düzgün cavab: 144"
+     },
+     {
+      "id": "rust-a-q4-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn f(n: u64) -> u64 {\n    match n {\n        0 | 1 => n,\n        _ => f(n - 1) + f(n - 2),\n    }\n}\n\nfn main() {\n    println!(\"{}\", f(8));\n}",
+      "lang": "rust",
+      "options": [
+       "23",
+       "19",
+       "22",
+       "20",
+       "21"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "rust-a-q4-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![14, 5, 1, 4, 11, 6];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "answer": "15 11",
+      "explanation": "Düzgün cavab: 15 11"
+     },
+     {
+      "id": "rust-a-q4-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(4)), Box::new(Rc(4, 9))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "answer": "S16R",
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S16R"
+     },
+     {
+      "id": "rust-a-q4-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![5, 8, 4, 2];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "5842",
+      "explanation": "Düzgün cavab: 5842"
+     },
+     {
+      "id": "rust-a-q4-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut c = 3;\n    let mut inc = || { c += 2; c };\n    inc();\n    let x = inc();\n    println!(\"{} {}\", x, c);\n}",
+      "lang": "rust",
+      "options": [
+       "7 6",
+       "7 8",
+       "8 7",
+       "7 7",
+       "6 7"
+      ],
+      "correctIndex": 3,
+      "explanation": "FnMut closure tutduğu dəyişəni dəyişir; closure istifadə olunduqdan sonra c yenidən oxuna bilər. Düzgün cavab: 7 7"
+     },
+     {
+      "id": "rust-a-q4-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Send və Sync trait-ləri nəyi bildirir?",
+      "options": [
+       "tipin kopyalana bilməsini",
+       "tipin çap oluna bilməsini",
+       "tipin müqayisə oluna bilməsini",
+       "tipin thread-lər arasında ötürülə və paylaşıla bilməsini",
+       "tipin seriallaşdırıla bilməsini"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: tipin thread-lər arasında ötürülə və paylaşıla bilməsini"
+     },
+     {
+      "id": "rust-a-q4-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(9)), Box::new(Rc(9, 2))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "S83R",
+       "S82R",
+       "S81R",
+       "S80R",
+       "S79R"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S81R"
+     },
+     {
+      "id": "rust-a-q4-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut c = 5;\n    let mut inc = || { c += 3; c };\n    inc();\n    let x = inc();\n    println!(\"{} {}\", x, c);\n}",
+      "lang": "rust",
+      "options": [
+       "10 11",
+       "11 10",
+       "11 11",
+       "11 12",
+       "12 11"
+      ],
+      "correctIndex": 2,
+      "explanation": "FnMut closure tutduğu dəyişəni dəyişir; closure istifadə olunduqdan sonra c yenidən oxuna bilər. Düzgün cavab: 11 11"
+     },
+     {
+      "id": "rust-a-q4-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(5)), Box::new(Rc(5, 8))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "S27R",
+       "S24R",
+       "S23R",
+       "S26R",
+       "S25R"
+      ],
+      "correctIndex": 4,
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S25R"
+     },
+     {
+      "id": "rust-a-q4-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut c = 2;\n    let mut inc = || { c += 2; c };\n    inc();\n    let x = inc();\n    println!(\"{} {}\", x, c);\n}",
+      "lang": "rust",
+      "answer": "6 6",
+      "explanation": "FnMut closure tutduğu dəyişəni dəyişir; closure istifadə olunduqdan sonra c yenidən oxuna bilər. Düzgün cavab: 6 6"
+     },
+     {
+      "id": "rust-a-q4-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![6, 17, 8, 16, 15, 11];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "options": [
+       "43 16",
+       "44 17",
+       "45 16",
+       "44 16",
+       "44 15"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 44 16"
+     },
+     {
+      "id": "rust-a-q4-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![10, 14, 19, 2, 9, 3];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "answer": "19 19",
+      "explanation": "Düzgün cavab: 19 19"
+     },
+     {
+      "id": "rust-a-q4-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(2)), Box::new(Rc(2, 6))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "answer": "S4R",
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S4R"
+     }
+    ],
+    [
+     {
+      "id": "rust-a-q5-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn f(n: u64) -> u64 {\n    match n {\n        0 | 1 => n,\n        _ => f(n - 1) + f(n - 2),\n    }\n}\n\nfn main() {\n    println!(\"{}\", f(16));\n}",
+      "lang": "rust",
+      "options": [
+       "989",
+       "987",
+       "985",
+       "988",
+       "986"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 987"
+     },
+     {
+      "id": "rust-a-q5-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn f(n: u64) -> u64 {\n    match n {\n        0 | 1 => n,\n        _ => f(n - 1) + f(n - 2),\n    }\n}\n\nfn main() {\n    println!(\"{}\", f(20));\n}",
+      "lang": "rust",
+      "answer": "6765",
+      "explanation": "Düzgün cavab: 6765"
+     },
+     {
+      "id": "rust-a-q5-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 28 | 8);\n}",
+      "lang": "rust",
+      "answer": "28",
+      "explanation": "Düzgün cavab: 28"
+     },
+     {
+      "id": "rust-a-q5-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Lifetime annotasiyası ('a) nəyi ifadə edir?",
+      "options": [
+       "thread-in ömrünü",
+       "yaddaşın ölçüsünü",
+       "dəyişənin tipini",
+       "funksiyanın icra müddətini",
+       "istinadların bir-birinə nisbətən nə qədər yaşadığını"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: istinadların bir-birinə nisbətən nə qədər yaşadığını"
+     },
+     {
+      "id": "rust-a-q5-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(5)), Box::new(Rc(5, 5))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "answer": "S25R",
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S25R"
+     },
+     {
+      "id": "rust-a-q5-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 13 >> 1);\n}",
+      "lang": "rust",
+      "options": [
+       "4",
+       "7",
+       "8",
+       "5",
+       "6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "rust-a-q5-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "use std::rc::Rc;\n\nfn main() {\n    let a = Rc::new(5);\n    let b0 = Rc::clone(&a);\n    {\n        let _c = Rc::clone(&a);\n        print!(\"{} \", Rc::strong_count(&a));\n    }\n    println!(\"{}\", Rc::strong_count(&a));\n}",
+      "lang": "rust",
+      "options": [
+       "4 2",
+       "3 3",
+       "2 2",
+       "3 1",
+       "3 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Rc istinad sayğacı saxlayır; blokdan çıxan surət sayğacı azaldır. Düzgün cavab: 3 2"
+     },
+     {
+      "id": "rust-a-q5-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![5, 3, 6, 4];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "5364",
+      "explanation": "Düzgün cavab: 5364"
+     },
+     {
+      "id": "rust-a-q5-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![1, 10, 19, 3, 16, 13];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "answer": "26 19",
+      "explanation": "Düzgün cavab: 26 19"
+     },
+     {
+      "id": "rust-a-q5-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(7)), Box::new(Rc(7, 7))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "options": [
+       "S51R",
+       "S48R",
+       "S49R",
+       "S50R",
+       "S47R"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S49R"
+     },
+     {
+      "id": "rust-a-q5-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 10 ^ 7);\n}",
+      "lang": "rust",
+      "answer": "13",
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "rust-a-q5-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let mut c = 5;\n    let mut inc = || { c += 2; c };\n    inc();\n    let x = inc();\n    println!(\"{} {}\", x, c);\n}",
+      "lang": "rust",
+      "options": [
+       "10 9",
+       "9 9",
+       "8 9",
+       "9 8",
+       "9 10"
+      ],
+      "correctIndex": 1,
+      "explanation": "FnMut closure tutduğu dəyişəni dəyişir; closure istifadə olunduqdan sonra c yenidən oxuna bilər. Düzgün cavab: 9 9"
+     },
+     {
+      "id": "rust-a-q5-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![7, 11, 1, 12, 14, 8];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "answer": "31 14",
+      "explanation": "Düzgün cavab: 31 14"
+     },
+     {
+      "id": "rust-a-q5-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![8, 13, 3, 5, 6, 1];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "options": [
+       "19 7",
+       "19 5",
+       "20 6",
+       "19 6",
+       "18 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 19 6"
+     },
+     {
+      "id": "rust-a-q5-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "trait Area {\n    fn area(&self) -> u32;\n    fn describe(&self) -> String {\n        format!(\"S{}\", self.area())\n    }\n}\n\nstruct Sq(u32);\nstruct Rc(u32, u32);\n\nimpl Area for Sq {\n    fn area(&self) -> u32 { self.0 * self.0 }\n}\n\nimpl Area for Rc {\n    fn area(&self) -> u32 { self.0 * self.1 }\n    fn describe(&self) -> String { String::from(\"R\") }\n}\n\nfn main() {\n    let v: Vec<Box<dyn Area>> = vec![Box::new(Sq(5)), Box::new(Rc(5, 7))];\n    let s: String = v.iter().map(|x| x.describe()).collect();\n    println!(\"{}\", s);\n}",
+      "lang": "rust",
+      "answer": "S25R",
+      "explanation": "Trait-in defolt metodu tip tərəfindən yenidən təyin oluna bilər; dyn Trait dinamik çağırışdır. Düzgün cavab: S25R"
+     },
+     {
+      "id": "rust-a-q5-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![1, 4, 3, 6];\n    let r = v.iter().fold(0, |acc, x| acc * 10 + x);\n    println!(\"{}\", r);\n}",
+      "lang": "rust",
+      "answer": "1436",
+      "explanation": "Düzgün cavab: 1436"
+     },
+     {
+      "id": "rust-a-q5-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![1, 18, 11, 8, 16, 2];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "answer": "28 16",
+      "explanation": "Düzgün cavab: 28 16"
+     },
+     {
+      "id": "rust-a-q5-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    println!(\"{}\", 22 | 12);\n}",
+      "lang": "rust",
+      "options": [
+       "30",
+       "31",
+       "32",
+       "29",
+       "28"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 30"
+     },
+     {
+      "id": "rust-a-q5-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "fn main() {\n    let v = vec![16, 18, 11, 4, 10, 8];\n    let r: i32 = v.iter().enumerate().filter(|(i, _)| i % 2 == 1).map(|(_, x)| x).sum();\n    let m = v.iter().skip(2).take(3).max().unwrap();\n    println!(\"{} {}\", r, m);\n}",
+      "lang": "rust",
+      "options": [
+       "30 11",
+       "31 11",
+       "29 11",
+       "30 10",
+       "30 12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 30 11"
+     },
+     {
+      "id": "rust-a-q5-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "RefCell<T> nə imkan verir?",
+      "options": [
+       "dəyəri kompilyasiya zamanı hesablamaq",
+       "dəyəri thread-lər arasında paylaşmaq",
+       "dəyəri seriallaşdırmaq",
+       "dəyəri heap-də saxlamaq",
+       "borc yoxlamasını icra zamanına keçirərək daxili dəyişkənlik (interior mutability)"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: borc yoxlamasını icra zamanına keçirərək daxili dəyişkənlik (interior mutability)"
+     }
+    ]
+   ]
+  }
+ ]
+}

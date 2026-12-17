@@ -1,0 +1,4415 @@
+{
+ "track": "go",
+ "name": "Go",
+ "set": 1,
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "go-b-q1-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 8 / 2\n\ty := float64(8) / 2\n\tfmt.Println(x, y)\n}",
+      "lang": "go",
+      "options": [
+       "4 4",
+       "4 3",
+       "4 5",
+       "3 4",
+       "5 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tam ədəd sabitləri arasında / tam bölmədir; float64-ə çevirəndə həqiqi bölmə alınır. Düzgün cavab: 4 4"
+     },
+     {
+      "id": "go-b-q1-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tv := 1\n\ts := \"\"\n\tswitch v {\n\tcase 1:\n\t\ts += \"a\"\n\t\tfallthrough\n\tcase 2:\n\t\ts += \"b\"\n\tcase 3:\n\t\ts += \"c\"\n\tdefault:\n\t\ts += \"d\"\n\t}\n\tfmt.Println(s)\n}",
+      "lang": "go",
+      "options": [
+       "b",
+       "c",
+       "ab",
+       "d",
+       "a"
+      ],
+      "correctIndex": 2,
+      "explanation": "Go-da case-lər avtomatik keçid etmir; yalnız fallthrough açıq yazıldıqda növbəti case-ə keçilir. Düzgün cavab: ab"
+     },
+     {
+      "id": "go-b-q1-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 34, 2\n\tfmt.Println(a%b + 5)\n}",
+      "lang": "go",
+      "answer": "5",
+      "explanation": "İki tam ədədin bölünməsi tam ədəd verir. Düzgün cavab: 5"
+     },
+     {
+      "id": "go-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 7\n\tif x > 7 {\n\t\tfmt.Println(\"A\")\n\t} else if x > 0 {\n\t\tfmt.Println(\"B\")\n\t} else if x == 0 {\n\t\tfmt.Println(\"C\")\n\t} else {\n\t\tfmt.Println(\"D\")\n\t}\n}",
+      "lang": "go",
+      "options": [
+       "AB",
+       "A",
+       "D",
+       "C",
+       "B"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: B"
+     },
+     {
+      "id": "go-b-q1-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «0» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 14, 7\n\tfmt.Println(a ___ b)\n}",
+      "lang": "go",
+      "options": [
+       "+",
+       "*",
+       "-",
+       "/",
+       "%"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "go-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc divmod(a, b int) (int, int) {\n\treturn a / b, a % b\n}\n\nfunc main() {\n\tq, m := divmod(41, 3)\n\tfmt.Println(q, m)\n}",
+      "lang": "go",
+      "options": [
+       "13 3",
+       "13.7 2",
+       "14 2",
+       "13 2",
+       "2 13"
+      ],
+      "correctIndex": 3,
+      "explanation": "Funksiya bir neçə dəyər qaytara bilər. Düzgün cavab: 13 2"
+     },
+     {
+      "id": "go-b-q1-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kodun formatlanması üçün standart alət hansıdır?",
+      "options": [
+       "gofmt",
+       "go vet",
+       "go fix",
+       "prettier",
+       "golint"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: gofmt"
+     },
+     {
+      "id": "go-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc divmod(a, b int) (int, int) {\n\treturn a / b, a % b\n}\n\nfunc main() {\n\tq, m := divmod(20, 3)\n\tfmt.Println(q, m)\n}",
+      "lang": "go",
+      "options": [
+       "6.7 2",
+       "7 2",
+       "2 6",
+       "6 3",
+       "6 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Funksiya bir neçə dəyər qaytara bilər. Düzgün cavab: 6 2"
+     },
+     {
+      "id": "go-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tt := 0\n\tfor i := 0; i < 8; i += 3 {\n\t\tt += i\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "options": [
+       "12",
+       "3",
+       "9",
+       "10",
+       "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "go-b-q1-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 8, 6\n\tfmt.Println(a*b + 5)\n}",
+      "lang": "go",
+      "options": [
+       "53",
+       "7",
+       "54",
+       "88",
+       "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "İki tam ədədin bölünməsi tam ədəd verir. Düzgün cavab: 53"
+     },
+     {
+      "id": "go-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{10, 8, 25, 7, 27}\n\tb := a[2:4]\n\tb[0] = 58\n\tfmt.Println(a[2], len(b))\n}",
+      "lang": "go",
+      "options": [
+       "59 2",
+       "57 2",
+       "58 1",
+       "58 3",
+       "58 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Kəsik (slice) əsas massivə istinad edir: kəsikdəki dəyişiklik ilkin massivdə də görünür. Düzgün cavab: 58 2"
+     },
+     {
+      "id": "go-b-q1-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{25, 10, 26, 17, 13}\n\ta = append(a, 42)\n\tfmt.Println(len(a), a[1:3])\n}",
+      "lang": "go",
+      "answer": "6 [10 26]",
+      "explanation": "Kəsik (slice) əsas massivə istinad edir: kəsikdəki dəyişiklik ilkin massivdə də görünür. Düzgün cavab: 6 [10 26]"
+     },
+     {
+      "id": "go-b-q1-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tc := 0\n\tfor i := 0; i ___ 5; i++ {\n\t\tc++\n\t}\n\tfmt.Println(c)\n}",
+      "lang": "go",
+      "options": [
+       ">",
+       "<",
+       "<=",
+       "==",
+       ">="
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "go-b-q1-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 7\n\tx += 9\n\tx *= 4\n\tx %= 7\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "answer": "1",
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "go-b-q1-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc divmod(a, b int) (int, int) {\n\treturn a / b, a % b\n}\n\nfunc main() {\n\tq, m := divmod(42, 4)\n\tfmt.Println(q, m)\n}",
+      "lang": "go",
+      "answer": "10 2",
+      "explanation": "Funksiya bir neçə dəyər qaytara bilər. Düzgün cavab: 10 2"
+     },
+     {
+      "id": "go-b-q1-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"dunya\"\n\tfmt.Println(string(s[0]), s[0])\n}",
+      "lang": "go",
+      "options": [
+       "u 100",
+       "d 102",
+       "d 99",
+       "d 101",
+       "d 100"
+      ],
+      "correctIndex": 4,
+      "explanation": "s[i:j] i-ci baytdan j-ci bayta qədər (j daxil deyil); s[i] bayt (ədəd) qaytarır. Düzgün cavab: d 100"
+     },
+     {
+      "id": "go-b-q1-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tn, k := 32, 0\n\tfor n > 0 {\n\t\tn /= 2\n\t\tk++\n\t}\n\tfmt.Println(k)\n}",
+      "lang": "go",
+      "answer": "6",
+      "explanation": "Go-da while yoxdur; şərtli for istifadə olunur. Düzgün cavab: 6"
+     },
+     {
+      "id": "go-b-q1-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 17 / 2\n\ty := float64(17) / 2\n\tfmt.Println(x, y)\n}",
+      "lang": "go",
+      "options": [
+       "8 8",
+       "8 9.5",
+       "8 8.5",
+       "8.5 8.5",
+       "9 8.5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tam ədəd sabitləri arasında / tam bölmədir; float64-ə çevirəndə həqiqi bölmə alınır. Düzgün cavab: 8 8.5"
+     },
+     {
+      "id": "go-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "String tipinin sıfır dəyəri nədir?",
+      "options": [
+       "\"\" (boş sətir)",
+       "\"0\"",
+       "undefined",
+       "nil",
+       "\" \""
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: \"\" (boş sətir)"
+     },
+     {
+      "id": "go-b-q1-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «6» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tc := 0\n\tfor i := 0; i ___ 6; i++ {\n\t\tc++\n\t}\n\tfmt.Println(c)\n}",
+      "lang": "go",
+      "options": [
+       "<",
+       ">=",
+       "<=",
+       ">",
+       "=="
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: <"
+     }
+    ],
+    [
+     {
+      "id": "go-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc divmod(a, b int) (int, int) {\n\treturn a / b, a % b\n}\n\nfunc main() {\n\tq, m := divmod(43, 7)\n\tfmt.Println(q, m)\n}",
+      "lang": "go",
+      "options": [
+       "7 1",
+       "6 2",
+       "6.1 1",
+       "1 6",
+       "6 1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Funksiya bir neçə dəyər qaytara bilər. Düzgün cavab: 6 1"
+     },
+     {
+      "id": "go-b-q2-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «63» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 21, 3\n\tfmt.Println(a ___ b)\n}",
+      "lang": "go",
+      "options": [
+       "*",
+       "+",
+       "/",
+       "%",
+       "-"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "go-b-q2-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 15 / 8\n\ty := float64(15) / 8\n\tfmt.Println(x, y)\n}",
+      "lang": "go",
+      "options": [
+       "1 1.875",
+       "2 1.875",
+       "1.875 1.875",
+       "1 2.875",
+       "1 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tam ədəd sabitləri arasında / tam bölmədir; float64-ə çevirəndə həqiqi bölmə alınır. Düzgün cavab: 1 1.875"
+     },
+     {
+      "id": "go-b-q2-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tt := 0\n\tfor i := 2; i < 9; i += 2 {\n\t\tt += i\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "answer": "20",
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "go-b-q2-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc divmod(a, b int) (int, int) {\n\treturn a / b, a % b\n}\n\nfunc main() {\n\tq, m := divmod(10, 5)\n\tfmt.Println(q, m)\n}",
+      "lang": "go",
+      "options": [
+       "2 1",
+       "3 0",
+       "2 0",
+       "2.0 0",
+       "0 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Funksiya bir neçə dəyər qaytara bilər. Düzgün cavab: 2 0"
+     },
+     {
+      "id": "go-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «32» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 29, 3\n\tfmt.Println(a ___ b)\n}",
+      "lang": "go",
+      "options": [
+       "/",
+       "+",
+       "*",
+       "%",
+       "-"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "go-b-q2-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 26, 7\n\tfmt.Println(a%b + 1)\n}",
+      "lang": "go",
+      "answer": "6",
+      "explanation": "İki tam ədədin bölünməsi tam ədəd verir. Düzgün cavab: 6"
+     },
+     {
+      "id": "go-b-q2-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tv := 2\n\ts := \"\"\n\tswitch v {\n\tcase 1:\n\t\ts += \"a\"\n\t\tfallthrough\n\tcase 2:\n\t\ts += \"b\"\n\tcase 3:\n\t\ts += \"c\"\n\tdefault:\n\t\ts += \"d\"\n\t}\n\tfmt.Println(s)\n}",
+      "lang": "go",
+      "options": [
+       "b",
+       "ab",
+       "a",
+       "d",
+       "c"
+      ],
+      "correctIndex": 0,
+      "explanation": "Go-da case-lər avtomatik keçid etmir; yalnız fallthrough açıq yazıldıqda növbəti case-ə keçilir. Düzgün cavab: b"
+     },
+     {
+      "id": "go-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 12, 7\n\tfmt.Println(a%b + 6)\n}",
+      "lang": "go",
+      "options": [
+       "10",
+       "11",
+       "12",
+       "90",
+       "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "İki tam ədədin bölünməsi tam ədəd verir. Düzgün cavab: 11"
+     },
+     {
+      "id": "go-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Slice-a element əlavə edən daxili funksiya hansıdır?",
+      "options": [
+       "add()",
+       "append()",
+       "extend()",
+       "insert()",
+       "push()"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: append()"
+     },
+     {
+      "id": "go-b-q2-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 1\n\tif x > 15 {\n\t\tfmt.Println(\"A\")\n\t} else if x > 7 {\n\t\tfmt.Println(\"B\")\n\t} else if x == 7 {\n\t\tfmt.Println(\"C\")\n\t} else {\n\t\tfmt.Println(\"D\")\n\t}\n}",
+      "lang": "go",
+      "options": [
+       "B",
+       "A",
+       "D",
+       "AB",
+       "C"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: D"
+     },
+     {
+      "id": "go-b-q2-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"server\"\n\tfmt.Println(s[2:5], len(s))\n}",
+      "lang": "go",
+      "options": [
+       "rver 6",
+       "rve 7",
+       "rve 6",
+       "ve 6",
+       "rve 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "s[i:j] i-ci baytdan j-ci bayta qədər (j daxil deyil); s[i] bayt (ədəd) qaytarır. Düzgün cavab: rve 6"
+     },
+     {
+      "id": "go-b-q2-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tt := 0\n\tfor i := 2; i < 10; i += 2 {\n\t\tt += i\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "options": [
+       "20",
+       "30",
+       "4",
+       "21",
+       "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "go-b-q2-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{8, 14, 11, 18, 29}\n\ta = append(a, 31)\n\tfmt.Println(len(a), a[1:3])\n}",
+      "lang": "go",
+      "options": [
+       "7 [14 11]",
+       "6 [15 11]",
+       "6 [14 11]",
+       "6 [14 12]",
+       "5 [14 11]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kəsik (slice) əsas massivə istinad edir: kəsikdəki dəyişiklik ilkin massivdə də görünür. Düzgün cavab: 6 [14 11]"
+     },
+     {
+      "id": "go-b-q2-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{29, 16, 26, 4, 3}\n\tb := a[2:4]\n\tb[0] = 45\n\tfmt.Println(a[2], len(b))\n}",
+      "lang": "go",
+      "answer": "45 2",
+      "explanation": "Kəsik (slice) əsas massivə istinad edir: kəsikdəki dəyişiklik ilkin massivdə də görünür. Düzgün cavab: 45 2"
+     },
+     {
+      "id": "go-b-q2-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «7» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tc := 0\n\tfor i := 0; i ___ 7; i++ {\n\t\tc++\n\t}\n\tfmt.Println(c)\n}",
+      "lang": "go",
+      "options": [
+       ">=",
+       ">",
+       "<",
+       "<=",
+       "=="
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "go-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 25 / 4\n\ty := float64(25) / 4\n\tfmt.Println(x, y)\n}",
+      "lang": "go",
+      "options": [
+       "7 6.25",
+       "6 6.25",
+       "6 7.25",
+       "6 6",
+       "6.25 6.25"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tam ədəd sabitləri arasında / tam bölmədir; float64-ə çevirəndə həqiqi bölmə alınır. Düzgün cavab: 6 6.25"
+     },
+     {
+      "id": "go-b-q2-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 7\n\tx += 8\n\tx *= 3\n\tx %= 7\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "go-b-q2-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tn, k := 80, 0\n\tfor n > 0 {\n\t\tn /= 2\n\t\tk++\n\t}\n\tfmt.Println(k)\n}",
+      "lang": "go",
+      "answer": "7",
+      "explanation": "Go-da while yoxdur; şərtli for istifadə olunur. Düzgün cavab: 7"
+     },
+     {
+      "id": "go-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{27, 3, 16, 14, 11}\n\ta = append(a, 37)\n\tfmt.Println(len(a), a[1:3])\n}",
+      "lang": "go",
+      "options": [
+       "6 [3 16]",
+       "5 [3 16]",
+       "6 [3 17]",
+       "7 [3 16]",
+       "6 [4 16]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kəsik (slice) əsas massivə istinad edir: kəsikdəki dəyişiklik ilkin massivdə də görünür. Düzgün cavab: 6 [3 16]"
+     }
+    ],
+    [
+     {
+      "id": "go-b-q3-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tt := 0\n\tfor i := 2; i < 12; i += 1 {\n\t\tt += i\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "options": [
+       "77",
+       "66",
+       "10",
+       "63",
+       "65"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 65"
+     },
+     {
+      "id": "go-b-q3-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 11, 6\n\tfmt.Println(a/b + 4)\n}",
+      "lang": "go",
+      "options": [
+       "1",
+       "70",
+       "5",
+       "6",
+       "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "İki tam ədədin bölünməsi tam ədəd verir. Düzgün cavab: 5"
+     },
+     {
+      "id": "go-b-q3-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 14\n\tif x > 13 {\n\t\tfmt.Println(\"A\")\n\t} else if x > 1 {\n\t\tfmt.Println(\"B\")\n\t} else if x == 1 {\n\t\tfmt.Println(\"C\")\n\t} else {\n\t\tfmt.Println(\"D\")\n\t}\n}",
+      "lang": "go",
+      "options": [
+       "B",
+       "C",
+       "A",
+       "AB",
+       "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "go-b-q3-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 9, 2\n\tfmt.Println(a%b + 3)\n}",
+      "lang": "go",
+      "answer": "4",
+      "explanation": "İki tam ədədin bölünməsi tam ədəd verir. Düzgün cavab: 4"
+     },
+     {
+      "id": "go-b-q3-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc divmod(a, b int) (int, int) {\n\treturn a / b, a % b\n}\n\nfunc main() {\n\tq, m := divmod(32, 3)\n\tfmt.Println(q, m)\n}",
+      "lang": "go",
+      "options": [
+       "10 3",
+       "10 2",
+       "10.7 2",
+       "11 2",
+       "2 10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Funksiya bir neçə dəyər qaytara bilər. Düzgün cavab: 10 2"
+     },
+     {
+      "id": "go-b-q3-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tt := 0\n\tfor i := 1; i < 11; i += 1 {\n\t\tt += i\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "answer": "55",
+      "explanation": "Düzgün cavab: 55"
+     },
+     {
+      "id": "go-b-q3-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{23, 6, 25, 5, 2}\n\ta = append(a, 42)\n\tfmt.Println(len(a), a[1:3])\n}",
+      "lang": "go",
+      "options": [
+       "6 [6 25]",
+       "6 [7 25]",
+       "6 [6 26]",
+       "5 [6 25]",
+       "7 [6 25]"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kəsik (slice) əsas massivə istinad edir: kəsikdəki dəyişiklik ilkin massivdə də görünür. Düzgün cavab: 6 [6 25]"
+     },
+     {
+      "id": "go-b-q3-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 13\n\tif x > 12 {\n\t\tfmt.Println(\"A\")\n\t} else if x > 3 {\n\t\tfmt.Println(\"B\")\n\t} else if x == 3 {\n\t\tfmt.Println(\"C\")\n\t} else {\n\t\tfmt.Println(\"D\")\n\t}\n}",
+      "lang": "go",
+      "options": [
+       "A",
+       "B",
+       "AB",
+       "C",
+       "D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "go-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{7, 23, 16, 20, 17}\n\tb := a[1:3]\n\tb[0] = 54\n\tfmt.Println(a[1], len(b))\n}",
+      "lang": "go",
+      "options": [
+       "54 2",
+       "54 1",
+       "53 2",
+       "54 3",
+       "55 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kəsik (slice) əsas massivə istinad edir: kəsikdəki dəyişiklik ilkin massivdə də görünür. Düzgün cavab: 54 2"
+     },
+     {
+      "id": "go-b-q3-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «66» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 22, 3\n\tfmt.Println(a ___ b)\n}",
+      "lang": "go",
+      "options": [
+       "/",
+       "*",
+       "-",
+       "%",
+       "+"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "go-b-q3-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"qelem\"\n\tfmt.Println(string(s[0]), s[0])\n}",
+      "lang": "go",
+      "options": [
+       "q 115",
+       "q 114",
+       "q 112",
+       "e 113",
+       "q 113"
+      ],
+      "correctIndex": 4,
+      "explanation": "s[i:j] i-ci baytdan j-ci bayta qədər (j daxil deyil); s[i] bayt (ədəd) qaytarır. Düzgün cavab: q 113"
+     },
+     {
+      "id": "go-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tv := 4\n\ts := \"\"\n\tswitch v {\n\tcase 1:\n\t\ts += \"a\"\n\t\tfallthrough\n\tcase 2:\n\t\ts += \"b\"\n\tcase 3:\n\t\ts += \"c\"\n\tdefault:\n\t\ts += \"d\"\n\t}\n\tfmt.Println(s)\n}",
+      "lang": "go",
+      "options": [
+       "c",
+       "ab",
+       "d",
+       "a",
+       "b"
+      ],
+      "correctIndex": 2,
+      "explanation": "Go-da case-lər avtomatik keçid etmir; yalnız fallthrough açıq yazıldıqda növbəti case-ə keçilir. Düzgün cavab: d"
+     },
+     {
+      "id": "go-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Funksiya daxilində qısa dəyişən elanı hansı operatorla aparılır?",
+      "options": [
+       ":=",
+       "=>",
+       "<-",
+       "::=",
+       "="
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: :="
+     },
+     {
+      "id": "go-b-q3-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tn, k := 51, 0\n\tfor n > 0 {\n\t\tn /= 3\n\t\tk++\n\t}\n\tfmt.Println(k)\n}",
+      "lang": "go",
+      "answer": "4",
+      "explanation": "Go-da while yoxdur; şərtli for istifadə olunur. Düzgün cavab: 4"
+     },
+     {
+      "id": "go-b-q3-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «8» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tc := 0\n\tfor i := 0; i ___ 8; i++ {\n\t\tc++\n\t}\n\tfmt.Println(c)\n}",
+      "lang": "go",
+      "options": [
+       "<=",
+       ">=",
+       ">",
+       "<",
+       "=="
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "go-b-q3-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{14, 7, 19, 18, 2}\n\ta = append(a, 36)\n\tfmt.Println(len(a), a[1:3])\n}",
+      "lang": "go",
+      "answer": "6 [7 19]",
+      "explanation": "Kəsik (slice) əsas massivə istinad edir: kəsikdəki dəyişiklik ilkin massivdə də görünür. Düzgün cavab: 6 [7 19]"
+     },
+     {
+      "id": "go-b-q3-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 23 / 8\n\ty := float64(23) / 8\n\tfmt.Println(x, y)\n}",
+      "lang": "go",
+      "options": [
+       "2 3.875",
+       "2 2.875",
+       "2 2",
+       "2.875 2.875",
+       "3 2.875"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tam ədəd sabitləri arasında / tam bölmədir; float64-ə çevirəndə həqiqi bölmə alınır. Düzgün cavab: 2 2.875"
+     },
+     {
+      "id": "go-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «26» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 22, 4\n\tfmt.Println(a ___ b)\n}",
+      "lang": "go",
+      "options": [
+       "-",
+       "%",
+       "/",
+       "+",
+       "*"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "go-b-q3-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"proqram\"\n\tfmt.Println(string(s[1]), s[1])\n}",
+      "lang": "go",
+      "options": [
+       "r 116",
+       "o 114",
+       "r 114",
+       "r 113",
+       "r 115"
+      ],
+      "correctIndex": 2,
+      "explanation": "s[i:j] i-ci baytdan j-ci bayta qədər (j daxil deyil); s[i] bayt (ədəd) qaytarır. Düzgün cavab: r 114"
+     },
+     {
+      "id": "go-b-q3-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc divmod(a, b int) (int, int) {\n\treturn a / b, a % b\n}\n\nfunc main() {\n\tq, m := divmod(50, 7)\n\tfmt.Println(q, m)\n}",
+      "lang": "go",
+      "answer": "7 1",
+      "explanation": "Funksiya bir neçə dəyər qaytara bilər. Düzgün cavab: 7 1"
+     }
+    ],
+    [
+     {
+      "id": "go-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{22, 12, 23, 14, 8}\n\tb := a[0:2]\n\tb[0] = 38\n\tfmt.Println(a[0], len(b))\n}",
+      "lang": "go",
+      "options": [
+       "38 3",
+       "39 2",
+       "38 2",
+       "37 2",
+       "38 1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kəsik (slice) əsas massivə istinad edir: kəsikdəki dəyişiklik ilkin massivdə də görünür. Düzgün cavab: 38 2"
+     },
+     {
+      "id": "go-b-q4-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 24, 7\n\tfmt.Println(a*b + 5)\n}",
+      "lang": "go",
+      "options": [
+       "8",
+       "174",
+       "173",
+       "288",
+       "22"
+      ],
+      "correctIndex": 2,
+      "explanation": "İki tam ədədin bölünməsi tam ədəd verir. Düzgün cavab: 173"
+     },
+     {
+      "id": "go-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"telefon\"\n\tfmt.Println(string(s[2]), s[2])\n}",
+      "lang": "go",
+      "options": [
+       "l 110",
+       "l 107",
+       "l 109",
+       "l 108",
+       "e 108"
+      ],
+      "correctIndex": 3,
+      "explanation": "s[i:j] i-ci baytdan j-ci bayta qədər (j daxil deyil); s[i] bayt (ədəd) qaytarır. Düzgün cavab: l 108"
+     },
+     {
+      "id": "go-b-q4-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tn, k := 23, 0\n\tfor n > 0 {\n\t\tn /= 2\n\t\tk++\n\t}\n\tfmt.Println(k)\n}",
+      "lang": "go",
+      "answer": "5",
+      "explanation": "Go-da while yoxdur; şərtli for istifadə olunur. Düzgün cavab: 5"
+     },
+     {
+      "id": "go-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 25, 5\n\tfmt.Println(a ___ b)\n}",
+      "lang": "go",
+      "options": [
+       "+",
+       "-",
+       "/",
+       "%",
+       "*"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: /"
+     },
+     {
+      "id": "go-b-q4-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tt := 0\n\tfor i := 0; i < 11; i += 3 {\n\t\tt += i\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "options": [
+       "18",
+       "22",
+       "17",
+       "19",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "go-b-q4-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «9» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tc := 0\n\tfor i := 0; i ___ 9; i++ {\n\t\tc++\n\t}\n\tfmt.Println(c)\n}",
+      "lang": "go",
+      "options": [
+       ">=",
+       ">",
+       "<",
+       "==",
+       "<="
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "go-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tv := 3\n\ts := \"\"\n\tswitch v {\n\tcase 1:\n\t\ts += \"a\"\n\t\tfallthrough\n\tcase 2:\n\t\ts += \"b\"\n\tcase 3:\n\t\ts += \"c\"\n\tdefault:\n\t\ts += \"d\"\n\t}\n\tfmt.Println(s)\n}",
+      "lang": "go",
+      "options": [
+       "c",
+       "d",
+       "ab",
+       "a",
+       "b"
+      ],
+      "correctIndex": 0,
+      "explanation": "Go-da case-lər avtomatik keçid etmir; yalnız fallthrough açıq yazıldıqda növbəti case-ə keçilir. Düzgün cavab: c"
+     },
+     {
+      "id": "go-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 13 / 2\n\ty := float64(13) / 2\n\tfmt.Println(x, y)\n}",
+      "lang": "go",
+      "options": [
+       "7 6.5",
+       "6 6.5",
+       "6 7.5",
+       "6 6",
+       "6.5 6.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tam ədəd sabitləri arasında / tam bölmədir; float64-ə çevirəndə həqiqi bölmə alınır. Düzgün cavab: 6 6.5"
+     },
+     {
+      "id": "go-b-q4-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tt := 0\n\tfor i := 3; i < 7; i += 2 {\n\t\tt += i\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "options": [
+       "15",
+       "8",
+       "9",
+       "2",
+       "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "go-b-q4-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tt := 0\n\tfor i := 1; i < 10; i += 2 {\n\t\tt += i\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "answer": "25",
+      "explanation": "Düzgün cavab: 25"
+     },
+     {
+      "id": "go-b-q4-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "İstifadə olunmayan import Go-da nəyə səbəb olur?",
+      "options": [
+       "icra zamanı xətaya",
+       "xəbərdarlığa",
+       "kompilyasiya xətasına",
+       "heç nəyə",
+       "proqramın yavaşlamasına"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: kompilyasiya xətasına"
+     },
+     {
+      "id": "go-b-q4-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"dunya\"\n\tfmt.Println(string(s[2]), s[2])\n}",
+      "lang": "go",
+      "options": [
+       "n 112",
+       "n 111",
+       "y 110",
+       "n 109",
+       "n 110"
+      ],
+      "correctIndex": 4,
+      "explanation": "s[i:j] i-ci baytdan j-ci bayta qədər (j daxil deyil); s[i] bayt (ədəd) qaytarır. Düzgün cavab: n 110"
+     },
+     {
+      "id": "go-b-q4-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc divmod(a, b int) (int, int) {\n\treturn a / b, a % b\n}\n\nfunc main() {\n\tq, m := divmod(31, 7)\n\tfmt.Println(q, m)\n}",
+      "lang": "go",
+      "answer": "4 3",
+      "explanation": "Funksiya bir neçə dəyər qaytara bilər. Düzgün cavab: 4 3"
+     },
+     {
+      "id": "go-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 19\n\tif x > 5 {\n\t\tfmt.Println(\"A\")\n\t} else if x > 3 {\n\t\tfmt.Println(\"B\")\n\t} else if x == 3 {\n\t\tfmt.Println(\"C\")\n\t} else {\n\t\tfmt.Println(\"D\")\n\t}\n}",
+      "lang": "go",
+      "options": [
+       "B",
+       "C",
+       "AB",
+       "A",
+       "D"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "go-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc divmod(a, b int) (int, int) {\n\treturn a / b, a % b\n}\n\nfunc main() {\n\tq, m := divmod(29, 5)\n\tfmt.Println(q, m)\n}",
+      "lang": "go",
+      "options": [
+       "5 5",
+       "6 4",
+       "4 5",
+       "5 4",
+       "5.8 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Funksiya bir neçə dəyər qaytara bilər. Düzgün cavab: 5 4"
+     },
+     {
+      "id": "go-b-q4-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 32, 4\n\tfmt.Println(a/b + 9)\n}",
+      "lang": "go",
+      "options": [
+       "2",
+       "137",
+       "17",
+       "9",
+       "37"
+      ],
+      "correctIndex": 2,
+      "explanation": "İki tam ədədin bölünməsi tam ədəd verir. Düzgün cavab: 17"
+     },
+     {
+      "id": "go-b-q4-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 4\n\tx += 7\n\tx *= 2\n\tx %= 7\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "answer": "1",
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "go-b-q4-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 24, 2\n\tfmt.Println(a%b + 5)\n}",
+      "lang": "go",
+      "answer": "5",
+      "explanation": "İki tam ədədin bölünməsi tam ədəd verir. Düzgün cavab: 5"
+     },
+     {
+      "id": "go-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 10\n\tif x > 15 {\n\t\tfmt.Println(\"A\")\n\t} else if x > 4 {\n\t\tfmt.Println(\"B\")\n\t} else if x == 4 {\n\t\tfmt.Println(\"C\")\n\t} else {\n\t\tfmt.Println(\"D\")\n\t}\n}",
+      "lang": "go",
+      "options": [
+       "AB",
+       "D",
+       "A",
+       "C",
+       "B"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: B"
+     }
+    ],
+    [
+     {
+      "id": "go-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tt := 0\n\tfor i := 0; i < 6; i += 1 {\n\t\tt += i\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "options": [
+       "15",
+       "6",
+       "16",
+       "14",
+       "21"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "go-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 7, 6\n\tfmt.Println(a*b + 9)\n}",
+      "lang": "go",
+      "options": [
+       "105",
+       "51",
+       "52",
+       "10",
+       "50"
+      ],
+      "correctIndex": 1,
+      "explanation": "İki tam ədədin bölünməsi tam ədəd verir. Düzgün cavab: 51"
+     },
+     {
+      "id": "go-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 12, 5\n\tfmt.Println(a/b + 8)\n}",
+      "lang": "go",
+      "options": [
+       "15",
+       "11",
+       "0",
+       "10",
+       "68"
+      ],
+      "correctIndex": 3,
+      "explanation": "İki tam ədədin bölünməsi tam ədəd verir. Düzgün cavab: 10"
+     },
+     {
+      "id": "go-b-q5-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 7 / 4\n\ty := float64(7) / 4\n\tfmt.Println(x, y)\n}",
+      "lang": "go",
+      "options": [
+       "1 1",
+       "1 2.75",
+       "1.75 1.75",
+       "2 1.75",
+       "1 1.75"
+      ],
+      "correctIndex": 4,
+      "explanation": "Tam ədəd sabitləri arasında / tam bölmədir; float64-ə çevirəndə həqiqi bölmə alınır. Düzgün cavab: 1 1.75"
+     },
+     {
+      "id": "go-b-q5-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc divmod(a, b int) (int, int) {\n\treturn a / b, a % b\n}\n\nfunc main() {\n\tq, m := divmod(18, 3)\n\tfmt.Println(q, m)\n}",
+      "lang": "go",
+      "answer": "6 0",
+      "explanation": "Funksiya bir neçə dəyər qaytara bilər. Düzgün cavab: 6 0"
+     },
+     {
+      "id": "go-b-q5-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tt := 0\n\tfor i := 2; i < 12; i += 3 {\n\t\tt += i\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "answer": "26",
+      "explanation": "Düzgün cavab: 26"
+     },
+     {
+      "id": "go-b-q5-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{11, 3, 9, 29, 16}\n\tb := a[2:4]\n\tb[0] = 59\n\tfmt.Println(a[2], len(b))\n}",
+      "lang": "go",
+      "answer": "59 2",
+      "explanation": "Kəsik (slice) əsas massivə istinad edir: kəsikdəki dəyişiklik ilkin massivdə də görünür. Düzgün cavab: 59 2"
+     },
+     {
+      "id": "go-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{14, 3, 18, 24, 27}\n\ta = append(a, 46)\n\tfmt.Println(len(a), a[1:3])\n}",
+      "lang": "go",
+      "options": [
+       "6 [4 18]",
+       "6 [3 18]",
+       "7 [3 18]",
+       "6 [3 19]",
+       "5 [3 18]"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kəsik (slice) əsas massivə istinad edir: kəsikdəki dəyişiklik ilkin massivdə də görünür. Düzgün cavab: 6 [3 18]"
+     },
+     {
+      "id": "go-b-q5-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 22, 9\n\tfmt.Println(a%b + 7)\n}",
+      "lang": "go",
+      "options": [
+       "6",
+       "11",
+       "205",
+       "20",
+       "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "İki tam ədədin bölünməsi tam ədəd verir. Düzgün cavab: 11"
+     },
+     {
+      "id": "go-b-q5-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tt := 0\n\tfor i := 3; i < 12; i += 3 {\n\t\tt += i\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "options": [
+       "18",
+       "19",
+       "3",
+       "21",
+       "30"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "go-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc divmod(a, b int) (int, int) {\n\treturn a / b, a % b\n}\n\nfunc main() {\n\tq, m := divmod(29, 8)\n\tfmt.Println(q, m)\n}",
+      "lang": "go",
+      "options": [
+       "3.6 5",
+       "4 5",
+       "5 3",
+       "3 6",
+       "3 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Funksiya bir neçə dəyər qaytara bilər. Düzgün cavab: 3 5"
+     },
+     {
+      "id": "go-b-q5-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 22 / 2\n\ty := float64(22) / 2\n\tfmt.Println(x, y)\n}",
+      "lang": "go",
+      "options": [
+       "11 11",
+       "10 11",
+       "11 10",
+       "11 12",
+       "12 11"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tam ədəd sabitləri arasında / tam bölmədir; float64-ə çevirəndə həqiqi bölmə alınır. Düzgün cavab: 11 11"
+     },
+     {
+      "id": "go-b-q5-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «4» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tc := 0\n\tfor i := 0; i ___ 4; i++ {\n\t\tc++\n\t}\n\tfmt.Println(c)\n}",
+      "lang": "go",
+      "options": [
+       ">=",
+       "<",
+       ">",
+       "==",
+       "<="
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: <"
+     },
+     {
+      "id": "go-b-q5-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Go-da dövr üçün hansı açar söz var?",
+      "options": [
+       "loop",
+       "yalnız for",
+       "for, while və foreach",
+       "for və while",
+       "while və do"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: yalnız for"
+     },
+     {
+      "id": "go-b-q5-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «0» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 28, 7\n\tfmt.Println(a ___ b)\n}",
+      "lang": "go",
+      "options": [
+       "+",
+       "-",
+       "%",
+       "/",
+       "*"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "go-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Paketdən kənarda görünən (export olunan) adlar necə yazılır?",
+      "options": [
+       "kiçik hərflə başlayır",
+       "_ ilə başlayır",
+       "böyük hərflə başlayır",
+       "public açar sözü ilə",
+       "export açar sözü ilə"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: böyük hərflə başlayır"
+     },
+     {
+      "id": "go-b-q5-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 4\n\tx += 4\n\tx *= 5\n\tx %= 7\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "go-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"qelem\"\n\tfmt.Println(string(s[1]), s[1])\n}",
+      "lang": "go",
+      "options": [
+       "e 103",
+       "l 101",
+       "e 100",
+       "e 102",
+       "e 101"
+      ],
+      "correctIndex": 4,
+      "explanation": "s[i:j] i-ci baytdan j-ci bayta qədər (j daxil deyil); s[i] bayt (ədəd) qaytarır. Düzgün cavab: e 101"
+     },
+     {
+      "id": "go-b-q5-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta, b := 40, 3\n\tfmt.Println(a/b + 3)\n}",
+      "lang": "go",
+      "answer": "16",
+      "explanation": "İki tam ədədin bölünməsi tam ədəd verir. Düzgün cavab: 16"
+     },
+     {
+      "id": "go-b-q5-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 11\n\tif x > 18 {\n\t\tfmt.Println(\"A\")\n\t} else if x > 10 {\n\t\tfmt.Println(\"B\")\n\t} else if x == 10 {\n\t\tfmt.Println(\"C\")\n\t} else {\n\t\tfmt.Println(\"D\")\n\t}\n}",
+      "lang": "go",
+      "options": [
+       "C",
+       "B",
+       "AB",
+       "A",
+       "D"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: B"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "go-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Counter struct {\n\tn int\n}\n\nfunc (c Counter) IncVal() {\n\tc.n++\n}\n\nfunc (c *Counter) IncPtr() {\n\tc.n++\n}\n\nfunc main() {\n\tc := Counter{n: 2}\n\tc.IncVal()\n\tc.IncPtr()\n\tc.IncPtr()\n\td := c\n\td.IncPtr()\n\tfmt.Println(c.n, d.n)\n}",
+      "lang": "go",
+      "options": [
+       "4 5",
+       "5 6",
+       "4 4",
+       "2 3",
+       "5 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dəyər qəbuledicisi (value receiver) surət üzərində işləyir; göstərici qəbuledicisi ilkin struktur dəyişir. d := c surətdir. Düzgün cavab: 4 5"
+     },
+     {
+      "id": "go-i-q1-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{5, 4, 1, 7}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "answer": "[6 5 2 8]",
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [6 5 2 8]"
+     },
+     {
+      "id": "go-i-q1-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[rune]int{}\n\tfor _, ch := range \"kakadu\" {\n\t\tm[ch]++\n\t}\n\tmx := 0\n\tfor _, v := range m {\n\t\tif v > mx {\n\t\t\tmx = v\n\t\t}\n\t}\n\tfmt.Println(len(m), mx)\n}",
+      "lang": "go",
+      "options": [
+       "3 2",
+       "4 2",
+       "4 3",
+       "5 2",
+       "4 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4 2"
+     },
+     {
+      "id": "go-i-q1-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "go mod init əmri nə edir?",
+      "options": [
+       "kodu formatlayır",
+       "proqramı kompilyasiya edir",
+       "testləri işlədir",
+       "paketi yükləyir",
+       "yeni modul yaradır (go.mod faylı)"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: yeni modul yaradır (go.mod faylı)"
+     },
+     {
+      "id": "go-i-q1-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Counter struct {\n\tn int\n}\n\nfunc (c Counter) IncVal() {\n\tc.n++\n}\n\nfunc (c *Counter) IncPtr() {\n\tc.n++\n}\n\nfunc main() {\n\tc := Counter{n: 3}\n\tc.IncVal()\n\tc.IncPtr()\n\tc.IncPtr()\n\td := c\n\td.IncPtr()\n\tfmt.Println(c.n, d.n)\n}",
+      "lang": "go",
+      "options": [
+       "5 6",
+       "5 5",
+       "3 4",
+       "6 6",
+       "6 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dəyər qəbuledicisi (value receiver) surət üzərində işləyir; göstərici qəbuledicisi ilkin struktur dəyişir. d := c surətdir. Düzgün cavab: 5 6"
+     },
+     {
+      "id": "go-i-q1-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfunc main() {\n\ts := \"10,20,30\"\n\tfmt.Println(strings.Count(s, \",\"), strings.ToUpper(s[:3]), strings.Contains(s, \"0\"))\n}",
+      "lang": "go",
+      "options": [
+       "2 9, true",
+       "2 11, true",
+       "3 10, true",
+       "1 10, true",
+       "2 10, true"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 2 10, true"
+     },
+     {
+      "id": "go-i-q1-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{2, 5, 6, 1, 4}\n\ts := 0\n\tfor i, v := range a {\n\t\tif i%2 == 0 {\n\t\t\ts += v\n\t\t}\n\t}\n\tfmt.Println(s)\n}",
+      "lang": "go",
+      "answer": "12",
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "go-i-q1-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[rune]int{}\n\tfor _, ch := range \"programming\" {\n\t\tm[ch]++\n\t}\n\tmx := 0\n\tfor _, v := range m {\n\t\tif v > mx {\n\t\t\tmx = v\n\t\t}\n\t}\n\tfmt.Println(len(m), mx)\n}",
+      "lang": "go",
+      "options": [
+       "8 1",
+       "9 2",
+       "8 3",
+       "8 2",
+       "7 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 8 2"
+     },
+     {
+      "id": "go-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "nil map-ə yazmağa cəhd edəndə nə baş verir?",
+      "options": [
+       "kompilyasiya xətası",
+       "heç nə",
+       "yeni map avtomatik yaradılır",
+       "dəyər nəzərə alınmır",
+       "panic"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: panic"
+     },
+     {
+      "id": "go-i-q1-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc counter(start int) func() int {\n\tc := start\n\treturn func() int {\n\t\tc += 3\n\t\treturn c\n\t}\n}\n\nfunc main() {\n\tf := counter(0)\n\tg := counter(0)\n\tf()\n\tf()\n\tfmt.Println(f(), g())\n}",
+      "lang": "go",
+      "options": [
+       "8 3",
+       "9 3",
+       "9 4",
+       "9 2",
+       "10 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər counter çağırışı öz c dəyişənini tutur. Düzgün cavab: 9 3"
+     },
+     {
+      "id": "go-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc counter(start int) func() int {\n\tc := start\n\treturn func() int {\n\t\tc += 2\n\t\treturn c\n\t}\n}\n\nfunc main() {\n\tf := counter(4)\n\tg := counter(4)\n\tf()\n\tf()\n\tfmt.Println(f(), g())\n}",
+      "lang": "go",
+      "options": [
+       "9 6",
+       "11 6",
+       "10 7",
+       "10 6",
+       "10 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər counter çağırışı öz c dəyişənini tutur. Düzgün cavab: 10 6"
+     },
+     {
+      "id": "go-i-q1-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfunc main() {\n\ts := \"bir iki uc\"\n\tfmt.Println(strings.Count(s, \" \"), strings.ToUpper(s[:3]), strings.Contains(s, \"c\"))\n}",
+      "lang": "go",
+      "options": [
+       "0 BIR true",
+       "2 BIR true",
+       "3 BIR true",
+       "4 BIR true",
+       "1 BIR true"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2 BIR true"
+     },
+     {
+      "id": "go-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"Bakı\"\n\tfmt.Println(len(s), len([]rune(s)))\n}",
+      "lang": "go",
+      "options": [
+       "5 5",
+       "5 3",
+       "4 4",
+       "6 4",
+       "5 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "len(string) baytların sayını verir; Azərbaycan hərfləri (ə, ş, ç, ü, ı...) UTF-8-də 2 bayt tutur. Düzgün cavab: 5 4"
+     },
+     {
+      "id": "go-i-q1-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(61) + strconv.Itoa(86)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "answer": "6187 4",
+      "explanation": "Düzgün cavab: 6187 4"
+     },
+     {
+      "id": "go-i-q1-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc counter(start int) func() int {\n\tc := start\n\treturn func() int {\n\t\tc += 2\n\t\treturn c\n\t}\n}\n\nfunc main() {\n\tf := counter(3)\n\tg := counter(3)\n\tf()\n\tf()\n\tfmt.Println(f(), g())\n}",
+      "lang": "go",
+      "options": [
+       "8 5",
+       "9 6",
+       "9 5",
+       "10 5",
+       "9 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hər counter çağırışı öz c dəyişənini tutur. Düzgün cavab: 9 5"
+     },
+     {
+      "id": "go-i-q1-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Counter struct {\n\tn int\n}\n\nfunc (c Counter) IncVal() {\n\tc.n++\n}\n\nfunc (c *Counter) IncPtr() {\n\tc.n++\n}\n\nfunc main() {\n\tc := Counter{n: 7}\n\tc.IncVal()\n\tc.IncPtr()\n\tc.IncPtr()\n\td := c\n\td.IncPtr()\n\tfmt.Println(c.n, d.n)\n}",
+      "lang": "go",
+      "options": [
+       "9 9",
+       "10 10",
+       "7 8",
+       "10 11",
+       "9 10"
+      ],
+      "correctIndex": 4,
+      "explanation": "Dəyər qəbuledicisi (value receiver) surət üzərində işləyir; göstərici qəbuledicisi ilkin struktur dəyişir. d := c surətdir. Düzgün cavab: 9 10"
+     },
+     {
+      "id": "go-i-q1-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc counter(start int) func() int {\n\tc := start\n\treturn func() int {\n\t\tc += 2\n\t\treturn c\n\t}\n}\n\nfunc main() {\n\tf := counter(5)\n\tg := counter(5)\n\tf()\n\tf()\n\tfmt.Println(f(), g())\n}",
+      "lang": "go",
+      "answer": "11 7",
+      "explanation": "Hər counter çağırışı öz c dəyişənini tutur. Düzgün cavab: 11 7"
+     },
+     {
+      "id": "go-i-q1-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(88) + strconv.Itoa(98)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "answer": "8899 4",
+      "explanation": "Düzgün cavab: 8899 4"
+     },
+     {
+      "id": "go-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[string]int{\"d\": 5, \"b\": 3, \"a\": 7}\n\tdelete(m, \"d\")\n\tm[\"z\"] = 0\n\tfmt.Println(m)\n}",
+      "lang": "go",
+      "options": [
+       "map[a:6 b:3 z:0]",
+       "map[a:7 b:3 z:1]",
+       "map[a:7 b:4 z:0]",
+       "map[a:7 b:3 z:0]",
+       "map[a:8 b:3 z:0]"
+      ],
+      "correctIndex": 3,
+      "explanation": "fmt map-i açarlara görə sıralanmış şəkildə çap edir. Düzgün cavab: map[a:7 b:3 z:0]"
+     },
+     {
+      "id": "go-i-q1-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "make funksiyası hansı tiplər üçün istifadə olunur?",
+      "options": [
+       "struct və interface",
+       "yalnız string",
+       "bütün tiplər",
+       "yalnız massivlər",
+       "slice, map və channel"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: slice, map və channel"
+     }
+    ],
+    [
+     {
+      "id": "go-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc counter(start int) func() int {\n\tc := start\n\treturn func() int {\n\t\tc += 4\n\t\treturn c\n\t}\n}\n\nfunc main() {\n\tf := counter(2)\n\tg := counter(2)\n\tf()\n\tf()\n\tfmt.Println(f(), g())\n}",
+      "lang": "go",
+      "options": [
+       "13 6",
+       "14 6",
+       "14 5",
+       "14 7",
+       "15 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər counter çağırışı öz c dəyişənini tutur. Düzgün cavab: 14 6"
+     },
+     {
+      "id": "go-i-q2-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "defer açar sözü nə edir?",
+      "options": [
+       "funksiyanı ləğv edir",
+       "funksiyanı paralel işlədir",
+       "dəyişəni silir",
+       "çağırışı funksiya bitənə qədər təxirə salır",
+       "xətanı tutur"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: çağırışı funksiya bitənə qədər təxirə salır"
+     },
+     {
+      "id": "go-i-q2-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{8, 3, 1, 7, 2}\n\ts := 0\n\tfor i, v := range a {\n\t\tif i%2 == 0 {\n\t\t\ts += v\n\t\t}\n\t}\n\tfmt.Println(s)\n}",
+      "lang": "go",
+      "answer": "11",
+      "explanation": "Düzgün cavab: 11"
+     },
+     {
+      "id": "go-i-q2-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[string]int{\"a\": 1, \"e\": 6, \"b\": 8}\n\tdelete(m, \"a\")\n\tm[\"z\"] = 0\n\tfmt.Println(m)\n}",
+      "lang": "go",
+      "options": [
+       "map[b:8 e:6 z:0]",
+       "map[b:8 e:7 z:0]",
+       "map[b:9 e:6 z:0]",
+       "map[b:8 e:6 z:1]",
+       "map[b:7 e:6 z:0]"
+      ],
+      "correctIndex": 0,
+      "explanation": "fmt map-i açarlara görə sıralanmış şəkildə çap edir. Düzgün cavab: map[b:8 e:6 z:0]"
+     },
+     {
+      "id": "go-i-q2-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Göstərici qəbuledicili (pointer receiver) metodun üstünlüyü nədir?",
+      "options": [
+       "metod statik olur",
+       "metod paralel işləyir",
+       "metod gizli olur",
+       "struktur kopyalanmır və metod onu dəyişə bilir",
+       "fərqi yoxdur"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: struktur kopyalanmır və metod onu dəyişə bilir"
+     },
+     {
+      "id": "go-i-q2-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc counter(start int) func() int {\n\tc := start\n\treturn func() int {\n\t\tc += 2\n\t\treturn c\n\t}\n}\n\nfunc main() {\n\tf := counter(0)\n\tg := counter(0)\n\tf()\n\tf()\n\tfmt.Println(f(), g())\n}",
+      "lang": "go",
+      "options": [
+       "6 1",
+       "7 2",
+       "6 3",
+       "5 2",
+       "6 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Hər counter çağırışı öz c dəyişənini tutur. Düzgün cavab: 6 2"
+     },
+     {
+      "id": "go-i-q2-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Counter struct {\n\tn int\n}\n\nfunc (c Counter) IncVal() {\n\tc.n++\n}\n\nfunc (c *Counter) IncPtr() {\n\tc.n++\n}\n\nfunc main() {\n\tc := Counter{n: 9}\n\tc.IncVal()\n\tc.IncPtr()\n\tc.IncPtr()\n\td := c\n\td.IncPtr()\n\tfmt.Println(c.n, d.n)\n}",
+      "lang": "go",
+      "options": [
+       "12 12",
+       "9 10",
+       "11 11",
+       "12 13",
+       "11 12"
+      ],
+      "correctIndex": 4,
+      "explanation": "Dəyər qəbuledicisi (value receiver) surət üzərində işləyir; göstərici qəbuledicisi ilkin struktur dəyişir. d := c surətdir. Düzgün cavab: 11 12"
+     },
+     {
+      "id": "go-i-q2-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(51) + strconv.Itoa(96)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "options": [
+       "5196 4",
+       "5197 5",
+       "5197 3",
+       "5198 4",
+       "5197 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5197 4"
+     },
+     {
+      "id": "go-i-q2-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{6, 1, 3, 8}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "answer": "[7 2 4 9]",
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [7 2 4 9]"
+     },
+     {
+      "id": "go-i-q2-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[string]int{\"a\": 7, \"b\": 3, \"d\": 6}\n\tdelete(m, \"a\")\n\tm[\"z\"] = 0\n\tfmt.Println(m)\n}",
+      "lang": "go",
+      "options": [
+       "map[b:4 d:6 z:0]",
+       "map[b:3 d:6 z:1]",
+       "map[b:3 d:7 z:0]",
+       "map[b:3 d:6 z:0]",
+       "map[b:2 d:6 z:0]"
+      ],
+      "correctIndex": 3,
+      "explanation": "fmt map-i açarlara görə sıralanmış şəkildə çap edir. Düzgün cavab: map[b:3 d:6 z:0]"
+     },
+     {
+      "id": "go-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc counter(start int) func() int {\n\tc := start\n\treturn func() int {\n\t\tc += 3\n\t\treturn c\n\t}\n}\n\nfunc main() {\n\tf := counter(5)\n\tg := counter(5)\n\tf()\n\tf()\n\tfmt.Println(f(), g())\n}",
+      "lang": "go",
+      "options": [
+       "13 8",
+       "15 8",
+       "14 7",
+       "14 8",
+       "14 9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər counter çağırışı öz c dəyişənini tutur. Düzgün cavab: 14 8"
+     },
+     {
+      "id": "go-i-q2-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(98) + strconv.Itoa(7)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "options": [
+       "988 4",
+       "988 3",
+       "988 2",
+       "987 3",
+       "989 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 988 3"
+     },
+     {
+      "id": "go-i-q2-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(9) + strconv.Itoa(52)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "answer": "953 3",
+      "explanation": "Düzgün cavab: 953 3"
+     },
+     {
+      "id": "go-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[string]int{\"b\": 7, \"a\": 8, \"c\": 2}\n\tdelete(m, \"b\")\n\tm[\"z\"] = 0\n\tfmt.Println(m)\n}",
+      "lang": "go",
+      "options": [
+       "map[a:8 c:2 z:1]",
+       "map[a:9 c:2 z:0]",
+       "map[a:8 c:2 z:0]",
+       "map[a:7 c:2 z:0]",
+       "map[a:8 c:3 z:0]"
+      ],
+      "correctIndex": 2,
+      "explanation": "fmt map-i açarlara görə sıralanmış şəkildə çap edir. Düzgün cavab: map[a:8 c:2 z:0]"
+     },
+     {
+      "id": "go-i-q2-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{3, 1, 4, 6}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "answer": "[4 2 5 7]",
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [4 2 5 7]"
+     },
+     {
+      "id": "go-i-q2-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(97) + strconv.Itoa(30)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "answer": "9731 4",
+      "explanation": "Düzgün cavab: 9731 4"
+     },
+     {
+      "id": "go-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{8, 7, 4, 2}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "options": [
+       "[9 9 5 3]",
+       "[9 8 5 3]",
+       "[10 8 5 3]",
+       "[9 8 6 3]",
+       "[9 8 5 4]"
+      ],
+      "correctIndex": 1,
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [9 8 5 3]"
+     },
+     {
+      "id": "go-i-q2-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfunc main() {\n\tp := strings.Split(\"x::y::z\", \"::\")\n\tfmt.Println(len(p), strings.Join(p, \"+\"))\n}",
+      "lang": "go",
+      "options": [
+       "3 x+y+z",
+       "4 x+y+z",
+       "2 x+y+z",
+       "1 x+y+z",
+       "5 x+y+z"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 x+y+z"
+     },
+     {
+      "id": "go-i-q2-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Counter struct {\n\tn int\n}\n\nfunc (c Counter) IncVal() {\n\tc.n++\n}\n\nfunc (c *Counter) IncPtr() {\n\tc.n++\n}\n\nfunc main() {\n\tc := Counter{n: 5}\n\tc.IncVal()\n\tc.IncPtr()\n\tc.IncPtr()\n\td := c\n\td.IncPtr()\n\tfmt.Println(c.n, d.n)\n}",
+      "lang": "go",
+      "options": [
+       "8 9",
+       "7 7",
+       "5 6",
+       "8 8",
+       "7 8"
+      ],
+      "correctIndex": 4,
+      "explanation": "Dəyər qəbuledicisi (value receiver) surət üzərində işləyir; göstərici qəbuledicisi ilkin struktur dəyişir. d := c surətdir. Düzgün cavab: 7 8"
+     },
+     {
+      "id": "go-i-q2-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(97) + strconv.Itoa(64)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "options": [
+       "9766 4",
+       "9765 4",
+       "9765 5",
+       "9765 3",
+       "9764 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 9765 4"
+     }
+    ],
+    [
+     {
+      "id": "go-i-q3-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(2) + strconv.Itoa(14)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "answer": "215 3",
+      "explanation": "Düzgün cavab: 215 3"
+     },
+     {
+      "id": "go-i-q3-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc counter(start int) func() int {\n\tc := start\n\treturn func() int {\n\t\tc += 2\n\t\treturn c\n\t}\n}\n\nfunc main() {\n\tf := counter(1)\n\tg := counter(1)\n\tf()\n\tf()\n\tfmt.Println(f(), g())\n}",
+      "lang": "go",
+      "options": [
+       "7 3",
+       "7 2",
+       "8 3",
+       "7 4",
+       "6 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hər counter çağırışı öz c dəyişənini tutur. Düzgün cavab: 7 3"
+     },
+     {
+      "id": "go-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(86) + strconv.Itoa(85)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "options": [
+       "8685 4",
+       "8686 4",
+       "8687 4",
+       "8686 3",
+       "8686 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 8686 4"
+     },
+     {
+      "id": "go-i-q3-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc counter(start int) func() int {\n\tc := start\n\treturn func() int {\n\t\tc += 4\n\t\treturn c\n\t}\n}\n\nfunc main() {\n\tf := counter(3)\n\tg := counter(3)\n\tf()\n\tf()\n\tfmt.Println(f(), g())\n}",
+      "lang": "go",
+      "options": [
+       "15 8",
+       "15 7",
+       "14 7",
+       "15 6",
+       "16 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hər counter çağırışı öz c dəyişənini tutur. Düzgün cavab: 15 7"
+     },
+     {
+      "id": "go-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(53) + strconv.Itoa(67)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "options": [
+       "5369 4",
+       "5368 4",
+       "5367 4",
+       "5368 5",
+       "5368 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 5368 4"
+     },
+     {
+      "id": "go-i-q3-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{7, 3, 1, 4}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "options": [
+       "[8 4 2 6]",
+       "[8 5 2 5]",
+       "[9 4 2 5]",
+       "[8 4 2 5]",
+       "[8 4 3 5]"
+      ],
+      "correctIndex": 3,
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [8 4 2 5]"
+     },
+     {
+      "id": "go-i-q3-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{1, 7, 5, 2}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "answer": "[2 8 6 3]",
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [2 8 6 3]"
+     },
+     {
+      "id": "go-i-q3-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{1, 3, 7, 5}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "answer": "[2 4 8 6]",
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [2 4 8 6]"
+     },
+     {
+      "id": "go-i-q3-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{8, 3, 2, 4, 5}\n\ts := 0\n\tfor i, v := range a {\n\t\tif i%2 == 0 {\n\t\t\ts += v\n\t\t}\n\t}\n\tfmt.Println(s)\n}",
+      "lang": "go",
+      "answer": "15",
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "go-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tdefer fmt.Print(1, \" \")\n\tdefer fmt.Print(2, \" \")\n\tdefer fmt.Print(3, \" \")\n\tfmt.Print(\"start \")\n}",
+      "lang": "go",
+      "options": [
+       "start 2 2 1",
+       "start 4 2 1",
+       "start 3 3 1",
+       "start 3 2 1",
+       "start 3 2 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "defer ilə qeyd olunan çağırışlar funksiya bitəndə tərs sırada (LIFO) icra olunur. Düzgün cavab: start 3 2 1"
+     },
+     {
+      "id": "go-i-q3-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[string]int{\"a\": 2, \"b\": 1, \"d\": 5}\n\tdelete(m, \"a\")\n\tm[\"z\"] = 0\n\tfmt.Println(m)\n}",
+      "lang": "go",
+      "options": [
+       "map[b:1 d:5 z:0]",
+       "map[b:1 d:6 z:0]",
+       "map[b:2 d:5 z:0]",
+       "map[b:1 d:5 z:1]",
+       "map[b:0 d:5 z:0]"
+      ],
+      "correctIndex": 0,
+      "explanation": "fmt map-i açarlara görə sıralanmış şəkildə çap edir. Düzgün cavab: map[b:1 d:5 z:0]"
+     },
+     {
+      "id": "go-i-q3-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{1, 8, 7, 3, 2}\n\ts := 0\n\tfor i, v := range a {\n\t\tif i%2 == 0 {\n\t\t\ts += v\n\t\t}\n\t}\n\tfmt.Println(s)\n}",
+      "lang": "go",
+      "answer": "10",
+      "explanation": "Düzgün cavab: 10"
+     },
+     {
+      "id": "go-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Counter struct {\n\tn int\n}\n\nfunc (c Counter) IncVal() {\n\tc.n++\n}\n\nfunc (c *Counter) IncPtr() {\n\tc.n++\n}\n\nfunc main() {\n\tc := Counter{n: 4}\n\tc.IncVal()\n\tc.IncPtr()\n\tc.IncPtr()\n\td := c\n\td.IncPtr()\n\tfmt.Println(c.n, d.n)\n}",
+      "lang": "go",
+      "options": [
+       "6 7",
+       "4 5",
+       "6 6",
+       "7 7",
+       "7 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dəyər qəbuledicisi (value receiver) surət üzərində işləyir; göstərici qəbuledicisi ilkin struktur dəyişir. d := c surətdir. Düzgün cavab: 6 7"
+     },
+     {
+      "id": "go-i-q3-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{3, 1, 7, 5}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "options": [
+       "[4 3 8 6]",
+       "[5 2 8 6]",
+       "[4 2 9 6]",
+       "[4 2 8 6]",
+       "[4 2 8 7]"
+      ],
+      "correctIndex": 3,
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [4 2 8 6]"
+     },
+     {
+      "id": "go-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(85) + strconv.Itoa(19)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "options": [
+       "8521 4",
+       "8520 5",
+       "8520 4",
+       "8519 4",
+       "8520 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 8520 4"
+     },
+     {
+      "id": "go-i-q3-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"gül\"\n\tfmt.Println(len(s), len([]rune(s)))\n}",
+      "lang": "go",
+      "options": [
+       "4 4",
+       "5 3",
+       "4 2",
+       "4 3",
+       "3 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "len(string) baytların sayını verir; Azərbaycan hərfləri (ə, ş, ç, ü, ı...) UTF-8-də 2 bayt tutur. Düzgün cavab: 4 3"
+     },
+     {
+      "id": "go-i-q3-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Go-da xətalar adətən necə qaytarılır?",
+      "options": [
+       "-1 qaytarmaqla",
+       "qlobal dəyişənə yazmaqla",
+       "istisna (exception) atmaqla",
+       "panic ilə həmişə",
+       "funksiyanın son qaytarma dəyəri kimi error tipində"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: funksiyanın son qaytarma dəyəri kimi error tipində"
+     },
+     {
+      "id": "go-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{2, 6, 1, 5}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "options": [
+       "[3 7 2 6]",
+       "[4 7 2 6]",
+       "[3 7 3 6]",
+       "[3 7 2 7]",
+       "[3 8 2 6]"
+      ],
+      "correctIndex": 0,
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [3 7 2 6]"
+     },
+     {
+      "id": "go-i-q3-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Boş interfeys (interface{} və ya any) nəyi saxlaya bilər?",
+      "options": [
+       "heç nəyi",
+       "istənilən tipdə dəyəri",
+       "yalnız struct",
+       "yalnız nil",
+       "yalnız ədədləri"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: istənilən tipdə dəyəri"
+     },
+     {
+      "id": "go-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[string]int{\"c\": 5, \"d\": 4, \"b\": 8}\n\tdelete(m, \"c\")\n\tm[\"z\"] = 0\n\tfmt.Println(m)\n}",
+      "lang": "go",
+      "options": [
+       "map[b:8 d:4 z:0]",
+       "map[b:7 d:4 z:0]",
+       "map[b:8 d:4 z:1]",
+       "map[b:8 d:5 z:0]",
+       "map[b:9 d:4 z:0]"
+      ],
+      "correctIndex": 0,
+      "explanation": "fmt map-i açarlara görə sıralanmış şəkildə çap edir. Düzgün cavab: map[b:8 d:4 z:0]"
+     }
+    ],
+    [
+     {
+      "id": "go-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(15) + strconv.Itoa(60)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "options": [
+       "1560 4",
+       "1561 3",
+       "1562 4",
+       "1561 5",
+       "1561 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 1561 4"
+     },
+     {
+      "id": "go-i-q4-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"Gəncə\"\n\tfmt.Println(len(s), len([]rune(s)))\n}",
+      "lang": "go",
+      "options": [
+       "8 5",
+       "6 5",
+       "7 6",
+       "7 4",
+       "7 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "len(string) baytların sayını verir; Azərbaycan hərfləri (ə, ş, ç, ü, ı...) UTF-8-də 2 bayt tutur. Düzgün cavab: 7 5"
+     },
+     {
+      "id": "go-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tdefer fmt.Print(1, \" \")\n\tdefer fmt.Print(2, \" \")\n\tdefer fmt.Print(3, \" \")\n\tdefer fmt.Print(4, \" \")\n\tfmt.Print(\"start \")\n}",
+      "lang": "go",
+      "options": [
+       "start 5 3 2 1",
+       "start 4 4 2 1",
+       "start 4 3 2 1",
+       "start 4 3 3 1",
+       "start 4 3 2 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "defer ilə qeyd olunan çağırışlar funksiya bitəndə tərs sırada (LIFO) icra olunur. Düzgün cavab: start 4 3 2 1"
+     },
+     {
+      "id": "go-i-q4-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[string]int{\"b\": 8, \"d\": 5, \"c\": 2}\n\tdelete(m, \"b\")\n\tm[\"z\"] = 0\n\tfmt.Println(m)\n}",
+      "lang": "go",
+      "options": [
+       "map[c:1 d:5 z:0]",
+       "map[c:3 d:5 z:0]",
+       "map[c:2 d:5 z:1]",
+       "map[c:2 d:5 z:0]",
+       "map[c:2 d:6 z:0]"
+      ],
+      "correctIndex": 3,
+      "explanation": "fmt map-i açarlara görə sıralanmış şəkildə çap edir. Düzgün cavab: map[c:2 d:5 z:0]"
+     },
+     {
+      "id": "go-i-q4-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[string]int{\"c\": 4, \"d\": 7, \"b\": 8}\n\tdelete(m, \"c\")\n\tm[\"z\"] = 0\n\tfmt.Println(m)\n}",
+      "lang": "go",
+      "options": [
+       "map[b:8 d:7 z:0]",
+       "map[b:8 d:8 z:0]",
+       "map[b:7 d:7 z:0]",
+       "map[b:9 d:7 z:0]",
+       "map[b:8 d:7 z:1]"
+      ],
+      "correctIndex": 0,
+      "explanation": "fmt map-i açarlara görə sıralanmış şəkildə çap edir. Düzgün cavab: map[b:8 d:7 z:0]"
+     },
+     {
+      "id": "go-i-q4-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(86) + strconv.Itoa(7)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "answer": "868 3",
+      "explanation": "Düzgün cavab: 868 3"
+     },
+     {
+      "id": "go-i-q4-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{2, 1, 5, 3, 7}\n\ts := 0\n\tfor i, v := range a {\n\t\tif i%2 == 0 {\n\t\t\ts += v\n\t\t}\n\t}\n\tfmt.Println(s)\n}",
+      "lang": "go",
+      "answer": "14",
+      "explanation": "Düzgün cavab: 14"
+     },
+     {
+      "id": "go-i-q4-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc counter(start int) func() int {\n\tc := start\n\treturn func() int {\n\t\tc += 3\n\t\treturn c\n\t}\n}\n\nfunc main() {\n\tf := counter(3)\n\tg := counter(3)\n\tf()\n\tf()\n\tfmt.Println(f(), g())\n}",
+      "lang": "go",
+      "answer": "12 6",
+      "explanation": "Hər counter çağırışı öz c dəyişənini tutur. Düzgün cavab: 12 6"
+     },
+     {
+      "id": "go-i-q4-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{2, 5, 1, 6}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "options": [
+       "[3 6 3 7]",
+       "[3 7 2 7]",
+       "[4 6 2 7]",
+       "[3 6 2 7]",
+       "[3 6 2 8]"
+      ],
+      "correctIndex": 3,
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [3 6 2 7]"
+     },
+     {
+      "id": "go-i-q4-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{5, 6, 2, 4}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "answer": "[6 7 3 5]",
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [6 7 3 5]"
+     },
+     {
+      "id": "go-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{1, 2, 3, 6}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "options": [
+       "[2 3 5 7]",
+       "[2 3 4 8]",
+       "[2 3 4 7]",
+       "[2 4 4 7]",
+       "[3 3 4 7]"
+      ],
+      "correctIndex": 2,
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [2 3 4 7]"
+     },
+     {
+      "id": "go-i-q4-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(21) + strconv.Itoa(6)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "options": [
+       "217 4",
+       "218 3",
+       "217 2",
+       "217 3",
+       "216 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 217 3"
+     },
+     {
+      "id": "go-i-q4-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"çay\"\n\tfmt.Println(len(s), len([]rune(s)))\n}",
+      "lang": "go",
+      "options": [
+       "4 4",
+       "3 3",
+       "4 2",
+       "4 3",
+       "5 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "len(string) baytların sayını verir; Azərbaycan hərfləri (ə, ş, ç, ü, ı...) UTF-8-də 2 bayt tutur. Düzgün cavab: 4 3"
+     },
+     {
+      "id": "go-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"errors\"\n\t\"fmt\"\n)\n\nfunc div(a, b int) (int, error) {\n\tif b == 0 {\n\t\treturn 0, errors.New(\"sıfıra bölmə\")\n\t}\n\treturn a / b, nil\n}\n\nfunc main() {\n\tv, err := div(10, 0)\n\tif err != nil {\n\t\tfmt.Println(\"xəta:\", err)\n\t\treturn\n\t}\n\tfmt.Println(\"nəticə:\", v)\n}",
+      "lang": "go",
+      "options": [
+       "nəticə: 2",
+       "xəta: sıfıra bölmə",
+       "nəticə: 5",
+       "xəta: <nil>",
+       "nəticə: 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: xəta: sıfıra bölmə"
+     },
+     {
+      "id": "go-i-q4-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[string]int{\"b\": 1, \"e\": 8, \"a\": 7}\n\tdelete(m, \"b\")\n\tm[\"z\"] = 0\n\tfmt.Println(m)\n}",
+      "lang": "go",
+      "options": [
+       "map[a:8 e:8 z:0]",
+       "map[a:7 e:8 z:0]",
+       "map[a:7 e:8 z:1]",
+       "map[a:6 e:8 z:0]",
+       "map[a:7 e:9 z:0]"
+      ],
+      "correctIndex": 1,
+      "explanation": "fmt map-i açarlara görə sıralanmış şəkildə çap edir. Düzgün cavab: map[a:7 e:8 z:0]"
+     },
+     {
+      "id": "go-i-q4-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfunc main() {\n\tp := strings.Split(\"10,20,30\", \",\")\n\tfmt.Println(len(p), strings.Join(p, \"+\"))\n}",
+      "lang": "go",
+      "options": [
+       "3 11+20+30",
+       "4 10+20+30",
+       "3 10+20+31",
+       "3 10+20+30",
+       "3 10+21+30"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3 10+20+30"
+     },
+     {
+      "id": "go-i-q4-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc counter(start int) func() int {\n\tc := start\n\treturn func() int {\n\t\tc += 4\n\t\treturn c\n\t}\n}\n\nfunc main() {\n\tf := counter(1)\n\tg := counter(1)\n\tf()\n\tf()\n\tfmt.Println(f(), g())\n}",
+      "lang": "go",
+      "options": [
+       "14 5",
+       "13 6",
+       "12 5",
+       "13 5",
+       "13 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hər counter çağırışı öz c dəyişənini tutur. Düzgün cavab: 13 5"
+     },
+     {
+      "id": "go-i-q4-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{3, 2, 6, 1, 5}\n\ts := 0\n\tfor i, v := range a {\n\t\tif i%2 == 0 {\n\t\t\ts += v\n\t\t}\n\t}\n\tfmt.Println(s)\n}",
+      "lang": "go",
+      "answer": "14",
+      "explanation": "Düzgün cavab: 14"
+     },
+     {
+      "id": "go-i-q4-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfunc main() {\n\ts := \"a-b-c-d\"\n\tfmt.Println(strings.Count(s, \"-\"), strings.ToUpper(s[:3]), strings.Contains(s, \"d\"))\n}",
+      "lang": "go",
+      "options": [
+       "3 A-B true",
+       "4 A-B true",
+       "2 A-B true",
+       "5 A-B true",
+       "1 A-B true"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 A-B true"
+     },
+     {
+      "id": "go-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[rune]int{}\n\tfor _, ch := range \"banana\" {\n\t\tm[ch]++\n\t}\n\tmx := 0\n\tfor _, v := range m {\n\t\tif v > mx {\n\t\t\tmx = v\n\t\t}\n\t}\n\tfmt.Println(len(m), mx)\n}",
+      "lang": "go",
+      "options": [
+       "3 4",
+       "2 3",
+       "4 3",
+       "3 3",
+       "3 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3 3"
+     }
+    ],
+    [
+     {
+      "id": "go-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{5, 8, 7, 1}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "options": [
+       "[6 10 8 2]",
+       "[6 9 8 2]",
+       "[7 9 8 2]",
+       "[6 9 8 3]",
+       "[6 9 9 2]"
+      ],
+      "correctIndex": 1,
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [6 9 8 2]"
+     },
+     {
+      "id": "go-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"errors\"\n\t\"fmt\"\n)\n\nfunc div(a, b int) (int, error) {\n\tif b == 0 {\n\t\treturn 0, errors.New(\"sıfıra bölmə\")\n\t}\n\treturn a / b, nil\n}\n\nfunc main() {\n\tv, err := div(10, 5)\n\tif err != nil {\n\t\tfmt.Println(\"xəta:\", err)\n\t\treturn\n\t}\n\tfmt.Println(\"nəticə:\", v)\n}",
+      "lang": "go",
+      "options": [
+       "nəticə: 5",
+       "nəticə: 2",
+       "xəta: sıfıra bölmə",
+       "xəta: <nil>",
+       "nəticə: 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: nəticə: 2"
+     },
+     {
+      "id": "go-i-q5-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(80) + strconv.Itoa(41)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "answer": "8042 4",
+      "explanation": "Düzgün cavab: 8042 4"
+     },
+     {
+      "id": "go-i-q5-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfunc main() {\n\ts := \"x::y::z\"\n\tfmt.Println(strings.Count(s, \"::\"), strings.ToUpper(s[:3]), strings.Contains(s, \"z\"))\n}",
+      "lang": "go",
+      "options": [
+       "3 X:: true",
+       "1 X:: true",
+       "0 X:: true",
+       "2 X:: true",
+       "4 X:: true"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 2 X:: true"
+     },
+     {
+      "id": "go-i-q5-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Counter struct {\n\tn int\n}\n\nfunc (c Counter) IncVal() {\n\tc.n++\n}\n\nfunc (c *Counter) IncPtr() {\n\tc.n++\n}\n\nfunc main() {\n\tc := Counter{n: 8}\n\tc.IncVal()\n\tc.IncPtr()\n\tc.IncPtr()\n\td := c\n\td.IncPtr()\n\tfmt.Println(c.n, d.n)\n}",
+      "lang": "go",
+      "options": [
+       "10 11",
+       "11 11",
+       "10 10",
+       "11 12",
+       "8 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dəyər qəbuledicisi (value receiver) surət üzərində işləyir; göstərici qəbuledicisi ilkin struktur dəyişir. d := c surətdir. Düzgün cavab: 10 11"
+     },
+     {
+      "id": "go-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Interfeysin implementasiyası Go-da necə göstərilir?",
+      "options": [
+       "heç necə — lazımi metodları olan tip avtomatik uyğun gəlir",
+       "implements açar sözü ilə",
+       "extends açar sözü ilə",
+       "struct-a interfeys adı yazmaqla",
+       "@interface annotasiyası ilə"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: heç necə — lazımi metodları olan tip avtomatik uyğun gəlir"
+     },
+     {
+      "id": "go-i-q5-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(31) + strconv.Itoa(87)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "answer": "3188 4",
+      "explanation": "Düzgün cavab: 3188 4"
+     },
+     {
+      "id": "go-i-q5-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"şəhər\"\n\tfmt.Println(len(s), len([]rune(s)))\n}",
+      "lang": "go",
+      "options": [
+       "9 5",
+       "8 4",
+       "7 5",
+       "8 6",
+       "8 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "len(string) baytların sayını verir; Azərbaycan hərfləri (ə, ş, ç, ü, ı...) UTF-8-də 2 bayt tutur. Düzgün cavab: 8 5"
+     },
+     {
+      "id": "go-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ts := strconv.Itoa(61) + strconv.Itoa(93)\n\tn, _ := strconv.Atoi(s)\n\tfmt.Println(n + 1, len(s))\n}",
+      "lang": "go",
+      "options": [
+       "6194 3",
+       "6194 5",
+       "6194 4",
+       "6195 4",
+       "6193 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 6194 4"
+     },
+     {
+      "id": "go-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"errors\"\n\t\"fmt\"\n)\n\nfunc div(a, b int) (int, error) {\n\tif b == 0 {\n\t\treturn 0, errors.New(\"sıfıra bölmə\")\n\t}\n\treturn a / b, nil\n}\n\nfunc main() {\n\tv, err := div(10, 2)\n\tif err != nil {\n\t\tfmt.Println(\"xəta:\", err)\n\t\treturn\n\t}\n\tfmt.Println(\"nəticə:\", v)\n}",
+      "lang": "go",
+      "options": [
+       "nəticə: 2",
+       "xəta: <nil>",
+       "nəticə: 0",
+       "nəticə: 5",
+       "xəta: sıfıra bölmə"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: nəticə: 5"
+     },
+     {
+      "id": "go-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Counter struct {\n\tn int\n}\n\nfunc (c Counter) IncVal() {\n\tc.n++\n}\n\nfunc (c *Counter) IncPtr() {\n\tc.n++\n}\n\nfunc main() {\n\tc := Counter{n: 6}\n\tc.IncVal()\n\tc.IncPtr()\n\tc.IncPtr()\n\td := c\n\td.IncPtr()\n\tfmt.Println(c.n, d.n)\n}",
+      "lang": "go",
+      "options": [
+       "9 9",
+       "8 9",
+       "8 8",
+       "9 10",
+       "6 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dəyər qəbuledicisi (value receiver) surət üzərində işləyir; göstərici qəbuledicisi ilkin struktur dəyişir. d := c surətdir. Düzgün cavab: 8 9"
+     },
+     {
+      "id": "go-i-q5-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[rune]int{}\n\tfor _, ch := range \"mississippi\" {\n\t\tm[ch]++\n\t}\n\tmx := 0\n\tfor _, v := range m {\n\t\tif v > mx {\n\t\t\tmx = v\n\t\t}\n\t}\n\tfmt.Println(len(m), mx)\n}",
+      "lang": "go",
+      "options": [
+       "4 5",
+       "3 4",
+       "4 3",
+       "4 4",
+       "5 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 4 4"
+     },
+     {
+      "id": "go-i-q5-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ts := \"üzüm\"\n\tfmt.Println(len(s), len([]rune(s)))\n}",
+      "lang": "go",
+      "options": [
+       "6 3",
+       "6 5",
+       "7 4",
+       "6 4",
+       "5 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "len(string) baytların sayını verir; Azərbaycan hərfləri (ə, ş, ç, ü, ı...) UTF-8-də 2 bayt tutur. Düzgün cavab: 6 4"
+     },
+     {
+      "id": "go-i-q5-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{3, 6, 8, 1}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "options": [
+       "[4 7 10 2]",
+       "[5 7 9 2]",
+       "[4 8 9 2]",
+       "[4 7 9 2]",
+       "[4 7 9 3]"
+      ],
+      "correctIndex": 3,
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [4 7 9 2]"
+     },
+     {
+      "id": "go-i-q5-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{4, 5, 2, 7}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "answer": "[5 6 3 8]",
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [5 6 3 8]"
+     },
+     {
+      "id": "go-i-q5-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{6, 5, 3, 8, 1}\n\ts := 0\n\tfor i, v := range a {\n\t\tif i%2 == 0 {\n\t\t\ts += v\n\t\t}\n\t}\n\tfmt.Println(s)\n}",
+      "lang": "go",
+      "answer": "10",
+      "explanation": "Düzgün cavab: 10"
+     },
+     {
+      "id": "go-i-q5-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tm := map[rune]int{}\n\tfor _, ch := range \"abracadabra\" {\n\t\tm[ch]++\n\t}\n\tmx := 0\n\tfor _, v := range m {\n\t\tif v > mx {\n\t\t\tmx = v\n\t\t}\n\t}\n\tfmt.Println(len(m), mx)\n}",
+      "lang": "go",
+      "options": [
+       "4 5",
+       "5 5",
+       "5 6",
+       "5 4",
+       "6 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 5 5"
+     },
+     {
+      "id": "go-i-q5-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc counter(start int) func() int {\n\tc := start\n\treturn func() int {\n\t\tc += 3\n\t\treturn c\n\t}\n}\n\nfunc main() {\n\tf := counter(4)\n\tg := counter(4)\n\tf()\n\tf()\n\tfmt.Println(f(), g())\n}",
+      "lang": "go",
+      "answer": "13 7",
+      "explanation": "Hər counter çağırışı öz c dəyişənini tutur. Düzgün cavab: 13 7"
+     },
+     {
+      "id": "go-i-q5-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := []int{7, 8, 2, 1}\n\tfor _, v := range a {\n\t\tv *= 10\n\t}\n\tfor i := range a {\n\t\ta[i] += 1\n\t}\n\tfmt.Println(a)\n}",
+      "lang": "go",
+      "options": [
+       "[9 9 3 2]",
+       "[8 9 4 2]",
+       "[8 9 3 3]",
+       "[8 10 3 2]",
+       "[8 9 3 2]"
+      ],
+      "correctIndex": 4,
+      "explanation": "range dövründə v elementin surətidir; dəyişmək üçün indeks istifadə olunmalıdır. Düzgün cavab: [8 9 3 2]"
+     },
+     {
+      "id": "go-i-q5-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfunc main() {\n\tp := strings.Split(\"a-b-c-d\", \"-\")\n\tfmt.Println(len(p), strings.Join(p, \"+\"))\n}",
+      "lang": "go",
+      "options": [
+       "6 a+b+c+d",
+       "3 a+b+c+d",
+       "2 a+b+c+d",
+       "4 a+b+c+d",
+       "5 a+b+c+d"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 4 a+b+c+d"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "go-a-q1-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «2» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n <= 1 {\n\t\treturn 1\n\t}\n\treturn n * f(n-1)\n}\n\nfunc main() {\n\tfmt.Println(f(___) % 7)\n}",
+      "lang": "go",
+      "options": [
+       "3",
+       "2",
+       "0",
+       "4",
+       "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "go-a-q1-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 7\n\tif true {\n\t\tx := 8\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 8\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "answer": "15",
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 15"
+     },
+     {
+      "id": "go-a-q1-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvar wg sync.WaitGroup\n\tvar mu sync.Mutex\n\ttotal := 0\n\tfor i := 1; i <= 19; i++ {\n\t\twg.Add(1)\n\t\tgo func(v int) {\n\t\t\tdefer wg.Done()\n\t\t\tmu.Lock()\n\t\t\ttotal += v\n\t\t\tmu.Unlock()\n\t\t}(i)\n\t}\n\twg.Wait()\n\tfmt.Println(total)\n}",
+      "lang": "go",
+      "options": [
+       "192",
+       "191",
+       "188",
+       "190",
+       "189"
+      ],
+      "correctIndex": 3,
+      "explanation": "WaitGroup bütün goroutine-lərin bitməsini gözləyir, Mutex isə total-a eyni anda yalnız bir goroutine-in yazmasını təmin edir. Düzgün cavab: 190"
+     },
+     {
+      "id": "go-a-q1-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(99281))\n}",
+      "lang": "go",
+      "answer": "29",
+      "explanation": "Düzgün cavab: 29"
+     },
+     {
+      "id": "go-a-q1-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(7 << 3)\n}",
+      "lang": "go",
+      "answer": "56",
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 56"
+     },
+     {
+      "id": "go-a-q1-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{19, 9, 16, 5} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "answer": "98 0",
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 98 0"
+     },
+     {
+      "id": "go-a-q1-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(59 & 1)\n}",
+      "lang": "go",
+      "answer": "1",
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 1"
+     },
+     {
+      "id": "go-a-q1-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{6, 7}, Sq{6}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "options": [
+       "80",
+       "77",
+       "78",
+       "76",
+       "79"
+      ],
+      "correctIndex": 2,
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 78"
+     },
+     {
+      "id": "go-a-q1-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(12 & 11)\n}",
+      "lang": "go",
+      "answer": "8",
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 8"
+     },
+     {
+      "id": "go-a-q1-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 6\n\tif true {\n\t\tx := 3\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 3\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "options": [
+       "10",
+       "6",
+       "9",
+       "4",
+       "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 9"
+     },
+     {
+      "id": "go-a-q1-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := make([]int, 3, 10)\n\tcopy(a, []int{7, 3, 6})\n\tb := append(a, 99)\n\tc := append(a, 77)\n\tfmt.Println(b[3], c[3], len(a))\n}",
+      "lang": "go",
+      "options": [
+       "77 77 4",
+       "99 77 3",
+       "99 99 3",
+       "77 77 3",
+       "99 77 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tutum (capacity) yetərli olduqda append eyni əsas massivi istifadə edir; b və c eyni yaddaşı paylaşır. Düzgün cavab: 77 77 3"
+     },
+     {
+      "id": "go-a-q1-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «3» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n <= 1 {\n\t\treturn 1\n\t}\n\treturn n * f(n-1)\n}\n\nfunc main() {\n\tfmt.Println(f(___) % 7)\n}",
+      "lang": "go",
+      "options": [
+       "2",
+       "0",
+       "4",
+       "1",
+       "3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "go-a-q1-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{3, 3}, Sq{3}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "answer": "18",
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 18"
+     },
+     {
+      "id": "go-a-q1-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(29374))\n}",
+      "lang": "go",
+      "options": [
+       "24",
+       "25",
+       "23",
+       "26",
+       "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 25"
+     },
+     {
+      "id": "go-a-q1-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(41211))\n}",
+      "lang": "go",
+      "options": [
+       "9",
+       "10",
+       "7",
+       "8",
+       "11"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "go-a-q1-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 1\n\tif true {\n\t\tx := 9\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 9\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "options": [
+       "1",
+       "10",
+       "19",
+       "11",
+       "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 10"
+     },
+     {
+      "id": "go-a-q1-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(51 &^ 11)\n}",
+      "lang": "go",
+      "answer": "48",
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 48"
+     },
+     {
+      "id": "go-a-q1-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvar wg sync.WaitGroup\n\tvar mu sync.Mutex\n\ttotal := 0\n\tfor i := 1; i <= 17; i++ {\n\t\twg.Add(1)\n\t\tgo func(v int) {\n\t\t\tdefer wg.Done()\n\t\t\tmu.Lock()\n\t\t\ttotal += v\n\t\t\tmu.Unlock()\n\t\t}(i)\n\t}\n\twg.Wait()\n\tfmt.Println(total)\n}",
+      "lang": "go",
+      "answer": "153",
+      "explanation": "WaitGroup bütün goroutine-lərin bitməsini gözləyir, Mutex isə total-a eyni anda yalnız bir goroutine-in yazmasını təmin edir. Düzgün cavab: 153"
+     },
+     {
+      "id": "go-a-q1-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(47 << 3)\n}",
+      "lang": "go",
+      "options": [
+       "378",
+       "375",
+       "376",
+       "377",
+       "374"
+      ],
+      "correctIndex": 2,
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 376"
+     },
+     {
+      "id": "go-a-q1-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(33 << 1)\n}",
+      "lang": "go",
+      "answer": "66",
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 66"
+     }
+    ],
+    [
+     {
+      "id": "go-a-q2-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvar wg sync.WaitGroup\n\tvar mu sync.Mutex\n\ttotal := 0\n\tfor i := 1; i <= 9; i++ {\n\t\twg.Add(1)\n\t\tgo func(v int) {\n\t\t\tdefer wg.Done()\n\t\t\tmu.Lock()\n\t\t\ttotal += v\n\t\t\tmu.Unlock()\n\t\t}(i)\n\t}\n\twg.Wait()\n\tfmt.Println(total)\n}",
+      "lang": "go",
+      "options": [
+       "47",
+       "46",
+       "44",
+       "45",
+       "43"
+      ],
+      "correctIndex": 3,
+      "explanation": "WaitGroup bütün goroutine-lərin bitməsini gözləyir, Mutex isə total-a eyni anda yalnız bir goroutine-in yazmasını təmin edir. Düzgün cavab: 45"
+     },
+     {
+      "id": "go-a-q2-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(19352))\n}",
+      "lang": "go",
+      "answer": "20",
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "go-a-q2-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{15, 1, 12, 6} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "options": [
+       "69 0",
+       "68 -1",
+       "67 0",
+       "68 0",
+       "68 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 68 0"
+     },
+     {
+      "id": "go-a-q2-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvar wg sync.WaitGroup\n\tvar mu sync.Mutex\n\ttotal := 0\n\tfor i := 1; i <= 20; i++ {\n\t\twg.Add(1)\n\t\tgo func(v int) {\n\t\t\tdefer wg.Done()\n\t\t\tmu.Lock()\n\t\t\ttotal += v\n\t\t\tmu.Unlock()\n\t\t}(i)\n\t}\n\twg.Wait()\n\tfmt.Println(total)\n}",
+      "lang": "go",
+      "options": [
+       "212",
+       "208",
+       "210",
+       "211",
+       "209"
+      ],
+      "correctIndex": 2,
+      "explanation": "WaitGroup bütün goroutine-lərin bitməsini gözləyir, Mutex isə total-a eyni anda yalnız bir goroutine-in yazmasını təmin edir. Düzgün cavab: 210"
+     },
+     {
+      "id": "go-a-q2-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{6, 2, 15, 5} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "answer": "56 0",
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 56 0"
+     },
+     {
+      "id": "go-a-q2-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{18, 19, 2, 5} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "answer": "88 0",
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 88 0"
+     },
+     {
+      "id": "go-a-q2-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(38 ^ 12)\n}",
+      "lang": "go",
+      "options": [
+       "41",
+       "40",
+       "42",
+       "43",
+       "44"
+      ],
+      "correctIndex": 2,
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 42"
+     },
+     {
+      "id": "go-a-q2-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(59 & 14)\n}",
+      "lang": "go",
+      "answer": "10",
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 10"
+     },
+     {
+      "id": "go-a-q2-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := make([]int, 3, 10)\n\tcopy(a, []int{8, 5, 4})\n\tb := append(a, 99)\n\tc := append(a, 77)\n\tfmt.Println(b[3], c[3], len(a))\n}",
+      "lang": "go",
+      "options": [
+       "99 99 3",
+       "99 77 3",
+       "99 77 4",
+       "77 77 3",
+       "77 77 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tutum (capacity) yetərli olduqda append eyni əsas massivi istifadə edir; b və c eyni yaddaşı paylaşır. Düzgün cavab: 77 77 3"
+     },
+     {
+      "id": "go-a-q2-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvar wg sync.WaitGroup\n\tvar mu sync.Mutex\n\ttotal := 0\n\tfor i := 1; i <= 13; i++ {\n\t\twg.Add(1)\n\t\tgo func(v int) {\n\t\t\tdefer wg.Done()\n\t\t\tmu.Lock()\n\t\t\ttotal += v\n\t\t\tmu.Unlock()\n\t\t}(i)\n\t}\n\twg.Wait()\n\tfmt.Println(total)\n}",
+      "lang": "go",
+      "answer": "91",
+      "explanation": "WaitGroup bütün goroutine-lərin bitməsini gözləyir, Mutex isə total-a eyni anda yalnız bir goroutine-in yazmasını təmin edir. Düzgün cavab: 91"
+     },
+     {
+      "id": "go-a-q2-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{3, 11, 9, 19} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "answer": "84 0",
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 84 0"
+     },
+     {
+      "id": "go-a-q2-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{9, 2}, Sq{9}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "options": [
+       "100",
+       "101",
+       "99",
+       "97",
+       "98"
+      ],
+      "correctIndex": 2,
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 99"
+     },
+     {
+      "id": "go-a-q2-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "context paketinin əsas məqsədi nədir?",
+      "options": [
+       "JSON emalı",
+       "yaddaşı təmizləmək",
+       "faylları oxumaq",
+       "şəbəkə soketi açmaq",
+       "ləğvetmə siqnallarını, son tarixləri və sorğu dəyərlərini goroutine-lər arasında ötürmək"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: ləğvetmə siqnallarını, son tarixləri və sorğu dəyərlərini goroutine-lər arasında ötürmək"
+     },
+     {
+      "id": "go-a-q2-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 5\n\tif true {\n\t\tx := 4\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 4\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "options": [
+       "8",
+       "5",
+       "9",
+       "11",
+       "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 9"
+     },
+     {
+      "id": "go-a-q2-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{8, 10, 17, 5} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "answer": "80 0",
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 80 0"
+     },
+     {
+      "id": "go-a-q2-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{9, 3}, Sq{9}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "answer": "108",
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 108"
+     },
+     {
+      "id": "go-a-q2-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 9\n\tif true {\n\t\tx := 5\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 5\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "options": [
+       "14",
+       "11",
+       "6",
+       "15",
+       "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 14"
+     },
+     {
+      "id": "go-a-q2-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{2, 13, 1, 12} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "answer": "56 0",
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 56 0"
+     },
+     {
+      "id": "go-a-q2-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := make([]int, 3, 10)\n\tcopy(a, []int{5, 6, 8})\n\tb := append(a, 99)\n\tc := append(a, 77)\n\tfmt.Println(b[3], c[3], len(a))\n}",
+      "lang": "go",
+      "options": [
+       "77 77 4",
+       "99 99 3",
+       "77 77 3",
+       "99 77 4",
+       "99 77 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tutum (capacity) yetərli olduqda append eyni əsas massivi istifadə edir; b və c eyni yaddaşı paylaşır. Düzgün cavab: 77 77 3"
+     },
+     {
+      "id": "go-a-q2-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 3\n\tif true {\n\t\tx := 8\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 8\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "answer": "11",
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 11"
+     }
+    ],
+    [
+     {
+      "id": "go-a-q3-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvar wg sync.WaitGroup\n\tvar mu sync.Mutex\n\ttotal := 0\n\tfor i := 1; i <= 10; i++ {\n\t\twg.Add(1)\n\t\tgo func(v int) {\n\t\t\tdefer wg.Done()\n\t\t\tmu.Lock()\n\t\t\ttotal += v\n\t\t\tmu.Unlock()\n\t\t}(i)\n\t}\n\twg.Wait()\n\tfmt.Println(total)\n}",
+      "lang": "go",
+      "options": [
+       "57",
+       "56",
+       "53",
+       "55",
+       "54"
+      ],
+      "correctIndex": 3,
+      "explanation": "WaitGroup bütün goroutine-lərin bitməsini gözləyir, Mutex isə total-a eyni anda yalnız bir goroutine-in yazmasını təmin edir. Düzgün cavab: 55"
+     },
+     {
+      "id": "go-a-q3-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{4, 4}, Sq{4}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "answer": "32",
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 32"
+     },
+     {
+      "id": "go-a-q3-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{19, 9, 16, 6} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "answer": "100 0",
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 100 0"
+     },
+     {
+      "id": "go-a-q3-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(59 << 1)\n}",
+      "lang": "go",
+      "options": [
+       "117",
+       "118",
+       "119",
+       "116",
+       "120"
+      ],
+      "correctIndex": 1,
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 118"
+     },
+     {
+      "id": "go-a-q3-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := make([]int, 3, 10)\n\tcopy(a, []int{5, 3, 6})\n\tb := append(a, 99)\n\tc := append(a, 77)\n\tfmt.Println(b[3], c[3], len(a))\n}",
+      "lang": "go",
+      "options": [
+       "77 77 4",
+       "99 77 4",
+       "77 77 3",
+       "99 99 3",
+       "99 77 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tutum (capacity) yetərli olduqda append eyni əsas massivi istifadə edir; b və c eyni yaddaşı paylaşır. Düzgün cavab: 77 77 3"
+     },
+     {
+      "id": "go-a-q3-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvar wg sync.WaitGroup\n\tvar mu sync.Mutex\n\ttotal := 0\n\tfor i := 1; i <= 11; i++ {\n\t\twg.Add(1)\n\t\tgo func(v int) {\n\t\t\tdefer wg.Done()\n\t\t\tmu.Lock()\n\t\t\ttotal += v\n\t\t\tmu.Unlock()\n\t\t}(i)\n\t}\n\twg.Wait()\n\tfmt.Println(total)\n}",
+      "lang": "go",
+      "answer": "66",
+      "explanation": "WaitGroup bütün goroutine-lərin bitməsini gözləyir, Mutex isə total-a eyni anda yalnız bir goroutine-in yazmasını təmin edir. Düzgün cavab: 66"
+     },
+     {
+      "id": "go-a-q3-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{9, 5}, Sq{9}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "answer": "126",
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 126"
+     },
+     {
+      "id": "go-a-q3-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(37 &^ 15)\n}",
+      "lang": "go",
+      "options": [
+       "33",
+       "34",
+       "30",
+       "32",
+       "31"
+      ],
+      "correctIndex": 3,
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 32"
+     },
+     {
+      "id": "go-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(22 &^ 12)\n}",
+      "lang": "go",
+      "answer": "18",
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 18"
+     },
+     {
+      "id": "go-a-q3-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(40351))\n}",
+      "lang": "go",
+      "options": [
+       "15",
+       "14",
+       "12",
+       "13",
+       "11"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "go-a-q3-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{6, 2}, Sq{6}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "answer": "48",
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 48"
+     },
+     {
+      "id": "go-a-q3-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{7, 8}, Sq{7}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "answer": "105",
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 105"
+     },
+     {
+      "id": "go-a-q3-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nconst (\n\tA = iota\n\tB\n\t_\n\tD\n)\n\nfunc main() {\n\tfmt.Println(A, B, D)\n}",
+      "lang": "go",
+      "options": [
+       "0 1 4",
+       "1 1 3",
+       "0 2 3",
+       "-1 1 3",
+       "0 1 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "iota hər const sətrində 1 artır; _ dəyəri buraxır. Düzgün cavab: 0 1 3"
+     },
+     {
+      "id": "go-a-q3-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(15828))\n}",
+      "lang": "go",
+      "answer": "24",
+      "explanation": "Düzgün cavab: 24"
+     },
+     {
+      "id": "go-a-q3-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{3, 4}, Sq{3}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "answer": "21",
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 21"
+     },
+     {
+      "id": "go-a-q3-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := make([]int, 3, 10)\n\tcopy(a, []int{2, 8, 6})\n\tb := append(a, 99)\n\tc := append(a, 77)\n\tfmt.Println(b[3], c[3], len(a))\n}",
+      "lang": "go",
+      "options": [
+       "99 77 3",
+       "77 77 3",
+       "77 77 4",
+       "99 77 4",
+       "99 99 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tutum (capacity) yetərli olduqda append eyni əsas massivi istifadə edir; b və c eyni yaddaşı paylaşır. Düzgün cavab: 77 77 3"
+     },
+     {
+      "id": "go-a-q3-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 9\n\tif true {\n\t\tx := 6\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 6\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "answer": "15",
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 15"
+     },
+     {
+      "id": "go-a-q3-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{2, 8, 16, 3} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "options": [
+       "58 0",
+       "57 0",
+       "59 0",
+       "58 1",
+       "58 -1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 58 0"
+     },
+     {
+      "id": "go-a-q3-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{9, 9}, Sq{9}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "options": [
+       "164",
+       "161",
+       "160",
+       "163",
+       "162"
+      ],
+      "correctIndex": 4,
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 162"
+     },
+     {
+      "id": "go-a-q3-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{2, 2}, Sq{2}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "options": [
+       "6",
+       "10",
+       "7",
+       "9",
+       "8"
+      ],
+      "correctIndex": 4,
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 8"
+     }
+    ],
+    [
+     {
+      "id": "go-a-q4-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(51652))\n}",
+      "lang": "go",
+      "answer": "19",
+      "explanation": "Düzgün cavab: 19"
+     },
+     {
+      "id": "go-a-q4-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvar wg sync.WaitGroup\n\tvar mu sync.Mutex\n\ttotal := 0\n\tfor i := 1; i <= 6; i++ {\n\t\twg.Add(1)\n\t\tgo func(v int) {\n\t\t\tdefer wg.Done()\n\t\t\tmu.Lock()\n\t\t\ttotal += v\n\t\t\tmu.Unlock()\n\t\t}(i)\n\t}\n\twg.Wait()\n\tfmt.Println(total)\n}",
+      "lang": "go",
+      "answer": "21",
+      "explanation": "WaitGroup bütün goroutine-lərin bitməsini gözləyir, Mutex isə total-a eyni anda yalnız bir goroutine-in yazmasını təmin edir. Düzgün cavab: 21"
+     },
+     {
+      "id": "go-a-q4-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(23717))\n}",
+      "lang": "go",
+      "answer": "20",
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "go-a-q4-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 8\n\tif true {\n\t\tx := 5\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 5\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "options": [
+       "11",
+       "6",
+       "14",
+       "13",
+       "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 13"
+     },
+     {
+      "id": "go-a-q4-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(17 ^ 3)\n}",
+      "lang": "go",
+      "options": [
+       "17",
+       "16",
+       "19",
+       "18",
+       "20"
+      ],
+      "correctIndex": 3,
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 18"
+     },
+     {
+      "id": "go-a-q4-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{5, 6}, Sq{5}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "options": [
+       "55",
+       "56",
+       "53",
+       "54",
+       "57"
+      ],
+      "correctIndex": 0,
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 55"
+     },
+     {
+      "id": "go-a-q4-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(92144))\n}",
+      "lang": "go",
+      "answer": "20",
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "go-a-q4-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "recover() funksiyası harada işləyir?",
+      "options": [
+       "yalnız main-də",
+       "yalnız goroutine-də",
+       "yalnız defer edilmiş funksiyanın daxilində",
+       "istənilən yerdə",
+       "yalnız init-də"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: yalnız defer edilmiş funksiyanın daxilində"
+     },
+     {
+      "id": "go-a-q4-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(27 &^ 7)\n}",
+      "lang": "go",
+      "answer": "24",
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 24"
+     },
+     {
+      "id": "go-a-q4-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{10, 16, 17, 14} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "options": [
+       "115 0",
+       "114 0",
+       "114 1",
+       "113 0",
+       "114 -1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 114 0"
+     },
+     {
+      "id": "go-a-q4-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f() (r int) {\n\tdefer func() { r *= 2 }()\n\treturn 4\n}\n\nfunc main() {\n\tfmt.Println(f())\n}",
+      "lang": "go",
+      "options": [
+       "4",
+       "8",
+       "0",
+       "6",
+       "16"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adlandırılmış qaytarma dəyəri return-dən sonra işləyən defer tərəfindən dəyişdirilə bilər. Düzgün cavab: 8"
+     },
+     {
+      "id": "go-a-q4-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{9, 11, 8, 4} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "options": [
+       "64 -1",
+       "65 0",
+       "63 0",
+       "64 0",
+       "64 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 64 0"
+     },
+     {
+      "id": "go-a-q4-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(23163))\n}",
+      "lang": "go",
+      "answer": "15",
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "go-a-q4-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{5, 7}, Sq{5}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "answer": "60",
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 60"
+     },
+     {
+      "id": "go-a-q4-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 4\n\tif true {\n\t\tx := 5\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 5\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "answer": "9",
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 9"
+     },
+     {
+      "id": "go-a-q4-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(51635))\n}",
+      "lang": "go",
+      "answer": "20",
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "go-a-q4-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nconst (\n\tKB = 1 << (10 * (iota + 1))\n\tMB\n)\n\nfunc main() {\n\tfmt.Println(MB / KB)\n}",
+      "lang": "go",
+      "options": [
+       "1022",
+       "1026",
+       "1023",
+       "1024",
+       "1025"
+      ],
+      "correctIndex": 3,
+      "explanation": "iota hər const sətrində 1 artır; _ dəyəri buraxır. Düzgün cavab: 1024"
+     },
+     {
+      "id": "go-a-q4-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{13, 6, 9, 14} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "answer": "84 0",
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 84 0"
+     },
+     {
+      "id": "go-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Bağlanmış kanaldan oxuma nə qaytarır?",
+      "options": [
+       "son göndərilmiş dəyəri təkrar",
+       "kompilyasiya xətası",
+       "tipin sıfır dəyərini və ok = false",
+       "bloklanır",
+       "panic"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: tipin sıfır dəyərini və ok = false"
+     },
+     {
+      "id": "go-a-q4-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(19 >> 3)\n}",
+      "lang": "go",
+      "options": [
+       "1",
+       "3",
+       "4",
+       "2",
+       "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 2"
+     }
+    ],
+    [
+     {
+      "id": "go-a-q5-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\ta := make([]int, 3, 10)\n\tcopy(a, []int{1, 2, 5})\n\tb := append(a, 99)\n\tc := append(a, 77)\n\tfmt.Println(b[3], c[3], len(a))\n}",
+      "lang": "go",
+      "options": [
+       "99 77 3",
+       "99 77 4",
+       "77 77 3",
+       "99 99 3",
+       "77 77 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tutum (capacity) yetərli olduqda append eyni əsas massivi istifadə edir; b və c eyni yaddaşı paylaşır. Düzgün cavab: 77 77 3"
+     },
+     {
+      "id": "go-a-q5-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\ntype Shape interface {\n\tArea() int\n}\n\ntype Rect struct{ w, h int }\ntype Sq struct{ s int }\n\nfunc (r Rect) Area() int { return r.w * r.h }\nfunc (s Sq) Area() int  { return s.s * s.s }\n\nfunc main() {\n\tshapes := []Shape{Rect{2, 3}, Sq{2}}\n\tt := 0\n\tfor _, s := range shapes {\n\t\tt += s.Area()\n\t}\n\tfmt.Println(t)\n}",
+      "lang": "go",
+      "answer": "10",
+      "explanation": "Go-da interfeys gizli (implicit) şəkildə reallaşdırılır: lazımi metodları olan istənilən tip uyğundur. Düzgün cavab: 10"
+     },
+     {
+      "id": "go-a-q5-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{9, 7, 10, 11} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "options": [
+       "74 1",
+       "74 0",
+       "75 0",
+       "74 -1",
+       "73 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 74 0"
+     },
+     {
+      "id": "go-a-q5-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 1\n\tif true {\n\t\tx := 8\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 8\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "answer": "9",
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 9"
+     },
+     {
+      "id": "go-a-q5-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "select ifadəsi nə edir?",
+      "options": [
+       "massivdən element seçir",
+       "bir neçə kanal əməliyyatından hazır olanını gözləyib seçir",
+       "SQL sorğusu icra edir",
+       "kanalı bağlayır",
+       "goroutine-i dayandırır"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: bir neçə kanal əməliyyatından hazır olanını gözləyib seçir"
+     },
+     {
+      "id": "go-a-q5-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvar wg sync.WaitGroup\n\tvar mu sync.Mutex\n\ttotal := 0\n\tfor i := 1; i <= 12; i++ {\n\t\twg.Add(1)\n\t\tgo func(v int) {\n\t\t\tdefer wg.Done()\n\t\t\tmu.Lock()\n\t\t\ttotal += v\n\t\t\tmu.Unlock()\n\t\t}(i)\n\t}\n\twg.Wait()\n\tfmt.Println(total)\n}",
+      "lang": "go",
+      "options": [
+       "79",
+       "76",
+       "80",
+       "78",
+       "77"
+      ],
+      "correctIndex": 3,
+      "explanation": "WaitGroup bütün goroutine-lərin bitməsini gözləyir, Mutex isə total-a eyni anda yalnız bir goroutine-in yazmasını təmin edir. Düzgün cavab: 78"
+     },
+     {
+      "id": "go-a-q5-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f() (r int) {\n\tdefer func() { r *= 2 }()\n\treturn 3\n}\n\nfunc main() {\n\tfmt.Println(f())\n}",
+      "lang": "go",
+      "options": [
+       "5",
+       "3",
+       "6",
+       "12",
+       "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Adlandırılmış qaytarma dəyəri return-dən sonra işləyən defer tərəfindən dəyişdirilə bilər. Düzgün cavab: 6"
+     },
+     {
+      "id": "go-a-q5-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(97519))\n}",
+      "lang": "go",
+      "answer": "31",
+      "explanation": "Düzgün cavab: 31"
+     },
+     {
+      "id": "go-a-q5-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 3\n\tif true {\n\t\tx := 9\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 9\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "answer": "12",
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 12"
+     },
+     {
+      "id": "go-a-q5-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(11 &^ 2)\n}",
+      "lang": "go",
+      "answer": "9",
+      "explanation": "&^ — bit təmizləmə (AND NOT) operatorudur. Düzgün cavab: 9"
+     },
+     {
+      "id": "go-a-q5-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(1711))\n}",
+      "lang": "go",
+      "options": [
+       "9",
+       "8",
+       "10",
+       "12",
+       "11"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 10"
+     },
+     {
+      "id": "go-a-q5-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 2\n\tif true {\n\t\tx := 9\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 9\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "answer": "11",
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 11"
+     },
+     {
+      "id": "go-a-q5-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{19, 13, 12, 15} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "answer": "118 0",
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 118 0"
+     },
+     {
+      "id": "go-a-q5-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n == 0 {\n\t\treturn 0\n\t}\n\treturn n%10 + f(n/10)\n}\n\nfunc main() {\n\tfmt.Println(f(33274))\n}",
+      "lang": "go",
+      "options": [
+       "20",
+       "21",
+       "18",
+       "19",
+       "17"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 19"
+     },
+     {
+      "id": "go-a-q5-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 9\n\tif true {\n\t\tx := 8\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 8\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "answer": "17",
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 17"
+     },
+     {
+      "id": "go-a-q5-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tch := make(chan int, 4)\n\tfor _, v := range []int{18, 2, 9, 7} {\n\t\tch <- v * 2\n\t}\n\tclose(ch)\n\ts := 0\n\tfor v := range ch {\n\t\ts += v\n\t}\n\tfmt.Println(s, len(ch))\n}",
+      "lang": "go",
+      "options": [
+       "72 -1",
+       "72 0",
+       "72 1",
+       "71 0",
+       "73 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Buferli kanal bağlandıqdan sonra range qalan bütün dəyərləri oxuyur. Düzgün cavab: 72 0"
+     },
+     {
+      "id": "go-a-q5-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvar wg sync.WaitGroup\n\tvar mu sync.Mutex\n\ttotal := 0\n\tfor i := 1; i <= 15; i++ {\n\t\twg.Add(1)\n\t\tgo func(v int) {\n\t\t\tdefer wg.Done()\n\t\t\tmu.Lock()\n\t\t\ttotal += v\n\t\t\tmu.Unlock()\n\t\t}(i)\n\t}\n\twg.Wait()\n\tfmt.Println(total)\n}",
+      "lang": "go",
+      "answer": "120",
+      "explanation": "WaitGroup bütün goroutine-lərin bitməsini gözləyir, Mutex isə total-a eyni anda yalnız bir goroutine-in yazmasını təmin edir. Düzgün cavab: 120"
+     },
+     {
+      "id": "go-a-q5-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Buferi olmayan kanala göndərmə (ch <- v) nə vaxt tamamlanır?",
+      "options": [
+       "kanal bağlananda",
+       "başqa goroutine dəyəri qəbul edəndə",
+       "dərhal",
+       "proqram bitəndə",
+       "heç vaxt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: başqa goroutine dəyəri qəbul edəndə"
+     },
+     {
+      "id": "go-a-q5-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «6» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc f(n int) int {\n\tif n <= 1 {\n\t\treturn 1\n\t}\n\treturn n * f(n-1)\n}\n\nfunc main() {\n\tfmt.Println(f(___) % 7)\n}",
+      "lang": "go",
+      "options": [
+       "0",
+       "2",
+       "4",
+       "3",
+       "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "go-a-q5-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tx := 8\n\tif true {\n\t\tx := 2\n\t\tx++\n\t}\n\tif true {\n\t\tx = x + 2\n\t}\n\tfmt.Println(x)\n}",
+      "lang": "go",
+      "answer": "10",
+      "explanation": "Daxili blokda := yeni dəyişən yaradır və xarici x-i kölgələyir. Düzgün cavab: 10"
+     }
+    ]
+   ]
+  }
+ ]
+}

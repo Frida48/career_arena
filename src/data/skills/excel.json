@@ -1,0 +1,4333 @@
+{
+ "track": "excel",
+ "name": "Excel",
+ "set": 1,
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "excel-b-q1-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 5\n2  | 1\n3  | 9\n\nBoş xanaya yazılan düstur:\n=A1^2-A2",
+      "lang": "excel",
+      "answer": "24",
+      "explanation": "Əvvəlcə ^, sonra * və /, sonra + və − hesablanır. Düzgün cavab: 24"
+     },
+     {
+      "id": "excel-b-q1-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 44\n2  | 34\n3  | 18\n4  | 38\n5  | 14\n\nBoş xanaya yazılan düstur:\n=AVERAGE(A1:A5)",
+      "lang": "excel",
+      "options": [
+       "44",
+       "33.5",
+       "14",
+       "148",
+       "29.6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 29.6"
+     },
+     {
+      "id": "excel-b-q1-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi «47» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A\n1  | 47\n2  | 37\n3  | 36\n4  | 42\n5  | 34\n\nBoş xanaya yazılan düstur:\n=___(A1:A5)",
+      "lang": "excel",
+      "options": [
+       "MAX",
+       "SUM",
+       "AVERAGE",
+       "MIN",
+       "COUNT"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: MAX"
+     },
+     {
+      "id": "excel-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 7\n2  | 3\n3  | 6\n5  | 9\n6  | x\n\nBoş xanaya yazılan düstur:\n=COUNTA(A1:A6)",
+      "lang": "excel",
+      "options": [
+       "7",
+       "4",
+       "1",
+       "6",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "COUNT yalnız ədədləri, COUNTA isə boş olmayan bütün xanaları sayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "excel-b-q1-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 6\n2  | 4\n3  | 9\n\nBoş xanaya yazılan düstur:\n=(A1+A2)*A3",
+      "lang": "excel",
+      "options": [
+       "42",
+       "19",
+       "33",
+       "91",
+       "90"
+      ],
+      "correctIndex": 4,
+      "explanation": "Əvvəlcə ^, sonra * və /, sonra + və − hesablanır. Düzgün cavab: 90"
+     },
+     {
+      "id": "excel-b-q1-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "C2 xanasında =A1*2 düsturu var. Bu xana E3 xanasına kopyalanarsa, E3-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=C2*2",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =C2*2"
+     },
+     {
+      "id": "excel-b-q1-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "E5 xanasında =A1+B1 düsturu var. Bu xana F5 xanasına kopyalanarsa, F5-dəki düstur necə olacaq?",
+      "options": [
+       "=C1+D1",
+       "=A2+B2",
+       "=A1+B1",
+       "=B2+C2",
+       "=B1+C1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =B1+C1"
+     },
+     {
+      "id": "excel-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 2\n2  | x\n3  | 3\n5  | 2\n6  | x\n\nBoş xanaya yazılan düstur:\n=COUNTA(A1:A6)",
+      "lang": "excel",
+      "options": [
+       "3",
+       "6",
+       "5",
+       "4",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "COUNT yalnız ədədləri, COUNTA isə boş olmayan bütün xanaları sayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "excel-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A       | B\n1  | Hesabat | IT\n\nBoş xanaya yazılan düstur:\n=LEN(A1)+LEN(B1)",
+      "lang": "excel",
+      "options": [
+       "7",
+       "HesabatIT",
+       "IT-Hesabat",
+       "9",
+       "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "excel-b-q1-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 69.639\n\nBoş xanaya yazılan düstur:\n=ROUND(A1,0)",
+      "lang": "excel",
+      "options": [
+       "69.6",
+       "69",
+       "70",
+       "72",
+       "71"
+      ],
+      "correctIndex": 2,
+      "explanation": "ROUND riyazi qaydaya görə yuvarlaqlaşdırır; ROUNDUP həmişə yuxarı, ROUNDDOWN həmişə aşağı. Düzgün cavab: 70"
+     },
+     {
+      "id": "excel-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "D4 xanasında =A1*2 düsturu var. Bu xana F5 xanasına kopyalanarsa, F5-dəki düstur necə olacaq?",
+      "options": [
+       "=D2*2",
+       "=B3*2",
+       "=C2*2",
+       "=A1*2",
+       "=C3*2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =C2*2"
+     },
+     {
+      "id": "excel-b-q1-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 8\n2  | 1\n3  | 4\n\nBoş xanaya yazılan düstur:\n=A1^2-A2",
+      "lang": "excel",
+      "options": [
+       "63",
+       "13",
+       "64",
+       "36",
+       "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Əvvəlcə ^, sonra * və /, sonra + və − hesablanır. Düzgün cavab: 63"
+     },
+     {
+      "id": "excel-b-q1-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A     | B\n1  | Satış | 2025\n\nBoş xanaya yazılan düstur:\n=UPPER(A1)",
+      "lang": "excel",
+      "answer": "SATIŞ",
+      "explanation": "Düzgün cavab: SATIŞ"
+     },
+     {
+      "id": "excel-b-q1-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 11\n2  | 47\n3  | 29\n4  | 22\n5  | 19\n\nBoş xanaya yazılan düstur:\n=MIN(A1:A3)",
+      "lang": "excel",
+      "options": [
+       "29",
+       "87",
+       "12",
+       "47",
+       "11"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 11"
+     },
+     {
+      "id": "excel-b-q1-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 16.125\n\nBoş xanaya yazılan düstur:\n=ROUND(A1,2)",
+      "lang": "excel",
+      "answer": "16.13",
+      "explanation": "ROUND riyazi qaydaya görə yuvarlaqlaşdırır; ROUNDUP həmişə yuxarı, ROUNDDOWN həmişə aşağı. Düzgün cavab: 16.13"
+     },
+     {
+      "id": "excel-b-q1-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Sıfıra bölmədə Excel hansı xətanı göstərir?",
+      "options": [
+       "#VALUE!",
+       "#DIV/0!",
+       "#N/A",
+       "#NAME?",
+       "#REF!"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: #DIV/0!"
+     },
+     {
+      "id": "excel-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Orta qiyməti hesablayan funksiya hansıdır?",
+      "options": [
+       "MEAN",
+       "MID",
+       "AVG",
+       "MEDIAN",
+       "AVERAGE"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: AVERAGE"
+     },
+     {
+      "id": "excel-b-q1-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 39\n2  | 44\n3  | 39\n4  | 15\n5  | 32\n\nBoş xanaya yazılan düstur:\n=AVERAGE(A1:A2)",
+      "lang": "excel",
+      "answer": "41.5",
+      "explanation": "Düzgün cavab: 41.5"
+     },
+     {
+      "id": "excel-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 28.91\n\nBoş xanaya yazılan düstur:\n=ROUND(A1,2)",
+      "lang": "excel",
+      "options": [
+       "29.91",
+       "28.91",
+       "28",
+       "29",
+       "28.92"
+      ],
+      "correctIndex": 1,
+      "explanation": "ROUND riyazi qaydaya görə yuvarlaqlaşdırır; ROUNDUP həmişə yuxarı, ROUNDDOWN həmişə aşağı. Düzgün cavab: 28.91"
+     },
+     {
+      "id": "excel-b-q1-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 41\n\nBoş xanaya yazılan düstur:\n=IF(A1>=45,\"keçdi\",\"kəsildi\")",
+      "lang": "excel",
+      "options": [
+       "FALSE",
+       "kəsildi",
+       "keçdi",
+       "TRUE",
+       "A1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: kəsildi"
+     }
+    ],
+    [
+     {
+      "id": "excel-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 4\n2  | mətn\n3  | 8\n5  | 7\n6  | ok\n\nBoş xanaya yazılan düstur:\n=COUNT(A1:A6)",
+      "lang": "excel",
+      "options": [
+       "5",
+       "1",
+       "4",
+       "3",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "COUNT yalnız ədədləri, COUNTA isə boş olmayan bütün xanaları sayır. Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-b-q2-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A     | B\n1  | Gəncə | IT\n\nBoş xanaya yazılan düstur:\n=UPPER(A1)",
+      "lang": "excel",
+      "answer": "GƏNCƏ",
+      "explanation": "Düzgün cavab: GƏNCƏ"
+     },
+     {
+      "id": "excel-b-q2-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 20.134\n\nBoş xanaya yazılan düstur:\n=ROUND(A1,2)",
+      "lang": "excel",
+      "options": [
+       "19.13",
+       "20",
+       "21.13",
+       "20.13",
+       "20.14"
+      ],
+      "correctIndex": 3,
+      "explanation": "ROUND riyazi qaydaya görə yuvarlaqlaşdırır; ROUNDUP həmişə yuxarı, ROUNDDOWN həmişə aşağı. Düzgün cavab: 20.13"
+     },
+     {
+      "id": "excel-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 50\n\nBoş xanaya yazılan düstur:\n=IF(A1>=44,\"keçdi\",\"kəsildi\")",
+      "lang": "excel",
+      "options": [
+       "TRUE",
+       "A1",
+       "keçdi",
+       "kəsildi",
+       "FALSE"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: keçdi"
+     },
+     {
+      "id": "excel-b-q2-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Funksiya adı səhv yazılanda (məs. =SUMM(A1:A3)) hansı xəta yaranır?",
+      "options": [
+       "#NULL!",
+       "#VALUE!",
+       "#DIV/0!",
+       "#N/A",
+       "#NAME?"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: #NAME?"
+     },
+     {
+      "id": "excel-b-q2-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 3\n2  | x\n3  | 5\n5  | 4\n6  | ok\n\nBoş xanaya yazılan düstur:\n=COUNT(A1:A6)",
+      "lang": "excel",
+      "answer": "3",
+      "explanation": "COUNT yalnız ədədləri, COUNTA isə boş olmayan bütün xanaları sayır. Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-b-q2-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "E5 xanasında =A1*2 düsturu var. Bu xana E7 xanasına kopyalanarsa, E7-dəki düstur necə olacaq?",
+      "options": [
+       "=A3*2",
+       "=B3*2",
+       "=A4*2",
+       "=A1*2",
+       "=C1*2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =A3*2"
+     },
+     {
+      "id": "excel-b-q2-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 42\n2  | 11\n3  | 2\n4  | 3\n5  | 16\n\nBoş xanaya yazılan düstur:\n=MIN(A1:A4)",
+      "lang": "excel",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "excel-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 31.521\n\nBoş xanaya yazılan düstur:\n=ROUND(A1,0)",
+      "lang": "excel",
+      "options": [
+       "32",
+       "31",
+       "34",
+       "33",
+       "31.5"
+      ],
+      "correctIndex": 0,
+      "explanation": "ROUND riyazi qaydaya görə yuvarlaqlaşdırır; ROUNDUP həmişə yuxarı, ROUNDDOWN həmişə aşağı. Düzgün cavab: 32"
+     },
+     {
+      "id": "excel-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 3\n2  | mətn\n3  | 3\n5  | 1\n6  | x\n\nBoş xanaya yazılan düstur:\n=COUNTA(A1:A6)",
+      "lang": "excel",
+      "options": [
+       "5",
+       "4",
+       "3",
+       "1",
+       "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "COUNT yalnız ədədləri, COUNTA isə boş olmayan bütün xanaları sayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "excel-b-q2-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "C2 xanasında =A1+B1 düsturu var. Bu xana C5 xanasına kopyalanarsa, C5-dəki düstur necə olacaq?",
+      "options": [
+       "=A1+B1",
+       "=A5+B5",
+       "=D1+E1",
+       "=A4+B4",
+       "=B4+C4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =A4+B4"
+     },
+     {
+      "id": "excel-b-q2-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 23\n2  | 5\n3  | 14\n4  | 22\n5  | 20\n\nBoş xanaya yazılan düstur:\n=SUM(A1:A4)",
+      "lang": "excel",
+      "options": [
+       "16",
+       "64",
+       "84",
+       "5",
+       "23"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 64"
+     },
+     {
+      "id": "excel-b-q2-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi «161» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A\n1  | 3\n2  | 39\n3  | 38\n4  | 48\n5  | 33\n\nBoş xanaya yazılan düstur:\n=___(A1:A5)",
+      "lang": "excel",
+      "options": [
+       "SUM",
+       "MIN",
+       "COUNT",
+       "MAX",
+       "AVERAGE"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: SUM"
+     },
+     {
+      "id": "excel-b-q2-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 3\n2  | 7\n3  | 5\n\nBoş xanaya yazılan düstur:\n=A1-A2/A2+A3",
+      "lang": "excel",
+      "options": [
+       "15",
+       "50",
+       "38",
+       "7",
+       "26"
+      ],
+      "correctIndex": 3,
+      "explanation": "Əvvəlcə ^, sonra * və /, sonra + və − hesablanır. Düzgün cavab: 7"
+     },
+     {
+      "id": "excel-b-q2-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 3\n2  | 1\n3  | 8\n\nBoş xanaya yazılan düstur:\n=(A1+A2)*A3",
+      "lang": "excel",
+      "options": [
+       "12",
+       "33",
+       "32",
+       "11",
+       "31"
+      ],
+      "correctIndex": 2,
+      "explanation": "Əvvəlcə ^, sonra * və /, sonra + və − hesablanır. Düzgün cavab: 32"
+     },
+     {
+      "id": "excel-b-q2-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A     | B\n1  | Gəncə | IT\n\nBoş xanaya yazılan düstur:\n=LEN(A1)+LEN(B1)",
+      "lang": "excel",
+      "options": [
+       "IT-Gəncə",
+       "5",
+       "8",
+       "7",
+       "GəncəIT"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "excel-b-q2-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 62.34\n\nBoş xanaya yazılan düstur:\n=ROUND(A1,1)",
+      "lang": "excel",
+      "answer": "62.3",
+      "explanation": "ROUND riyazi qaydaya görə yuvarlaqlaşdırır; ROUNDUP həmişə yuxarı, ROUNDDOWN həmişə aşağı. Düzgün cavab: 62.3"
+     },
+     {
+      "id": "excel-b-q2-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A    | B\n1  | Bakı | 2025\n\nBoş xanaya yazılan düstur:\n=A1&\"-\"&B1",
+      "lang": "excel",
+      "options": [
+       "Bakı-2025",
+       "4",
+       "2025-Bakı",
+       "Bakı2025",
+       "Bakı-2024"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Bakı-2025"
+     },
+     {
+      "id": "excel-b-q2-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi «46» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A\n1  | 46\n2  | 32\n3  | 25\n4  | 40\n5  | 1\n\nBoş xanaya yazılan düstur:\n=___(A1:A5)",
+      "lang": "excel",
+      "options": [
+       "MAX",
+       "COUNT",
+       "MIN",
+       "AVERAGE",
+       "SUM"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: MAX"
+     },
+     {
+      "id": "excel-b-q2-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 6\n2  | 3\n3  | 9\n\nBoş xanaya yazılan düstur:\n=A1-A2/A2+A3",
+      "lang": "excel",
+      "answer": "14",
+      "explanation": "Əvvəlcə ^, sonra * və /, sonra + və − hesablanır. Düzgün cavab: 14"
+     }
+    ],
+    [
+     {
+      "id": "excel-b-q3-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 36.781\n\nBoş xanaya yazılan düstur:\n=ROUND(A1,2)",
+      "lang": "excel",
+      "options": [
+       "36.78",
+       "36",
+       "37",
+       "37.78",
+       "36.79"
+      ],
+      "correctIndex": 0,
+      "explanation": "ROUND riyazi qaydaya görə yuvarlaqlaşdırır; ROUNDUP həmişə yuxarı, ROUNDDOWN həmişə aşağı. Düzgün cavab: 36.78"
+     },
+     {
+      "id": "excel-b-q3-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A    | B\n1  | Bakı | IT\n\nBoş xanaya yazılan düstur:\n=LEN(A1)+LEN(B1)",
+      "lang": "excel",
+      "options": [
+       "6",
+       "4",
+       "7",
+       "BakıIT",
+       "IT-Bakı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "excel-b-q3-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 67\n\nBoş xanaya yazılan düstur:\n=IF(A1>=80,\"keçdi\",\"kəsildi\")",
+      "lang": "excel",
+      "options": [
+       "FALSE",
+       "keçdi",
+       "A1",
+       "kəsildi",
+       "TRUE"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: kəsildi"
+     },
+     {
+      "id": "excel-b-q3-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A     | B\n1  | Excel | 2025\n\nBoş xanaya yazılan düstur:\n=A1&\"-\"&B1",
+      "lang": "excel",
+      "options": [
+       "Excel2025",
+       "2025-Excel",
+       "Excel-2024",
+       "Excel-2025",
+       "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: Excel-2025"
+     },
+     {
+      "id": "excel-b-q3-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi «149» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A\n1  | 37\n2  | 22\n3  | 41\n4  | 25\n5  | 24\n\nBoş xanaya yazılan düstur:\n=___(A1:A5)",
+      "lang": "excel",
+      "options": [
+       "MAX",
+       "SUM",
+       "COUNT",
+       "MIN",
+       "AVERAGE"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: SUM"
+     },
+     {
+      "id": "excel-b-q3-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "C2 xanasında =A1+B1 düsturu var. Bu xana E3 xanasına kopyalanarsa, E3-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=C2+D2",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =C2+D2"
+     },
+     {
+      "id": "excel-b-q3-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 25.715\n\nBoş xanaya yazılan düstur:\n=ROUND(A1,2)",
+      "lang": "excel",
+      "answer": "25.72",
+      "explanation": "ROUND riyazi qaydaya görə yuvarlaqlaşdırır; ROUNDUP həmişə yuxarı, ROUNDDOWN həmişə aşağı. Düzgün cavab: 25.72"
+     },
+     {
+      "id": "excel-b-q3-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 4\n2  | 8\n3  | 6\n\nBoş xanaya yazılan düstur:\n=A1-A2/A2+A3",
+      "lang": "excel",
+      "options": [
+       "52",
+       "18",
+       "72",
+       "9",
+       "38"
+      ],
+      "correctIndex": 3,
+      "explanation": "Əvvəlcə ^, sonra * və /, sonra + və − hesablanır. Düzgün cavab: 9"
+     },
+     {
+      "id": "excel-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 80\n\nBoş xanaya yazılan düstur:\n=IF(A1>=87,\"keçdi\",\"kəsildi\")",
+      "lang": "excel",
+      "options": [
+       "keçdi",
+       "FALSE",
+       "kəsildi",
+       "A1",
+       "TRUE"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: kəsildi"
+     },
+     {
+      "id": "excel-b-q3-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 8\n2  | mətn\n3  | 3\n4  | x\n5  | 7\n6  | 4\n\nBoş xanaya yazılan düstur:\n=COUNTA(A1:A6)",
+      "lang": "excel",
+      "options": [
+       "5",
+       "6",
+       "0",
+       "7",
+       "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "COUNT yalnız ədədləri, COUNTA isə boş olmayan bütün xanaları sayır. Düzgün cavab: 6"
+     },
+     {
+      "id": "excel-b-q3-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 1\n2  | mətn\n3  | 9\n5  | 3\n6  | ok\n\nBoş xanaya yazılan düstur:\n=COUNT(A1:A6)",
+      "lang": "excel",
+      "answer": "3",
+      "explanation": "COUNT yalnız ədədləri, COUNTA isə boş olmayan bütün xanaları sayır. Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-b-q3-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 1\n2  | 3\n3  | 40\n4  | 26\n5  | 25\n\nBoş xanaya yazılan düstur:\n=SUM(A1:A3)",
+      "lang": "excel",
+      "answer": "44",
+      "explanation": "Düzgün cavab: 44"
+     },
+     {
+      "id": "excel-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi «6» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A\n1  | 22\n2  | 42\n3  | 43\n4  | 32\n5  | 6\n\nBoş xanaya yazılan düstur:\n=___(A1:A5)",
+      "lang": "excel",
+      "options": [
+       "MIN",
+       "SUM",
+       "MAX",
+       "AVERAGE",
+       "COUNT"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: MIN"
+     },
+     {
+      "id": "excel-b-q3-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 49.582\n\nBoş xanaya yazılan düstur:\n=ROUND(A1,1)",
+      "lang": "excel",
+      "options": [
+       "49.6",
+       "50.6",
+       "49.58",
+       "49.5",
+       "49"
+      ],
+      "correctIndex": 0,
+      "explanation": "ROUND riyazi qaydaya görə yuvarlaqlaşdırır; ROUNDUP həmişə yuxarı, ROUNDDOWN həmişə aşağı. Düzgün cavab: 49.6"
+     },
+     {
+      "id": "excel-b-q3-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 10\n2  | 3\n3  | 18\n4  | 6\n5  | 16\n\nBoş xanaya yazılan düstur:\n=SUM(A1:A2)",
+      "lang": "excel",
+      "options": [
+       "10",
+       "53",
+       "6.5",
+       "13",
+       "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "excel-b-q3-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A     | B\n1  | Excel | 2025\n\nBoş xanaya yazılan düstur:\n=UPPER(A1)",
+      "lang": "excel",
+      "answer": "EXCEL",
+      "explanation": "Düzgün cavab: EXCEL"
+     },
+     {
+      "id": "excel-b-q3-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 45\n2  | 26\n3  | 25\n4  | 21\n5  | 15\n\nBoş xanaya yazılan düstur:\n=MIN(A1:A5)",
+      "lang": "excel",
+      "options": [
+       "45",
+       "132",
+       "26.4",
+       "15",
+       "21"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "excel-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "C2 xanasında =SUM(A1:A3) düsturu var. Bu xana C5 xanasına kopyalanarsa, C5-dəki düstur necə olacaq?",
+      "options": [
+       "=SUM(B4:B6)",
+       "=SUM(A1:A3)",
+       "=SUM(A4:A6)",
+       "=SUM(A5:A7)",
+       "=SUM(D1:D3)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =SUM(A4:A6)"
+     },
+     {
+      "id": "excel-b-q3-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Excel-də düstur hansı simvolla başlayır?",
+      "options": [
+       "=",
+       "#",
+       "+",
+       "@",
+       "$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: ="
+     },
+     {
+      "id": "excel-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "C3 xanasında =SUM(A1:A3) düsturu var. Bu xana E6 xanasına kopyalanarsa, E6-dəki düstur necə olacaq?",
+      "options": [
+       "=SUM(D3:D5)",
+       "=SUM(C5:C7)",
+       "=SUM(A1:A3)",
+       "=SUM(C4:C6)",
+       "=SUM(D4:D6)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =SUM(C4:C6)"
+     }
+    ],
+    [
+     {
+      "id": "excel-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 40\n2  | 34\n3  | 20\n4  | 46\n5  | 31\n\nBoş xanaya yazılan düstur:\n=AVERAGE(A1:A2)",
+      "lang": "excel",
+      "options": [
+       "40",
+       "37",
+       "34.2",
+       "74",
+       "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 37"
+     },
+     {
+      "id": "excel-b-q4-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A       | B\n1  | Hesabat | Ali\n\nBoş xanaya yazılan düstur:\n=UPPER(A1)",
+      "lang": "excel",
+      "answer": "HESABAT",
+      "explanation": "Düzgün cavab: HESABAT"
+     },
+     {
+      "id": "excel-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 3\n2  | 5\n3  | 6\n\nBoş xanaya yazılan düstur:\n=A1-A2/A2+A3",
+      "lang": "excel",
+      "options": [
+       "48",
+       "33",
+       "14",
+       "21",
+       "8"
+      ],
+      "correctIndex": 4,
+      "explanation": "Əvvəlcə ^, sonra * və /, sonra + və − hesablanır. Düzgün cavab: 8"
+     },
+     {
+      "id": "excel-b-q4-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 33\n2  | 38\n3  | 17\n4  | 49\n5  | 26\n\nBoş xanaya yazılan düstur:\n=MIN(A1:A3)",
+      "lang": "excel",
+      "answer": "17",
+      "explanation": "Düzgün cavab: 17"
+     },
+     {
+      "id": "excel-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 45\n\nBoş xanaya yazılan düstur:\n=IF(A1>=86,\"keçdi\",\"kəsildi\")",
+      "lang": "excel",
+      "options": [
+       "TRUE",
+       "A1",
+       "kəsildi",
+       "keçdi",
+       "FALSE"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: kəsildi"
+     },
+     {
+      "id": "excel-b-q4-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 51\n\nBoş xanaya yazılan düstur:\n=IF(A1>=78,\"keçdi\",\"kəsildi\")",
+      "lang": "excel",
+      "options": [
+       "A1",
+       "keçdi",
+       "FALSE",
+       "TRUE",
+       "kəsildi"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: kəsildi"
+     },
+     {
+      "id": "excel-b-q4-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "C3 xanasında =A1*2 düsturu var. Bu xana E6 xanasına kopyalanarsa, E6-dəki düstur necə olacaq?",
+      "options": [
+       "=A1*2",
+       "=C5*2",
+       "=D4*2",
+       "=D3*2",
+       "=C4*2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =C4*2"
+     },
+     {
+      "id": "excel-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi «47» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A\n1  | 45\n2  | 42\n3  | 41\n4  | 47\n5  | 4\n\nBoş xanaya yazılan düstur:\n=___(A1:A5)",
+      "lang": "excel",
+      "options": [
+       "MAX",
+       "MIN",
+       "SUM",
+       "AVERAGE",
+       "COUNT"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: MAX"
+     },
+     {
+      "id": "excel-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 88.782\n\nBoş xanaya yazılan düstur:\n=ROUND(A1,2)",
+      "lang": "excel",
+      "options": [
+       "88",
+       "89",
+       "88.78",
+       "89.78",
+       "88.79"
+      ],
+      "correctIndex": 2,
+      "explanation": "ROUND riyazi qaydaya görə yuvarlaqlaşdırır; ROUNDUP həmişə yuxarı, ROUNDDOWN həmişə aşağı. Düzgün cavab: 88.78"
+     },
+     {
+      "id": "excel-b-q4-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 8\n2  | 4\n3  | 6\n5  | 9\n6  | ok\n\nBoş xanaya yazılan düstur:\n=COUNT(A1:A6)",
+      "lang": "excel",
+      "answer": "4",
+      "explanation": "COUNT yalnız ədədləri, COUNTA isə boş olmayan bütün xanaları sayır. Düzgün cavab: 4"
+     },
+     {
+      "id": "excel-b-q4-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi «5» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A\n1  | 23\n2  | 34\n3  | 19\n4  | 38\n5  | 8\n\nBoş xanaya yazılan düstur:\n=___(A1:A5)",
+      "lang": "excel",
+      "options": [
+       "SUM",
+       "AVERAGE",
+       "COUNT",
+       "MIN",
+       "MAX"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: COUNT"
+     },
+     {
+      "id": "excel-b-q4-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Mütləq istinad necə yazılır?",
+      "options": [
+       "A$1$",
+       "&A&1",
+       "#A#1",
+       "$A$1",
+       "A1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: $A$1"
+     },
+     {
+      "id": "excel-b-q4-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 8\n2  | 2\n3  | 4\n\nBoş xanaya yazılan düstur:\n=A1^2-A2",
+      "lang": "excel",
+      "answer": "62",
+      "explanation": "Əvvəlcə ^, sonra * və /, sonra + və − hesablanır. Düzgün cavab: 62"
+     },
+     {
+      "id": "excel-b-q4-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A     | B\n1  | Satış | Ali\n\nBoş xanaya yazılan düstur:\n=LEN(A1)+LEN(B1)",
+      "lang": "excel",
+      "options": [
+       "Ali-Satış",
+       "8",
+       "9",
+       "SatışAli",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "excel-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 3\n2  | 2\n3  | 9\n4  | 8\n5  | 4\n6  | ok\n\nBoş xanaya yazılan düstur:\n=COUNTA(A1:A6)",
+      "lang": "excel",
+      "options": [
+       "7",
+       "5",
+       "0",
+       "6",
+       "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "COUNT yalnız ədədləri, COUNTA isə boş olmayan bütün xanaları sayır. Düzgün cavab: 6"
+     },
+     {
+      "id": "excel-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 9\n2  | mətn\n3  | 3\n5  | x\n6  | ok\n\nBoş xanaya yazılan düstur:\n=COUNTA(A1:A6)",
+      "lang": "excel",
+      "options": [
+       "4",
+       "5",
+       "1",
+       "2",
+       "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "COUNT yalnız ədədləri, COUNTA isə boş olmayan bütün xanaları sayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "excel-b-q4-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A       | B\n1  | Hesabat | 2025\n\nBoş xanaya yazılan düstur:\n=A1&\"-\"&B1",
+      "lang": "excel",
+      "options": [
+       "Hesabat-2024",
+       "7",
+       "Hesabat2025",
+       "2025-Hesabat",
+       "Hesabat-2025"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: Hesabat-2025"
+     },
+     {
+      "id": "excel-b-q4-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 5\n2  | 2\n3  | 39\n4  | 28\n5  | 13\n\nBoş xanaya yazılan düstur:\n=MIN(A1:A4)",
+      "lang": "excel",
+      "options": [
+       "3",
+       "2",
+       "74",
+       "39",
+       "18.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "excel-b-q4-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "D4 xanasında =A1*2 düsturu var. Bu xana E6 xanasına kopyalanarsa, E6-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=B3*2",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =B3*2"
+     },
+     {
+      "id": "excel-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "A1-dən A10-a qədər xanaların cəmini hesablayan düstur hansıdır?",
+      "options": [
+       "=SUM(A1:A10)",
+       "=SUM(A1;A10)",
+       "=SUM(A1-A10)",
+       "=TOTAL(A1:A10)",
+       "=ADD(A1:A10)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: =SUM(A1:A10)"
+     }
+    ],
+    [
+     {
+      "id": "excel-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 72.868\n\nBoş xanaya yazılan düstur:\n=ROUND(A1,0)",
+      "lang": "excel",
+      "options": [
+       "73",
+       "74",
+       "72",
+       "72.9",
+       "75"
+      ],
+      "correctIndex": 0,
+      "explanation": "ROUND riyazi qaydaya görə yuvarlaqlaşdırır; ROUNDUP həmişə yuxarı, ROUNDDOWN həmişə aşağı. Düzgün cavab: 73"
+     },
+     {
+      "id": "excel-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 12\n2  | 30\n3  | 37\n4  | 13\n5  | 26\n\nBoş xanaya yazılan düstur:\n=MIN(A1:A5)",
+      "lang": "excel",
+      "options": [
+       "23.6",
+       "12",
+       "37",
+       "13",
+       "118"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "excel-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Sətirlər Excel-də necə işarələnir?",
+      "options": [
+       "rəqəmlərlə (1, 2, 3, ...)",
+       "rənglərlə",
+       "rum rəqəmləri ilə",
+       "işarələnmir",
+       "hərflərlə (A, B, C, ...)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: rəqəmlərlə (1, 2, 3, ...)"
+     },
+     {
+      "id": "excel-b-q5-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 6\n2  | mətn\n3  | 7\n5  | 7\n6  | 8\n\nBoş xanaya yazılan düstur:\n=COUNTA(A1:A6)",
+      "lang": "excel",
+      "answer": "5",
+      "explanation": "COUNT yalnız ədədləri, COUNTA isə boş olmayan bütün xanaları sayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "excel-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A     | B\n1  | Excel | 2025\n\nBoş xanaya yazılan düstur:\n=LEN(A1)+LEN(B1)",
+      "lang": "excel",
+      "options": [
+       "9",
+       "2025-Excel",
+       "10",
+       "Excel2025",
+       "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "excel-b-q5-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "D4 xanasında =A1+B1 düsturu var. Bu xana D7 xanasına kopyalanarsa, D7-dəki düstur necə olacaq?",
+      "options": [
+       "=A1+B1",
+       "=D1+E1",
+       "=A5+B5",
+       "=B4+C4",
+       "=A4+B4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =A4+B4"
+     },
+     {
+      "id": "excel-b-q5-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 7\n2  | x\n3  | 3\n4  | 6\n5  | 5\n6  | ok\n\nBoş xanaya yazılan düstur:\n=COUNT(A1:A6)",
+      "lang": "excel",
+      "options": [
+       "3",
+       "4",
+       "6",
+       "0",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "COUNT yalnız ədədləri, COUNTA isə boş olmayan bütün xanaları sayır. Düzgün cavab: 4"
+     },
+     {
+      "id": "excel-b-q5-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "D4 xanasında =A1+B1 düsturu var. Bu xana F6 xanasına kopyalanarsa, F6-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=C3+D3",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =C3+D3"
+     },
+     {
+      "id": "excel-b-q5-09",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 1.197\n\nBoş xanaya yazılan düstur:\n=ROUND(A1,1)",
+      "lang": "excel",
+      "answer": "1.2",
+      "explanation": "ROUND riyazi qaydaya görə yuvarlaqlaşdırır; ROUNDUP həmişə yuxarı, ROUNDDOWN həmişə aşağı. Düzgün cavab: 1.2"
+     },
+     {
+      "id": "excel-b-q5-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "E5 xanasında =A1+B1 düsturu var. Bu xana F8 xanasına kopyalanarsa, F8-dəki düstur necə olacaq?",
+      "options": [
+       "=A1+B1",
+       "=C4+D4",
+       "=B5+C5",
+       "=D2+E2",
+       "=B4+C4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =B4+C4"
+     },
+     {
+      "id": "excel-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 59\n\nBoş xanaya yazılan düstur:\n=IF(A1>=60,\"keçdi\",\"kəsildi\")",
+      "lang": "excel",
+      "options": [
+       "TRUE",
+       "kəsildi",
+       "keçdi",
+       "A1",
+       "FALSE"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: kəsildi"
+     },
+     {
+      "id": "excel-b-q5-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi «10» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A\n1  | 34\n2  | 10\n3  | 27\n4  | 21\n5  | 16\n\nBoş xanaya yazılan düstur:\n=___(A1:A5)",
+      "lang": "excel",
+      "options": [
+       "MIN",
+       "COUNT",
+       "AVERAGE",
+       "MAX",
+       "SUM"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: MIN"
+     },
+     {
+      "id": "excel-b-q5-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 35\n2  | 9\n3  | 27\n4  | 43\n5  | 2\n\nBoş xanaya yazılan düstur:\n=MIN(A1:A2)",
+      "lang": "excel",
+      "options": [
+       "9",
+       "35",
+       "22",
+       "44",
+       "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "excel-b-q5-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 17\n2  | 46\n3  | 26\n4  | 34\n5  | 36\n\nBoş xanaya yazılan düstur:\n=SUM(A1:A2)",
+      "lang": "excel",
+      "answer": "63",
+      "explanation": "Düzgün cavab: 63"
+     },
+     {
+      "id": "excel-b-q5-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 8\n2  | 9\n3  | 9\n\nBoş xanaya yazılan düstur:\n=A1-A2/A2+A3",
+      "lang": "excel",
+      "answer": "16",
+      "explanation": "Əvvəlcə ^, sonra * və /, sonra + və − hesablanır. Düzgün cavab: 16"
+     },
+     {
+      "id": "excel-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Xananın ünvanı B3 nəyi göstərir?",
+      "options": [
+       "B vərəqi, 3-cü xana",
+       "2-ci sütun, 2-ci sətir",
+       "B sütunu, 3-cü sətir",
+       "B diapazonu",
+       "3-cü sütun, B sətri"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: B sütunu, 3-cü sətir"
+     },
+     {
+      "id": "excel-b-q5-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 5\n2  | mətn\n3  | 1\n5  | x\n6  | ok\n\nBoş xanaya yazılan düstur:\n=COUNT(A1:A6)",
+      "lang": "excel",
+      "options": [
+       "5",
+       "3",
+       "1",
+       "4",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "COUNT yalnız ədədləri, COUNTA isə boş olmayan bütün xanaları sayır. Düzgün cavab: 2"
+     },
+     {
+      "id": "excel-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 1\n2  | 2\n3  | 7\n\nBoş xanaya yazılan düstur:\n=A1^2-A2",
+      "lang": "excel",
+      "options": [
+       "21",
+       "9",
+       "-1",
+       "10",
+       "15"
+      ],
+      "correctIndex": 2,
+      "explanation": "Əvvəlcə ^, sonra * və /, sonra + və − hesablanır. Düzgün cavab: -1"
+     },
+     {
+      "id": "excel-b-q5-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 77\n\nBoş xanaya yazılan düstur:\n=IF(A1>=56,\"keçdi\",\"kəsildi\")",
+      "lang": "excel",
+      "options": [
+       "FALSE",
+       "A1",
+       "TRUE",
+       "kəsildi",
+       "keçdi"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: keçdi"
+     },
+     {
+      "id": "excel-b-q5-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 5\n2  | 3\n3  | 1\n\nBoş xanaya yazılan düstur:\n=A1-A2/A2+A3",
+      "lang": "excel",
+      "options": [
+       "9",
+       "6",
+       "16",
+       "5",
+       "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "Əvvəlcə ^, sonra * və /, sonra + və − hesablanır. Düzgün cavab: 5"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "excel-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Filtr (Filter) nə edir?",
+      "options": [
+       "düsturları hesablayır",
+       "məlumatı başqa vərəqə köçürür",
+       "sütunları birləşdirir",
+       "şərtə uyğun olmayan sətirləri müvəqqəti gizlədir",
+       "sətirləri silir"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: şərtə uyğun olmayan sətirləri müvəqqəti gizlədir"
+     },
+     {
+      "id": "excel-i-q1-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A | B\n1  | 7 | 90\n\nBoş xanaya yazılan düstur:\n=IF(AND(A1>50,B1>50),\"hər ikisi\",\"yox\")",
+      "lang": "excel",
+      "options": [
+       "yox",
+       "biri",
+       "TRUE",
+       "heç biri",
+       "hər ikisi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: yox"
+     },
+     {
+      "id": "excel-i-q1-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A  | B\n1  | 26 | 22\n\nBoş xanaya yazılan düstur:\n=IF(OR(A1>80,B1>80),\"biri\",\"heç biri\")",
+      "lang": "excel",
+      "options": [
+       "biri",
+       "yox",
+       "TRUE",
+       "hər ikisi",
+       "heç biri"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: heç biri"
+     },
+     {
+      "id": "excel-i-q1-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A | B\n1  | 6 | 20\n\nBoş xanaya yazılan düstur:\n=IF(AND(A1>50,B1>50),\"hər ikisi\",\"yox\")",
+      "lang": "excel",
+      "options": [
+       "heç biri",
+       "hər ikisi",
+       "TRUE",
+       "yox",
+       "biri"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: yox"
+     },
+     {
+      "id": "excel-i-q1-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 49\n\nBoş xanaya yazılan düstur:\n=IF(A1>=90,\"A\",IF(A1>=75,\"B\",IF(A1>=60,\"C\",\"F\")))",
+      "lang": "excel",
+      "answer": "F",
+      "explanation": "Düzgün cavab: F"
+     },
+     {
+      "id": "excel-i-q1-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A     | B   | C\n1  | Ad    | Bal | Şöbə\n2  | Ali   | 86  | HR\n3  | Sevda | 67  | IT\n4  | Nigar | 63  | Satış\n5  | Leyla | 54  | IT\n6  | Aysel | 96  | IT\n7  | Murad | 86  | HR\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(\"Leyla\",A2:C7,3,FALSE)",
+      "lang": "excel",
+      "answer": "IT",
+      "explanation": "VLOOKUP birinci sütunda axtarır və tapdığı sətirdən göstərilən nömrəli sütunun dəyərini qaytarır. Düzgün cavab: IT"
+     },
+     {
+      "id": "excel-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A  | B\n1  | 46 | 7\n\nBoş xanaya yazılan düstur:\n=IF(OR(A1>80,B1>80),\"biri\",\"heç biri\")",
+      "lang": "excel",
+      "options": [
+       "TRUE",
+       "hər ikisi",
+       "heç biri",
+       "yox",
+       "biri"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: heç biri"
+     },
+     {
+      "id": "excel-i-q1-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Ali    | 53  | HR\n3  | Murad  | 48  | Satış\n4  | Kamran | 46  | HR\n5  | Aysel  | 96  | HR\n6  | Leyla  | 70  | HR\n7  | Sevda  | 87  | IT\n\nBoş xanaya yazılan düstur:\n=COUNTIF(B2:B7,\">=74\")",
+      "lang": "excel",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "excel-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Şərti formatlaşdırma (Conditional Formatting) nə edir?",
+      "options": [
+       "şərtə uyğun xanaların görünüşünü avtomatik dəyişir",
+       "məlumatı çeşidləyir",
+       "faylı qoruyur",
+       "qrafik yaradır",
+       "düsturları silir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: şərtə uyğun xanaların görünüşünü avtomatik dəyişir"
+     },
+     {
+      "id": "excel-i-q1-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 112\n2  | 6\n\nBoş xanaya yazılan düstur:\n=MOD(A1,A2)",
+      "lang": "excel",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "excel-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A  | B\n1  | 50 | 10\n\nBoş xanaya yazılan düstur:\n=IF(AND(A1>50,B1>50),\"hər ikisi\",\"yox\")",
+      "lang": "excel",
+      "options": [
+       "biri",
+       "hər ikisi",
+       "TRUE",
+       "heç biri",
+       "yox"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: yox"
+     },
+     {
+      "id": "excel-i-q1-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | AZ-1990-Bakı\n\nBoş xanaya yazılan düstur:\n=LEFT(A1,2)",
+      "lang": "excel",
+      "answer": "AZ",
+      "explanation": "MID(mətn, başlanğıc, say) — 1-dən sayılan mövqedən başlayaraq «say» qədər simvol. Düzgün cavab: AZ"
+     },
+     {
+      "id": "excel-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "VLOOKUP-un son arqumenti FALSE olduqda nə baş verir?",
+      "options": [
+       "dəqiq uyğunluq axtarılır",
+       "təxmini uyğunluq axtarılır",
+       "nəticə tərsinə çevrilir",
+       "axtarış sağdan sola aparılır",
+       "xəta qaytarılır"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: dəqiq uyğunluq axtarılır"
+     },
+     {
+      "id": "excel-i-q1-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A  | B\n1  | 24 | 10\n\nBoş xanaya yazılan düstur:\n=IF(AND(A1>50,B1>50),\"hər ikisi\",\"yox\")",
+      "lang": "excel",
+      "options": [
+       "hər ikisi",
+       "yox",
+       "TRUE",
+       "biri",
+       "heç biri"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: yox"
+     },
+     {
+      "id": "excel-i-q1-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A  | B\n1  | 10 | 32\n\nBoş xanaya yazılan düstur:\n=IF(AND(A1>50,B1>50),\"hər ikisi\",\"yox\")",
+      "lang": "excel",
+      "options": [
+       "TRUE",
+       "heç biri",
+       "yox",
+       "biri",
+       "hər ikisi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: yox"
+     },
+     {
+      "id": "excel-i-q1-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "A$1 istinadında nə sabitdir?",
+      "options": [
+       "heç biri",
+       "sütun (A)",
+       "sətir (1)",
+       "həm sütun, həm sətir",
+       "vərəq"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: sətir (1)"
+     },
+     {
+      "id": "excel-i-q1-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Pivot cədvəl (PivotTable) nə üçün istifadə olunur?",
+      "options": [
+       "böyük məlumatı qruplaşdırıb ümumiləşdirmək üçün",
+       "makro yazmaq üçün",
+       "şəkil əlavə etmək üçün",
+       "faylı şifrələmək üçün",
+       "xanaları birləşdirmək üçün"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: böyük məlumatı qruplaşdırıb ümumiləşdirmək üçün"
+     },
+     {
+      "id": "excel-i-q1-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Məlumatın doğruluğunu (Data Validation) nə təmin edir?",
+      "options": [
+       "xananın rəngini",
+       "xanaya yalnız müəyyən şərtə uyğun dəyər daxil edilməsini",
+       "qrafikin növünü",
+       "faylın şifrəsini",
+       "düsturun sürətini"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: xanaya yalnız müəyyən şərtə uyğun dəyər daxil edilməsini"
+     },
+     {
+      "id": "excel-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A  | B\n1  | 31 | 20\n\nBoş xanaya yazılan düstur:\n=IF(OR(A1>80,B1>80),\"biri\",\"heç biri\")",
+      "lang": "excel",
+      "options": [
+       "heç biri",
+       "biri",
+       "yox",
+       "TRUE",
+       "hər ikisi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: heç biri"
+     },
+     {
+      "id": "excel-i-q1-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "VLOOKUP dəyəri tapmayanda hansı xətanı qaytarır?",
+      "options": [
+       "#DIV/0!",
+       "#NUM!",
+       "#N/A",
+       "#VALUE!",
+       "#REF!"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: #N/A"
+     }
+    ],
+    [
+     {
+      "id": "excel-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A     | B   | C\n1  | Ad    | Bal | Şöbə\n2  | Elvin | 52  | IT\n3  | Nigar | 78  | HR\n4  | Murad | 93  | HR\n5  | Sevda | 60  | IT\n6  | Leyla | 74  | HR\n7  | Aysel | 99  | IT\n\nBoş xanaya yazılan düstur:\n=COUNTIF(C2:C7,\"HR\")",
+      "lang": "excel",
+      "options": [
+       "3",
+       "211",
+       "5",
+       "2",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-i-q2-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | Satış_2024_Q3\n\nBoş xanaya yazılan düstur:\n=MID(A1,3,3)",
+      "lang": "excel",
+      "answer": "tış",
+      "explanation": "MID(mətn, başlanğıc, say) — 1-dən sayılan mövqedən başlayaraq «say» qədər simvol. Düzgün cavab: tış"
+     },
+     {
+      "id": "excel-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Elvin  | 88  | Satış\n3  | Aysel  | 95  | HR\n4  | Kamran | 76  | IT\n5  | Leyla  | 82  | Satış\n6  | Murad  | 79  | IT\n7  | Sevda  | 88  | IT\n\nBoş xanaya yazılan düstur:\n=SUMIF(C2:C7,\"HR\",B2:B7)",
+      "lang": "excel",
+      "options": [
+       "413",
+       "0",
+       "96",
+       "95",
+       "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 95"
+     },
+     {
+      "id": "excel-i-q2-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Aysel  | 69  | HR\n3  | Sevda  | 66  | IT\n4  | Nigar  | 74  | Satış\n5  | Kamran | 56  | HR\n6  | Ali    | 83  | HR\n7  | Leyla  | 80  | Satış\n\nBoş xanaya yazılan düstur:\n=COUNTIF(B2:B7,\">=58\")",
+      "lang": "excel",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "excel-i-q2-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Elvin  | 46  | IT\n3  | Murad  | 93  | Satış\n4  | Ali    | 48  | Satış\n5  | Aysel  | 93  | HR\n6  | Nigar  | 43  | HR\n7  | Kamran | 95  | HR\n\nBoş xanaya yazılan düstur:\n=COUNTIF(C2:C7,\"Satış\")",
+      "lang": "excel",
+      "options": [
+       "4",
+       "1",
+       "277",
+       "3",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "excel-i-q2-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 64\n\nBoş xanaya yazılan düstur:\n=IF(A1>=90,\"A\",IF(A1>=75,\"B\",IF(A1>=60,\"C\",\"F\")))",
+      "lang": "excel",
+      "answer": "C",
+      "explanation": "Düzgün cavab: C"
+     },
+     {
+      "id": "excel-i-q2-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A     | B   | C\n1  | Ad    | Bal | Şöbə\n2  | Murad | 66  | IT\n3  | Nigar | 77  | HR\n4  | Aysel | 71  | Satış\n5  | Leyla | 99  | HR\n6  | Ali   | 53  | IT\n7  | Elvin | 51  | IT\n\nBoş xanaya yazılan düstur:\n=COUNTIF(C2:C7,\"HR\")",
+      "lang": "excel",
+      "options": [
+       "1",
+       "2",
+       "241",
+       "5",
+       "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "excel-i-q2-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Murad  | 98  | IT\n3  | Ali    | 45  | HR\n4  | Elvin  | 76  | HR\n5  | Leyla  | 94  | Satış\n6  | Kamran | 81  | Satış\n7  | Aysel  | 63  | HR\n\nBoş xanaya yazılan düstur:\n=SUMIF(C2:C7,\"Satış\",B2:B7)",
+      "lang": "excel",
+      "options": [
+       "176",
+       "2",
+       "4",
+       "282",
+       "175"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 175"
+     },
+     {
+      "id": "excel-i-q2-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 168\n2  | 12\n\nBoş xanaya yazılan düstur:\n=INT(A1/A2)",
+      "lang": "excel",
+      "options": [
+       "0",
+       "16",
+       "14",
+       "15",
+       "13"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 14"
+     },
+     {
+      "id": "excel-i-q2-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A     | B   | C\n1  | Ad    | Bal | Şöbə\n2  | Murad | 100 | Satış\n3  | Leyla | 79  | Satış\n4  | Ali   | 80  | HR\n5  | Elvin | 78  | IT\n6  | Sevda | 62  | Satış\n7  | Nigar | 56  | Satış\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(\"Leyla\",A2:C7,3,FALSE)",
+      "lang": "excel",
+      "answer": "Satış",
+      "explanation": "VLOOKUP birinci sütunda axtarır və tapdığı sətirdən göstərilən nömrəli sütunun dəyərini qaytarır. Düzgün cavab: Satış"
+     },
+     {
+      "id": "excel-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Aysel  | 91  | IT\n3  | Murad  | 42  | IT\n4  | Ali    | 85  | Satış\n5  | Nigar  | 40  | HR\n6  | Kamran | 98  | Satış\n7  | Leyla  | 48  | HR\n\nBoş xanaya yazılan düstur:\n=SUMIF(C2:C7,\"IT\",B2:B7)",
+      "lang": "excel",
+      "options": [
+       "4",
+       "134",
+       "3",
+       "133",
+       "271"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 133"
+     },
+     {
+      "id": "excel-i-q2-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "E5 xanasında =$A1+B$1 düsturu var. Bu xana G5 xanasına kopyalanarsa, G5-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=$A1+D$1",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =$A1+D$1"
+     },
+     {
+      "id": "excel-i-q2-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Kamran | 92  | IT\n3  | Aysel  | 40  | HR\n4  | Sevda  | 56  | HR\n5  | Murad  | 84  | HR\n6  | Elvin  | 79  | IT\n7  | Nigar  | 63  | Satış\n\nBoş xanaya yazılan düstur:\n=COUNTIF(B2:B7,\">=66\")",
+      "lang": "excel",
+      "options": [
+       "4",
+       "5",
+       "243",
+       "2",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 171\n2  | 3\n\nBoş xanaya yazılan düstur:\n=INT(A1/A2)",
+      "lang": "excel",
+      "options": [
+       "58",
+       "57",
+       "0",
+       "56",
+       "59"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 57"
+     },
+     {
+      "id": "excel-i-q2-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A     | B   | C\n1  | Ad    | Bal | Şöbə\n2  | Sevda | 90  | IT\n3  | Ali   | 82  | HR\n4  | Nigar | 67  | Satış\n5  | Elvin | 75  | IT\n6  | Leyla | 96  | HR\n7  | Aysel | 51  | IT\n\nBoş xanaya yazılan düstur:\n=SUMIF(C2:C7,\"Satış\",B2:B7)",
+      "lang": "excel",
+      "options": [
+       "2",
+       "4",
+       "394",
+       "67",
+       "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 67"
+     },
+     {
+      "id": "excel-i-q2-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 23\n2  | 7\n\nBoş xanaya yazılan düstur:\n=INT(A1/A2)",
+      "lang": "excel",
+      "options": [
+       "2",
+       "1",
+       "4",
+       "3",
+       "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 129\n2  | 7\n\nBoş xanaya yazılan düstur:\n=MOD(A1,A2)",
+      "lang": "excel",
+      "options": [
+       "4",
+       "18",
+       "2",
+       "3",
+       "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-i-q2-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 66\n2  | 9\n\nBoş xanaya yazılan düstur:\n=INT(A1/A2)",
+      "lang": "excel",
+      "options": [
+       "8",
+       "9",
+       "3",
+       "7",
+       "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "excel-i-q2-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 26\n2  | 12\n\nBoş xanaya yazılan düstur:\n=MOD(A1,A2)",
+      "lang": "excel",
+      "options": [
+       "4",
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "excel-i-q2-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 194\n2  | 6\n\nBoş xanaya yazılan düstur:\n=INT(A1/A2)",
+      "lang": "excel",
+      "options": [
+       "32",
+       "2",
+       "34",
+       "31",
+       "33"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 32"
+     }
+    ],
+    [
+     {
+      "id": "excel-i-q3-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Nigar  | 47  | Satış\n3  | Aysel  | 91  | Satış\n4  | Ali    | 92  | Satış\n5  | Kamran | 62  | IT\n6  | Murad  | 70  | HR\n7  | Leyla  | 58  | HR\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(\"Nigar\",A2:C7,3,FALSE)",
+      "lang": "excel",
+      "answer": "Satış",
+      "explanation": "VLOOKUP birinci sütunda axtarır və tapdığı sətirdən göstərilən nömrəli sütunun dəyərini qaytarır. Düzgün cavab: Satış"
+     },
+     {
+      "id": "excel-i-q3-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "C2 xanasında =A1*$B$1 düsturu var. Bu xana C3 xanasına kopyalanarsa, C3-dəki düstur necə olacaq?",
+      "options": [
+       "=A2*B2",
+       "=A1*$B$1",
+       "=A2*$B$1",
+       "=B1*$B$1",
+       "=A3*$B$1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =A2*$B$1"
+     },
+     {
+      "id": "excel-i-q3-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Nigar  | 96  | Satış\n3  | Murad  | 47  | Satış\n4  | Ali    | 54  | HR\n5  | Kamran | 58  | HR\n6  | Elvin  | 90  | IT\n7  | Sevda  | 57  | IT\n\nBoş xanaya yazılan düstur:\n=COUNTIF(C2:C7,\"HR\")",
+      "lang": "excel",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "excel-i-q3-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 86\n\nBoş xanaya yazılan düstur:\n=IF(A1>=90,\"A\",IF(A1>=75,\"B\",IF(A1>=60,\"C\",\"F\")))",
+      "lang": "excel",
+      "options": [
+       "FALSE",
+       "A",
+       "B",
+       "C",
+       "F"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: B"
+     },
+     {
+      "id": "excel-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 36\n\nBoş xanaya yazılan düstur:\n=IF(A1>=90,\"A\",IF(A1>=75,\"B\",IF(A1>=60,\"C\",\"F\")))",
+      "lang": "excel",
+      "options": [
+       "FALSE",
+       "C",
+       "F",
+       "B",
+       "A"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: F"
+     },
+     {
+      "id": "excel-i-q3-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 135\n2  | 5\n\nBoş xanaya yazılan düstur:\n=MOD(A1,A2)",
+      "lang": "excel",
+      "answer": "0",
+      "explanation": "Düzgün cavab: 0"
+     },
+     {
+      "id": "excel-i-q3-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 52\n\nBoş xanaya yazılan düstur:\n=IF(A1>=90,\"A\",IF(A1>=75,\"B\",IF(A1>=60,\"C\",\"F\")))",
+      "lang": "excel",
+      "options": [
+       "F",
+       "C",
+       "A",
+       "FALSE",
+       "B"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: F"
+     },
+     {
+      "id": "excel-i-q3-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "E5 xanasında =$A1+B$1 düsturu var. Bu xana G5 xanasına kopyalanarsa, G5-dəki düstur necə olacaq?",
+      "options": [
+       "=$A1+B$1",
+       "=C1+D1",
+       "=$A2+D$1",
+       "=$A3+B$1",
+       "=$A1+D$1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =$A1+D$1"
+     },
+     {
+      "id": "excel-i-q3-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 72\n\nBoş xanaya yazılan düstur:\n=IF(A1>=90,\"A\",IF(A1>=75,\"B\",IF(A1>=60,\"C\",\"F\")))",
+      "lang": "excel",
+      "options": [
+       "C",
+       "F",
+       "FALSE",
+       "A",
+       "B"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: C"
+     },
+     {
+      "id": "excel-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "C2 xanasında =$A1+B$1 düsturu var. Bu xana E5 xanasına kopyalanarsa, E5-dəki düstur necə olacaq?",
+      "options": [
+       "=$A5+D$1",
+       "=$A1+B$1",
+       "=$A4+D$1",
+       "=C4+D4",
+       "=$A3+E$1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =$A4+D$1"
+     },
+     {
+      "id": "excel-i-q3-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "C2 xanasında =A1*$B$1 düsturu var. Bu xana D5 xanasına kopyalanarsa, D5-dəki düstur necə olacaq?",
+      "options": [
+       "=D2*$B$1",
+       "=A1*$B$1",
+       "=B5*$B$1",
+       "=B4*C4",
+       "=B4*$B$1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =B4*$B$1"
+     },
+     {
+      "id": "excel-i-q3-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "E5 xanasında =A1*$B$1 düsturu var. Bu xana F7 xanasına kopyalanarsa, F7-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=B3*$B$1",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =B3*$B$1"
+     },
+     {
+      "id": "excel-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "D4 xanasında =SUM($A$1:A3) düsturu var. Bu xana E4 xanasına kopyalanarsa, E4-dəki düstur necə olacaq?",
+      "options": [
+       "=SUM($A$1:A4)",
+       "=SUM($A$1:A3)",
+       "=SUM($A$1:B4)",
+       "=SUM(B1:B3)",
+       "=SUM($A$1:B3)"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =SUM($A$1:B3)"
+     },
+     {
+      "id": "excel-i-q3-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 57\n\nBoş xanaya yazılan düstur:\n=IF(A1>=90,\"A\",IF(A1>=75,\"B\",IF(A1>=60,\"C\",\"F\")))",
+      "lang": "excel",
+      "options": [
+       "C",
+       "A",
+       "F",
+       "B",
+       "FALSE"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: F"
+     },
+     {
+      "id": "excel-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 58\n\nBoş xanaya yazılan düstur:\n=IF(A1>=90,\"A\",IF(A1>=75,\"B\",IF(A1>=60,\"C\",\"F\")))",
+      "lang": "excel",
+      "options": [
+       "F",
+       "B",
+       "C",
+       "A",
+       "FALSE"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: F"
+     },
+     {
+      "id": "excel-i-q3-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 69\n\nBoş xanaya yazılan düstur:\n=IF(A1>=90,\"A\",IF(A1>=75,\"B\",IF(A1>=60,\"C\",\"F\")))",
+      "lang": "excel",
+      "options": [
+       "F",
+       "FALSE",
+       "B",
+       "A",
+       "C"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: C"
+     },
+     {
+      "id": "excel-i-q3-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | Ali.Məmmədov\n\nBoş xanaya yazılan düstur:\n=RIGHT(A1,3)",
+      "lang": "excel",
+      "answer": "dov",
+      "explanation": "MID(mətn, başlanğıc, say) — 1-dən sayılan mövqedən başlayaraq «say» qədər simvol. Düzgün cavab: dov"
+     },
+     {
+      "id": "excel-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "D4 xanasında =SUM($A$1:A3) düsturu var. Bu xana F4 xanasına kopyalanarsa, F4-dəki düstur necə olacaq?",
+      "options": [
+       "=SUM($A$1:A5)",
+       "=SUM($A$1:C4)",
+       "=SUM($A$1:A3)",
+       "=SUM(C1:C3)",
+       "=SUM($A$1:C3)"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =SUM($A$1:C3)"
+     },
+     {
+      "id": "excel-i-q3-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "C2 xanasında =SUM($A$1:A3) düsturu var. Bu xana D3 xanasına kopyalanarsa, D3-dəki düstur necə olacaq?",
+      "options": [
+       "=SUM($A$1:B4)",
+       "=SUM(B2:B4)",
+       "=SUM($A$1:B5)",
+       "=SUM($A$1:C4)",
+       "=SUM($A$1:A3)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =SUM($A$1:B4)"
+     },
+     {
+      "id": "excel-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "E5 xanasında =$A1+B$1 düsturu var. Bu xana F5 xanasına kopyalanarsa, F5-dəki düstur necə olacaq?",
+      "options": [
+       "=$A1+C$1",
+       "=B1+C1",
+       "=$A1+B$1",
+       "=$A2+C$1",
+       "=$A2+B$1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =$A1+C$1"
+     }
+    ],
+    [
+     {
+      "id": "excel-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi «378» olması üçün ___ yerinə hansı diapazon yazılmalıdır?",
+      "code": "   | A      | B\n1  | Ad     | Bal\n2  | Leyla  | 87\n3  | Ali    | 93\n4  | Elvin  | 77\n5  | Kamran | 47\n6  | Aysel  | 74\n7  | Sevda  | 43\n\nBoş xanaya yazılan düstur:\n=SUM(___)",
+      "lang": "excel",
+      "options": [
+       "B2:B5",
+       "B2:B7",
+       "B3:B6",
+       "A2:A6",
+       "B2:B6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: B2:B6"
+     },
+     {
+      "id": "excel-i-q4-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi «262» olması üçün ___ yerinə hansı diapazon yazılmalıdır?",
+      "code": "   | A     | B\n1  | Ad    | Bal\n2  | Aysel | 78\n3  | Ali   | 52\n4  | Sevda | 53\n5  | Nigar | 79\n6  | Murad | 71\n7  | Elvin | 44\n\nBoş xanaya yazılan düstur:\n=SUM(___)",
+      "lang": "excel",
+      "options": [
+       "A2:A5",
+       "B2:B4",
+       "B3:B5",
+       "B2:B5",
+       "B2:B7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: B2:B5"
+     },
+     {
+      "id": "excel-i-q4-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A     | B   | C\n1  | Ad    | Bal | Şöbə\n2  | Ali   | 90  | IT\n3  | Sevda | 99  | Satış\n4  | Aysel | 100 | IT\n5  | Leyla | 72  | HR\n6  | Elvin | 91  | HR\n7  | Nigar | 89  | HR\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(\"Aysel\",A2:C7,3,FALSE)",
+      "lang": "excel",
+      "answer": "IT",
+      "explanation": "VLOOKUP birinci sütunda axtarır və tapdığı sətirdən göstərilən nömrəli sütunun dəyərini qaytarır. Düzgün cavab: IT"
+     },
+     {
+      "id": "excel-i-q4-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | AZ-1990-Bakı\n\nBoş xanaya yazılan düstur:\n=MID(A1,3,3)",
+      "lang": "excel",
+      "options": [
+       "Bakı",
+       "AZ-1",
+       "199",
+       "-1",
+       "-19"
+      ],
+      "correctIndex": 4,
+      "explanation": "MID(mətn, başlanğıc, say) — 1-dən sayılan mövqedən başlayaraq «say» qədər simvol. Düzgün cavab: -19"
+     },
+     {
+      "id": "excel-i-q4-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi «338» olması üçün ___ yerinə hansı diapazon yazılmalıdır?",
+      "code": "   | A      | B\n1  | Ad     | Bal\n2  | Murad  | 94\n3  | Aysel  | 76\n4  | Kamran | 85\n5  | Leyla  | 83\n6  | Ali    | 89\n7  | Nigar  | 52\n\nBoş xanaya yazılan düstur:\n=SUM(___)",
+      "lang": "excel",
+      "options": [
+       "B2:B5",
+       "B2:B7",
+       "A2:A5",
+       "B2:B4",
+       "B3:B5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: B2:B5"
+     },
+     {
+      "id": "excel-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | AZ-1990-Bakı\n\nBoş xanaya yazılan düstur:\n=MID(A1,4,3)",
+      "lang": "excel",
+      "options": [
+       "990",
+       "-Bakı",
+       "AZ-19",
+       "19",
+       "199"
+      ],
+      "correctIndex": 4,
+      "explanation": "MID(mətn, başlanğıc, say) — 1-dən sayılan mövqedən başlayaraq «say» qədər simvol. Düzgün cavab: 199"
+     },
+     {
+      "id": "excel-i-q4-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Aysel  | 66  | IT\n3  | Elvin  | 46  | IT\n4  | Nigar  | 71  | IT\n5  | Leyla  | 51  | IT\n6  | Sevda  | 84  | Satış\n7  | Kamran | 90  | IT\n\nBoş xanaya yazılan düstur:\n=SUMIF(C2:C7,\"HR\",B2:B7)",
+      "lang": "excel",
+      "answer": "0",
+      "explanation": "Düzgün cavab: 0"
+     },
+     {
+      "id": "excel-i-q4-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi «153» olması üçün ___ yerinə hansı diapazon yazılmalıdır?",
+      "code": "   | A     | B\n1  | Ad    | Bal\n2  | Ali   | 99\n3  | Leyla | 54\n4  | Aysel | 73\n5  | Murad | 59\n6  | Elvin | 87\n7  | Nigar | 41\n\nBoş xanaya yazılan düstur:\n=SUM(___)",
+      "lang": "excel",
+      "options": [
+       "B2:B3",
+       "B3:B7",
+       "B3:B3",
+       "A2:A3",
+       "B2:B7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: B2:B3"
+     },
+     {
+      "id": "excel-i-q4-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | Satış_2024_Q3\n\nBoş xanaya yazılan düstur:\n=RIGHT(A1,3)",
+      "lang": "excel",
+      "options": [
+       "Satı",
+       "_Q3",
+       "4_Q3",
+       "tı",
+       "ış_"
+      ],
+      "correctIndex": 1,
+      "explanation": "MID(mətn, başlanğıc, say) — 1-dən sayılan mövqedən başlayaraq «say» qədər simvol. Düzgün cavab: _Q3"
+     },
+     {
+      "id": "excel-i-q4-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi «214» olması üçün ___ yerinə hansı diapazon yazılmalıdır?",
+      "code": "   | A      | B\n1  | Ad     | Bal\n2  | Elvin  | 83\n3  | Murad  | 70\n4  | Sevda  | 61\n5  | Nigar  | 48\n6  | Kamran | 47\n7  | Ali    | 66\n\nBoş xanaya yazılan düstur:\n=SUM(___)",
+      "lang": "excel",
+      "options": [
+       "B2:B7",
+       "A2:A4",
+       "B2:B4",
+       "B2:B3",
+       "B3:B4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: B2:B4"
+     },
+     {
+      "id": "excel-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | AZ-1990-Bakı\n\nBoş xanaya yazılan düstur:\n=FIND(\"-\",A1&\"-\")",
+      "lang": "excel",
+      "options": [
+       "-19",
+       "3",
+       "Z-",
+       "AZ-",
+       "akı"
+      ],
+      "correctIndex": 1,
+      "explanation": "MID(mətn, başlanğıc, say) — 1-dən sayılan mövqedən başlayaraq «say» qədər simvol. Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-i-q4-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi «338» olması üçün ___ yerinə hansı diapazon yazılmalıdır?",
+      "code": "   | A      | B\n1  | Ad     | Bal\n2  | Murad  | 87\n3  | Kamran | 75\n4  | Sevda  | 62\n5  | Nigar  | 52\n6  | Ali    | 62\n7  | Aysel  | 78\n\nBoş xanaya yazılan düstur:\n=SUM(___)",
+      "lang": "excel",
+      "options": [
+       "A2:A6",
+       "B2:B5",
+       "B2:B6",
+       "B3:B6",
+       "B2:B7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: B2:B6"
+     },
+     {
+      "id": "excel-i-q4-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 83\n2  | 4\n\nBoş xanaya yazılan düstur:\n=INT(A1/A2)",
+      "lang": "excel",
+      "answer": "20",
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "excel-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | KOD-2025-X7\n\nBoş xanaya yazılan düstur:\n=FIND(\"-\",A1&\"-\")",
+      "lang": "excel",
+      "options": [
+       "D-2",
+       "KOD",
+       "-X7",
+       "OD",
+       "4"
+      ],
+      "correctIndex": 4,
+      "explanation": "MID(mətn, başlanğıc, say) — 1-dən sayılan mövqedən başlayaraq «say» qədər simvol. Düzgün cavab: 4"
+     },
+     {
+      "id": "excel-i-q4-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | KOD-2025-X7\n\nBoş xanaya yazılan düstur:\n=RIGHT(A1,2)",
+      "lang": "excel",
+      "options": [
+       "-X7",
+       "D-2",
+       "OD",
+       "X7",
+       "KOD"
+      ],
+      "correctIndex": 3,
+      "explanation": "MID(mətn, başlanğıc, say) — 1-dən sayılan mövqedən başlayaraq «say» qədər simvol. Düzgün cavab: X7"
+     },
+     {
+      "id": "excel-i-q4-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "C3 xanasında =A1*$B$1 düsturu var. Bu xana E4 xanasına kopyalanarsa, E4-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=C2*$B$1",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =C2*$B$1"
+     },
+     {
+      "id": "excel-i-q4-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi «245» olması üçün ___ yerinə hansı diapazon yazılmalıdır?",
+      "code": "   | A      | B\n1  | Ad     | Bal\n2  | Nigar  | 70\n3  | Kamran | 63\n4  | Sevda  | 43\n5  | Murad  | 69\n6  | Leyla  | 46\n7  | Elvin  | 51\n\nBoş xanaya yazılan düstur:\n=SUM(___)",
+      "lang": "excel",
+      "options": [
+       "B2:B5",
+       "B2:B7",
+       "B3:B5",
+       "A2:A5",
+       "B2:B4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: B2:B5"
+     },
+     {
+      "id": "excel-i-q4-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | KOD-2025-X7\n\nBoş xanaya yazılan düstur:\n=LEFT(A1,4)",
+      "lang": "excel",
+      "options": [
+       "202",
+       "-2",
+       "KOD-",
+       "KOD-2",
+       "25-X7"
+      ],
+      "correctIndex": 2,
+      "explanation": "MID(mətn, başlanğıc, say) — 1-dən sayılan mövqedən başlayaraq «say» qədər simvol. Düzgün cavab: KOD-"
+     },
+     {
+      "id": "excel-i-q4-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 63\n\nBoş xanaya yazılan düstur:\n=IF(A1>=90,\"A\",IF(A1>=75,\"B\",IF(A1>=60,\"C\",\"F\")))",
+      "lang": "excel",
+      "answer": "C",
+      "explanation": "Düzgün cavab: C"
+     },
+     {
+      "id": "excel-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi «313» olması üçün ___ yerinə hansı diapazon yazılmalıdır?",
+      "code": "   | A     | B\n1  | Ad    | Bal\n2  | Murad | 74\n3  | Ali   | 40\n4  | Aysel | 100\n5  | Leyla | 99\n6  | Nigar | 94\n7  | Sevda | 40\n\nBoş xanaya yazılan düstur:\n=SUM(___)",
+      "lang": "excel",
+      "options": [
+       "B2:B7",
+       "B2:B4",
+       "B2:B5",
+       "B3:B5",
+       "A2:A5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: B2:B5"
+     }
+    ],
+    [
+     {
+      "id": "excel-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Murad  | 41  | IT\n3  | Sevda  | 54  | IT\n4  | Ali    | 57  | Satış\n5  | Nigar  | 66  | Satış\n6  | Kamran | 58  | IT\n7  | Leyla  | 95  | Satış\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(\"Ali\",A2:C7,2,FALSE)",
+      "lang": "excel",
+      "options": [
+       "59",
+       "57",
+       "Satış",
+       "58",
+       "56"
+      ],
+      "correctIndex": 1,
+      "explanation": "VLOOKUP birinci sütunda axtarır və tapdığı sətirdən göstərilən nömrəli sütunun dəyərini qaytarır. Düzgün cavab: 57"
+     },
+     {
+      "id": "excel-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 19\n2  | 2\n\nBoş xanaya yazılan düstur:\n=IFERROR(A1/A2,\"bölmə xətası\")",
+      "lang": "excel",
+      "options": [
+       "bölmə xətası",
+       "#DIV/0!",
+       "9.5",
+       "19",
+       "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 9.5"
+     },
+     {
+      "id": "excel-i-q5-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 4\n2  | 1\n\nBoş xanaya yazılan düstur:\n=IFERROR(A1/A2,\"bölmə xətası\")",
+      "lang": "excel",
+      "options": [
+       "0",
+       "5",
+       "bölmə xətası",
+       "4",
+       "#DIV/0!"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "excel-i-q5-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Elvin  | 47  | HR\n3  | Kamran | 93  | HR\n4  | Nigar  | 49  | Satış\n5  | Aysel  | 95  | HR\n6  | Leyla  | 49  | Satış\n7  | Sevda  | 93  | HR\n\nBoş xanaya yazılan düstur:\n=COUNTIF(B2:B7,\">=83\")",
+      "lang": "excel",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-i-q5-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 10\n2  | 2\n\nBoş xanaya yazılan düstur:\n=IFERROR(A1/A2,\"bölmə xətası\")",
+      "lang": "excel",
+      "options": [
+       "#DIV/0!",
+       "10",
+       "0",
+       "bölmə xətası",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "excel-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Nigar  | 51  | HR\n3  | Aysel  | 72  | IT\n4  | Murad  | 51  | IT\n5  | Elvin  | 57  | Satış\n6  | Ali    | 45  | Satış\n7  | Kamran | 72  | Satış\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(\"Kamran\",A2:C7,2,FALSE)",
+      "lang": "excel",
+      "options": [
+       "73",
+       "Satış",
+       "72",
+       "74",
+       "71"
+      ],
+      "correctIndex": 2,
+      "explanation": "VLOOKUP birinci sütunda axtarır və tapdığı sətirdən göstərilən nömrəli sütunun dəyərini qaytarır. Düzgün cavab: 72"
+     },
+     {
+      "id": "excel-i-q5-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 191\n2  | 7\n\nBoş xanaya yazılan düstur:\n=INT(A1/A2)",
+      "lang": "excel",
+      "answer": "27",
+      "explanation": "Düzgün cavab: 27"
+     },
+     {
+      "id": "excel-i-q5-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 17\n2  | 5\n\nBoş xanaya yazılan düstur:\n=IFERROR(A1/A2,\"bölmə xətası\")",
+      "lang": "excel",
+      "options": [
+       "17",
+       "3.4",
+       "bölmə xətası",
+       "#DIV/0!",
+       "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 3.4"
+     },
+     {
+      "id": "excel-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 12\n2  | 2\n\nBoş xanaya yazılan düstur:\n=IFERROR(A1/A2,\"bölmə xətası\")",
+      "lang": "excel",
+      "options": [
+       "0",
+       "12",
+       "#DIV/0!",
+       "6",
+       "bölmə xətası"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "excel-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Nigar  | 68  | Satış\n3  | Kamran | 94  | IT\n4  | Aysel  | 78  | IT\n5  | Sevda  | 95  | IT\n6  | Ali    | 47  | Satış\n7  | Murad  | 67  | IT\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(\"Ali\",A2:C7,2,FALSE)",
+      "lang": "excel",
+      "options": [
+       "Satış",
+       "47",
+       "46",
+       "49",
+       "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "VLOOKUP birinci sütunda axtarır və tapdığı sətirdən göstərilən nömrəli sütunun dəyərini qaytarır. Düzgün cavab: 47"
+     },
+     {
+      "id": "excel-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 13\n2  | 1\n\nBoş xanaya yazılan düstur:\n=IFERROR(A1/A2,\"bölmə xətası\")",
+      "lang": "excel",
+      "options": [
+       "13",
+       "14",
+       "0",
+       "bölmə xətası",
+       "#DIV/0!"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "excel-i-q5-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 55\n\nBoş xanaya yazılan düstur:\n=IF(A1>=90,\"A\",IF(A1>=75,\"B\",IF(A1>=60,\"C\",\"F\")))",
+      "lang": "excel",
+      "answer": "F",
+      "explanation": "Düzgün cavab: F"
+     },
+     {
+      "id": "excel-i-q5-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Elvin  | 93  | IT\n3  | Kamran | 42  | Satış\n4  | Aysel  | 68  | IT\n5  | Murad  | 85  | Satış\n6  | Ali    | 85  | IT\n7  | Leyla  | 54  | Satış\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(\"Ali\",A2:C7,2,FALSE)",
+      "lang": "excel",
+      "options": [
+       "86",
+       "87",
+       "84",
+       "85",
+       "IT"
+      ],
+      "correctIndex": 3,
+      "explanation": "VLOOKUP birinci sütunda axtarır və tapdığı sətirdən göstərilən nömrəli sütunun dəyərini qaytarır. Düzgün cavab: 85"
+     },
+     {
+      "id": "excel-i-q5-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | Ali.Məmmədov\n\nBoş xanaya yazılan düstur:\n=MID(A1,4,3)",
+      "lang": "excel",
+      "answer": ".Mə",
+      "explanation": "MID(mətn, başlanğıc, say) — 1-dən sayılan mövqedən başlayaraq «say» qədər simvol. Düzgün cavab: .Mə"
+     },
+     {
+      "id": "excel-i-q5-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "E5 xanasında =A1*$B$1 düsturu var. Bu xana F6 xanasına kopyalanarsa, F6-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=B2*$B$1",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =B2*$B$1"
+     },
+     {
+      "id": "excel-i-q5-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Ali    | 98  | IT\n3  | Leyla  | 84  | IT\n4  | Nigar  | 51  | Satış\n5  | Elvin  | 63  | HR\n6  | Aysel  | 99  | HR\n7  | Kamran | 69  | HR\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(\"Kamran\",A2:C7,2,FALSE)",
+      "lang": "excel",
+      "options": [
+       "69",
+       "68",
+       "70",
+       "HR",
+       "71"
+      ],
+      "correctIndex": 0,
+      "explanation": "VLOOKUP birinci sütunda axtarır və tapdığı sətirdən göstərilən nömrəli sütunun dəyərini qaytarır. Düzgün cavab: 69"
+     },
+     {
+      "id": "excel-i-q5-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Elvin  | 57  | IT\n3  | Nigar  | 49  | IT\n4  | Aysel  | 69  | HR\n5  | Kamran | 65  | Satış\n6  | Ali    | 87  | IT\n7  | Sevda  | 48  | HR\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(\"Nigar\",A2:C7,2,FALSE)",
+      "lang": "excel",
+      "options": [
+       "51",
+       "49",
+       "50",
+       "IT",
+       "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "VLOOKUP birinci sütunda axtarır və tapdığı sətirdən göstərilən nömrəli sütunun dəyərini qaytarır. Düzgün cavab: 49"
+     },
+     {
+      "id": "excel-i-q5-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 6\n2  | 5\n\nBoş xanaya yazılan düstur:\n=IFERROR(A1/A2,\"bölmə xətası\")",
+      "lang": "excel",
+      "options": [
+       "#DIV/0!",
+       "bölmə xətası",
+       "6",
+       "0",
+       "1.2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 1.2"
+     },
+     {
+      "id": "excel-i-q5-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 19\n2  | 1\n\nBoş xanaya yazılan düstur:\n=IFERROR(A1/A2,\"bölmə xətası\")",
+      "lang": "excel",
+      "options": [
+       "0",
+       "20",
+       "#DIV/0!",
+       "bölmə xətası",
+       "19"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 19"
+     },
+     {
+      "id": "excel-i-q5-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Sevda  | 45  | IT\n3  | Aysel  | 60  | IT\n4  | Elvin  | 63  | Satış\n5  | Ali    | 64  | Satış\n6  | Kamran | 68  | Satış\n7  | Leyla  | 83  | IT\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(\"Ali\",A2:C7,2,FALSE)",
+      "lang": "excel",
+      "options": [
+       "63",
+       "65",
+       "66",
+       "Satış",
+       "64"
+      ],
+      "correctIndex": 4,
+      "explanation": "VLOOKUP birinci sütunda axtarır və tapdığı sətirdən göstərilən nömrəli sütunun dəyərini qaytarır. Düzgün cavab: 64"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "excel-a-q1-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A   | B\n1  | Say | Qiymət\n2  | 8   | 15\n3  | 2   | 16\n4  | 2   | 18\n5  | 5   | 19\n\nBoş xanaya yazılan düstur:\n=SUMPRODUCT(A2:A5,B2:B5)",
+      "lang": "excel",
+      "answer": "283",
+      "explanation": "SUMPRODUCT uyğun elementlərin hasillərini toplayır; (şərt)*diapazon şərtli cəm verir. Düzgün cavab: 283"
+     },
+     {
+      "id": "excel-a-q1-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n2  | 0\n4  | 0\n5  | 0\n6  | 9\n8  | 6\n\nBoş xanaya yazılan düstur:\n=COUNTIF(A1:A8,\"<>0\")-COUNTBLANK(A1:A8)",
+      "lang": "excel",
+      "options": [
+       "4",
+       "1",
+       "0",
+       "3",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "excel-a-q1-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 19\n2  | 44\n3  | 99\n4  | 61\n5  | 44\n6  | 69\n7  | 14\n\nBoş xanaya yazılan düstur:\n=SMALL(A1:A7,3)",
+      "lang": "excel",
+      "answer": "44",
+      "explanation": "Düzgün cavab: 44"
+     },
+     {
+      "id": "excel-a-q1-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A   | B\n1  | Say | Qiymət\n2  | 6   | 2\n3  | 8   | 6\n4  | 8   | 11\n5  | 8   | 17\n\nBoş xanaya yazılan düstur:\n=SUMPRODUCT(A2:A5,B2:B5)",
+      "lang": "excel",
+      "answer": "284",
+      "explanation": "SUMPRODUCT uyğun elementlərin hasillərini toplayır; (şərt)*diapazon şərtli cəm verir. Düzgün cavab: 284"
+     },
+     {
+      "id": "excel-a-q1-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "C2 xanasında =A$2+$B3 düsturu var. Bu xana C4 xanasına kopyalanarsa, C4-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=A$2+$B5",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =A$2+$B5"
+     },
+     {
+      "id": "excel-a-q1-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Ali    | 100 | HR\n3  | Elvin  | 74  | Satış\n4  | Sevda  | 55  | IT\n5  | Aysel  | 53  | Satış\n6  | Leyla  | 57  | HR\n7  | Murad  | 82  | HR\n8  | Nigar  | 54  | Satış\n9  | Kamran | 62  | IT\n\nBoş xanaya yazılan düstur:\n=AVERAGEIFS(B2:B9,C2:C9,\"<>IT\")",
+      "lang": "excel",
+      "answer": "70",
+      "explanation": "*IFS funksiyaları bütün şərtləri birlikdə (VƏ) yoxlayır. Düzgün cavab: 70"
+     },
+     {
+      "id": "excel-a-q1-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 8\n2  | 8\n3  | 17\n4  | 10\n5  | 2\n6  | 16\n\nBoş xanaya yazılan düstur:\n=RANK(A2,A1:A6,1)",
+      "lang": "excel",
+      "answer": "2",
+      "explanation": "RANK: 0 — azalan sıra (ən böyük 1-ci), 1 — artan sıra; bərabər dəyərlər eyni yeri tutur. Düzgün cavab: 2"
+     },
+     {
+      "id": "excel-a-q1-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | x\n2  | 1\n3  | x\n4  | x\n5  | x\n6  | x\n7  | 2\n\nBoş xanaya yazılan düstur:\n=COUNTIF(A1:A8,\"<>0\")-COUNTBLANK(A1:A8)",
+      "lang": "excel",
+      "options": [
+       "5",
+       "9",
+       "8",
+       "6",
+       "7"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "excel-a-q1-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Goal Seek (Məqsəd axtarışı) nə edir?",
+      "options": [
+       "dublikatları silir",
+       "qrafik qurur",
+       "məlumatı çeşidləyir",
+       "xətaları tapır",
+       "düsturun istənilən nəticəni verməsi üçün giriş dəyərini tapır"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: düsturun istənilən nəticəni verməsi üçün giriş dəyərini tapır"
+     },
+     {
+      "id": "excel-a-q1-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A   | B\n1  | Say | Qiymət\n2  | 4   | 8\n3  | 9   | 16\n4  | 8   | 14\n5  | 9   | 4\n\nBoş xanaya yazılan düstur:\n=SUMPRODUCT((A2:A5>4)*B2:B5)",
+      "lang": "excel",
+      "options": [
+       "242",
+       "34",
+       "72",
+       "35",
+       "1260"
+      ],
+      "correctIndex": 1,
+      "explanation": "SUMPRODUCT uyğun elementlərin hasillərini toplayır; (şərt)*diapazon şərtli cəm verir. Düzgün cavab: 34"
+     },
+     {
+      "id": "excel-a-q1-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Aysel  | 73  | HR\n3  | Murad  | 72  | IT\n4  | Kamran | 82  | HR\n5  | Leyla  | 79  | HR\n6  | Ali    | 43  | HR\n7  | Nigar  | 60  | IT\n8  | Elvin  | 68  | IT\n9  | Sevda  | 58  | HR\n\nBoş xanaya yazılan düstur:\n=COUNTIFS(C2:C9,\"IT\",B2:B9,\"<=83\")",
+      "lang": "excel",
+      "options": [
+       "2",
+       "1",
+       "4",
+       "5",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "*IFS funksiyaları bütün şərtləri birlikdə (VƏ) yoxlayır. Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-a-q1-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Ali    | 45  | HR\n3  | Nigar  | 54  | IT\n4  | Aysel  | 91  | HR\n5  | Elvin  | 54  | IT\n6  | Sevda  | 64  | IT\n7  | Kamran | 57  | IT\n\nBoş xanaya yazılan düstur:\n=INDEX(A2:A7,MATCH(MAX(B2:B7),B2:B7,0))",
+      "lang": "excel",
+      "answer": "Aysel",
+      "explanation": "MATCH mövqeyi tapır, INDEX həmin mövqedəki dəyəri qaytarır; MATCH(...,0) dəqiq uyğunluqdur və ilk tapılanı götürür. Düzgün cavab: Aysel"
+     },
+     {
+      "id": "excel-a-q1-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi «173» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A     | B   | C\n1  | Ad    | Bal | Şöbə\n2  | Murad | 79  | HR\n3  | Sevda | 88  | Satış\n4  | Leyla | 85  | Satış\n5  | Elvin | 91  | HR\n6  | Nigar | 89  | IT\n7  | Ali   | 85  | IT\n\nBoş xanaya yazılan düstur:\n=___(C2:C7,\"Satış\",B2:B7)",
+      "lang": "excel",
+      "options": [
+       "SUMIF",
+       "MATCH",
+       "VLOOKUP",
+       "COUNTIF",
+       "AVERAGEIF"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: SUMIF"
+     },
+     {
+      "id": "excel-a-q1-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "#REF! xətası nə vaxt yaranır?",
+      "options": [
+       "funksiya adı səhv olanda",
+       "mətn ədədə bölünəndə",
+       "düsturun istinad etdiyi xana silinəndə və ya etibarsız istinad olanda",
+       "dəyər tapılmayanda",
+       "sıfıra bölmədə"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: düsturun istinad etdiyi xana silinəndə və ya etibarsız istinad olanda"
+     },
+     {
+      "id": "excel-a-q1-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 37\n2  | 90\n3  | 81\n4  | 27\n5  | 7\n6  | 25\n7  | 49\n\nBoş xanaya yazılan düstur:\n=SMALL(A1:A7,2)",
+      "lang": "excel",
+      "options": [
+       "27",
+       "7",
+       "26",
+       "81",
+       "25"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 25"
+     },
+     {
+      "id": "excel-a-q1-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A    | B      | D\n1  | Hədd | Qiymət | 92\n2  | 0    | F      |\n3  | 50   | C      |\n4  | 70   | B      |\n5  | 90   | A      |\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(D1,A2:B5,2,TRUE)",
+      "lang": "excel",
+      "answer": "A",
+      "explanation": "Təxmini uyğunluq (TRUE) çeşidlənmiş sütunda axtarılan dəyərdən kiçik və ya bərabər ən böyük dəyəri tapır. Düzgün cavab: A"
+     },
+     {
+      "id": "excel-a-q1-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "D4 xanasında =SUM($A1:$A3)*C$1 düsturu var. Bu xana F4 xanasına kopyalanarsa, F4-dəki düstur necə olacaq?",
+      "options": [
+       "=SUM(C1:C3)*E1",
+       "=SUM($A2:$A4)*E$1",
+       "=SUM($A3:$A5)*C$1",
+       "=SUM($A1:$A3)*E$1",
+       "=SUM($A1:$A3)*C$1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =SUM($A1:$A3)*E$1"
+     },
+     {
+      "id": "excel-a-q1-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 50\n2  | 44\n3  | 69\n4  | 18\n5  | 32\n6  | 84\n7  | 15\n\nBoş xanaya yazılan düstur:\n=SMALL(A1:A7,3)",
+      "lang": "excel",
+      "answer": "32",
+      "explanation": "Düzgün cavab: 32"
+     },
+     {
+      "id": "excel-a-q1-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 20\n2  | 18\n3  | 9\n4  | 13\n5  | 8\n6  | 1\n\nBoş xanaya yazılan düstur:\n=RANK(A6,A1:A6,1)",
+      "lang": "excel",
+      "options": [
+       "2",
+       "0",
+       "3",
+       "6",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "RANK: 0 — azalan sıra (ən böyük 1-ci), 1 — artan sıra; bərabər dəyərlər eyni yeri tutur. Düzgün cavab: 1"
+     },
+     {
+      "id": "excel-a-q1-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "E5 xanasında =A$2+$B3 düsturu var. Bu xana E7 xanasına kopyalanarsa, E7-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=A$2+$B5",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =A$2+$B5"
+     }
+    ],
+    [
+     {
+      "id": "excel-a-q2-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Elvin  | 81  | HR\n3  | Nigar  | 76  | HR\n4  | Kamran | 43  | IT\n5  | Sevda  | 80  | HR\n6  | Leyla  | 78  | HR\n7  | Murad  | 44  | IT\n8  | Aysel  | 98  | HR\n9  | Ali    | 57  | Satış\n\nBoş xanaya yazılan düstur:\n=SUMIFS(B2:B9,C2:C9,\"Satış\",B2:B9,\">71\")",
+      "lang": "excel",
+      "answer": "0",
+      "explanation": "*IFS funksiyaları bütün şərtləri birlikdə (VƏ) yoxlayır. Düzgün cavab: 0"
+     },
+     {
+      "id": "excel-a-q2-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A   | B\n1  | Say | Qiymət\n2  | 2   | 8\n3  | 2   | 11\n4  | 4   | 6\n5  | 4   | 10\n\nBoş xanaya yazılan düstur:\n=SUMPRODUCT(A2:A5,B2:B5)",
+      "lang": "excel",
+      "options": [
+       "40",
+       "103",
+       "420",
+       "102",
+       "47"
+      ],
+      "correctIndex": 3,
+      "explanation": "SUMPRODUCT uyğun elementlərin hasillərini toplayır; (şərt)*diapazon şərtli cəm verir. Düzgün cavab: 102"
+     },
+     {
+      "id": "excel-a-q2-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Sevda  | 45  | IT\n3  | Ali    | 69  | IT\n4  | Kamran | 62  | IT\n5  | Elvin  | 47  | HR\n6  | Murad  | 65  | HR\n7  | Nigar  | 69  | HR\n\nBoş xanaya yazılan düstur:\n=INDEX(A2:A7,MATCH(MAX(B2:B7),B2:B7,0))",
+      "lang": "excel",
+      "answer": "Ali",
+      "explanation": "MATCH mövqeyi tapır, INDEX həmin mövqedəki dəyəri qaytarır; MATCH(...,0) dəqiq uyğunluqdur və ilk tapılanı götürür. Düzgün cavab: Ali"
+     },
+     {
+      "id": "excel-a-q2-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 9\n2  | 7\n3  | 10\n4  | 9\n5  | 18\n6  | 6\n\nBoş xanaya yazılan düstur:\n=RANK(A6,A1:A6,0)",
+      "lang": "excel",
+      "options": [
+       "8",
+       "5",
+       "1",
+       "7",
+       "6"
+      ],
+      "correctIndex": 4,
+      "explanation": "RANK: 0 — azalan sıra (ən böyük 1-ci), 1 — artan sıra; bərabər dəyərlər eyni yeri tutur. Düzgün cavab: 6"
+     },
+     {
+      "id": "excel-a-q2-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi «109» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A     | B   | C\n1  | Ad    | Bal | Şöbə\n2  | Murad | 55  | Satış\n3  | Leyla | 88  | HR\n4  | Nigar | 48  | HR\n5  | Elvin | 54  | IT\n6  | Aysel | 79  | HR\n7  | Ali   | 54  | Satış\n\nBoş xanaya yazılan düstur:\n=___(C2:C7,\"Satış\",B2:B7)",
+      "lang": "excel",
+      "options": [
+       "SUMIF",
+       "COUNTIF",
+       "AVERAGEIF",
+       "VLOOKUP",
+       "MATCH"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: SUMIF"
+     },
+     {
+      "id": "excel-a-q2-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 3\n2  | 11\n3  | 4\n4  | 11\n5  | 12\n6  | 19\n\nBoş xanaya yazılan düstur:\n=RANK(A6,A1:A6,0)",
+      "lang": "excel",
+      "answer": "1",
+      "explanation": "RANK: 0 — azalan sıra (ən böyük 1-ci), 1 — artan sıra; bərabər dəyərlər eyni yeri tutur. Düzgün cavab: 1"
+     },
+     {
+      "id": "excel-a-q2-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Elvin  | 71  | HR\n3  | Ali    | 76  | IT\n4  | Murad  | 72  | HR\n5  | Aysel  | 60  | Satış\n6  | Leyla  | 40  | HR\n7  | Kamran | 44  | Satış\n8  | Sevda  | 97  | IT\n9  | Nigar  | 56  | IT\n\nBoş xanaya yazılan düstur:\n=SUMIFS(B2:B9,C2:C9,\"Satış\",B2:B9,\">77\")",
+      "lang": "excel",
+      "answer": "0",
+      "explanation": "*IFS funksiyaları bütün şərtləri birlikdə (VƏ) yoxlayır. Düzgün cavab: 0"
+     },
+     {
+      "id": "excel-a-q2-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 0\n4  | x\n5  | 8\n7  | x\n8  | 1\n\nBoş xanaya yazılan düstur:\n=COUNTBLANK(A1:A8)",
+      "lang": "excel",
+      "options": [
+       "2",
+       "4",
+       "3",
+       "5",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-a-q2-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "D4 xanasında =SUM($A1:$A3)*C$1 düsturu var. Bu xana E6 xanasına kopyalanarsa, E6-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=SUM($A3:$A5)*D$1",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =SUM($A3:$A5)*D$1"
+     },
+     {
+      "id": "excel-a-q2-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "E5 xanasında =SUM($A1:$A3)*C$1 düsturu var. Bu xana G6 xanasına kopyalanarsa, G6-dəki düstur necə olacaq?",
+      "options": [
+       "=SUM($A2:$A4)*E$1",
+       "=SUM(C2:C4)*E2",
+       "=SUM($A3:$A5)*D$1",
+       "=SUM($A1:$A3)*C$1",
+       "=SUM($A3:$A5)*E$1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =SUM($A2:$A4)*E$1"
+     },
+     {
+      "id": "excel-a-q2-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 88\n2  | 85\n3  | 58\n4  | 4\n5  | 42\n6  | 63\n7  | 9\n\nBoş xanaya yazılan düstur:\n=LARGE(A1:A7,3)",
+      "lang": "excel",
+      "answer": "63",
+      "explanation": "Düzgün cavab: 63"
+     },
+     {
+      "id": "excel-a-q2-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 14\n2  | 12\n3  | 6\n4  | 9\n5  | 20\n6  | 13\n\nBoş xanaya yazılan düstur:\n=RANK(A4,A1:A6,1)",
+      "lang": "excel",
+      "answer": "2",
+      "explanation": "RANK: 0 — azalan sıra (ən böyük 1-ci), 1 — artan sıra; bərabər dəyərlər eyni yeri tutur. Düzgün cavab: 2"
+     },
+     {
+      "id": "excel-a-q2-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Makrolar Excel-də hansı dildə yazılır?",
+      "options": [
+       "JavaScript",
+       "C#",
+       "Python həmişə",
+       "VBA",
+       "SQL"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: VBA"
+     },
+     {
+      "id": "excel-a-q2-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 1\n2  | 14\n3  | 1\n4  | 19\n5  | 19\n6  | 20\n\nBoş xanaya yazılan düstur:\n=RANK(A2,A1:A6,1)",
+      "lang": "excel",
+      "options": [
+       "4",
+       "5",
+       "3",
+       "1",
+       "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "RANK: 0 — azalan sıra (ən böyük 1-ci), 1 — artan sıra; bərabər dəyərlər eyni yeri tutur. Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-a-q2-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A    | B      | D\n1  | Hədd | Qiymət | 70\n2  | 0    | F      |\n3  | 20   | C      |\n4  | 30   | B      |\n5  | 60   | A      |\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(D1,A2:B5,2,TRUE)",
+      "lang": "excel",
+      "answer": "A",
+      "explanation": "Təxmini uyğunluq (TRUE) çeşidlənmiş sütunda axtarılan dəyərdən kiçik və ya bərabər ən böyük dəyəri tapır. Düzgün cavab: A"
+     },
+     {
+      "id": "excel-a-q2-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A    | B      | D\n1  | Hədd | Qiymət | 7\n2  | 0    | F      |\n3  | 40   | C      |\n4  | 60   | B      |\n5  | 80   | A      |\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(D1,A2:B5,2,TRUE)",
+      "lang": "excel",
+      "answer": "F",
+      "explanation": "Təxmini uyğunluq (TRUE) çeşidlənmiş sütunda axtarılan dəyərdən kiçik və ya bərabər ən böyük dəyəri tapır. Düzgün cavab: F"
+     },
+     {
+      "id": "excel-a-q2-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A   | B\n1  | Say | Qiymət\n2  | 7   | 3\n3  | 1   | 13\n4  | 8   | 10\n5  | 2   | 19\n\nBoş xanaya yazılan düstur:\n=SUMPRODUCT((A2:A5>4)*B2:B5)",
+      "lang": "excel",
+      "answer": "13",
+      "explanation": "SUMPRODUCT uyğun elementlərin hasillərini toplayır; (şərt)*diapazon şərtli cəm verir. Düzgün cavab: 13"
+     },
+     {
+      "id": "excel-a-q2-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 9\n2  | 32\n3  | 64\n4  | 42\n5  | 62\n6  | 89\n7  | 90\n\nBoş xanaya yazılan düstur:\n=LARGE(A1:A7,3)",
+      "lang": "excel",
+      "options": [
+       "42",
+       "62",
+       "89",
+       "64",
+       "65"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 64"
+     },
+     {
+      "id": "excel-a-q2-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "D4 xanasında =SUM($A1:$A3)*C$1 düsturu var. Bu xana F6 xanasına kopyalanarsa, F6-dəki düstur necə olacaq?",
+      "options": [
+       "=SUM($A1:$A3)*C$1",
+       "=SUM(C3:C5)*E3",
+       "=SUM($A3:$A5)*E$1",
+       "=SUM($A3:$A5)*F$1",
+       "=SUM($A4:$A6)*E$1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =SUM($A3:$A5)*E$1"
+     },
+     {
+      "id": "excel-a-q2-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Murad  | 49  | Satış\n3  | Kamran | 62  | HR\n4  | Aysel  | 69  | Satış\n5  | Leyla  | 55  | Satış\n6  | Nigar  | 67  | IT\n7  | Elvin  | 61  | Satış\n8  | Sevda  | 43  | HR\n9  | Ali    | 71  | IT\n\nBoş xanaya yazılan düstur:\n=AVERAGEIFS(B2:B9,C2:C9,\"<>HR\")",
+      "lang": "excel",
+      "options": [
+       "61",
+       "62",
+       "60",
+       "64",
+       "63"
+      ],
+      "correctIndex": 1,
+      "explanation": "*IFS funksiyaları bütün şərtləri birlikdə (VƏ) yoxlayır. Düzgün cavab: 62"
+     }
+    ],
+    [
+     {
+      "id": "excel-a-q3-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 31\n2  | 2\n3  | 22\n4  | 66\n5  | 84\n6  | 93\n7  | 47\n\nBoş xanaya yazılan düstur:\n=LARGE(A1:A7,2)",
+      "lang": "excel",
+      "options": [
+       "93",
+       "66",
+       "22",
+       "85",
+       "84"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 84"
+     },
+     {
+      "id": "excel-a-q3-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "E5 xanasında =$A1*B$1 düsturu var. Bu xana F6 xanasına kopyalanarsa, F6-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=$A2*C$1",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =$A2*C$1"
+     },
+     {
+      "id": "excel-a-q3-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Leyla  | 92  | IT\n3  | Ali    | 52  | Satış\n4  | Elvin  | 60  | Satış\n5  | Sevda  | 71  | IT\n6  | Murad  | 44  | Satış\n7  | Kamran | 58  | HR\n\nBoş xanaya yazılan düstur:\n=INDEX(C2:C7,MATCH(\"Sevda\",A2:A7,0))",
+      "lang": "excel",
+      "answer": "IT",
+      "explanation": "MATCH mövqeyi tapır, INDEX həmin mövqedəki dəyəri qaytarır; MATCH(...,0) dəqiq uyğunluqdur və ilk tapılanı götürür. Düzgün cavab: IT"
+     },
+     {
+      "id": "excel-a-q3-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A   | B\n1  | Say | Qiymət\n2  | 3   | 10\n3  | 3   | 2\n4  | 9   | 10\n5  | 1   | 13\n\nBoş xanaya yazılan düstur:\n=SUMPRODUCT(A2:A5,B2:B5)",
+      "lang": "excel",
+      "options": [
+       "140",
+       "560",
+       "100",
+       "51",
+       "139"
+      ],
+      "correctIndex": 4,
+      "explanation": "SUMPRODUCT uyğun elementlərin hasillərini toplayır; (şərt)*diapazon şərtli cəm verir. Düzgün cavab: 139"
+     },
+     {
+      "id": "excel-a-q3-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A   | B\n1  | Say | Qiymət\n2  | 8   | 17\n3  | 8   | 16\n4  | 3   | 10\n5  | 4   | 10\n\nBoş xanaya yazılan düstur:\n=SUMPRODUCT((A2:A5>4)*B2:B5)",
+      "lang": "excel",
+      "options": [
+       "1219",
+       "34",
+       "33",
+       "153",
+       "76"
+      ],
+      "correctIndex": 2,
+      "explanation": "SUMPRODUCT uyğun elementlərin hasillərini toplayır; (şərt)*diapazon şərtli cəm verir. Düzgün cavab: 33"
+     },
+     {
+      "id": "excel-a-q3-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi «123» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Sevda  | 83  | IT\n3  | Ali    | 76  | Satış\n4  | Murad  | 100 | HR\n5  | Aysel  | 40  | IT\n6  | Nigar  | 93  | Satış\n7  | Kamran | 80  | Satış\n\nBoş xanaya yazılan düstur:\n=___(C2:C7,\"IT\",B2:B7)",
+      "lang": "excel",
+      "options": [
+       "COUNTIF",
+       "MATCH",
+       "SUMIF",
+       "AVERAGEIF",
+       "VLOOKUP"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: SUMIF"
+     },
+     {
+      "id": "excel-a-q3-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Aysel  | 64  | IT\n3  | Elvin  | 60  | IT\n4  | Kamran | 92  | IT\n5  | Murad  | 68  | Satış\n6  | Ali    | 81  | HR\n7  | Leyla  | 97  | HR\n8  | Sevda  | 69  | HR\n9  | Nigar  | 67  | IT\n\nBoş xanaya yazılan düstur:\n=SUMIFS(B2:B9,C2:C9,\"IT\",B2:B9,\">80\")",
+      "lang": "excel",
+      "options": [
+       "93",
+       "92",
+       "90",
+       "91",
+       "94"
+      ],
+      "correctIndex": 1,
+      "explanation": "*IFS funksiyaları bütün şərtləri birlikdə (VƏ) yoxlayır. Düzgün cavab: 92"
+     },
+     {
+      "id": "excel-a-q3-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Elvin  | 59  | HR\n3  | Leyla  | 97  | Satış\n4  | Sevda  | 73  | IT\n5  | Murad  | 72  | Satış\n6  | Nigar  | 48  | Satış\n7  | Kamran | 67  | IT\n8  | Ali    | 99  | IT\n9  | Aysel  | 74  | HR\n\nBoş xanaya yazılan düstur:\n=COUNTIFS(C2:C9,\"IT\",B2:B9,\"<=74\")",
+      "lang": "excel",
+      "answer": "2",
+      "explanation": "*IFS funksiyaları bütün şərtləri birlikdə (VƏ) yoxlayır. Düzgün cavab: 2"
+     },
+     {
+      "id": "excel-a-q3-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Power Query nə üçün istifadə olunur?",
+      "options": [
+       "qrafik çəkmək üçün",
+       "vərəqləri qorumaq üçün",
+       "makro yazmaq üçün",
+       "məlumatı müxtəlif mənbələrdən yükləyib təmizləmək və çevirmək üçün",
+       "e-poçt göndərmək üçün"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: məlumatı müxtəlif mənbələrdən yükləyib təmizləmək və çevirmək üçün"
+     },
+     {
+      "id": "excel-a-q3-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "C2 xanasında =SUM($A1:$A3)*C$1 düsturu var. Bu xana E4 xanasına kopyalanarsa, E4-dəki düstur necə olacaq?",
+      "options": [
+       "=SUM($A3:$A5)*E$1",
+       "=SUM($A4:$A6)*E$1",
+       "=SUM($A1:$A3)*C$1",
+       "=SUM($A3:$A5)*F$1",
+       "=SUM(C3:C5)*E3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =SUM($A3:$A5)*E$1"
+     },
+     {
+      "id": "excel-a-q3-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 13\n2  | 7\n3  | 13\n4  | 11\n5  | 8\n6  | 1\n\nBoş xanaya yazılan düstur:\n=RANK(A3,A1:A6,1)",
+      "lang": "excel",
+      "answer": "5",
+      "explanation": "RANK: 0 — azalan sıra (ən böyük 1-ci), 1 — artan sıra; bərabər dəyərlər eyni yeri tutur. Düzgün cavab: 5"
+     },
+     {
+      "id": "excel-a-q3-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A   | B\n1  | Say | Qiymət\n2  | 7   | 9\n3  | 3   | 19\n4  | 4   | 8\n5  | 9   | 5\n\nBoş xanaya yazılan düstur:\n=SUMPRODUCT((A2:A5>4)*B2:B5)",
+      "lang": "excel",
+      "answer": "14",
+      "explanation": "SUMPRODUCT uyğun elementlərin hasillərini toplayır; (şərt)*diapazon şərtli cəm verir. Düzgün cavab: 14"
+     },
+     {
+      "id": "excel-a-q3-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi «253» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A     | B   | C\n1  | Ad    | Bal | Şöbə\n2  | Leyla | 73  | HR\n3  | Murad | 81  | Satış\n4  | Ali   | 52  | HR\n5  | Sevda | 74  | Satış\n6  | Nigar | 98  | Satış\n7  | Elvin | 58  | HR\n\nBoş xanaya yazılan düstur:\n=___(C2:C7,\"Satış\",B2:B7)",
+      "lang": "excel",
+      "options": [
+       "AVERAGEIF",
+       "SUMIF",
+       "MATCH",
+       "COUNTIF",
+       "VLOOKUP"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: SUMIF"
+     },
+     {
+      "id": "excel-a-q3-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 15\n2  | 1\n3  | 4\n4  | 1\n5  | 7\n6  | 16\n\nBoş xanaya yazılan düstur:\n=RANK(A2,A1:A6,1)",
+      "lang": "excel",
+      "options": [
+       "2",
+       "1",
+       "0",
+       "3",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "RANK: 0 — azalan sıra (ən böyük 1-ci), 1 — artan sıra; bərabər dəyərlər eyni yeri tutur. Düzgün cavab: 1"
+     },
+     {
+      "id": "excel-a-q3-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "C3 xanasında =SUM($A1:$A3)*C$1 düsturu var. Bu xana E6 xanasına kopyalanarsa, E6-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=SUM($A4:$A6)*E$1",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =SUM($A4:$A6)*E$1"
+     },
+     {
+      "id": "excel-a-q3-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A    | B      | D\n1  | Hədd | Qiymət | 4\n2  | 0    | F      |\n3  | 20   | C      |\n4  | 50   | B      |\n5  | 60   | A      |\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(D1,A2:B5,2,TRUE)",
+      "lang": "excel",
+      "answer": "F",
+      "explanation": "Təxmini uyğunluq (TRUE) çeşidlənmiş sütunda axtarılan dəyərdən kiçik və ya bərabər ən böyük dəyəri tapır. Düzgün cavab: F"
+     },
+     {
+      "id": "excel-a-q3-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A   | B\n1  | Say | Qiymət\n2  | 7   | 15\n3  | 2   | 9\n4  | 9   | 7\n5  | 7   | 12\n\nBoş xanaya yazılan düstur:\n=SUMPRODUCT(A2:A5,B2:B5)",
+      "lang": "excel",
+      "answer": "270",
+      "explanation": "SUMPRODUCT uyğun elementlərin hasillərini toplayır; (şərt)*diapazon şərtli cəm verir. Düzgün cavab: 270"
+     },
+     {
+      "id": "excel-a-q3-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Murad  | 63  | IT\n3  | Elvin  | 44  | HR\n4  | Kamran | 43  | Satış\n5  | Aysel  | 100 | Satış\n6  | Sevda  | 92  | IT\n7  | Ali    | 47  | Satış\n\nBoş xanaya yazılan düstur:\n=INDEX(C2:C7,MATCH(\"Kamran\",A2:A7,0))",
+      "lang": "excel",
+      "answer": "Satış",
+      "explanation": "MATCH mövqeyi tapır, INDEX həmin mövqedəki dəyəri qaytarır; MATCH(...,0) dəqiq uyğunluqdur və ilk tapılanı götürür. Düzgün cavab: Satış"
+     },
+     {
+      "id": "excel-a-q3-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n2  | x\n6  | x\n7  | 0\n\nBoş xanaya yazılan düstur:\n=COUNTIF(A1:A8,\"<>0\")-COUNTBLANK(A1:A8)",
+      "lang": "excel",
+      "options": [
+       "1",
+       "2",
+       "4",
+       "0",
+       "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "excel-a-q3-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 22\n2  | 84\n3  | 65\n4  | 13\n5  | 39\n6  | 93\n7  | 23\n\nBoş xanaya yazılan düstur:\n=LARGE(A1:A7,2)",
+      "lang": "excel",
+      "answer": "84",
+      "explanation": "Düzgün cavab: 84"
+     }
+    ],
+    [
+     {
+      "id": "excel-a-q4-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Dinamik massiv funksiyası (məs. UNIQUE, FILTER) nəticəni necə qaytarır?",
+      "options": [
+       "nəticəni qonşu xanalara avtomatik yayır (spill)",
+       "yeni vərəqdə",
+       "qrafikdə",
+       "yalnız bir xanada",
+       "şərhdə"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: nəticəni qonşu xanalara avtomatik yayır (spill)"
+     },
+     {
+      "id": "excel-a-q4-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 9\n2  | 3\n5  | 7\n7  | 7\n8  | 0\n\nBoş xanaya yazılan düstur:\n=COUNTBLANK(A1:A8)",
+      "lang": "excel",
+      "options": [
+       "1",
+       "3",
+       "5",
+       "4",
+       "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-a-q4-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 42\n2  | 56\n3  | 71\n4  | 12\n5  | 4\n6  | 99\n7  | 81\n\nBoş xanaya yazılan düstur:\n=SMALL(A1:A7,3)",
+      "lang": "excel",
+      "answer": "42",
+      "explanation": "Düzgün cavab: 42"
+     },
+     {
+      "id": "excel-a-q4-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 35\n2  | 80\n3  | 53\n4  | 48\n5  | 37\n6  | 62\n7  | 60\n\nBoş xanaya yazılan düstur:\n=SMALL(A1:A7,2)",
+      "lang": "excel",
+      "answer": "37",
+      "explanation": "Düzgün cavab: 37"
+     },
+     {
+      "id": "excel-a-q4-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 1\n2  | x\n3  | x\n4  | x\n5  | 7\n6  | 0\n\nBoş xanaya yazılan düstur:\n=COUNTIF(A1:A8,\"<>0\")-COUNTBLANK(A1:A8)",
+      "lang": "excel",
+      "options": [
+       "6",
+       "3",
+       "4",
+       "5",
+       "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "excel-a-q4-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 9\n2  | 93\n3  | 76\n4  | 75\n5  | 53\n6  | 12\n7  | 52\n\nBoş xanaya yazılan düstur:\n=LARGE(A1:A7,2)",
+      "lang": "excel",
+      "options": [
+       "12",
+       "93",
+       "75",
+       "76",
+       "77"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 76"
+     },
+     {
+      "id": "excel-a-q4-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Leyla  | 48  | HR\n3  | Murad  | 99  | Satış\n4  | Nigar  | 43  | HR\n5  | Ali    | 46  | Satış\n6  | Sevda  | 60  | HR\n7  | Elvin  | 45  | HR\n8  | Aysel  | 56  | IT\n9  | Kamran | 47  | IT\n\nBoş xanaya yazılan düstur:\n=SUMIFS(B2:B9,C2:C9,\"HR\",B2:B9,\">67\")",
+      "lang": "excel",
+      "options": [
+       "1",
+       "-1",
+       "0",
+       "2",
+       "-2"
+      ],
+      "correctIndex": 2,
+      "explanation": "*IFS funksiyaları bütün şərtləri birlikdə (VƏ) yoxlayır. Düzgün cavab: 0"
+     },
+     {
+      "id": "excel-a-q4-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Leyla  | 84  | IT\n3  | Sevda  | 84  | IT\n4  | Murad  | 48  | HR\n5  | Elvin  | 51  | Satış\n6  | Nigar  | 95  | HR\n7  | Aysel  | 52  | Satış\n8  | Ali    | 89  | Satış\n9  | Kamran | 49  | Satış\n\nBoş xanaya yazılan düstur:\n=SUMIFS(B2:B9,C2:C9,\"Satış\",B2:B9,\">78\")",
+      "lang": "excel",
+      "answer": "89",
+      "explanation": "*IFS funksiyaları bütün şərtləri birlikdə (VƏ) yoxlayır. Düzgün cavab: 89"
+     },
+     {
+      "id": "excel-a-q4-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 3\n2  | 18\n3  | 11\n4  | 6\n5  | 2\n6  | 19\n\nBoş xanaya yazılan düstur:\n=RANK(A2,A1:A6,1)",
+      "lang": "excel",
+      "options": [
+       "7",
+       "5",
+       "4",
+       "6",
+       "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "RANK: 0 — azalan sıra (ən böyük 1-ci), 1 — artan sıra; bərabər dəyərlər eyni yeri tutur. Düzgün cavab: 5"
+     },
+     {
+      "id": "excel-a-q4-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A   | B\n1  | Say | Qiymət\n2  | 1   | 16\n3  | 3   | 14\n4  | 8   | 12\n5  | 3   | 19\n\nBoş xanaya yazılan düstur:\n=SUMPRODUCT((A2:A5>4)*B2:B5)",
+      "lang": "excel",
+      "answer": "12",
+      "explanation": "SUMPRODUCT uyğun elementlərin hasillərini toplayır; (şərt)*diapazon şərtli cəm verir. Düzgün cavab: 12"
+     },
+     {
+      "id": "excel-a-q4-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A    | B      | D\n1  | Hədd | Qiymət | 2\n2  | 0    | F      |\n3  | 40   | C      |\n4  | 60   | B      |\n5  | 80   | A      |\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(D1,A2:B5,2,TRUE)",
+      "lang": "excel",
+      "answer": "F",
+      "explanation": "Təxmini uyğunluq (TRUE) çeşidlənmiş sütunda axtarılan dəyərdən kiçik və ya bərabər ən böyük dəyəri tapır. Düzgün cavab: F"
+     },
+     {
+      "id": "excel-a-q4-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "E5 xanasında =SUM($A1:$A3)*C$1 düsturu var. Bu xana E6 xanasına kopyalanarsa, E6-dəki düstur necə olacaq?",
+      "options": [
+       "=SUM($A1:$A3)*C$1",
+       "=SUM($A2:$A4)*C$1",
+       "=SUM($A1:$A3)*D$1",
+       "=SUM($A3:$A5)*C$1",
+       "=SUM(A2:A4)*C2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =SUM($A2:$A4)*C$1"
+     },
+     {
+      "id": "excel-a-q4-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi «0» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A     | B   | C\n1  | Ad    | Bal | Şöbə\n2  | Murad | 46  | HR\n3  | Sevda | 69  | Satış\n4  | Ali   | 73  | Satış\n5  | Leyla | 68  | Satış\n6  | Elvin | 91  | HR\n7  | Aysel | 58  | Satış\n\nBoş xanaya yazılan düstur:\n=___(C2:C7,\"IT\",B2:B7)",
+      "lang": "excel",
+      "options": [
+       "VLOOKUP",
+       "SUMIF",
+       "COUNTIF",
+       "MATCH",
+       "AVERAGEIF"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: SUMIF"
+     },
+     {
+      "id": "excel-a-q4-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A    | B      | D\n1  | Hədd | Qiymət | 1\n2  | 0    | F      |\n3  | 10   | C      |\n4  | 60   | B      |\n5  | 90   | A      |\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(D1,A2:B5,2,TRUE)",
+      "lang": "excel",
+      "answer": "F",
+      "explanation": "Təxmini uyğunluq (TRUE) çeşidlənmiş sütunda axtarılan dəyərdən kiçik və ya bərabər ən böyük dəyəri tapır. Düzgün cavab: F"
+     },
+     {
+      "id": "excel-a-q4-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Elvin  | 50  | IT\n3  | Aysel  | 92  | HR\n4  | Murad  | 98  | Satış\n5  | Kamran | 73  | HR\n6  | Leyla  | 51  | IT\n7  | Ali    | 88  | HR\n8  | Sevda  | 85  | Satış\n9  | Nigar  | 83  | HR\n\nBoş xanaya yazılan düstur:\n=SUMIFS(B2:B9,C2:C9,\"HR\",B2:B9,\">73\")",
+      "lang": "excel",
+      "answer": "263",
+      "explanation": "*IFS funksiyaları bütün şərtləri birlikdə (VƏ) yoxlayır. Düzgün cavab: 263"
+     },
+     {
+      "id": "excel-a-q4-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "C2 xanasında =$A1*B$1 düsturu var. Bu xana E2 xanasına kopyalanarsa, E2-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=$A1*D$1",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =$A1*D$1"
+     },
+     {
+      "id": "excel-a-q4-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A   | B\n1  | Say | Qiymət\n2  | 7   | 14\n3  | 5   | 10\n4  | 3   | 18\n5  | 4   | 5\n\nBoş xanaya yazılan düstur:\n=SUMPRODUCT(A2:A5,B2:B5)",
+      "lang": "excel",
+      "options": [
+       "893",
+       "99",
+       "66",
+       "222",
+       "223"
+      ],
+      "correctIndex": 3,
+      "explanation": "SUMPRODUCT uyğun elementlərin hasillərini toplayır; (şərt)*diapazon şərtli cəm verir. Düzgün cavab: 222"
+     },
+     {
+      "id": "excel-a-q4-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Nigar  | 44  | HR\n3  | Aysel  | 57  | IT\n4  | Sevda  | 80  | IT\n5  | Ali    | 70  | IT\n6  | Kamran | 79  | Satış\n7  | Elvin  | 65  | IT\n\nBoş xanaya yazılan düstur:\n=INDEX(C2:C7,MATCH(\"Sevda\",A2:A7,0))",
+      "lang": "excel",
+      "answer": "IT",
+      "explanation": "MATCH mövqeyi tapır, INDEX həmin mövqedəki dəyəri qaytarır; MATCH(...,0) dəqiq uyğunluqdur və ilk tapılanı götürür. Düzgün cavab: IT"
+     },
+     {
+      "id": "excel-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Kamran | 43  | HR\n3  | Elvin  | 50  | HR\n4  | Nigar  | 53  | IT\n5  | Leyla  | 85  | HR\n6  | Murad  | 93  | HR\n7  | Ali    | 76  | Satış\n8  | Sevda  | 47  | HR\n9  | Aysel  | 40  | HR\n\nBoş xanaya yazılan düstur:\n=SUMIFS(B2:B9,C2:C9,\"IT\",B2:B9,\">50\")",
+      "lang": "excel",
+      "options": [
+       "53",
+       "52",
+       "51",
+       "55",
+       "54"
+      ],
+      "correctIndex": 0,
+      "explanation": "*IFS funksiyaları bütün şərtləri birlikdə (VƏ) yoxlayır. Düzgün cavab: 53"
+     },
+     {
+      "id": "excel-a-q4-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 1\n2  | 4\n3  | 1\n4  | 14\n5  | 3\n6  | 3\n\nBoş xanaya yazılan düstur:\n=RANK(A5,A1:A6,0)",
+      "lang": "excel",
+      "answer": "3",
+      "explanation": "RANK: 0 — azalan sıra (ən böyük 1-ci), 1 — artan sıra; bərabər dəyərlər eyni yeri tutur. Düzgün cavab: 3"
+     }
+    ],
+    [
+     {
+      "id": "excel-a-q5-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Nigar  | 74  | Satış\n3  | Sevda  | 70  | Satış\n4  | Elvin  | 49  | IT\n5  | Leyla  | 56  | HR\n6  | Aysel  | 75  | HR\n7  | Murad  | 84  | Satış\n8  | Ali    | 83  | IT\n9  | Kamran | 71  | Satış\n\nBoş xanaya yazılan düstur:\n=COUNTIFS(C2:C9,\"HR\",B2:B9,\"<=57\")",
+      "lang": "excel",
+      "options": [
+       "2",
+       "1",
+       "0",
+       "-1",
+       "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "*IFS funksiyaları bütün şərtləri birlikdə (VƏ) yoxlayır. Düzgün cavab: 1"
+     },
+     {
+      "id": "excel-a-q5-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | x\n2  | x\n3  | 0\n4  | 3\n8  | x\n\nBoş xanaya yazılan düstur:\n=COUNTBLANK(A1:A8)",
+      "lang": "excel",
+      "options": [
+       "4",
+       "5",
+       "1",
+       "2",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "excel-a-q5-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "E5 xanasında =A$2+$B3 düsturu var. Bu xana G7 xanasına kopyalanarsa, G7-dəki düstur necə olacaq?",
+      "options": [
+       "=C$2+$B5",
+       "=C4+D5",
+       "=A$2+$B3",
+       "=D$2+$B5",
+       "=C$2+$B6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =C$2+$B5"
+     },
+     {
+      "id": "excel-a-q5-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "C3 xanasında =A$2+$B3 düsturu var. Bu xana E3 xanasına kopyalanarsa, E3-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=C$2+$B3",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =C$2+$B3"
+     },
+     {
+      "id": "excel-a-q5-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 18\n2  | 13\n3  | 19\n4  | 15\n5  | 14\n6  | 1\n\nBoş xanaya yazılan düstur:\n=RANK(A4,A1:A6,1)",
+      "lang": "excel",
+      "options": [
+       "3",
+       "5",
+       "4",
+       "2",
+       "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "RANK: 0 — azalan sıra (ən böyük 1-ci), 1 — artan sıra; bərabər dəyərlər eyni yeri tutur. Düzgün cavab: 4"
+     },
+     {
+      "id": "excel-a-q5-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Elvin  | 71  | IT\n3  | Kamran | 78  | Satış\n4  | Aysel  | 77  | HR\n5  | Murad  | 41  | HR\n6  | Leyla  | 46  | HR\n7  | Ali    | 46  | HR\n\nBoş xanaya yazılan düstur:\n=INDEX(C2:C7,MATCH(\"Elvin\",A2:A7,0))",
+      "lang": "excel",
+      "answer": "IT",
+      "explanation": "MATCH mövqeyi tapır, INDEX həmin mövqedəki dəyəri qaytarır; MATCH(...,0) dəqiq uyğunluqdur və ilk tapılanı götürür. Düzgün cavab: IT"
+     },
+     {
+      "id": "excel-a-q5-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 7\n2  | 17\n3  | 20\n4  | 1\n5  | 1\n6  | 5\n\nBoş xanaya yazılan düstur:\n=RANK(A4,A1:A6,1)",
+      "lang": "excel",
+      "answer": "1",
+      "explanation": "RANK: 0 — azalan sıra (ən böyük 1-ci), 1 — artan sıra; bərabər dəyərlər eyni yeri tutur. Düzgün cavab: 1"
+     },
+     {
+      "id": "excel-a-q5-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A    | B      | D\n1  | Hədd | Qiymət | 87\n2  | 0    | F      |\n3  | 70   | C      |\n4  | 80   | B      |\n5  | 90   | A      |\n\nBoş xanaya yazılan düstur:\n=VLOOKUP(D1,A2:B5,2,TRUE)",
+      "lang": "excel",
+      "answer": "B",
+      "explanation": "Təxmini uyğunluq (TRUE) çeşidlənmiş sütunda axtarılan dəyərdən kiçik və ya bərabər ən böyük dəyəri tapır. Düzgün cavab: B"
+     },
+     {
+      "id": "excel-a-q5-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi «136» olması üçün ___ yerinə hansı funksiya yazılmalıdır?",
+      "code": "   | A     | B   | C\n1  | Ad    | Bal | Şöbə\n2  | Nigar | 58  | IT\n3  | Aysel | 50  | IT\n4  | Murad | 54  | IT\n5  | Ali   | 51  | Satış\n6  | Sevda | 55  | HR\n7  | Elvin | 81  | HR\n\nBoş xanaya yazılan düstur:\n=___(C2:C7,\"HR\",B2:B7)",
+      "lang": "excel",
+      "options": [
+       "COUNTIF",
+       "AVERAGEIF",
+       "VLOOKUP",
+       "SUMIF",
+       "MATCH"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: SUMIF"
+     },
+     {
+      "id": "excel-a-q5-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 1\n2  | 4\n3  | 20\n4  | 15\n5  | 4\n6  | 7\n\nBoş xanaya yazılan düstur:\n=RANK(A2,A1:A6,0)",
+      "lang": "excel",
+      "answer": "4",
+      "explanation": "RANK: 0 — azalan sıra (ən böyük 1-ci), 1 — artan sıra; bərabər dəyərlər eyni yeri tutur. Düzgün cavab: 4"
+     },
+     {
+      "id": "excel-a-q5-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Named Range (adlandırılmış diapazon) nə verir?",
+      "options": [
+       "diapazonu silməyə",
+       "diapazonu şifrələməyə",
+       "diapazona ad verib düsturlarda həmin adı istifadə etməyə imkan",
+       "diapazonu gizlətməyə",
+       "diapazonu çeşidləməyə"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: diapazona ad verib düsturlarda həmin adı istifadə etməyə imkan"
+     },
+     {
+      "id": "excel-a-q5-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "D4 xanasında =SUM($A1:$A3)*C$1 düsturu var. Bu xana D7 xanasına kopyalanarsa, D7-dəki düstur necə olacaq?",
+      "options": [
+       "=SUM($A5:$A7)*C$1",
+       "=SUM(A4:A6)*C4",
+       "=SUM($A1:$A3)*C$1",
+       "=SUM($A1:$A3)*F$1",
+       "=SUM($A4:$A6)*C$1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =SUM($A4:$A6)*C$1"
+     },
+     {
+      "id": "excel-a-q5-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 41\n2  | 28\n3  | 79\n4  | 49\n5  | 44\n6  | 56\n7  | 23\n\nBoş xanaya yazılan düstur:\n=SMALL(A1:A7,2)",
+      "lang": "excel",
+      "answer": "28",
+      "explanation": "Düzgün cavab: 28"
+     },
+     {
+      "id": "excel-a-q5-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Aysel  | 46  | Satış\n3  | Ali    | 100 | Satış\n4  | Murad  | 53  | HR\n5  | Leyla  | 95  | HR\n6  | Sevda  | 93  | Satış\n7  | Nigar  | 69  | HR\n8  | Kamran | 78  | Satış\n9  | Elvin  | 79  | IT\n\nBoş xanaya yazılan düstur:\n=AVERAGEIFS(B2:B9,C2:C9,\"<>Satış\")",
+      "lang": "excel",
+      "answer": "74",
+      "explanation": "*IFS funksiyaları bütün şərtləri birlikdə (VƏ) yoxlayır. Düzgün cavab: 74"
+     },
+     {
+      "id": "excel-a-q5-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "C3 xanasında =A$2+$B3 düsturu var. Bu xana C6 xanasına kopyalanarsa, C6-dəki düstur necə olacaq? (bərabərlik işarəsi ilə, boşluqsuz yazın)",
+      "answer": "=A$2+$B6",
+      "explanation": "Nisbi istinadlar kopyalanma məsafəsi qədər sürüşür; $ işarəli sütun və ya sətir dəyişmir. Düzgün cavab: =A$2+$B6"
+     },
+     {
+      "id": "excel-a-q5-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A   | B\n1  | Say | Qiymət\n2  | 5   | 17\n3  | 9   | 3\n4  | 9   | 8\n5  | 6   | 18\n\nBoş xanaya yazılan düstur:\n=SUMPRODUCT((A2:A5>4)*B2:B5)",
+      "lang": "excel",
+      "options": [
+       "1334",
+       "47",
+       "75",
+       "223",
+       "46"
+      ],
+      "correctIndex": 4,
+      "explanation": "SUMPRODUCT uyğun elementlərin hasillərini toplayır; (şərt)*diapazon şərtli cəm verir. Düzgün cavab: 46"
+     },
+     {
+      "id": "excel-a-q5-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A      | B   | C\n1  | Ad     | Bal | Şöbə\n2  | Murad  | 95  | IT\n3  | Elvin  | 68  | IT\n4  | Sevda  | 52  | IT\n5  | Kamran | 57  | IT\n6  | Aysel  | 96  | IT\n7  | Ali    | 99  | Satış\n\nBoş xanaya yazılan düstur:\n=INDEX(A2:A7,MATCH(MAX(B2:B7),B2:B7,0))",
+      "lang": "excel",
+      "answer": "Ali",
+      "explanation": "MATCH mövqeyi tapır, INDEX həmin mövqedəki dəyəri qaytarır; MATCH(...,0) dəqiq uyğunluqdur və ilk tapılanı götürür. Düzgün cavab: Ali"
+     },
+     {
+      "id": "excel-a-q5-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 44\n2  | 70\n3  | 1\n4  | 63\n5  | 6\n6  | 48\n7  | 69\n\nBoş xanaya yazılan düstur:\n=LARGE(A1:A7,2)",
+      "lang": "excel",
+      "options": [
+       "63",
+       "70",
+       "6",
+       "69",
+       "68"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 69"
+     },
+     {
+      "id": "excel-a-q5-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A   | B\n1  | Say | Qiymət\n2  | 3   | 8\n3  | 6   | 3\n4  | 1   | 5\n5  | 8   | 18\n\nBoş xanaya yazılan düstur:\n=SUMPRODUCT((A2:A5>4)*B2:B5)",
+      "lang": "excel",
+      "answer": "21",
+      "explanation": "SUMPRODUCT uyğun elementlərin hasillərini toplayır; (şərt)*diapazon şərtli cəm verir. Düzgün cavab: 21"
+     },
+     {
+      "id": "excel-a-q5-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Düsturun nəticəsi nədir?",
+      "code": "   | A\n1  | 7\n2  | 86\n3  | 62\n4  | 21\n5  | 75\n6  | 2\n7  | 26\n\nBoş xanaya yazılan düstur:\n=SMALL(A1:A7,2)",
+      "lang": "excel",
+      "options": [
+       "75",
+       "2",
+       "7",
+       "8",
+       "21"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 7"
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -19,10 +19,14 @@ import subprocess
 import sys
 import tempfile
 
-from runners import run_sqlite, run_postgres, _norm_sql
+from runners import run_sqlite, run_postgres, _norm_sql, run_batch
 
 ROOT = os.path.join(os.path.dirname(__file__), "..", "..", "src", "data", "skills")
-TRACKS = ["python", "js", "java", "cpp", "csharp", "sql", "html", "css", "logic", "analytic"]
+TRACKS = ["python", "js", "java", "cpp", "csharp", "sql", "html", "css", "logic", "analytic",
+          "go", "rust", "php", "ts", "dsa", "oop", "git", "linux", "network", "docker", "excel", "devops"]
+# Bu dillərdə kod generatordakı icraçılarla (runners.run_batch) ayrıca yenidən işə salınır.
+# bash yalnız git/linux treklərində icra olunur; docker/devops-dakı bash/yaml/dockerfile kodu yalnız göstərilir.
+BATCH_LANGS = ("go", "rust", "php", "ts", "excel")
 SPLIT = {"beginner": (15, 5), "intermediate": (15, 5), "advanced": (10, 10)}
 W = os.path.join(tempfile.gettempdir(), "skills-verify")
 
@@ -104,7 +108,7 @@ def main():
                     elif not str(q.get("answer", "")).strip():
                         errors.append(f"{q['id']}: açıq sualın cavabı yoxdur")
                     lang = q.get("lang")
-                    if lang in ("python", "js", "java", "cpp", "sql") and q.get("code"):
+                    if q.get("code") and (lang in ("python", "js", "java", "cpp", "sql") + BATCH_LANGS or (lang == "bash" and tr in ("git", "linux"))):
                         jobs.append(q)
     allk = {}
     for tr, ks in track_keys.items():
@@ -128,12 +132,21 @@ def main():
         else:
             progs.append((q, None, lang, code))
     sql = [(q, k, p) for q, k, lang, p in progs if lang == "sql"]
-    other = [(q, k, lang, p) for q, k, lang, p in progs if lang != "sql"]
+    batch = [(q, k, lang, p) for q, k, lang, p in progs if lang in BATCH_LANGS + ("bash",)]
+    other = [(q, k, lang, p) for q, k, lang, p in progs if lang != "sql" and lang not in BATCH_LANGS + ("bash",)]
     results = {}
     with cf.ThreadPoolExecutor(max_workers=4) as ex:
         futs = {ex.submit(run_one, lang, p, i): (id(q), k) for i, (q, k, lang, p) in enumerate(other)}
         for f in cf.as_completed(futs):
             results[futs[f]] = f.result()
+    for lang in BATCH_LANGS + ("bash",):
+        part = [(q, k, p) for q, k, l, p in batch if l == lang]
+        if not part:
+            continue
+        ps = [_excel_from_view(p) for q, k, p in part] if lang == "excel" else [p for q, k, p in part]
+        outs = run_batch(lang, ps)
+        for (q, k, p), o in zip(part, outs):
+            results[(id(q), k)] = (o if lang == "excel" else _join(q, o))
     # SQL: göstərilən kodda cədvəllər şərh kimidir; icra üçün kodun içindəki CREATE/INSERT generatordan gəlmir,
     # ona görə SQL suallarının cədvəl məlumatı şərhdən bərpa olunur.
     sql_progs = [_sql_from_view(p) for q, k, p in sql]
@@ -165,6 +178,36 @@ def main():
         print("  XƏTA:", e)
     print("Xəta yoxdur." if not errors else f"{len(errors)} xəta")
     return 1 if errors else 0
+
+
+def _join(q, out):
+    """Çoxsətirli çıxış: sual «boşluqla ayrılıb» deyirsə sətirlər boşluqla birləşdirilir, əks halda bir sətir gözlənilir."""
+    if out is None:
+        return None
+    lines = [l.rstrip() for l in out.rstrip().split("\n")]
+    if len(lines) > 1 and "boşluqla ayrılıb" not in q["text"]:
+        return None
+    return " ".join(lines).strip()
+
+
+def _excel_from_view(code):
+    """Göstərilən cədvəldən xanaları və düsturu bərpa edir."""
+    grid, formula = code.split("\n\nBoş xanaya yazılan düstur:\n")
+    lines = grid.split("\n")
+    cols = [c.strip() for c in lines[0].split("|")[1:]]
+    cells = {}
+    for l in lines[1:]:
+        parts = [c.strip() for c in l.split("|")]
+        row = parts[0]
+        for c, v in zip(cols, parts[1:]):
+            if v == "":
+                continue
+            if re.fullmatch(r"-?\d+", v):
+                v = int(v)
+            elif re.fullmatch(r"-?\d+\.\d+", v):
+                v = float(v)
+            cells[f"{c}{row}"] = v
+    return dict(cells=cells, formula=formula)
 
 
 def _sql_from_view(code):

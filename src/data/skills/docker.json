@@ -1,0 +1,4401 @@
+{
+ "track": "docker",
+ "name": "Docker",
+ "set": 1,
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "docker-b-q1-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Lokal image-lərin siyahısını göstərən əmr hansıdır?",
+      "options": [
+       "docker list images",
+       "docker ps",
+       "docker images",
+       "docker volumes",
+       "docker registry"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: docker images"
+     },
+     {
+      "id": "docker-b-q1-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu əmrdən sonra xidmətə host (öz kompüteriniz) üzərindən hansı portla müraciət olunur? (yalnız ədədi yazın)",
+      "code": "docker run -d -p 3000:443 nginx",
+      "lang": "bash",
+      "answer": "3000",
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 3000"
+     },
+     {
+      "id": "docker-b-q1-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dockerfile-dan image qurmaq üçün hansı əmr istifadə olunur?",
+      "options": [
+       "docker make",
+       "docker create",
+       "docker build",
+       "docker compile",
+       "docker run"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: docker build"
+     },
+     {
+      "id": "docker-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --rm alpine echo web\ndocker run --name job alpine echo salam\ndocker create --name proxy redis\ndocker run --rm alpine echo db\ndocker rm job\ndocker start proxy\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "6",
+       "1",
+       "3",
+       "2",
+       "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-b-q1-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Image-ləri saxlayan və paylaşan xidmət necə adlanır?",
+      "options": [
+       "layer",
+       "volume",
+       "daemon",
+       "network",
+       "registry (məs. Docker Hub)"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: registry (məs. Docker Hub)"
+     },
+     {
+      "id": "docker-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull docker.io/api",
+      "lang": "bash",
+      "options": [
+       "default",
+       "api",
+       "stable",
+       "latest",
+       "1.0"
+      ],
+      "correctIndex": 3,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: latest"
+     },
+     {
+      "id": "docker-b-q1-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "İşləyən konteynerlərin siyahısını göstərən əmr hansıdır?",
+      "options": [
+       "docker images",
+       "docker show",
+       "docker status",
+       "docker list",
+       "docker ps"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: docker ps"
+     },
+     {
+      "id": "docker-b-q1-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull redis:1.25",
+      "lang": "bash",
+      "answer": "1.25",
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: 1.25"
+     },
+     {
+      "id": "docker-b-q1-09",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu əmrdən sonra xidmətə host (öz kompüteriniz) üzərindən hansı portla müraciət olunur? (yalnız ədədi yazın)",
+      "code": "docker run -d -p 8443:6379 nginx",
+      "lang": "bash",
+      "answer": "8443",
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 8443"
+     },
+     {
+      "id": "docker-b-q1-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run -d --name cache nginx\ndocker create --name proxy redis\ndocker create --name api redis\ndocker run --rm alpine echo web\ndocker stop cache\ndocker ps -a | tail -n +2 | wc -l",
+      "lang": "bash",
+      "answer": "3",
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 3"
+     },
+     {
+      "id": "docker-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Konteynerin loglarını göstərən əmr hansıdır?",
+      "options": [
+       "docker logs",
+       "docker show",
+       "docker events",
+       "docker output",
+       "docker history"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: docker logs"
+     },
+     {
+      "id": "docker-b-q1-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdən sonra xidmətə host (öz kompüteriniz) üzərindən hansı portla müraciət olunur?",
+      "code": "docker run -d -p 8000:5000 node",
+      "lang": "bash",
+      "options": [
+       "5000",
+       "5001",
+       "80",
+       "8000",
+       "8001"
+      ],
+      "correctIndex": 3,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 8000"
+     },
+     {
+      "id": "docker-b-q1-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdən sonra xidmətə host (öz kompüteriniz) üzərindən hansı portla müraciət olunur?",
+      "code": "docker run -d -p 3000:8000 node",
+      "lang": "bash",
+      "options": [
+       "8000",
+       "3001",
+       "80",
+       "3000",
+       "8001"
+      ],
+      "correctIndex": 3,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 3000"
+     },
+     {
+      "id": "docker-b-q1-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Konteynerin daxilində yazılan fayllar hostda hansı qovluqda görünəcək?",
+      "code": "docker run -d -v /home/user/site:/var/lib/postgresql/data redis",
+      "lang": "bash",
+      "answer": "/home/user/site",
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /home/user/site"
+     },
+     {
+      "id": "docker-b-q1-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "docker run -d parametri nə edir?",
+      "options": [
+       "konteyneri silir",
+       "konteyneri arxa fonda (detached) işə salır",
+       "diski bağlayır",
+       "debug rejimini açır",
+       "konteyneri dayandırır"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: konteyneri arxa fonda (detached) işə salır"
+     },
+     {
+      "id": "docker-b-q1-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dockerfile-da baza image-i hansı təlimat göstərir?",
+      "options": [
+       "USE",
+       "BASE",
+       "FROM",
+       "IMAGE",
+       "START"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: FROM"
+     },
+     {
+      "id": "docker-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hostdakı qovluq konteynerin daxilində hansı yola qoşulur?",
+      "code": "docker run -d -v /srv/app/logs:/app/logs alpine",
+      "lang": "bash",
+      "options": [
+       "/",
+       "/var/lib/docker/volumes",
+       "/tmp",
+       "/app/logs",
+       "/srv/app/logs"
+      ],
+      "correctIndex": 3,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /app/logs"
+     },
+     {
+      "id": "docker-b-q1-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "İşləyən konteynerin içində əmr icra etmək üçün hansı əmr istifadə olunur?",
+      "options": [
+       "docker exec",
+       "docker attach --cmd",
+       "docker shell",
+       "docker run",
+       "docker enter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: docker exec"
+     },
+     {
+      "id": "docker-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dockerfile-da image qurularkən əmr icra edən təlimat hansıdır?",
+      "options": [
+       "CMD",
+       "RUN",
+       "EXEC",
+       "SHELL",
+       "DO"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: RUN"
+     },
+     {
+      "id": "docker-b-q1-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Docker image ilə konteyner arasındakı fərq nədir?",
+      "options": [
+       "eyni şeydir",
+       "image — şablondur, konteyner — image-dən yaradılmış işləyən nüsxədir",
+       "konteyner yalnız buludda işləyir",
+       "konteyner — şablondur, image — işləyən nüsxədir",
+       "image yalnız Windows-da işləyir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: image — şablondur, konteyner — image-dən yaradılmış işləyən nüsxədir"
+     }
+    ],
+    [
+     {
+      "id": "docker-b-q2-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull docker.io/nginx:3.12-slim",
+      "lang": "bash",
+      "answer": "3.12-slim",
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: 3.12-slim"
+     },
+     {
+      "id": "docker-b-q2-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --rm alpine echo db\ndocker create --name cache redis\ndocker run -d --name web nginx\ndocker run --rm alpine echo api\ndocker ps -a | tail -n +2 | wc -l",
+      "lang": "bash",
+      "answer": "2",
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 2"
+     },
+     {
+      "id": "docker-b-q2-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull registry.example.com:5000/team/worker:16-alpine",
+      "lang": "bash",
+      "options": [
+       "stable",
+       "worker",
+       "latest",
+       "1.0",
+       "16-alpine"
+      ],
+      "correctIndex": 4,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: 16-alpine"
+     },
+     {
+      "id": "docker-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdən sonra xidmətə host (öz kompüteriniz) üzərindən hansı portla müraciət olunur?",
+      "code": "docker run -d -p 8443:3000 ubuntu",
+      "lang": "bash",
+      "options": [
+       "3000",
+       "8444",
+       "3001",
+       "8443",
+       "80"
+      ],
+      "correctIndex": 3,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 8443"
+     },
+     {
+      "id": "docker-b-q2-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə konteynerin daxilində xidmət hansı portu dinləyir?",
+      "code": "docker run -d -p 8081:80 postgres",
+      "lang": "bash",
+      "options": [
+       "8082",
+       "81",
+       "8081",
+       "80",
+       "2375"
+      ],
+      "correctIndex": 3,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 80"
+     },
+     {
+      "id": "docker-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Konteynerin daxilində yazılan fayllar hostda hansı qovluqda görünəcək?",
+      "code": "docker run -d -v /srv/app/logs:/var/lib/postgresql/data redis",
+      "lang": "bash",
+      "options": [
+       "/tmp",
+       "/",
+       "/var/lib/docker/volumes",
+       "/srv/app/logs",
+       "/var/lib/postgresql/data"
+      ],
+      "correctIndex": 3,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /srv/app/logs"
+     },
+     {
+      "id": "docker-b-q2-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker create --name cache redis\ndocker run --rm alpine echo api\ndocker create --name db redis\ndocker create --name web redis\ndocker start web\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "answer": "1",
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-b-q2-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə konteynerin daxilində xidmət hansı portu dinləyir?",
+      "code": "docker run -d -p 9090:5000 httpd",
+      "lang": "bash",
+      "options": [
+       "2375",
+       "9091",
+       "5001",
+       "5000",
+       "9090"
+      ],
+      "correctIndex": 3,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 5000"
+     },
+     {
+      "id": "docker-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdən sonra xidmətə host (öz kompüteriniz) üzərindən hansı portla müraciət olunur?",
+      "code": "docker run -d -p 8443:8000 python",
+      "lang": "bash",
+      "options": [
+       "80",
+       "8001",
+       "8443",
+       "8444",
+       "8000"
+      ],
+      "correctIndex": 2,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 8443"
+     },
+     {
+      "id": "docker-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə konteynerin daxilində xidmət hansı portu dinləyir?",
+      "code": "docker run -d -p 8443:80 alpine",
+      "lang": "bash",
+      "options": [
+       "2375",
+       "80",
+       "81",
+       "8444",
+       "8443"
+      ],
+      "correctIndex": 1,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 80"
+     },
+     {
+      "id": "docker-b-q2-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run -d --name web nginx\ndocker run --rm alpine echo proxy\ndocker run --name job alpine echo salam\ndocker run --name db alpine echo salam\ndocker rm job\ndocker ps -a | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "1",
+       "2",
+       "3",
+       "5",
+       "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 2"
+     },
+     {
+      "id": "docker-b-q2-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə konteynerin daxilində xidmət hansı portu dinləyir?",
+      "code": "docker run -d -p 6380:443 postgres",
+      "lang": "bash",
+      "options": [
+       "2375",
+       "6380",
+       "6381",
+       "443",
+       "444"
+      ],
+      "correctIndex": 3,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 443"
+     },
+     {
+      "id": "docker-b-q2-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdən sonra xidmətə host (öz kompüteriniz) üzərindən hansı portla müraciət olunur?",
+      "code": "docker run -d -p 9090:3000 alpine",
+      "lang": "bash",
+      "options": [
+       "80",
+       "3001",
+       "9091",
+       "3000",
+       "9090"
+      ],
+      "correctIndex": 4,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 9090"
+     },
+     {
+      "id": "docker-b-q2-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu əmrdə konteynerin daxilində xidmət hansı portu dinləyir? (yalnız ədədi yazın)",
+      "code": "docker run -d -p 8888:80 mongo",
+      "lang": "bash",
+      "answer": "80",
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 80"
+     },
+     {
+      "id": "docker-b-q2-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə konteynerin daxilində xidmət hansı portu dinləyir?",
+      "code": "docker run -d -p 9090:5432 mongo",
+      "lang": "bash",
+      "options": [
+       "2375",
+       "5433",
+       "9090",
+       "5432",
+       "9091"
+      ],
+      "correctIndex": 3,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 5432"
+     },
+     {
+      "id": "docker-b-q2-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run -d --name db nginx\ndocker run --name web alpine echo salam\ndocker run --name cache alpine echo salam\ndocker run --rm alpine echo job\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "3",
+       "2",
+       "0",
+       "4",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdən sonra xidmətə host (öz kompüteriniz) üzərindən hansı portla müraciət olunur?",
+      "code": "docker run -d -p 8080:5432 mysql",
+      "lang": "bash",
+      "options": [
+       "80",
+       "5433",
+       "5432",
+       "8080",
+       "8081"
+      ],
+      "correctIndex": 3,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 8080"
+     },
+     {
+      "id": "docker-b-q2-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə konteynerin daxilində xidmət hansı portu dinləyir?",
+      "code": "docker run -d -p 8000:443 redis",
+      "lang": "bash",
+      "options": [
+       "443",
+       "8001",
+       "8000",
+       "2375",
+       "444"
+      ],
+      "correctIndex": 0,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 443"
+     },
+     {
+      "id": "docker-b-q2-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Konteynerin daxilində yazılan fayllar hostda hansı qovluqda görünəcək?",
+      "code": "docker run -d -v /data/db:/var/lib/postgresql/data ubuntu",
+      "lang": "bash",
+      "answer": "/data/db",
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /data/db"
+     },
+     {
+      "id": "docker-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdən sonra xidmətə host (öz kompüteriniz) üzərindən hansı portla müraciət olunur?",
+      "code": "docker run -d -p 5000:8000 node",
+      "lang": "bash",
+      "options": [
+       "8000",
+       "5001",
+       "5000",
+       "8001",
+       "80"
+      ],
+      "correctIndex": 2,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 5000"
+     }
+    ],
+    [
+     {
+      "id": "docker-b-q3-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run -d --name proxy nginx\ndocker run --name db alpine echo salam\ndocker create --name web redis\ndocker run --rm alpine echo cache\ndocker rm db\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "1",
+       "5",
+       "0",
+       "2",
+       "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-b-q3-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name api alpine echo salam\ndocker run --name web alpine echo salam\ndocker create --name db redis\ndocker create --name job redis\ndocker rm job\ndocker start db\ndocker ps -a | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "4",
+       "3",
+       "2",
+       "5",
+       "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 3"
+     },
+     {
+      "id": "docker-b-q3-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Konteynerin daxilində yazılan fayllar hostda hansı qovluqda görünəcək?",
+      "code": "docker run -d -v /data/db:/usr/share/nginx/html alpine",
+      "lang": "bash",
+      "answer": "/data/db",
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /data/db"
+     },
+     {
+      "id": "docker-b-q3-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name web alpine echo salam\ndocker run --rm alpine echo api\ndocker run --rm alpine echo db\ndocker run --rm alpine echo cache\ndocker rm web\ndocker ps -a | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "2",
+       "0",
+       "4",
+       "1",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 0"
+     },
+     {
+      "id": "docker-b-q3-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --rm alpine echo cache\ndocker run --rm alpine echo web\ndocker run -d --name api nginx\ndocker run --rm alpine echo proxy\ndocker stop api\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "0",
+       "5",
+       "1",
+       "4",
+       "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 0"
+     },
+     {
+      "id": "docker-b-q3-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull ghcr.io/acme/mysql:1.25",
+      "lang": "bash",
+      "answer": "1.25",
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: 1.25"
+     },
+     {
+      "id": "docker-b-q3-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu əmrdə konteynerin daxilində xidmət hansı portu dinləyir? (yalnız ədədi yazın)",
+      "code": "docker run -d -p 8080:443 python",
+      "lang": "bash",
+      "answer": "443",
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 443"
+     },
+     {
+      "id": "docker-b-q3-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker create --name proxy redis\ndocker create --name api redis\ndocker run --name job alpine echo salam\ndocker run --rm alpine echo db\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "0",
+       "1",
+       "4",
+       "2",
+       "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 0"
+     },
+     {
+      "id": "docker-b-q3-09",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull alpine:latest",
+      "lang": "bash",
+      "answer": "latest",
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: latest"
+     },
+     {
+      "id": "docker-b-q3-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name job alpine echo salam\ndocker create --name cache redis\ndocker create --name db redis\ndocker create --name api redis\ndocker rm job\ndocker rm api\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "answer": "0",
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 0"
+     },
+     {
+      "id": "docker-b-q3-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdən sonra xidmətə host (öz kompüteriniz) üzərindən hansı portla müraciət olunur?",
+      "code": "docker run -d -p 8080:3000 nginx",
+      "lang": "bash",
+      "options": [
+       "3001",
+       "8081",
+       "8080",
+       "80",
+       "3000"
+      ],
+      "correctIndex": 2,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 8080"
+     },
+     {
+      "id": "docker-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name api alpine echo salam\ndocker create --name db redis\ndocker run --rm alpine echo job\ndocker run --rm alpine echo proxy\ndocker rm db\ndocker ps -a | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "0",
+       "1",
+       "3",
+       "5",
+       "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run -d --name cache nginx\ndocker create --name job redis\ndocker run --rm alpine echo web\ndocker run --name proxy alpine echo salam\ndocker stop cache\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "0",
+       "1",
+       "2",
+       "4",
+       "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 0"
+     },
+     {
+      "id": "docker-b-q3-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull registry.example.com:5000/library/redis:latest",
+      "lang": "bash",
+      "options": [
+       "default",
+       "redis",
+       "latest",
+       "stable",
+       "1.0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: latest"
+     },
+     {
+      "id": "docker-b-q3-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker create --name api redis\ndocker run --name job alpine echo salam\ndocker run -d --name web nginx\ndocker run -d --name cache nginx\ndocker stop cache\ndocker rm job\ndocker ps -a | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "4",
+       "3",
+       "6",
+       "5",
+       "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 3"
+     },
+     {
+      "id": "docker-b-q3-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run -d --name web nginx\ndocker run --rm alpine echo proxy\ndocker run --rm alpine echo cache\ndocker run --rm alpine echo job\ndocker stop web\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "5",
+       "0",
+       "2",
+       "4",
+       "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 0"
+     },
+     {
+      "id": "docker-b-q3-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --rm alpine echo cache\ndocker run -d --name db nginx\ndocker create --name api redis\ndocker run --name proxy alpine echo salam\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "2",
+       "1",
+       "3",
+       "4",
+       "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull docker.io/python:v2.4.1",
+      "lang": "bash",
+      "options": [
+       "python",
+       "stable",
+       "1.0",
+       "v2.4.1",
+       "latest"
+      ],
+      "correctIndex": 3,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: v2.4.1"
+     },
+     {
+      "id": "docker-b-q3-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name db alpine echo salam\ndocker run -d --name proxy nginx\ndocker run --rm alpine echo api\ndocker create --name cache redis\ndocker rm cache\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "3",
+       "0",
+       "2",
+       "5",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hostdakı qovluq konteynerin daxilində hansı yola qoşulur?",
+      "code": "docker run -d -v /data/db:/var/lib/mysql mongo",
+      "lang": "bash",
+      "options": [
+       "/data/db",
+       "/",
+       "/var/lib/docker/volumes",
+       "/tmp",
+       "/var/lib/mysql"
+      ],
+      "correctIndex": 4,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /var/lib/mysql"
+     }
+    ],
+    [
+     {
+      "id": "docker-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull acme/python",
+      "lang": "bash",
+      "options": [
+       "stable",
+       "latest",
+       "1.0",
+       "python",
+       "default"
+      ],
+      "correctIndex": 1,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: latest"
+     },
+     {
+      "id": "docker-b-q4-02",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu əmrdən sonra xidmətə host (öz kompüteriniz) üzərindən hansı portla müraciət olunur? (yalnız ədədi yazın)",
+      "code": "docker run -d -p 6380:80 mysql",
+      "lang": "bash",
+      "answer": "6380",
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 6380"
+     },
+     {
+      "id": "docker-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Konteynerin daxilində yazılan fayllar hostda hansı qovluqda görünəcək?",
+      "code": "docker run -d -v /srv/app/logs:/etc/app postgres",
+      "lang": "bash",
+      "options": [
+       "/var/lib/docker/volumes",
+       "/tmp",
+       "/",
+       "/etc/app",
+       "/srv/app/logs"
+      ],
+      "correctIndex": 4,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /srv/app/logs"
+     },
+     {
+      "id": "docker-b-q4-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name db alpine echo salam\ndocker run --name api alpine echo salam\ndocker create --name proxy redis\ndocker create --name web redis\ndocker start web\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "answer": "1",
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name api alpine echo salam\ndocker create --name proxy redis\ndocker create --name db redis\ndocker create --name job redis\ndocker start proxy\ndocker rm db\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "3",
+       "6",
+       "0",
+       "2",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-b-q4-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull docker.io/library/postgres:v2.4.1",
+      "lang": "bash",
+      "options": [
+       "v2.4.1",
+       "postgres",
+       "latest",
+       "1.0",
+       "stable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: v2.4.1"
+     },
+     {
+      "id": "docker-b-q4-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull ghcr.io/library/web:latest",
+      "lang": "bash",
+      "answer": "latest",
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: latest"
+     },
+     {
+      "id": "docker-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull docker.io/mysql:latest",
+      "lang": "bash",
+      "options": [
+       "mysql",
+       "default",
+       "stable",
+       "latest",
+       "1.0"
+      ],
+      "correctIndex": 3,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: latest"
+     },
+     {
+      "id": "docker-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull docker.io/team/python",
+      "lang": "bash",
+      "options": [
+       "default",
+       "1.0",
+       "python",
+       "stable",
+       "latest"
+      ],
+      "correctIndex": 4,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: latest"
+     },
+     {
+      "id": "docker-b-q4-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə konteynerin daxilində xidmət hansı portu dinləyir?",
+      "code": "docker run -d -p 9090:8000 node",
+      "lang": "bash",
+      "options": [
+       "2375",
+       "9091",
+       "8001",
+       "9090",
+       "8000"
+      ],
+      "correctIndex": 4,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 8000"
+     },
+     {
+      "id": "docker-b-q4-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull library/python:v2.4.1",
+      "lang": "bash",
+      "options": [
+       "stable",
+       "v2.4.1",
+       "latest",
+       "python",
+       "1.0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: v2.4.1"
+     },
+     {
+      "id": "docker-b-q4-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull team/mongo:16-alpine",
+      "lang": "bash",
+      "options": [
+       "1.0",
+       "mongo",
+       "stable",
+       "16-alpine",
+       "latest"
+      ],
+      "correctIndex": 3,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: 16-alpine"
+     },
+     {
+      "id": "docker-b-q4-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull alpine",
+      "lang": "bash",
+      "options": [
+       "1.0",
+       "alpine",
+       "latest",
+       "default",
+       "stable"
+      ],
+      "correctIndex": 2,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: latest"
+     },
+     {
+      "id": "docker-b-q4-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Konteynerin daxilində yazılan fayllar hostda hansı qovluqda görünəcək?",
+      "code": "docker run -d -v /home/user/site:/var/lib/mysql nginx",
+      "lang": "bash",
+      "answer": "/home/user/site",
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /home/user/site"
+     },
+     {
+      "id": "docker-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull library/worker:16-alpine",
+      "lang": "bash",
+      "options": [
+       "stable",
+       "latest",
+       "1.0",
+       "worker",
+       "16-alpine"
+      ],
+      "correctIndex": 4,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: 16-alpine"
+     },
+     {
+      "id": "docker-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull ghcr.io/library/postgres:16-alpine",
+      "lang": "bash",
+      "options": [
+       "postgres",
+       "1.0",
+       "16-alpine",
+       "stable",
+       "latest"
+      ],
+      "correctIndex": 2,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: 16-alpine"
+     },
+     {
+      "id": "docker-b-q4-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Konteynerin daxilində yazılan fayllar hostda hansı qovluqda görünəcək?",
+      "code": "docker run -d -v /home/user/site:/var/lib/mysql mongo",
+      "lang": "bash",
+      "options": [
+       "/",
+       "/var/lib/mysql",
+       "/var/lib/docker/volumes",
+       "/tmp",
+       "/home/user/site"
+      ],
+      "correctIndex": 4,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /home/user/site"
+     },
+     {
+      "id": "docker-b-q4-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull acme/api",
+      "lang": "bash",
+      "options": [
+       "api",
+       "1.0",
+       "default",
+       "latest",
+       "stable"
+      ],
+      "correctIndex": 3,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: latest"
+     },
+     {
+      "id": "docker-b-q4-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Konteynerin daxilində yazılan fayllar hostda hansı qovluqda görünəcək?",
+      "code": "docker run -d -v /var/backups/pg:/app/logs ubuntu",
+      "lang": "bash",
+      "answer": "/var/backups/pg",
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /var/backups/pg"
+     },
+     {
+      "id": "docker-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull registry.example.com:5000/team/mongo:16-alpine",
+      "lang": "bash",
+      "options": [
+       "stable",
+       "mongo",
+       "1.0",
+       "latest",
+       "16-alpine"
+      ],
+      "correctIndex": 4,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: 16-alpine"
+     }
+    ],
+    [
+     {
+      "id": "docker-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Konteynerin daxilində yazılan fayllar hostda hansı qovluqda görünəcək?",
+      "code": "docker run -d -v /home/user/site:/app/logs mysql",
+      "lang": "bash",
+      "options": [
+       "/home/user/site",
+       "/",
+       "/var/lib/docker/volumes",
+       "/tmp",
+       "/app/logs"
+      ],
+      "correctIndex": 0,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /home/user/site"
+     },
+     {
+      "id": "docker-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hostdakı qovluq konteynerin daxilində hansı yola qoşulur?",
+      "code": "docker run -d -v /data/db:/var/lib/postgresql/data redis",
+      "lang": "bash",
+      "options": [
+       "/var/lib/docker/volumes",
+       "/var/lib/postgresql/data",
+       "/tmp",
+       "/data/db",
+       "/"
+      ],
+      "correctIndex": 1,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /var/lib/postgresql/data"
+     },
+     {
+      "id": "docker-b-q5-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Konteynerin daxilində yazılan fayllar hostda hansı qovluqda görünəcək?",
+      "code": "docker run -d -v /srv/app/logs:/var/lib/mysql redis",
+      "lang": "bash",
+      "answer": "/srv/app/logs",
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /srv/app/logs"
+     },
+     {
+      "id": "docker-b-q5-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu əmrdə konteynerin daxilində xidmət hansı portu dinləyir? (yalnız ədədi yazın)",
+      "code": "docker run -d -p 9090:6379 redis",
+      "lang": "bash",
+      "answer": "6379",
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 6379"
+     },
+     {
+      "id": "docker-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hostdakı qovluq konteynerin daxilində hansı yola qoşulur?",
+      "code": "docker run -d -v /data/db:/usr/share/nginx/html ubuntu",
+      "lang": "bash",
+      "options": [
+       "/usr/share/nginx/html",
+       "/",
+       "/tmp",
+       "/var/lib/docker/volumes",
+       "/data/db"
+      ],
+      "correctIndex": 0,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /usr/share/nginx/html"
+     },
+     {
+      "id": "docker-b-q5-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hostdakı qovluq konteynerin daxilində hansı yola qoşulur?",
+      "code": "docker run -d -v /var/backups/pg:/app/logs mysql",
+      "lang": "bash",
+      "options": [
+       "/",
+       "/app/logs",
+       "/var/backups/pg",
+       "/tmp",
+       "/var/lib/docker/volumes"
+      ],
+      "correctIndex": 1,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /app/logs"
+     },
+     {
+      "id": "docker-b-q5-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hostdakı qovluq konteynerin daxilində hansı yola qoşulur?",
+      "code": "docker run -d -v /var/backups/pg:/var/lib/postgresql/data httpd",
+      "lang": "bash",
+      "options": [
+       "/var/lib/docker/volumes",
+       "/var/lib/postgresql/data",
+       "/tmp",
+       "/var/backups/pg",
+       "/"
+      ],
+      "correctIndex": 1,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /var/lib/postgresql/data"
+     },
+     {
+      "id": "docker-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hostdakı qovluq konteynerin daxilində hansı yola qoşulur?",
+      "code": "docker run -d -v /home/user/site:/etc/app mongo",
+      "lang": "bash",
+      "options": [
+       "/tmp",
+       "/",
+       "/etc/app",
+       "/var/lib/docker/volumes",
+       "/home/user/site"
+      ],
+      "correctIndex": 2,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /etc/app"
+     },
+     {
+      "id": "docker-b-q5-09",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu əmrdən sonra xidmətə host (öz kompüteriniz) üzərindən hansı portla müraciət olunur? (yalnız ədədi yazın)",
+      "code": "docker run -d -p 8888:80 ubuntu",
+      "lang": "bash",
+      "answer": "8888",
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 8888"
+     },
+     {
+      "id": "docker-b-q5-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hostdakı qovluq konteynerin daxilində hansı yola qoşulur?",
+      "code": "docker run -d -v /var/backups/pg:/var/lib/mysql redis",
+      "lang": "bash",
+      "options": [
+       "/var/backups/pg",
+       "/var/lib/mysql",
+       "/tmp",
+       "/var/lib/docker/volumes",
+       "/"
+      ],
+      "correctIndex": 1,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /var/lib/mysql"
+     },
+     {
+      "id": "docker-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull acme/httpd:v2.4.1",
+      "lang": "bash",
+      "options": [
+       "1.0",
+       "stable",
+       "v2.4.1",
+       "latest",
+       "httpd"
+      ],
+      "correctIndex": 2,
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: v2.4.1"
+     },
+     {
+      "id": "docker-b-q5-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Konteynerin daxilində yazılan fayllar hostda hansı qovluqda görünəcək?",
+      "code": "docker run -d -v /home/user/site:/usr/share/nginx/html httpd",
+      "lang": "bash",
+      "options": [
+       "/home/user/site",
+       "/var/lib/docker/volumes",
+       "/usr/share/nginx/html",
+       "/tmp",
+       "/"
+      ],
+      "correctIndex": 0,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /home/user/site"
+     },
+     {
+      "id": "docker-b-q5-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə konteynerin daxilində xidmət hansı portu dinləyir?",
+      "code": "docker run -d -p 8080:443 python",
+      "lang": "bash",
+      "options": [
+       "8081",
+       "2375",
+       "8080",
+       "443",
+       "444"
+      ],
+      "correctIndex": 3,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 443"
+     },
+     {
+      "id": "docker-b-q5-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hostdakı qovluq konteynerin daxilində hansı yola qoşulur?",
+      "code": "docker run -d -v /home/user/site:/etc/app redis",
+      "lang": "bash",
+      "options": [
+       "/var/lib/docker/volumes",
+       "/etc/app",
+       "/",
+       "/home/user/site",
+       "/tmp"
+      ],
+      "correctIndex": 1,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /etc/app"
+     },
+     {
+      "id": "docker-b-q5-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hostdakı qovluq konteynerin daxilində hansı yola qoşulur?",
+      "code": "docker run -d -v /data/db:/var/lib/postgresql/data httpd",
+      "lang": "bash",
+      "options": [
+       "/data/db",
+       "/",
+       "/tmp",
+       "/var/lib/postgresql/data",
+       "/var/lib/docker/volumes"
+      ],
+      "correctIndex": 3,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /var/lib/postgresql/data"
+     },
+     {
+      "id": "docker-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name db alpine echo salam\ndocker run -d --name web nginx\ndocker run --name job alpine echo salam\ndocker run --name api alpine echo salam\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "4",
+       "0",
+       "3",
+       "1",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-b-q5-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name cache alpine echo salam\ndocker run -d --name db nginx\ndocker run --name api alpine echo salam\ndocker run -d --name web nginx\ndocker rm api\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "answer": "2",
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 2"
+     },
+     {
+      "id": "docker-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bu əmrdə konteynerin daxilində xidmət hansı portu dinləyir?",
+      "code": "docker run -d -p 8080:3000 python",
+      "lang": "bash",
+      "options": [
+       "3000",
+       "3001",
+       "2375",
+       "8080",
+       "8081"
+      ],
+      "correctIndex": 0,
+      "explanation": "-p HOST:KONTEYNER — solda hostun portu, sağda konteynerin portu yazılır. Düzgün cavab: 3000"
+     },
+     {
+      "id": "docker-b-q5-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Bu əmrdə hansı teq (tag) yüklənir?",
+      "code": "docker pull ghcr.io/library/ubuntu",
+      "lang": "bash",
+      "answer": "latest",
+      "explanation": "Teq iki nöqtədən sonra yazılır; teq göstərilməyəndə «latest» götürülür. Registry ünvanındakı :port teq deyil. Düzgün cavab: latest"
+     },
+     {
+      "id": "docker-b-q5-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Hostdakı qovluq konteynerin daxilində hansı yola qoşulur?",
+      "code": "docker run -d -v /home/user/site:/var/lib/mysql mysql",
+      "lang": "bash",
+      "options": [
+       "/var/lib/mysql",
+       "/",
+       "/var/lib/docker/volumes",
+       "/home/user/site",
+       "/tmp"
+      ],
+      "correctIndex": 0,
+      "explanation": "-v HOST_YOLU:KONTEYNER_YOLU — bind mount; sol tərəf host, sağ tərəf konteyner. Düzgün cavab: /var/lib/mysql"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "docker-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"test\"]\nCMD [\"echo\", \"v2\", \"Bakı\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "Bakı start",
+       "test Bakı start",
+       "test",
+       "v2 Bakı",
+       "test v2"
+      ],
+      "correctIndex": 3,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: v2 Bakı"
+     },
+     {
+      "id": "docker-i-q1-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /app\nWORKDIR build\nWORKDIR src\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/app",
+       "/",
+       "src",
+       "/app/build/src",
+       "/app/src"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /app/build/src"
+     },
+     {
+      "id": "docker-i-q1-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=local\nENV MODE=dev\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm -e MODE=qa demo",
+      "lang": "dockerfile",
+      "options": [
+       "local",
+       "MODE",
+       "dev",
+       "$MODE",
+       "qa"
+      ],
+      "correctIndex": 4,
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: qa"
+     },
+     {
+      "id": "docker-i-q1-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /srv\nWORKDIR ./bin\nWORKDIR src\nWORKDIR src\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/srv/bin/src/src",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /srv/bin/src/src"
+     },
+     {
+      "id": "docker-i-q1-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=local\nENV MODE=qa\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "dev",
+       "local",
+       "MODE",
+       "qa",
+       "$MODE"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: qa"
+     },
+     {
+      "id": "docker-i-q1-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /app\nWORKDIR ../conf\nWORKDIR ../conf\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/conf",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /conf"
+     },
+     {
+      "id": "docker-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=qa\nENV MODE=stage\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm -e MODE=local demo",
+      "lang": "dockerfile",
+      "options": [
+       "stage",
+       "$MODE",
+       "qa",
+       "local",
+       "MODE"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: local"
+     },
+     {
+      "id": "docker-i-q1-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteynerdəki 9000 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  db:\n    image: postgres\n    ports:\n      - \"9000:9000\"\n      - \"6380:6379\"\n      - \"8080:80\"",
+      "lang": "yaml",
+      "answer": "9000",
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 9000"
+     },
+     {
+      "id": "docker-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "worker xidməti uğurla işə düşürsə, son əmrin nəticəsi nədir?",
+      "code": "docker compose up -d --scale worker=6\ndocker compose ps worker --format '{{.Name}}' | wc -l",
+      "lang": "bash",
+      "options": [
+       "6",
+       "5",
+       "7",
+       "12",
+       "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "--scale XİDMƏT=N həmin xidmətdən N konteyner işə salır. Düzgün cavab: 6"
+     },
+     {
+      "id": "docker-i-q1-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /opt/app\nWORKDIR ..\nWORKDIR src\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/opt/src",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /opt/src"
+     },
+     {
+      "id": "docker-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteynerdəki 80 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  web:\n    image: httpd\n    ports:\n      - \"6380:6379\"\n      - \"3000:3000\"\n      - \"8080:80\"",
+      "lang": "yaml",
+      "options": [
+       "80",
+       "2375",
+       "8080",
+       "6380",
+       "3000"
+      ],
+      "correctIndex": 2,
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 8080"
+     },
+     {
+      "id": "docker-i-q1-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name cache alpine echo salam\ndocker run --name db alpine echo salam\ndocker run --name api alpine echo salam\ndocker run -d --name web nginx\ndocker rm cache\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "2",
+       "5",
+       "1",
+       "3",
+       "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /usr/src\nWORKDIR ./bin\nWORKDIR ..\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/",
+       "/usr",
+       "/usr/src/",
+       "..",
+       "/usr/src"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /usr/src"
+     },
+     {
+      "id": "docker-i-q1-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "COPY ilə ADD arasındakı əsas fərq nədir?",
+      "options": [
+       "COPY faylları sıxır",
+       "fərq yoxdur",
+       "ADD yalnız Windows-da işləyir",
+       "COPY yalnız qovluq kopyalayır",
+       "ADD həm də URL-dən yükləyə və lokal tar arxivini aça bilir"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: ADD həm də URL-dən yükləyə və lokal tar arxivini aça bilir"
+     },
+     {
+      "id": "docker-i-q1-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run -d --name api nginx\ndocker run --rm alpine echo db\ndocker run --rm alpine echo cache\ndocker run --name job alpine echo salam\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "4",
+       "3",
+       "2",
+       "0",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-i-q1-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteynerdəki 3000 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  web:\n    image: postgres\n    ports:\n      - \"8443:443\"\n      - \"3000:3000\"\n      - \"5432:5432\"",
+      "lang": "yaml",
+      "options": [
+       "8443",
+       "5432",
+       "2375",
+       "80",
+       "3000"
+      ],
+      "correctIndex": 4,
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 3000"
+     },
+     {
+      "id": "docker-i-q1-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"OK\", \"dünya\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "OK",
+       "OK dünya",
+       "Salam hazır",
+       "OK Salam hazır",
+       "dünya Salam"
+      ],
+      "correctIndex": 1,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: OK dünya"
+     },
+     {
+      "id": "docker-i-q1-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner silinəndə məlumatın itməməsi üçün nə istifadə olunur?",
+      "options": [
+       "tag",
+       "layer",
+       "volume",
+       "healthcheck",
+       "ENTRYPOINT"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: volume"
+     },
+     {
+      "id": "docker-i-q1-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /srv\nWORKDIR ..\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /"
+     },
+     {
+      "id": "docker-i-q1-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=local\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "$MODE",
+       "local",
+       "MODE",
+       "stage",
+       "dev"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: local"
+     }
+    ],
+    [
+     {
+      "id": "docker-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteynerdəki 80 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  db:\n    image: ubuntu\n    ports:\n      - \"8080:80\"\n      - \"8443:443\"\n      - \"5432:5432\"",
+      "lang": "yaml",
+      "options": [
+       "8080",
+       "2375",
+       "8443",
+       "5432",
+       "80"
+      ],
+      "correctIndex": 0,
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 8080"
+     },
+     {
+      "id": "docker-i-q2-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteynerdəki 443 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  app:\n    image: mongo\n    ports:\n      - \"3000:3000\"\n      - \"9000:9000\"\n      - \"8443:443\"",
+      "lang": "yaml",
+      "answer": "8443",
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 8443"
+     },
+     {
+      "id": "docker-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name job alpine echo salam\ndocker create --name web redis\ndocker create --name proxy redis\ndocker run --name cache alpine echo salam\ndocker rm cache\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "1",
+       "4",
+       "0",
+       "2",
+       "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 0"
+     },
+     {
+      "id": "docker-i-q2-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteynerdəki 5432 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  db:\n    image: postgres\n    ports:\n      - \"8080:80\"\n      - \"5432:5432\"\n      - \"3000:3000\"",
+      "lang": "yaml",
+      "answer": "5432",
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 5432"
+     },
+     {
+      "id": "docker-i-q2-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"start\"]\nCMD [\"echo\", \"Docker\", \"OK\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "Docker OK",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: Docker OK"
+     },
+     {
+      "id": "docker-i-q2-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name db alpine echo salam\ndocker run -d --name api nginx\ndocker run --rm alpine echo proxy\ndocker run --rm alpine echo job\ndocker stop api\ndocker rm api\ndocker ps -a | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "3",
+       "1",
+       "6",
+       "0",
+       "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-i-q2-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run -d --name db nginx\ndocker run --name api alpine echo salam\ndocker run --name cache alpine echo salam\ndocker run --name job alpine echo salam\ndocker rm api\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "0",
+       "1",
+       "5",
+       "3",
+       "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-i-q2-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteynerdəki 5432 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  app:\n    image: mysql\n    ports:\n      - \"8443:443\"\n      - \"9000:9000\"\n      - \"5432:5432\"",
+      "lang": "yaml",
+      "answer": "5432",
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 5432"
+     },
+     {
+      "id": "docker-i-q2-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteynerdəki 6379 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  db:\n    image: mongo\n    ports:\n      - \"5432:5432\"\n      - \"9000:9000\"\n      - \"6380:6379\"",
+      "lang": "yaml",
+      "answer": "6380",
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 6380"
+     },
+     {
+      "id": "docker-i-q2-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"konteyner\", \"start\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "konteyner hazır Salam",
+       "start hazır",
+       "konteyner start",
+       "hazır Salam",
+       "konteyner"
+      ],
+      "correctIndex": 2,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: konteyner start"
+     },
+     {
+      "id": "docker-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /usr/src\nWORKDIR /var/www\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/var",
+       "/usr/src",
+       "/var/www/var/www",
+       "/",
+       "/var/www"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /var/www"
+     },
+     {
+      "id": "docker-i-q2-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=local\nENV MODE=stage\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm -e MODE=dev demo",
+      "lang": "dockerfile",
+      "options": [
+       "$MODE",
+       "local",
+       "dev",
+       "MODE",
+       "stage"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: dev"
+     },
+     {
+      "id": "docker-i-q2-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"start\"]\nCMD [\"hazır\"]\n\n# docker build -t demo .\n# docker run --rm demo Bakı konteyner",
+      "lang": "dockerfile",
+      "options": [
+       "start Bakı konteyner",
+       "start hazır",
+       "hazır Bakı",
+       "start",
+       "Bakı konteyner"
+      ],
+      "correctIndex": 0,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: start Bakı konteyner"
+     },
+     {
+      "id": "docker-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "--restart unless-stopped siyasəti nə deməkdir?",
+      "options": [
+       "yalnız bir dəfə başladılır",
+       "host yenidən başlayanda silinir",
+       "konteyner əl ilə dayandırılmayıbsa, həmişə yenidən başladılır",
+       "yalnız xəta ilə bitəndə başladılır",
+       "heç vaxt yenidən başladılmır"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: konteyner əl ilə dayandırılmayıbsa, həmişə yenidən başladılır"
+     },
+     {
+      "id": "docker-i-q2-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name cache alpine echo salam\ndocker create --name proxy redis\ndocker run --name web alpine echo salam\ndocker run --rm alpine echo api\ndocker rm proxy\ndocker rm web\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "5",
+       "2",
+       "1",
+       "0",
+       "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 0"
+     },
+     {
+      "id": "docker-i-q2-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=prod\nENV MODE=qa\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm -e MODE=dev demo",
+      "lang": "dockerfile",
+      "options": [
+       "$MODE",
+       "MODE",
+       "dev",
+       "qa",
+       "prod"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: dev"
+     },
+     {
+      "id": "docker-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "worker xidməti uğurla işə düşürsə, son əmrin nəticəsi nədir?",
+      "code": "docker compose up -d --scale worker=5\ndocker compose ps worker --format '{{.Name}}' | wc -l",
+      "lang": "bash",
+      "options": [
+       "5",
+       "6",
+       "10",
+       "4",
+       "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "--scale XİDMƏT=N həmin xidmətdən N konteyner işə salır. Düzgün cavab: 5"
+     },
+     {
+      "id": "docker-i-q2-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name proxy alpine echo salam\ndocker run --rm alpine echo job\ndocker run --name web alpine echo salam\ndocker run --rm alpine echo cache\ndocker rm web\ndocker rm proxy\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "5",
+       "1",
+       "0",
+       "2",
+       "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 0"
+     },
+     {
+      "id": "docker-i-q2-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteynerdəki 80 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  db:\n    image: alpine\n    ports:\n      - \"5432:5432\"\n      - \"8080:80\"\n      - \"6380:6379\"",
+      "lang": "yaml",
+      "options": [
+       "2375",
+       "6380",
+       "5432",
+       "80",
+       "8080"
+      ],
+      "correctIndex": 4,
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 8080"
+     },
+     {
+      "id": "docker-i-q2-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /srv\nWORKDIR data\nWORKDIR ..\nWORKDIR data\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/srv/data/data",
+       "data",
+       "/",
+       "/srv/data",
+       "/srv"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /srv/data"
+     }
+    ],
+    [
+     {
+      "id": "docker-i-q3-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"Docker\"]\nCMD [\"echo\", \"v2\", \"OK\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "v2 OK",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: v2 OK"
+     },
+     {
+      "id": "docker-i-q3-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteynerdəki 9000 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  app:\n    image: node\n    ports:\n      - \"9000:9000\"\n      - \"8080:80\"\n      - \"8443:443\"",
+      "lang": "yaml",
+      "options": [
+       "8443",
+       "8080",
+       "80",
+       "9000",
+       "2375"
+      ],
+      "correctIndex": 3,
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 9000"
+     },
+     {
+      "id": "docker-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /srv\nWORKDIR lib\nWORKDIR lib\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "lib",
+       "/srv/lib",
+       "/",
+       "/srv/lib/lib",
+       "/srv"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /srv/lib/lib"
+     },
+     {
+      "id": "docker-i-q3-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name web alpine echo salam\ndocker run --rm alpine echo api\ndocker create --name cache redis\ndocker run --name job alpine echo salam\ndocker rm cache\ndocker rm web\ndocker ps -a | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "3",
+       "0",
+       "2",
+       "6",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /srv\nWORKDIR ../conf\nWORKDIR data\nWORKDIR ../conf\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/srv",
+       "/",
+       "/conf",
+       "../conf",
+       "/conf/conf"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /conf/conf"
+     },
+     {
+      "id": "docker-i-q3-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=prod\nENV MODE=stage\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "stage",
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: stage"
+     },
+     {
+      "id": "docker-i-q3-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": ".dockerignore faylı nə edir?",
+      "options": [
+       "image-i registry-yə göndərmir",
+       "logları söndürür",
+       "şəbəkəni bağlayır",
+       "konteynerdə faylları gizlədir",
+       "build kontekstinə göndərilməyəcək faylları müəyyən edir"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: build kontekstinə göndərilməyəcək faylları müəyyən edir"
+     },
+     {
+      "id": "docker-i-q3-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Eyni istifadəçi şəbəkəsindəki (user-defined network) konteynerlər bir-birinə necə müraciət edə bilər?",
+      "options": [
+       "yalnız localhost ilə",
+       "heç cür",
+       "yalnız IP ünvanı ilə",
+       "yalnız host portu ilə",
+       "konteyner (və ya xidmət) adı ilə"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: konteyner (və ya xidmət) adı ilə"
+     },
+     {
+      "id": "docker-i-q3-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"Salam\"]\nCMD [\"OK\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "Salam OK",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: Salam OK"
+     },
+     {
+      "id": "docker-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"OK\", \"konteyner\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "start Salam",
+       "OK",
+       "OK konteyner",
+       "OK start Salam",
+       "konteyner start"
+      ],
+      "correctIndex": 2,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: OK konteyner"
+     },
+     {
+      "id": "docker-i-q3-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /opt/app\nWORKDIR lib\nWORKDIR src\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/opt/app/src",
+       "/",
+       "src",
+       "/opt/app/lib/src",
+       "/opt/app"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /opt/app/lib/src"
+     },
+     {
+      "id": "docker-i-q3-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"Docker\"]\n\n# docker build -t demo .\n# docker run --rm demo echo OK",
+      "lang": "dockerfile",
+      "answer": "OK",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: OK"
+     },
+     {
+      "id": "docker-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "worker xidməti uğurla işə düşürsə, son əmrin nəticəsi nədir?",
+      "code": "docker compose up -d --scale worker=4\ndocker compose ps worker --format '{{.Name}}' | wc -l",
+      "lang": "bash",
+      "options": [
+       "1",
+       "4",
+       "3",
+       "8",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "--scale XİDMƏT=N həmin xidmətdən N konteyner işə salır. Düzgün cavab: 4"
+     },
+     {
+      "id": "docker-i-q3-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=qa\nENV MODE=stage\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "qa",
+       "$MODE",
+       "MODE",
+       "prod",
+       "stage"
+      ],
+      "correctIndex": 4,
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: stage"
+     },
+     {
+      "id": "docker-i-q3-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"Docker\"]\n\n# docker build -t demo .\n# docker run --rm demo echo hazır",
+      "lang": "dockerfile",
+      "answer": "hazır",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: hazır"
+     },
+     {
+      "id": "docker-i-q3-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /opt/app\nWORKDIR lib\nWORKDIR lib\nWORKDIR ..\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "..",
+       "/",
+       "/opt/app/lib",
+       "/opt",
+       "/opt/app"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /opt/app/lib"
+     },
+     {
+      "id": "docker-i-q3-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=stage\nENV MODE=local\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "MODE",
+       "stage",
+       "qa",
+       "local",
+       "$MODE"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: local"
+     },
+     {
+      "id": "docker-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"Docker\"]\nCMD [\"start\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "Docker start",
+       "Docker Salam OK",
+       "start Salam",
+       "Docker",
+       "Salam OK"
+      ],
+      "correctIndex": 0,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: Docker start"
+     },
+     {
+      "id": "docker-i-q3-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteynerdəki 3000 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  app:\n    image: alpine\n    ports:\n      - \"3000:3000\"\n      - \"6380:6379\"\n      - \"8080:80\"",
+      "lang": "yaml",
+      "options": [
+       "8080",
+       "6380",
+       "3000",
+       "2375",
+       "80"
+      ],
+      "correctIndex": 2,
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 3000"
+     },
+     {
+      "id": "docker-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /usr/src\nWORKDIR ..\nWORKDIR lib\nWORKDIR build\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/usr/src/build",
+       "/usr/lib/build",
+       "/",
+       "build",
+       "/usr/src"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /usr/lib/build"
+     }
+    ],
+    [
+     {
+      "id": "docker-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image-in qatlarının (layer) tarixçəsini göstərən əmr hansıdır?",
+      "options": [
+       "docker history",
+       "docker tree",
+       "docker log",
+       "docker inspect --layers",
+       "docker layers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: docker history"
+     },
+     {
+      "id": "docker-i-q4-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=prod\nENV MODE=dev\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "prod",
+       "stage",
+       "dev",
+       "MODE",
+       "$MODE"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: dev"
+     },
+     {
+      "id": "docker-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"v2\"]\nCMD [\"OK\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "v2",
+       "Bakı dünya",
+       "v2 OK",
+       "v2 Bakı dünya",
+       "OK Bakı"
+      ],
+      "correctIndex": 2,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: v2 OK"
+     },
+     {
+      "id": "docker-i-q4-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /usr/src\nWORKDIR data\nWORKDIR data\nWORKDIR data\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/",
+       "data",
+       "/usr/src",
+       "/usr/src/data",
+       "/usr/src/data/data/data"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /usr/src/data/data/data"
+     },
+     {
+      "id": "docker-i-q4-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=stage\nENV MODE=qa\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "qa",
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: qa"
+     },
+     {
+      "id": "docker-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --rm alpine echo proxy\ndocker run -d --name web nginx\ndocker create --name db redis\ndocker create --name cache redis\ndocker rm db\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "0",
+       "3",
+       "5",
+       "1",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-i-q4-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"OK\"]\nCMD [\"konteyner\"]\n\n# docker build -t demo .\n# docker run --rm demo Salam test",
+      "lang": "dockerfile",
+      "options": [
+       "Salam test",
+       "konteyner Salam",
+       "OK konteyner",
+       "OK Salam test",
+       "OK"
+      ],
+      "correctIndex": 3,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: OK Salam test"
+     },
+     {
+      "id": "docker-i-q4-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=local\nENV MODE=dev\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm -e MODE=test demo",
+      "lang": "dockerfile",
+      "answer": "test",
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: test"
+     },
+     {
+      "id": "docker-i-q4-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteynerdəki 6379 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  app:\n    image: postgres\n    ports:\n      - \"6380:6379\"\n      - \"8080:80\"\n      - \"5432:5432\"",
+      "lang": "yaml",
+      "options": [
+       "6379",
+       "2375",
+       "8080",
+       "6380",
+       "5432"
+      ],
+      "correctIndex": 3,
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 6380"
+     },
+     {
+      "id": "docker-i-q4-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteynerdəki 6379 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  web:\n    image: nginx\n    ports:\n      - \"6380:6379\"\n      - \"8080:80\"\n      - \"5432:5432\"",
+      "lang": "yaml",
+      "options": [
+       "8080",
+       "6379",
+       "2375",
+       "6380",
+       "5432"
+      ],
+      "correctIndex": 3,
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 6380"
+     },
+     {
+      "id": "docker-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /usr/src\nWORKDIR src\nWORKDIR src\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "src",
+       "/usr/src/src",
+       "/usr/src",
+       "/",
+       "/usr/src/src/src"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /usr/src/src/src"
+     },
+     {
+      "id": "docker-i-q4-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteynerdəki 443 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  web:\n    image: postgres\n    ports:\n      - \"8443:443\"\n      - \"8080:80\"\n      - \"9000:9000\"",
+      "lang": "yaml",
+      "options": [
+       "443",
+       "8080",
+       "9000",
+       "2375",
+       "8443"
+      ],
+      "correctIndex": 4,
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 8443"
+     },
+     {
+      "id": "docker-i-q4-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteynerdəki 6379 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  db:\n    image: mysql\n    ports:\n      - \"8443:443\"\n      - \"3000:3000\"\n      - \"6380:6379\"",
+      "lang": "yaml",
+      "options": [
+       "8443",
+       "3000",
+       "2375",
+       "6380",
+       "6379"
+      ],
+      "correctIndex": 3,
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 6380"
+     },
+     {
+      "id": "docker-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteynerdəki 5432 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  app:\n    image: mysql\n    ports:\n      - \"5432:5432\"\n      - \"9000:9000\"\n      - \"6380:6379\"",
+      "lang": "yaml",
+      "options": [
+       "5432",
+       "6380",
+       "80",
+       "9000",
+       "2375"
+      ],
+      "correctIndex": 0,
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 5432"
+     },
+     {
+      "id": "docker-i-q4-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=test\nENV MODE=qa\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm -e MODE=local demo",
+      "lang": "dockerfile",
+      "answer": "local",
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: local"
+     },
+     {
+      "id": "docker-i-q4-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name web alpine echo salam\ndocker create --name proxy redis\ndocker create --name api redis\ndocker run --rm alpine echo db\ndocker start proxy\ndocker start api\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "2",
+       "6",
+       "1",
+       "3",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 2"
+     },
+     {
+      "id": "docker-i-q4-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=prod\nENV MODE=test\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "test",
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: test"
+     },
+     {
+      "id": "docker-i-q4-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=dev\nENV MODE=local\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm -e MODE=prod demo",
+      "lang": "dockerfile",
+      "options": [
+       "prod",
+       "MODE",
+       "dev",
+       "$MODE",
+       "local"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: prod"
+     },
+     {
+      "id": "docker-i-q4-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker create --name job redis\ndocker run --rm alpine echo db\ndocker run --rm alpine echo web\ndocker run -d --name cache nginx\ndocker rm job\ndocker ps -a | tail -n +2 | wc -l",
+      "lang": "bash",
+      "answer": "1",
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "docker compose down əmri defolt olaraq nə edir?",
+      "options": [
+       "heç nə silmir",
+       "konteynerləri dayandırıb silir və yaratdığı şəbəkələri silir",
+       "volume-ları həmişə silir",
+       "image-ləri də silir",
+       "yalnız konteynerləri dayandırır"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: konteynerləri dayandırıb silir və yaratdığı şəbəkələri silir"
+     }
+    ],
+    [
+     {
+      "id": "docker-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"OK\", \"v2\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "OK test Docker",
+       "OK v2",
+       "v2 test",
+       "test Docker",
+       "OK"
+      ],
+      "correctIndex": 1,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: OK v2"
+     },
+     {
+      "id": "docker-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"konteyner\"]\nCMD [\"echo\", \"dünya\", \"Salam\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "konteyner Salam test",
+       "konteyner",
+       "dünya Salam",
+       "Salam test",
+       "konteyner dünya"
+      ],
+      "correctIndex": 2,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: dünya Salam"
+     },
+     {
+      "id": "docker-i-q5-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteynerdəki 6379 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  app:\n    image: redis\n    ports:\n      - \"9000:9000\"\n      - \"6380:6379\"\n      - \"8080:80\"",
+      "lang": "yaml",
+      "options": [
+       "6379",
+       "8080",
+       "9000",
+       "6380",
+       "2375"
+      ],
+      "correctIndex": 3,
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 6380"
+     },
+     {
+      "id": "docker-i-q5-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"Salam\"]\nCMD [\"Bakı\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "Salam v2 OK",
+       "Bakı v2",
+       "v2 OK",
+       "Salam Bakı",
+       "Salam"
+      ],
+      "correctIndex": 3,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: Salam Bakı"
+     },
+     {
+      "id": "docker-i-q5-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker create --name cache redis\ndocker run --name web alpine echo salam\ndocker run -d --name db nginx\ndocker create --name api redis\ndocker rm web\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "answer": "1",
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-i-q5-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run --name job alpine echo salam\ndocker run --name db alpine echo salam\ndocker create --name proxy redis\ndocker run --rm alpine echo cache\ndocker start proxy\ndocker ps -a | tail -n +2 | wc -l",
+      "lang": "bash",
+      "answer": "3",
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 3"
+     },
+     {
+      "id": "docker-i-q5-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "worker xidməti uğurla işə düşürsə, son əmrin nəticəsi nədir?",
+      "code": "docker compose up -d --scale worker=2\ndocker compose ps worker --format '{{.Name}}' | wc -l",
+      "lang": "bash",
+      "answer": "2",
+      "explanation": "--scale XİDMƏT=N həmin xidmətdən N konteyner işə salır. Düzgün cavab: 2"
+     },
+     {
+      "id": "docker-i-q5-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteynerdəki 80 portuna hostdan hansı portla müraciət olunur?",
+      "code": "services:\n  web:\n    image: mysql\n    ports:\n      - \"9000:9000\"\n      - \"3000:3000\"\n      - \"8080:80\"",
+      "lang": "yaml",
+      "options": [
+       "3000",
+       "80",
+       "9000",
+       "2375",
+       "8080"
+      ],
+      "correctIndex": 4,
+      "explanation": "Compose-da ports elementləri «HOST:KONTEYNER» formasındadır. Düzgün cavab: 8080"
+     },
+     {
+      "id": "docker-i-q5-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run -d --name web nginx\ndocker run --rm alpine echo db\ndocker run -d --name job nginx\ndocker run --rm alpine echo cache\ndocker stop job\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "answer": "1",
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 1"
+     },
+     {
+      "id": "docker-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"test\"]\nCMD [\"echo\", \"dünya\", \"Docker\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "dünya Docker",
+       "Docker start",
+       "test dünya",
+       "test",
+       "test Docker start"
+      ],
+      "correctIndex": 0,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: dünya Docker"
+     },
+     {
+      "id": "docker-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /usr/src\nWORKDIR lib\nWORKDIR data\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/usr/src/data",
+       "/usr/src/lib/data",
+       "/",
+       "/usr/src",
+       "data"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /usr/src/lib/data"
+     },
+     {
+      "id": "docker-i-q5-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Compose faylında depends_on nə təmin edir?",
+      "options": [
+       "volume paylaşmasını",
+       "port xəritələnməsini",
+       "xidmətin tam hazır olmasını həmişə gözləməyi",
+       "eyni şəbəkəni",
+       "xidmətlərin başlama ardıcıllığını"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: xidmətlərin başlama ardıcıllığını"
+     },
+     {
+      "id": "docker-i-q5-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=dev\nENV MODE=test\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm -e MODE=qa demo",
+      "lang": "dockerfile",
+      "options": [
+       "$MODE",
+       "dev",
+       "qa",
+       "test",
+       "MODE"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: qa"
+     },
+     {
+      "id": "docker-i-q5-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "worker xidməti uğurla işə düşürsə, son əmrin nəticəsi nədir?",
+      "code": "docker compose up -d --scale worker=3\ndocker compose ps worker --format '{{.Name}}' | wc -l",
+      "lang": "bash",
+      "options": [
+       "3",
+       "2",
+       "1",
+       "6",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "--scale XİDMƏT=N həmin xidmətdən N konteyner işə salır. Düzgün cavab: 3"
+     },
+     {
+      "id": "docker-i-q5-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"test\"]\nCMD [\"start\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "test Bakı Salam",
+       "Bakı Salam",
+       "test",
+       "start Bakı",
+       "test start"
+      ],
+      "correctIndex": 4,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: test start"
+     },
+     {
+      "id": "docker-i-q5-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "EXPOSE təlimatı nə edir?",
+      "options": [
+       "portu bağlayır",
+       "portu avtomatik hosta açır",
+       "konteynerin hansı portu dinlədiyini sənədləşdirir, portu hosta açmır",
+       "yükü balanslaşdırır",
+       "firewall qaydası yaradır"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: konteynerin hansı portu dinlədiyini sənədləşdirir, portu hosta açmır"
+     },
+     {
+      "id": "docker-i-q5-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker create --name db redis\ndocker run --name job alpine echo salam\ndocker create --name cache redis\ndocker run -d --name web nginx\ndocker rm job\ndocker rm cache\ndocker ps -a | tail -n +2 | wc -l",
+      "lang": "bash",
+      "answer": "2",
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 2"
+     },
+     {
+      "id": "docker-i-q5-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker run -d --name api nginx\ndocker create --name db redis\ndocker run -d --name cache nginx\ndocker run --name web alpine echo salam\ndocker rm web\ndocker ps | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "2",
+       "3",
+       "1",
+       "5",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 2"
+     },
+     {
+      "id": "docker-i-q5-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Konteyner işə salındıqda nə çap olunacaq?",
+      "code": "FROM alpine\nENV MODE=test\nENV MODE=qa\nCMD [\"sh\", \"-c\", \"echo $MODE\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "MODE",
+       "test",
+       "$MODE",
+       "qa",
+       "local"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sonrakı ENV əvvəlkini əvəz edir; docker run -e ilə verilən dəyər image-dəki ENV dəyərindən üstündür. Düzgün cavab: qa"
+     },
+     {
+      "id": "docker-i-q5-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Əmrlər ardıcıl icra olunur (əvvəlcə heç bir konteyner yoxdur). Son əmrin nəticəsi nədir?",
+      "code": "docker create --name job redis\ndocker create --name db redis\ndocker run --rm alpine echo proxy\ndocker create --name api redis\ndocker rm api\ndocker ps -a | tail -n +2 | wc -l",
+      "lang": "bash",
+      "options": [
+       "5",
+       "4",
+       "1",
+       "2",
+       "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "docker ps yalnız işləyən konteynerləri, docker ps -a dayanmış və yaradılmış (created) konteynerləri də göstərir; --rm ilə işləyən konteyner bitəndə silinir. Düzgün cavab: 2"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "docker-a-q1-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"konteyner\"]\n\n# docker build -t demo .\n# docker run --rm demo echo Docker",
+      "lang": "dockerfile",
+      "answer": "Docker",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: Docker"
+     },
+     {
+      "id": "docker-a-q1-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"test\"]\nCMD [\"Bakı\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "test Bakı",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: test Bakı"
+     },
+     {
+      "id": "docker-a-q1-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM golang:1.22 AS test\nRUN echo ...\nFROM gcr.io/distroless/static AS build\nRUN echo ...\nFROM nginx:alpine AS assets\nRUN echo ...\n\n# docker build --target assets -t app .",
+      "lang": "dockerfile",
+      "options": [
+       "golang:1.22",
+       "nginx:alpine",
+       "ubuntu:24.04",
+       "scratch",
+       "gcr.io/distroless/static"
+      ],
+      "correctIndex": 1,
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: nginx:alpine"
+     },
+     {
+      "id": "docker-a-q1-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"Docker\"]\nCMD [\"start\"]\n\n# docker build -t demo .\n# docker run --rm demo OK hazır",
+      "lang": "dockerfile",
+      "answer": "Docker OK hazır",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: Docker OK hazır"
+     },
+     {
+      "id": "docker-a-q1-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteynerdə proseslərin root olmadan işləməsi üçün Dockerfile-da hansı təlimat istifadə olunur?",
+      "options": [
+       "NOROOT",
+       "WHOAMI",
+       "RUNAS",
+       "ACCOUNT",
+       "USER"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: USER"
+     },
+     {
+      "id": "docker-a-q1-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner ən çox neçə MiB yaddaş istifadə edə bilər? (yalnız ədəd)",
+      "code": "docker run -d --memory=1g --cpus=1.5 httpd",
+      "lang": "bash",
+      "options": [
+       "2048",
+       "1280",
+       "1000",
+       "1024",
+       "512"
+      ],
+      "correctIndex": 3,
+      "explanation": "--memory limitdir: m — MiB, g — GiB (1 GiB = 1024 MiB). Düzgün cavab: 1024"
+     },
+     {
+      "id": "docker-a-q1-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"Salam\"]\nCMD [\"test\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "Salam test",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: Salam test"
+     },
+     {
+      "id": "docker-a-q1-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\"]\nCMD [\"test\", \"dünya\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "dünya",
+       "test",
+       "test dünya",
+       "dünya v2",
+       "test dünya v2"
+      ],
+      "correctIndex": 2,
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: test dünya"
+     },
+     {
+      "id": "docker-a-q1-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"test\", \"v2\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "test v2",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: test v2"
+     },
+     {
+      "id": "docker-a-q1-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM node:20 AS test\nRUN echo ...\nFROM golang:1.22 AS deps\nRUN echo ...\nFROM gcr.io/distroless/static AS build\nRUN echo ...\n\n# docker build --target deps -t app .",
+      "lang": "dockerfile",
+      "options": [
+       "golang:1.22",
+       "gcr.io/distroless/static",
+       "ubuntu:24.04",
+       "scratch",
+       "node:20"
+      ],
+      "correctIndex": 0,
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: golang:1.22"
+     },
+     {
+      "id": "docker-a-q1-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner ən çox neçə MiB yaddaş istifadə edə bilər? (yalnız ədəd)",
+      "code": "docker run -d --memory=1024m --cpus=0.5 postgres",
+      "lang": "bash",
+      "options": [
+       "1000",
+       "1024",
+       "1280",
+       "2048",
+       "512"
+      ],
+      "correctIndex": 1,
+      "explanation": "--memory limitdir: m — MiB, g — GiB (1 GiB = 1024 MiB). Düzgün cavab: 1024"
+     },
+     {
+      "id": "docker-a-q1-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /app\nWORKDIR /var/www\nWORKDIR lib\nWORKDIR src\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "src",
+       "/app",
+       "/app/src",
+       "/",
+       "/var/www/lib/src"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /var/www/lib/src"
+     },
+     {
+      "id": "docker-a-q1-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"Bakı\", \"start\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "Bakı start",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: Bakı start"
+     },
+     {
+      "id": "docker-a-q1-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"dünya\"]\nCMD [\"Salam\"]\n\n# docker build -t demo .\n# docker run --rm demo Docker",
+      "lang": "dockerfile",
+      "options": [
+       "dünya Salam",
+       "dünya",
+       "Salam Docker",
+       "Salam",
+       "dünya Docker"
+      ],
+      "correctIndex": 4,
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: dünya Docker"
+     },
+     {
+      "id": "docker-a-q1-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"Docker\"]\nCMD [\"echo\", \"test\", \"konteyner\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "test konteyner",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: test konteyner"
+     },
+     {
+      "id": "docker-a-q1-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"start\", \"hazır\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "start hazır",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: start hazır"
+     },
+     {
+      "id": "docker-a-q1-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"dünya\"]\nCMD [\"echo\", \"konteyner\", \"start\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "dünya konteyner",
+       "dünya start test",
+       "dünya",
+       "start test",
+       "konteyner start"
+      ],
+      "correctIndex": 4,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: konteyner start"
+     },
+     {
+      "id": "docker-a-q1-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"v2\"]\n\n# docker build -t demo .\n# docker run --rm demo echo hazır",
+      "lang": "dockerfile",
+      "answer": "hazır",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: hazır"
+     },
+     {
+      "id": "docker-a-q1-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"test\", \"Docker\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "test Docker",
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: test Docker"
+     },
+     {
+      "id": "docker-a-q1-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"Docker\"]\nCMD [\"OK\"]\n\n# docker build -t demo .\n# docker run --rm demo start Bakı",
+      "lang": "dockerfile",
+      "options": [
+       "Docker OK",
+       "start Bakı",
+       "Docker",
+       "Docker start Bakı",
+       "OK start"
+      ],
+      "correctIndex": 3,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: Docker start Bakı"
+     }
+    ],
+    [
+     {
+      "id": "docker-a-q2-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\"]\nCMD [\"OK\", \"start\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "OK start konteyner",
+       "start konteyner",
+       "OK start",
+       "start",
+       "OK"
+      ],
+      "correctIndex": 2,
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: OK start"
+     },
+     {
+      "id": "docker-a-q2-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"v2\"]\n\n# docker build -t demo .\n# docker run --rm --entrypoint echo demo Docker",
+      "lang": "dockerfile",
+      "options": [
+       "Docker konteyner",
+       "Docker",
+       "v2 Docker",
+       "v2 Docker konteyner",
+       "v2"
+      ],
+      "correctIndex": 1,
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: Docker"
+     },
+     {
+      "id": "docker-a-q2-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner ən çox neçə MiB yaddaş istifadə edə bilər? (yalnız ədəd)",
+      "code": "docker run -d --memory=1g --cpus=1.5 postgres",
+      "lang": "bash",
+      "options": [
+       "512",
+       "1280",
+       "1024",
+       "2048",
+       "1000"
+      ],
+      "correctIndex": 2,
+      "explanation": "--memory limitdir: m — MiB, g — GiB (1 GiB = 1024 MiB). Düzgün cavab: 1024"
+     },
+     {
+      "id": "docker-a-q2-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /app\nWORKDIR src\nWORKDIR build\nWORKDIR data\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/app/data",
+       "/",
+       "data",
+       "/app/src/build/data",
+       "/app"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /app/src/build/data"
+     },
+     {
+      "id": "docker-a-q2-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\"]\nCMD [\"v2\", \"hazır\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "v2 hazır",
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: v2 hazır"
+     },
+     {
+      "id": "docker-a-q2-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"test\"]\n\n# docker build -t demo .\n# docker run --rm --entrypoint echo demo konteyner",
+      "lang": "dockerfile",
+      "answer": "konteyner",
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: konteyner"
+     },
+     {
+      "id": "docker-a-q2-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\"]\nCMD [\"Docker\", \"v2\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "Docker v2",
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: Docker v2"
+     },
+     {
+      "id": "docker-a-q2-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "BuildKit-də RUN --mount=type=cache nə üçün istifadə olunur?",
+      "options": [
+       "image-i sıxmaq üçün",
+       "build-lər arasında paket keşini saxlamaq üçün",
+       "sirləri image-ə yazmaq üçün",
+       "host qovluğunu konteynerə qoşmaq üçün",
+       "şəbəkəni söndürmək üçün"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: build-lər arasında paket keşini saxlamaq üçün"
+     },
+     {
+      "id": "docker-a-q2-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"konteyner\"]\nCMD [\"Salam\"]\n\n# docker build -t demo .\n# docker run --rm demo test",
+      "lang": "dockerfile",
+      "answer": "konteyner test",
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: konteyner test"
+     },
+     {
+      "id": "docker-a-q2-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM nginx:alpine AS test\nRUN echo ...\nFROM golang:1.22 AS runtime\nRUN echo ...\nFROM gcr.io/distroless/static AS assets\nRUN echo ...\n\n# docker build -t app .",
+      "lang": "dockerfile",
+      "options": [
+       "golang:1.22",
+       "gcr.io/distroless/static",
+       "ubuntu:24.04",
+       "nginx:alpine",
+       "scratch"
+      ],
+      "correctIndex": 1,
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: gcr.io/distroless/static"
+     },
+     {
+      "id": "docker-a-q2-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"start\"]\n\n# docker build -t demo .\n# docker run --rm --entrypoint echo demo OK",
+      "lang": "dockerfile",
+      "answer": "OK",
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: OK"
+     },
+     {
+      "id": "docker-a-q2-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\"]\nCMD [\"Docker\", \"OK\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "Docker OK",
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: Docker OK"
+     },
+     {
+      "id": "docker-a-q2-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"Docker\"]\nCMD [\"Salam\"]\n\n# docker build -t demo .\n# docker run --rm demo konteyner",
+      "lang": "dockerfile",
+      "answer": "Docker konteyner",
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: Docker konteyner"
+     },
+     {
+      "id": "docker-a-q2-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"Bakı\"]\nCMD [\"OK\"]\n\n# docker build -t demo .\n# docker run --rm demo hazır",
+      "lang": "dockerfile",
+      "answer": "Bakı hazır",
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: Bakı hazır"
+     },
+     {
+      "id": "docker-a-q2-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "ENTRYPOINT-in shell formasında (ENTRYPOINT komanda arq) yazılması hansı problemi yaradır?",
+      "options": [
+       "proses sh -c altında işləyir, PID 1 olmur və siqnalları (SIGTERM) düzgün almır",
+       "image böyüyür",
+       "port açılmır",
+       "volume qoşulmur",
+       "heç bir problem yoxdur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: proses sh -c altında işləyir, PID 1 olmur və siqnalları (SIGTERM) düzgün almır"
+     },
+     {
+      "id": "docker-a-q2-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /usr/src\nWORKDIR ../conf\nWORKDIR /var/www\nWORKDIR ./bin\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/usr/src",
+       "./bin",
+       "/usr/src/bin",
+       "/var/www/bin",
+       "/"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /var/www/bin"
+     },
+     {
+      "id": "docker-a-q2-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner ən çox neçə faiz CPU vaxtı istifadə edə bilər (1 nüvə = 100%)? (yalnız ədəd)",
+      "code": "docker run -d --memory=2048m --cpus=0.25 alpine",
+      "lang": "bash",
+      "options": [
+       "100",
+       "12",
+       "50",
+       "25",
+       "75"
+      ],
+      "correctIndex": 3,
+      "explanation": "--cpus=N konteynerə N nüvəyə bərabər CPU vaxtı ayırır. Düzgün cavab: 25"
+     },
+     {
+      "id": "docker-a-q2-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"konteyner\"]\nCMD [\"test\"]\n\n# docker build -t demo .\n# docker run --rm demo Docker",
+      "lang": "dockerfile",
+      "answer": "konteyner Docker",
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: konteyner Docker"
+     },
+     {
+      "id": "docker-a-q2-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"test\"]\nCMD [\"start\"]\n\n# docker build -t demo .\n# docker run --rm demo v2 OK",
+      "lang": "dockerfile",
+      "options": [
+       "test v2 OK",
+       "v2 OK",
+       "test",
+       "test start",
+       "start v2"
+      ],
+      "correctIndex": 0,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: test v2 OK"
+     },
+     {
+      "id": "docker-a-q2-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\"]\nCMD [\"Bakı\", \"OK\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "answer": "Bakı OK",
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: Bakı OK"
+     }
+    ],
+    [
+     {
+      "id": "docker-a-q3-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner ən çox neçə MiB yaddaş istifadə edə bilər? (yalnız ədəd)",
+      "code": "docker run -d --memory=256m --cpus=0.25 httpd",
+      "lang": "bash",
+      "answer": "256",
+      "explanation": "--memory limitdir: m — MiB, g — GiB (1 GiB = 1024 MiB). Düzgün cavab: 256"
+     },
+     {
+      "id": "docker-a-q3-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Sirləri (parol, açar) image-ə yazmamaq üçün ən düzgün yanaşma hansıdır?",
+      "options": [
+       "COPY ilə kopyalayıb RUN rm ilə silmək",
+       "ENV ilə Dockerfile-a yazmaq",
+       "ARG ilə yazıb sonra silmək",
+       "BuildKit secret mount və ya işləmə zamanı secret/mühit vasitəsilə ötürmək",
+       "image adına əlavə etmək"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: BuildKit secret mount və ya işləmə zamanı secret/mühit vasitəsilə ötürmək"
+     },
+     {
+      "id": "docker-a-q3-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner ən çox neçə MiB yaddaş istifadə edə bilər? (yalnız ədəd)",
+      "code": "docker run -d --memory=2g --cpus=0.5 postgres",
+      "lang": "bash",
+      "answer": "2048",
+      "explanation": "--memory limitdir: m — MiB, g — GiB (1 GiB = 1024 MiB). Düzgün cavab: 2048"
+     },
+     {
+      "id": "docker-a-q3-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner ən çox neçə faiz CPU vaxtı istifadə edə bilər (1 nüvə = 100%)? (yalnız ədəd)",
+      "code": "docker run -d --memory=512m --cpus=0.25 ubuntu",
+      "lang": "bash",
+      "answer": "25",
+      "explanation": "--cpus=N konteynerə N nüvəyə bərabər CPU vaxtı ayırır. Düzgün cavab: 25"
+     },
+     {
+      "id": "docker-a-q3-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner ən çox neçə MiB yaddaş istifadə edə bilər? (yalnız ədəd)",
+      "code": "docker run -d --memory=256m --cpus=0.25 nginx",
+      "lang": "bash",
+      "answer": "256",
+      "explanation": "--memory limitdir: m — MiB, g — GiB (1 GiB = 1024 MiB). Düzgün cavab: 256"
+     },
+     {
+      "id": "docker-a-q3-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner ən çox neçə faiz CPU vaxtı istifadə edə bilər (1 nüvə = 100%)? (yalnız ədəd)",
+      "code": "docker run -d --memory=512m --cpus=1.5 ubuntu",
+      "lang": "bash",
+      "answer": "150",
+      "explanation": "--cpus=N konteynerə N nüvəyə bərabər CPU vaxtı ayırır. Düzgün cavab: 150"
+     },
+     {
+      "id": "docker-a-q3-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM golang:1.22 AS runtime\nRUN echo ...\nFROM python:3.12 AS deps\nRUN echo ...\nFROM node:20 AS test\nRUN echo ...\n\n# docker build --target runtime -t app .",
+      "lang": "dockerfile",
+      "options": [
+       "node:20",
+       "python:3.12",
+       "scratch",
+       "ubuntu:24.04",
+       "golang:1.22"
+      ],
+      "correctIndex": 4,
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: golang:1.22"
+     },
+     {
+      "id": "docker-a-q3-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Əvvəlki build keşdə olduğu halda yalnız src/index.ts faylı dəyişdirilib yenidən build edilir. Keşdən istifadə etməyən İLK addım hansı nömrəlidir? (yalnız ədəd)",
+      "code": "1. FROM node:20-alpine\n2. WORKDIR /app\n3. COPY package.json .\n4. RUN npm install\n5. COPY . .\n6. RUN npm run build\n7. CMD [\"node\", \"dist/index.js\"]",
+      "lang": "dockerfile",
+      "options": [
+       "4",
+       "1",
+       "6",
+       "7",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Faylları kopyalayan addımın keşi kopyalanan faylların məzmunu dəyişəndə etibarsız olur; ondan sonrakı bütün addımlar yenidən icra olunur. Düzgün cavab: 5"
+     },
+     {
+      "id": "docker-a-q3-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"dünya\"]\nCMD [\"Docker\"]\n\n# docker build -t demo .\n# docker run --rm demo test",
+      "lang": "dockerfile",
+      "options": [
+       "dünya test",
+       "Docker test",
+       "dünya Docker",
+       "dünya",
+       "Docker"
+      ],
+      "correctIndex": 0,
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: dünya test"
+     },
+     {
+      "id": "docker-a-q3-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner ən çox neçə faiz CPU vaxtı istifadə edə bilər (1 nüvə = 100%)? (yalnız ədəd)",
+      "code": "docker run -d --memory=256m --cpus=0.5 mysql",
+      "lang": "bash",
+      "answer": "50",
+      "explanation": "--cpus=N konteynerə N nüvəyə bərabər CPU vaxtı ayırır. Düzgün cavab: 50"
+     },
+     {
+      "id": "docker-a-q3-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /app\nWORKDIR build\nWORKDIR /var/www\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/app",
+       "/var",
+       "/var/www/var/www",
+       "/",
+       "/var/www"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /var/www"
+     },
+     {
+      "id": "docker-a-q3-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "HEALTHCHECK təlimatı nə edir?",
+      "options": [
+       "konteynerin sağlamlığını müntəzəm yoxlayan əmri təyin edir",
+       "şəbəkəni yoxlayır",
+       "image-i skan edir",
+       "konteyneri yeniləyir",
+       "logları təmizləyir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: konteynerin sağlamlığını müntəzəm yoxlayan əmri təyin edir"
+     },
+     {
+      "id": "docker-a-q3-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"dünya\"]\nCMD [\"echo\", \"Bakı\", \"konteyner\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "dünya Bakı",
+       "konteyner start",
+       "Bakı konteyner",
+       "dünya konteyner start",
+       "dünya"
+      ],
+      "correctIndex": 2,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: Bakı konteyner"
+     },
+     {
+      "id": "docker-a-q3-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM python:3.12 AS deps\nRUN echo ...\nFROM gcr.io/distroless/static AS assets\nRUN echo ...\nFROM node:20 AS test\nRUN echo ...\n\n# docker build --target deps -t app .",
+      "lang": "dockerfile",
+      "options": [
+       "gcr.io/distroless/static",
+       "node:20",
+       "python:3.12",
+       "scratch",
+       "ubuntu:24.04"
+      ],
+      "correctIndex": 2,
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: python:3.12"
+     },
+     {
+      "id": "docker-a-q3-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner ən çox neçə faiz CPU vaxtı istifadə edə bilər (1 nüvə = 100%)? (yalnız ədəd)",
+      "code": "docker run -d --memory=512m --cpus=0.5 redis",
+      "lang": "bash",
+      "answer": "50",
+      "explanation": "--cpus=N konteynerə N nüvəyə bərabər CPU vaxtı ayırır. Düzgün cavab: 50"
+     },
+     {
+      "id": "docker-a-q3-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner ən çox neçə MiB yaddaş istifadə edə bilər? (yalnız ədəd)",
+      "code": "docker run -d --memory=256m --cpus=0.25 postgres",
+      "lang": "bash",
+      "answer": "256",
+      "explanation": "--memory limitdir: m — MiB, g — GiB (1 GiB = 1024 MiB). Düzgün cavab: 256"
+     },
+     {
+      "id": "docker-a-q3-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"hazır\"]\nCMD [\"echo\", \"Docker\", \"dünya\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "hazır dünya OK",
+       "hazır",
+       "Docker dünya",
+       "dünya OK",
+       "hazır Docker"
+      ],
+      "correctIndex": 2,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: Docker dünya"
+     },
+     {
+      "id": "docker-a-q3-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner ən çox neçə faiz CPU vaxtı istifadə edə bilər (1 nüvə = 100%)? (yalnız ədəd)",
+      "code": "docker run -d --memory=512m --cpus=1.5 node",
+      "lang": "bash",
+      "answer": "150",
+      "explanation": "--cpus=N konteynerə N nüvəyə bərabər CPU vaxtı ayırır. Düzgün cavab: 150"
+     },
+     {
+      "id": "docker-a-q3-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner ən çox neçə faiz CPU vaxtı istifadə edə bilər (1 nüvə = 100%)? (yalnız ədəd)",
+      "code": "docker run -d --memory=1g --cpus=1.5 alpine",
+      "lang": "bash",
+      "options": [
+       "75",
+       "150",
+       "200",
+       "300",
+       "100"
+      ],
+      "correctIndex": 1,
+      "explanation": "--cpus=N konteynerə N nüvəyə bərabər CPU vaxtı ayırır. Düzgün cavab: 150"
+     },
+     {
+      "id": "docker-a-q3-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner ən çox neçə faiz CPU vaxtı istifadə edə bilər (1 nüvə = 100%)? (yalnız ədəd)",
+      "code": "docker run -d --memory=256m --cpus=2 mysql",
+      "lang": "bash",
+      "answer": "200",
+      "explanation": "--cpus=N konteynerə N nüvəyə bərabər CPU vaxtı ayırır. Düzgün cavab: 200"
+     }
+    ],
+    [
+     {
+      "id": "docker-a-q4-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\"]\nCMD [\"test\", \"Salam\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "Salam Bakı",
+       "test",
+       "Salam",
+       "test Salam Bakı",
+       "test Salam"
+      ],
+      "correctIndex": 4,
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: test Salam"
+     },
+     {
+      "id": "docker-a-q4-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"v2\"]\nCMD [\"start\"]\n\n# docker build -t demo .\n# docker run --rm demo Bakı",
+      "lang": "dockerfile",
+      "options": [
+       "start",
+       "start Bakı",
+       "v2 start",
+       "v2",
+       "v2 Bakı"
+      ],
+      "correctIndex": 4,
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: v2 Bakı"
+     },
+     {
+      "id": "docker-a-q4-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM gcr.io/distroless/static AS runtime\nRUN echo ...\nFROM nginx:alpine AS build\nRUN echo ...\nFROM node:20 AS assets\nRUN echo ...\n\n# docker build --target build -t app .",
+      "lang": "dockerfile",
+      "answer": "nginx:alpine",
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: nginx:alpine"
+     },
+     {
+      "id": "docker-a-q4-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"start\"]\nCMD [\"echo\", \"dünya\", \"Salam\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "start",
+       "Salam Bakı",
+       "start dünya",
+       "start Salam Bakı",
+       "dünya Salam"
+      ],
+      "correctIndex": 4,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: dünya Salam"
+     },
+     {
+      "id": "docker-a-q4-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /app\nWORKDIR ..\nWORKDIR build\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/build",
+       "build",
+       "/app/build",
+       "/",
+       "/app"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /build"
+     },
+     {
+      "id": "docker-a-q4-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM alpine:3.20 AS assets\nRUN echo ...\nFROM golang:1.22 AS runtime\nRUN echo ...\nFROM node:20 AS test\nRUN echo ...\n\n# docker build --target test -t app .",
+      "lang": "dockerfile",
+      "answer": "node:20",
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: node:20"
+     },
+     {
+      "id": "docker-a-q4-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM python:3.12 AS runtime\nRUN echo ...\nFROM gcr.io/distroless/static AS build\nRUN echo ...\nFROM alpine:3.20 AS deps\nRUN echo ...\n\n# docker build -t app .",
+      "lang": "dockerfile",
+      "options": [
+       "python:3.12",
+       "alpine:3.20",
+       "gcr.io/distroless/static",
+       "ubuntu:24.04",
+       "scratch"
+      ],
+      "correctIndex": 1,
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: alpine:3.20"
+     },
+     {
+      "id": "docker-a-q4-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM nginx:alpine AS runtime\nRUN echo ...\nFROM alpine:3.20 AS build\nRUN echo ...\nFROM gcr.io/distroless/static AS assets\nRUN echo ...\n\n# docker build --target build -t app .",
+      "lang": "dockerfile",
+      "answer": "alpine:3.20",
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: alpine:3.20"
+     },
+     {
+      "id": "docker-a-q4-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /usr/src\nWORKDIR /var/www\nWORKDIR data\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/",
+       "/usr/src",
+       "data",
+       "/usr/src/data",
+       "/var/www/data"
+      ],
+      "correctIndex": 4,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /var/www/data"
+     },
+     {
+      "id": "docker-a-q4-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM python:3.12 AS deps\nRUN echo ...\nFROM alpine:3.20 AS assets\nRUN echo ...\nFROM golang:1.22 AS test\nRUN echo ...\n\n# docker build --target assets -t app .",
+      "lang": "dockerfile",
+      "answer": "alpine:3.20",
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: alpine:3.20"
+     },
+     {
+      "id": "docker-a-q4-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM golang:1.22 AS assets\nRUN echo ...\nFROM node:20 AS build\nRUN echo ...\nFROM nginx:alpine AS runtime\nRUN echo ...\n\n# docker build --target assets -t app .",
+      "lang": "dockerfile",
+      "options": [
+       "scratch",
+       "golang:1.22",
+       "nginx:alpine",
+       "ubuntu:24.04",
+       "node:20"
+      ],
+      "correctIndex": 1,
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: golang:1.22"
+     },
+     {
+      "id": "docker-a-q4-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM gcr.io/distroless/static AS assets\nRUN echo ...\nFROM python:3.12 AS deps\nRUN echo ...\nFROM node:20 AS build\nRUN echo ...\n\n# docker build --target build -t app .",
+      "lang": "dockerfile",
+      "answer": "node:20",
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: node:20"
+     },
+     {
+      "id": "docker-a-q4-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM python:3.12 AS assets\nRUN echo ...\nFROM node:20 AS deps\nRUN echo ...\nFROM alpine:3.20 AS runtime\nRUN echo ...\n\n# docker build --target assets -t app .",
+      "lang": "dockerfile",
+      "answer": "python:3.12",
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: python:3.12"
+     },
+     {
+      "id": "docker-a-q4-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM node:20 AS test\nRUN echo ...\nFROM golang:1.22 AS build\nRUN echo ...\nFROM gcr.io/distroless/static AS runtime\nRUN echo ...\n\n# docker build --target test -t app .",
+      "lang": "dockerfile",
+      "answer": "node:20",
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: node:20"
+     },
+     {
+      "id": "docker-a-q4-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner ən çox neçə MiB yaddaş istifadə edə bilər? (yalnız ədəd)",
+      "code": "docker run -d --memory=1g --cpus=1.5 node",
+      "lang": "bash",
+      "options": [
+       "2048",
+       "1280",
+       "512",
+       "1024",
+       "1000"
+      ],
+      "correctIndex": 3,
+      "explanation": "--memory limitdir: m — MiB, g — GiB (1 GiB = 1024 MiB). Düzgün cavab: 1024"
+     },
+     {
+      "id": "docker-a-q4-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM python:3.12 AS build\nRUN echo ...\nFROM golang:1.22 AS assets\nRUN echo ...\nFROM nginx:alpine AS runtime\nRUN echo ...\n\n# docker build --target build -t app .",
+      "lang": "dockerfile",
+      "answer": "python:3.12",
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: python:3.12"
+     },
+     {
+      "id": "docker-a-q4-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner ən çox neçə faiz CPU vaxtı istifadə edə bilər (1 nüvə = 100%)? (yalnız ədəd)",
+      "code": "docker run -d --memory=256m --cpus=1.5 mysql",
+      "lang": "bash",
+      "options": [
+       "300",
+       "150",
+       "75",
+       "100",
+       "200"
+      ],
+      "correctIndex": 1,
+      "explanation": "--cpus=N konteynerə N nüvəyə bərabər CPU vaxtı ayırır. Düzgün cavab: 150"
+     },
+     {
+      "id": "docker-a-q4-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM nginx:alpine AS assets\nRUN echo ...\nFROM gcr.io/distroless/static AS build\nRUN echo ...\nFROM python:3.12 AS test\nRUN echo ...\n\n# docker build --target assets -t app .",
+      "lang": "dockerfile",
+      "answer": "nginx:alpine",
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: nginx:alpine"
+     },
+     {
+      "id": "docker-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteynerlərin izolyasiyası Linux nüvəsinin hansı imkanlarına əsaslanır?",
+      "options": [
+       "iptables və ssh",
+       "namespaces və cgroups",
+       "chroot və cron",
+       "virtual maşın hipervizoru",
+       "systemd və udev"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: namespaces və cgroups"
+     },
+     {
+      "id": "docker-a-q4-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM gcr.io/distroless/static AS assets\nRUN echo ...\nFROM alpine:3.20 AS build\nRUN echo ...\nFROM python:3.12 AS deps\nRUN echo ...\n\n# docker build --target build -t app .",
+      "lang": "dockerfile",
+      "answer": "alpine:3.20",
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: alpine:3.20"
+     }
+    ],
+    [
+     {
+      "id": "docker-a-q5-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"hazır\"]\nCMD [\"dünya\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "hazır",
+       "hazır dünya",
+       "Docker OK",
+       "hazır Docker OK",
+       "dünya Docker"
+      ],
+      "correctIndex": 1,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: hazır dünya"
+     },
+     {
+      "id": "docker-a-q5-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Əvvəlki build keşdə olduğu halda package.json faylı dəyişdirilib yenidən build edilir. Keşdən istifadə etməyən İLK addım hansı nömrəlidir? (yalnız ədəd)",
+      "code": "1. FROM node:20-alpine\n2. WORKDIR /app\n3. COPY package.json .\n4. RUN npm install\n5. COPY . .\n6. RUN npm run build\n7. CMD [\"node\", \"dist/index.js\"]",
+      "lang": "dockerfile",
+      "options": [
+       "3",
+       "2",
+       "7",
+       "1",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Faylları kopyalayan addımın keşi kopyalanan faylların məzmunu dəyişəndə etibarsız olur; ondan sonrakı bütün addımlar yenidən icra olunur. Düzgün cavab: 3"
+     },
+     {
+      "id": "docker-a-q5-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner ən çox neçə MiB yaddaş istifadə edə bilər? (yalnız ədəd)",
+      "code": "docker run -d --memory=1g --cpus=1.5 python",
+      "lang": "bash",
+      "options": [
+       "512",
+       "2048",
+       "1024",
+       "1000",
+       "1280"
+      ],
+      "correctIndex": 2,
+      "explanation": "--memory limitdir: m — MiB, g — GiB (1 GiB = 1024 MiB). Düzgün cavab: 1024"
+     },
+     {
+      "id": "docker-a-q5-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /usr/src\nWORKDIR ./bin\nWORKDIR src\nWORKDIR lib\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "lib",
+       "/",
+       "/usr/src/bin/src/lib",
+       "/usr/src",
+       "/usr/src/lib"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /usr/src/bin/src/lib"
+     },
+     {
+      "id": "docker-a-q5-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /app\nWORKDIR ./bin\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/app/bin",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /app/bin"
+     },
+     {
+      "id": "docker-a-q5-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /app\nWORKDIR lib\nWORKDIR build\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/app/lib/build",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /app/lib/build"
+     },
+     {
+      "id": "docker-a-q5-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /srv\nWORKDIR lib\nWORKDIR src\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/srv/lib/src",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /srv/lib/src"
+     },
+     {
+      "id": "docker-a-q5-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /srv\nWORKDIR build\nWORKDIR ..\nWORKDIR build\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/srv/build",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /srv/build"
+     },
+     {
+      "id": "docker-a-q5-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /srv\nWORKDIR src\nWORKDIR src\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/srv/src/src",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /srv/src/src"
+     },
+     {
+      "id": "docker-a-q5-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Image qurulub konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nCMD [\"echo\", \"start\"]\nCMD [\"echo\", \"test\", \"Salam\"]\n\n# docker build -t demo .\n# docker run --rm demo",
+      "lang": "dockerfile",
+      "options": [
+       "Salam Docker",
+       "start Salam Docker",
+       "start",
+       "start test",
+       "test Salam"
+      ],
+      "correctIndex": 4,
+      "explanation": "docker run-a verilən arqumentlər CMD-ni əvəz edir və ENTRYPOINT-in sonuna əlavə olunur; bir neçə CMD olduqda yalnız sonuncu qüvvədədir. Düzgün cavab: test Salam"
+     },
+     {
+      "id": "docker-a-q5-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /opt/app\nWORKDIR build\nWORKDIR ../conf\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/opt/app/conf",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /opt/app/conf"
+     },
+     {
+      "id": "docker-a-q5-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Yaranan app image-i hansı baza image üzərində qurulub?",
+      "code": "FROM python:3.12 AS runtime\nRUN echo ...\nFROM nginx:alpine AS assets\nRUN echo ...\nFROM golang:1.22 AS build\nRUN echo ...\n\n# docker build --target runtime -t app .",
+      "lang": "dockerfile",
+      "options": [
+       "nginx:alpine",
+       "scratch",
+       "ubuntu:24.04",
+       "python:3.12",
+       "golang:1.22"
+      ],
+      "correctIndex": 3,
+      "explanation": "Çoxmərhələli build-də yekun image son FROM mərhələsidir; --target verildikdə build həmin mərhələdə dayanır. Düzgün cavab: python:3.12"
+     },
+     {
+      "id": "docker-a-q5-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /usr/src\nWORKDIR src\nWORKDIR ./bin\nWORKDIR data\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/usr/src/src/bin/data",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /usr/src/src/bin/data"
+     },
+     {
+      "id": "docker-a-q5-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /srv\nWORKDIR data\nWORKDIR ../conf\nWORKDIR /var/www\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/var/www",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /var/www"
+     },
+     {
+      "id": "docker-a-q5-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /app\nWORKDIR src\nWORKDIR lib\nWORKDIR ../conf\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/app/src/conf",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /app/src/conf"
+     },
+     {
+      "id": "docker-a-q5-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /opt/app\nWORKDIR data\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "options": [
+       "/opt/app/data/data",
+       "/opt/app/data",
+       "/opt/app",
+       "/",
+       "data"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /opt/app/data"
+     },
+     {
+      "id": "docker-a-q5-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Konteyner işə salındıqda pwd nə çap edəcək?",
+      "code": "FROM alpine\nWORKDIR /usr/src\nWORKDIR ..\nWORKDIR lib\nWORKDIR ./bin\nCMD [\"pwd\"]",
+      "lang": "dockerfile",
+      "answer": "/usr/lib/bin",
+      "explanation": "Nisbi WORKDIR yolu əvvəlki WORKDIR-ə görə hesablanır; mütləq yol (/ ilə başlayan) əvvəlkini tam əvəz edir. Düzgün cavab: /usr/lib/bin"
+     },
+     {
+      "id": "docker-a-q5-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Konteyner işə salındıqda ekranda nə çap olunacaq?",
+      "code": "FROM alpine\nENTRYPOINT [\"echo\", \"v2\"]\n\n# docker build -t demo .\n# docker run --rm --entrypoint echo demo test",
+      "lang": "dockerfile",
+      "options": [
+       "v2",
+       "test",
+       "v2 test",
+       "test start",
+       "v2 test start"
+      ],
+      "correctIndex": 1,
+      "explanation": "--entrypoint image-dəki ENTRYPOINT-i əvəz edir və CMD-ni də sıfırlayır; run arqumentləri yalnız CMD-ni əvəz edir. Düzgün cavab: test"
+     },
+     {
+      "id": "docker-a-q5-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "docker run --network host nə edir?",
+      "options": [
+       "yeni bridge şəbəkə yaradır",
+       "konteyneri başqa hosta köçürür",
+       "bütün portları bağlayır",
+       "konteyneri şəbəkəsiz işə salır",
+       "konteyner hostun şəbəkə stekini birbaşa istifadə edir"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: konteyner hostun şəbəkə stekini birbaşa istifadə edir"
+     },
+     {
+      "id": "docker-a-q5-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Çoxmərhələli (multi-stage) build-in əsas faydası nədir?",
+      "options": [
+       "build sürətlənmir, amma təhlükəsizlik azalır",
+       "bir neçə konteyner birdən işə düşür",
+       "keş söndürülür",
+       "yekun image-də yalnız işləmək üçün lazım olan fayllar qalır, ölçü kiçilir",
+       "image avtomatik registry-yə göndərilir"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: yekun image-də yalnız işləmək üçün lazım olan fayllar qalır, ölçü kiçilir"
+     }
+    ]
+   ]
+  }
+ ]
+}

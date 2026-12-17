@@ -1,9 +1,13 @@
 # Bacarıq testləri: generator və yoxlama
 
-10 trek: Python, JavaScript, Java, C++, C#, SQL, HTML, CSS, Məntiq, Analitik düşünmə.
-Hər trek: 3 səviyyə (başlanğıc, orta, irəli) × 5 quiz × 20 sual = 300 sual. İki dəst var: 1-ci dəst `<trek>.json`,
-2-ci dəst `<trek>-2.json` — cəmi 6000 sual. 2-ci dəst yaradılarkən 1-ci dəstin bütün sualları istisna olunur,
-ona görə dəstlər arasında təkrar yoxdur (`verify.py` bunu da yoxlayır).
+22 trek, cəmi 9600 sual. Hər trek: 3 səviyyə (başlanğıc, orta, irəli) × 5 quiz × 20 sual = 300 sual.
+
+- Python, JavaScript, Java, C++, C#, SQL, HTML, CSS, Məntiq, Analitik düşünmə — iki dəst: `<trek>.json` və `<trek>-2.json` (6000 sual).
+  2-ci dəst yaradılarkən 1-ci dəstin bütün sualları istisna olunur.
+- Go, Rust, PHP, TypeScript, Verilənlər strukturu və alqoritmlər (`dsa`), OOP (`oop`), Git, Linux, Şəbəkələr (`network`),
+  Docker, Excel, Cloud və DevOps (`devops`) — bir dəst: `<trek>.json` (3600 sual).
+
+Heç bir sual nə trek daxilində, nə də treklər arasında təkrarlanmır (`verify.py` bunu yoxlayır).
 
 | Səviyyə | Qapalı (5 variant) | Açıq (cavab yazılır) |
 | --- | --- | --- |
@@ -27,20 +31,31 @@ Nəticə: `src/data/skills/<trek>.json`, yükləyici: `src/data/skills/index.ts`
 - **Məntiq**: doğruluq cədvəlləri və ekvivalentlik bütün dəyər dəstləri ilə, cəngavər–yalançı və sıralama tapmacaları bütün
   variantlarla yoxlanır (yalnız tək həlli olanlar saxlanılır), sillogizmlər Venn modelləri ilə yoxlanır.
 - **Analitik düşünmə**: hesablamalar `Fraction` ilə dəqiq aparılır; kombinatorika və ehtimal tam sayma ilə.
+- **Go, Rust, PHP, TypeScript**: proqramlar real kompilyator/interpretatorla icra olunur (go, rustc, php, tsc --strict + node).
+  TypeScript-də tip xətası verən variant «kompilyasiya olunmur» sayılır.
+- **Verilənlər strukturu, OOP**: Python (və bir neçə Java) proqramları real icra olunur.
+- **Git, Linux**: əmrlər ardıcıllığı təmiz müvəqqəti qovluqda real bash və git ilə icra olunur (sabit istifadəçi, tarix, `main` filialı).
+- **Excel**: cədvəl və düstur faylı yaradılır, LibreOffice Calc ilə yenidən hesablanır; yalnız Excel və Calc-da eyni işləyən
+  standart funksiyalar işlənir. Düsturun kopyalanması (nisbi/mütləq istinad) qaydaya görə hesablanır.
+- **Şəbəkələr**: alt şəbəkə hesablamaları Python `ipaddress` modulu ilə.
+- **Docker, Cloud və DevOps**: port/volume xəritələnməsi, image teqi, ENTRYPOINT/CMD birləşməsi (nəticə real `echo` ilə), WORKDIR yolu,
+  konteyner vəziyyətləri, cron (dəqiqə-dəqiqə tam sayma), SemVer aralıqları, SLA, rolling update, HPA, xəta büdcəsi və s.
+  sənədləşdirilmiş qaydaların modeli ilə hesablanır. Docker/Kubernetes burada işə salınmır.
 - Bilik sualları əl ilə yazılıb və yoxlanıb.
 
 ## İşə salmaq
 
 ```bash
-python3 gen.py            # 1-ci dəst, bütün treklər (və ya: python3 gen.py python sql)
+python3 gen.py go excel   # 1-ci dəst, göstərilən treklər
 python3 gen.py --set=2    # 2-ci dəst (1-ci dəstin sualları istisna olunur)
 python3 verify.py         # müstəqil yoxlama
 ```
 
 `verify.py` strukturu yoxlayır və bütün kod suallarını generatordan asılı olmayaraq yenidən icra edir:
-hər proqram ayrıca prosesdə (C++ ayrıca kompilyasiya ilə) işə salınır, açarla müqayisə olunur.
+Python/JS/Java/C++ proqramları ayrıca prosesdə, Go/Rust/PHP/TS/bash/Excel isə `runners.py`-dakı icraçılarla
+yenidən işə salınır (Excel üçün cədvəl göstərilən koddan bərpa olunur), nəticə açarla müqayisə olunur.
 
 Fayllar: `skcore.py` (quiz quruluşu), `runners.py` (toplu icraçılar), `t_<trek>.py` (şablonlar və bilik sualları;
 `LEVELS2` — 2-ci dəst üçün əlavə şablonlar və yeni bilik sualları).
 
-Qeyd: 1-ci dəst artıq dərc olunub; şablonlar dəyişdiyi üçün `python3 gen.py` (1-ci dəst) yenidən işə salınmamalıdır.
+Qeyd: dərc olunmuş dəstlər yenidən yaradılmamalıdır — şablonlar dəyişdiyi üçün suallar dəyişər.

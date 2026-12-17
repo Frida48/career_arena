@@ -21,7 +21,7 @@ from runners import run_batch
 LEVELS = [("beginner", "Başlanğıc"), ("intermediate", "Orta"), ("advanced", "İrəli")]
 SPLIT = {"beginner": (15, 5), "intermediate": (15, 5), "advanced": (10, 10)}
 QUIZZES = 5
-LANG_NAME = {"python": "Python", "js": "JavaScript", "java": "Java", "cpp": "C++", "sql": "SQL", "cs": "C#"}
+LANG_NAME = {"python": "Python", "js": "JavaScript", "java": "Java", "cpp": "C++", "sql": "SQL", "cs": "C#", "go": "Go", "rust": "Rust", "php": "PHP", "ts": "TypeScript", "bash": "Bash"}
 
 
 class Bad(Exception):
@@ -32,7 +32,7 @@ def _one_line(s):
     if s is None:
         return None
     s = s.rstrip("\n").rstrip()
-    if "\n" in s or s == "" or len(s) > 60 or s != s.lstrip() or "  " in s:
+    if "\n" in s or s == "" or len(s) > 60 or s != s.lstrip() or "  " in s or s in ("inf", "-inf", "nan"):
         return None
     return s
 
@@ -53,7 +53,7 @@ def _num_near(a):
         try:
             v = float(a)
             out = [str(round(v + 1, 4)), str(round(v - 1, 4)), str(round(v * 2, 4)), str(int(v)) if v != int(v) else str(v) + "0"]
-        except ValueError:
+        except (ValueError, OverflowError):
             pass
     return out
 
@@ -78,7 +78,12 @@ def _realize(specs, track):
             lang = sp.get("runlang", sp["lang"])
             tpl = sp.get("run", sp["code"])
             cands = sp["cands"] if closed else [sp["cands"][0]] + list(sp.get("space", []))
-            sub = (lambda c: (tpl[0], tpl[1].replace("___", c))) if isinstance(tpl, tuple) else (lambda c: tpl.replace("___", c))
+            if isinstance(tpl, tuple):
+                sub = lambda c, tpl=tpl: (tpl[0], tpl[1].replace("___", c))
+            elif isinstance(tpl, dict):
+                sub = lambda c, tpl=tpl: {**tpl, "formula": tpl["formula"].replace("___", c)}
+            else:
+                sub = lambda c, tpl=tpl: tpl.replace("___", c)
             refs = [add(lang, sub(c)) for c in cands]
             plan.append((sp, closed, tid, refs, cands))
         else:
@@ -158,7 +163,7 @@ def build_level(track, level, closed_tpls, open_tpls, seed, used, per_tpl=None):
     for closed, tpls, need in ((True, closed_tpls, n_closed), (False, open_tpls, n_open)):
         if not tpls:
             raise RuntimeError(f"{track}/{level}: şablon yoxdur")
-        want = per_tpl or max(6, -(-need * 3 // len({t for t, _ in tpls})))
+        want = per_tpl or max(10, -(-need * 6 // len({t for t, _ in tpls})))
         for tid, f in tpls:
             made, tries = 0, 0
             lim = 1 if getattr(f, "once", False) else want

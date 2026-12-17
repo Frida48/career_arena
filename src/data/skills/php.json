@@ -1,0 +1,4411 @@
+{
+ "track": "php",
+ "name": "PHP",
+ "set": 1,
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "php-b-q1-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 18 / 2, \" \", intdiv(18, 2), \" \", 18 % 2;\n",
+      "lang": "php",
+      "options": [
+       "9 10 0",
+       "9 9 1",
+       "10 9 0",
+       "9 9 0",
+       "8 9 0"
+      ],
+      "correctIndex": 3,
+      "explanation": "PHP-də / bölmə qalıqlı olduqda float, tam bölünəndə int qaytarır; intdiv tam bölmədir. Düzgün cavab: 9 9 0"
+     },
+     {
+      "id": "php-b-q1-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 11;\n$b = 5;\necho $a - $b + 7;\n",
+      "lang": "php",
+      "options": [
+       "62",
+       "9.2",
+       "8",
+       "13",
+       "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "php-b-q1-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [18, 28, 9, 14, 13];\n$a[] = 34;\narray_shift($a);\necho count($a), \" \", $a[0];\n",
+      "lang": "php",
+      "options": [
+       "5 28",
+       "5 27",
+       "4 28",
+       "6 28",
+       "5 29"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5 28"
+     },
+     {
+      "id": "php-b-q1-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 4;\n$x += 6;\n$x *= 4;\n$x %= 7;\necho $x;\n",
+      "lang": "php",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "php-b-q1-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$t = 0;\nfor ($i = 3; $i < 10; $i += 1) {\n    $t += $i;\n}\necho $t;\n",
+      "lang": "php",
+      "options": [
+       "41",
+       "52",
+       "39",
+       "42",
+       "43"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 42"
+     },
+     {
+      "id": "php-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [26, 1, 11, 20, 16];\n$a[] = 52;\narray_shift($a);\necho count($a), \" \", $a[0];\n",
+      "lang": "php",
+      "options": [
+       "5 1",
+       "5 0",
+       "4 1",
+       "5 2",
+       "6 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5 1"
+     },
+     {
+      "id": "php-b-q1-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 22;\nif ($x > 19) {\n    echo \"A\";\n} elseif ($x > 1) {\n    echo \"B\";\n} elseif ($x == 1) {\n    echo \"C\";\n} else {\n    echo \"D\";\n}\n",
+      "lang": "php",
+      "options": [
+       "A",
+       "C",
+       "B",
+       "D",
+       "AB"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "php-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 7 . 2;\n",
+      "lang": "php",
+      "options": [
+       "7+2",
+       "7 2",
+       "7.2",
+       "72",
+       "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "«.» sətir birləşdirmə, «+» isə ədədi toplama operatorudur (rəqəmli sətirlər ədədə çevrilir). Düzgün cavab: 72"
+     },
+     {
+      "id": "php-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Başqa PHP faylını qoşub, tapılmadıqda fatal xəta verən əmr hansıdır?",
+      "options": [
+       "load",
+       "use",
+       "import",
+       "require",
+       "include"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: require"
+     },
+     {
+      "id": "php-b-q1-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 11 / 3, \" \", intdiv(11, 3), \" \", 11 % 3;\n",
+      "lang": "php",
+      "answer": "3.6666666666667 3 2",
+      "explanation": "PHP-də / bölmə qalıqlı olduqda float, tam bölünəndə int qaytarır; intdiv tam bölmədir. Düzgün cavab: 3.6666666666667 3 2"
+     },
+     {
+      "id": "php-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «1» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = 19;\n$b = 6;\necho $a ___ $b;\n",
+      "lang": "php",
+      "options": [
+       "-",
+       ".",
+       "*",
+       "%",
+       "+"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "php-b-q1-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$t = 0;\nfor ($i = 0; $i < 7; $i += 2) {\n    $t += $i;\n}\necho $t;\n",
+      "lang": "php",
+      "options": [
+       "14",
+       "13",
+       "12",
+       "11",
+       "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "php-b-q1-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$t = 0;\nfor ($i = 0; $i < 7; $i += 3) {\n    $t += $i;\n}\necho $t;\n",
+      "lang": "php",
+      "answer": "9",
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "php-b-q1-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$n = 58;\n$k = 0;\nwhile ($n > 0) {\n    $n = intdiv($n, 3);\n    $k++;\n}\necho $k;\n",
+      "lang": "php",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "php-b-q1-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 21;\nif ($x > 8) {\n    echo \"A\";\n} elseif ($x > 4) {\n    echo \"B\";\n} elseif ($x == 4) {\n    echo \"C\";\n} else {\n    echo \"D\";\n}\n",
+      "lang": "php",
+      "options": [
+       "AB",
+       "D",
+       "A",
+       "B",
+       "C"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "php-b-q1-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 12;\n$b = 5;\necho $a * $b + 6;\n",
+      "lang": "php",
+      "options": [
+       "67",
+       "8",
+       "13",
+       "8.4",
+       "66"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 66"
+     },
+     {
+      "id": "php-b-q1-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 12;\n$b = 2;\necho intdiv($a, $b) + 6;\n",
+      "lang": "php",
+      "answer": "12",
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "php-b-q1-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$s = \"baki\";\necho strpos($s, \"a\"), \" \", ucfirst($s);\n",
+      "lang": "php",
+      "options": [
+       "-1 Baki",
+       "0 Baki",
+       "3 Baki",
+       "1 Baki",
+       "2 Baki"
+      ],
+      "correctIndex": 3,
+      "explanation": "substr($s, start, length) — start mövqeyindən length sayda simvol. Düzgün cavab: 1 Baki"
+     },
+     {
+      "id": "php-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "PHP-də sabit necə təyin olunur?",
+      "options": [
+       "constant AD 5;",
+       "let AD = 5;",
+       "$AD = const 5;",
+       "final AD = 5;",
+       "define(\"AD\", 5); və ya const AD = 5;"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: define(\"AD\", 5); və ya const AD = 5;"
+     },
+     {
+      "id": "php-b-q1-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 7 . 5;\n",
+      "lang": "php",
+      "options": [
+       "75",
+       "12",
+       "7.5",
+       "7 5",
+       "7+5"
+      ],
+      "correctIndex": 0,
+      "explanation": "«.» sətir birləşdirmə, «+» isə ədədi toplama operatorudur (rəqəmli sətirlər ədədə çevrilir). Düzgün cavab: 75"
+     }
+    ],
+    [
+     {
+      "id": "php-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [20, 26, 25, 4, 23];\n$a[] = 44;\narray_shift($a);\necho count($a), \" \", $a[0];\n",
+      "lang": "php",
+      "options": [
+       "4 26",
+       "6 26",
+       "5 27",
+       "5 26",
+       "5 25"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 5 26"
+     },
+     {
+      "id": "php-b-q2-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 11 / 5, \" \", intdiv(11, 5), \" \", 11 % 5;\n",
+      "lang": "php",
+      "options": [
+       "2.3 2 1",
+       "2.2 3 1",
+       "2.2 2 2",
+       "2.2 2 1",
+       "3.2 2 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "PHP-də / bölmə qalıqlı olduqda float, tam bölünəndə int qaytarır; intdiv tam bölmədir. Düzgün cavab: 2.2 2 1"
+     },
+     {
+      "id": "php-b-q2-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 31;\n$b = 2;\necho $a * $b + 4;\n",
+      "lang": "php",
+      "answer": "66",
+      "explanation": "Düzgün cavab: 66"
+     },
+     {
+      "id": "php-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Massivin elementlərinin sayını hansı funksiya qaytarır?",
+      "options": [
+       "count()",
+       "size()",
+       "total()",
+       "len()",
+       "length()"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: count()"
+     },
+     {
+      "id": "php-b-q2-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 22;\nif ($x > 16) {\n    echo \"A\";\n} elseif ($x > 12) {\n    echo \"B\";\n} elseif ($x == 12) {\n    echo \"C\";\n} else {\n    echo \"D\";\n}\n",
+      "lang": "php",
+      "options": [
+       "C",
+       "AB",
+       "D",
+       "A",
+       "B"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "php-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 27;\n$b = 5;\necho intdiv($a, $b) + 2;\n",
+      "lang": "php",
+      "options": [
+       "4",
+       "7",
+       "24",
+       "7.4",
+       "137"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "php-b-q2-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «21» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = 25;\n$b = 4;\necho $a ___ $b;\n",
+      "lang": "php",
+      "options": [
+       "*",
+       ".",
+       "+",
+       "-",
+       "%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: -"
+     },
+     {
+      "id": "php-b-q2-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$t = 0;\nfor ($i = 0; $i < 6; $i += 3) {\n    $t += $i;\n}\necho $t;\n",
+      "lang": "php",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "php-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$s = \"kitab\";\necho substr($s, 3, 2), \" \", strlen($s);\n",
+      "lang": "php",
+      "options": [
+       "ab 4",
+       "ab 6",
+       "b 5",
+       "ab 7",
+       "ab 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "substr($s, start, length) — start mövqeyindən length sayda simvol. Düzgün cavab: ab 5"
+     },
+     {
+      "id": "php-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 27 / 2, \" \", intdiv(27, 2), \" \", 27 % 2;\n",
+      "lang": "php",
+      "options": [
+       "14.5 13 1",
+       "13.6 13 1",
+       "13.5 14 1",
+       "13.5 13 1",
+       "13.5 13 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "PHP-də / bölmə qalıqlı olduqda float, tam bölünəndə int qaytarır; intdiv tam bölmədir. Düzgün cavab: 13.5 13 1"
+     },
+     {
+      "id": "php-b-q2-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$n = 48;\n$k = 0;\nwhile ($n > 0) {\n    $n = intdiv($n, 3);\n    $k++;\n}\necho $k;\n",
+      "lang": "php",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "php-b-q2-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 2;\n$x += 2;\n$x *= 2;\n$x %= 7;\necho $x;\n",
+      "lang": "php",
+      "answer": "1",
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "php-b-q2-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "PHP-də dəyişən adı hansı simvolla başlayır?",
+      "options": [
+       "&",
+       "$",
+       "%",
+       "#",
+       "@"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: $"
+     },
+     {
+      "id": "php-b-q2-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [17, 21, 24, 28, 4];\n$a[] = 39;\narray_shift($a);\necho count($a), \" \", $a[0];\n",
+      "lang": "php",
+      "answer": "5 21",
+      "explanation": "Düzgün cavab: 5 21"
+     },
+     {
+      "id": "php-b-q2-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$t = 0;\nfor ($i = 2; $i < 9; $i += 1) {\n    $t += $i;\n}\necho $t;\n",
+      "lang": "php",
+      "options": [
+       "36",
+       "35",
+       "44",
+       "33",
+       "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 35"
+     },
+     {
+      "id": "php-b-q2-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [27, 14, 3, 4, 2];\n$a[] = 49;\narray_shift($a);\necho count($a), \" \", $a[0];\n",
+      "lang": "php",
+      "options": [
+       "4 14",
+       "6 14",
+       "5 14",
+       "5 15",
+       "5 13"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5 14"
+     },
+     {
+      "id": "php-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 5 . 8;\n",
+      "lang": "php",
+      "options": [
+       "5+8",
+       "5 8",
+       "5.8",
+       "13",
+       "58"
+      ],
+      "correctIndex": 4,
+      "explanation": "«.» sətir birləşdirmə, «+» isə ədədi toplama operatorudur (rəqəmli sətirlər ədədə çevrilir). Düzgün cavab: 58"
+     },
+     {
+      "id": "php-b-q2-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$t = 0;\nfor ($i = 3; $i < 8; $i += 3) {\n    $t += $i;\n}\necho $t;\n",
+      "lang": "php",
+      "options": [
+       "11",
+       "10",
+       "9",
+       "8",
+       "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "php-b-q2-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho \"4\" + \"7\";\n",
+      "lang": "php",
+      "options": [
+       "4 7",
+       "47",
+       "4.7",
+       "11",
+       "4+7"
+      ],
+      "correctIndex": 3,
+      "explanation": "«.» sətir birləşdirmə, «+» isə ədədi toplama operatorudur (rəqəmli sətirlər ədədə çevrilir). Düzgün cavab: 11"
+     },
+     {
+      "id": "php-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$s = \"server\";\necho substr($s, 3, 3), \" \", strlen($s);\n",
+      "lang": "php",
+      "options": [
+       "ver 6",
+       "ver 7",
+       "ver 5",
+       "er 6",
+       "ver 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "substr($s, start, length) — start mövqeyindən length sayda simvol. Düzgün cavab: ver 6"
+     }
+    ],
+    [
+     {
+      "id": "php-b-q3-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [22, 19, 7, 28, 18];\n$a[] = 44;\narray_shift($a);\necho count($a), \" \", $a[0];\n",
+      "lang": "php",
+      "answer": "5 19",
+      "explanation": "Düzgün cavab: 5 19"
+     },
+     {
+      "id": "php-b-q3-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [25, 26, 15, 2, 5];\necho array_sum($a), \" \", max($a) - min($a);\n",
+      "lang": "php",
+      "options": [
+       "73 23",
+       "73 25",
+       "74 24",
+       "72 24",
+       "73 24"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 73 24"
+     },
+     {
+      "id": "php-b-q3-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 20;\n$b = 4;\necho $a - $b + 5;\n",
+      "lang": "php",
+      "options": [
+       "22",
+       "10",
+       "5",
+       "21",
+       "85"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "php-b-q3-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$n = 71;\n$k = 0;\nwhile ($n > 0) {\n    $n = intdiv($n, 3);\n    $k++;\n}\necho $k;\n",
+      "lang": "php",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "php-b-q3-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «23» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = 26;\n$b = 3;\necho $a ___ $b;\n",
+      "lang": "php",
+      "options": [
+       ".",
+       "*",
+       "-",
+       "%",
+       "+"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: -"
+     },
+     {
+      "id": "php-b-q3-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 6;\n$x += 2;\n$x *= 2;\n$x %= 7;\necho $x;\n",
+      "lang": "php",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "php-b-q3-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 14 / 8, \" \", intdiv(14, 8), \" \", 14 % 8;\n",
+      "lang": "php",
+      "answer": "1.75 1 6",
+      "explanation": "PHP-də / bölmə qalıqlı olduqda float, tam bölünəndə int qaytarır; intdiv tam bölmədir. Düzgün cavab: 1.75 1 6"
+     },
+     {
+      "id": "php-b-q3-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 15;\nif ($x > 15) {\n    echo \"A\";\n} elseif ($x > 12) {\n    echo \"B\";\n} elseif ($x == 12) {\n    echo \"C\";\n} else {\n    echo \"D\";\n}\n",
+      "lang": "php",
+      "options": [
+       "C",
+       "AB",
+       "B",
+       "A",
+       "D"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: B"
+     },
+     {
+      "id": "php-b-q3-09",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 17;\n$b = 5;\necho $a * $b + 8;\n",
+      "lang": "php",
+      "answer": "93",
+      "explanation": "Düzgün cavab: 93"
+     },
+     {
+      "id": "php-b-q3-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "PHP kodu hansı teqlə başlayır?",
+      "options": [
+       "<script php>",
+       "<php>",
+       "#php",
+       "<?",
+       "<?php"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: <?php"
+     },
+     {
+      "id": "php-b-q3-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 7;\n$b = 5;\necho intdiv($a, $b) + 1;\n",
+      "lang": "php",
+      "options": [
+       "2.4",
+       "2",
+       "36",
+       "3",
+       "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "php-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 20 / 2, \" \", intdiv(20, 2), \" \", 20 % 2;\n",
+      "lang": "php",
+      "options": [
+       "11 10 0",
+       "9 10 0",
+       "10 11 0",
+       "10 10 1",
+       "10 10 0"
+      ],
+      "correctIndex": 4,
+      "explanation": "PHP-də / bölmə qalıqlı olduqda float, tam bölünəndə int qaytarır; intdiv tam bölmədir. Düzgün cavab: 10 10 0"
+     },
+     {
+      "id": "php-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «234» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = 23;\n$b = 4;\necho $a ___ $b;\n",
+      "lang": "php",
+      "options": [
+       "%",
+       "*",
+       "+",
+       "-",
+       "."
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: ."
+     },
+     {
+      "id": "php-b-q3-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$s = \"qelem\";\necho strpos($s, \"e\"), \" \", ucfirst($s);\n",
+      "lang": "php",
+      "options": [
+       "0 Qelem",
+       "-1 Qelem",
+       "3 Qelem",
+       "2 Qelem",
+       "1 Qelem"
+      ],
+      "correctIndex": 4,
+      "explanation": "substr($s, start, length) — start mövqeyindən length sayda simvol. Düzgün cavab: 1 Qelem"
+     },
+     {
+      "id": "php-b-q3-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Tək sətirlik şərh necə yazılır?",
+      "options": [
+       "' şərh",
+       "<!-- şərh -->",
+       "// şərh və ya # şərh",
+       "-- şərh",
+       "; şərh"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: // şərh və ya # şərh"
+     },
+     {
+      "id": "php-b-q3-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 2 . 5;\n",
+      "lang": "php",
+      "options": [
+       "7",
+       "2+5",
+       "2 5",
+       "25",
+       "2.5"
+      ],
+      "correctIndex": 3,
+      "explanation": "«.» sətir birləşdirmə, «+» isə ədədi toplama operatorudur (rəqəmli sətirlər ədədə çevrilir). Düzgün cavab: 25"
+     },
+     {
+      "id": "php-b-q3-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 23 / 3, \" \", intdiv(23, 3), \" \", 23 % 3;\n",
+      "lang": "php",
+      "options": [
+       "7.6666666666667 8 2",
+       "7.6666666666667 7 2",
+       "7.6666666666668 7 2",
+       "7.6666666666667 7 3",
+       "8.6666666666667 7 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "PHP-də / bölmə qalıqlı olduqda float, tam bölünəndə int qaytarır; intdiv tam bölmədir. Düzgün cavab: 7.6666666666667 7 2"
+     },
+     {
+      "id": "php-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$t = 0;\nfor ($i = 0; $i < 12; $i += 3) {\n    $t += $i;\n}\necho $t;\n",
+      "lang": "php",
+      "options": [
+       "18",
+       "30",
+       "22",
+       "17",
+       "19"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "php-b-q3-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$s = \"php\";\necho strpos($s, \"h\"), \" \", ucfirst($s);\n",
+      "lang": "php",
+      "options": [
+       "0 Php",
+       "3 Php",
+       "1 Php",
+       "-1 Php",
+       "2 Php"
+      ],
+      "correctIndex": 2,
+      "explanation": "substr($s, start, length) — start mövqeyindən length sayda simvol. Düzgün cavab: 1 Php"
+     },
+     {
+      "id": "php-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho \"3\" . \"6\";\n",
+      "lang": "php",
+      "options": [
+       "3.6",
+       "36",
+       "3+6",
+       "3 6",
+       "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "«.» sətir birləşdirmə, «+» isə ədədi toplama operatorudur (rəqəmli sətirlər ədədə çevrilir). Düzgün cavab: 36"
+     }
+    ],
+    [
+     {
+      "id": "php-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [14, 12, 26, 13, 5];\necho array_sum($a), \" \", max($a) - min($a);\n",
+      "lang": "php",
+      "options": [
+       "70 22",
+       "71 21",
+       "69 21",
+       "70 21",
+       "70 20"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 70 21"
+     },
+     {
+      "id": "php-b-q4-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [27, 20, 13, 7, 5];\necho array_sum($a), \" \", max($a) - min($a);\n",
+      "lang": "php",
+      "options": [
+       "72 22",
+       "71 22",
+       "72 21",
+       "73 22",
+       "72 23"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 72 22"
+     },
+     {
+      "id": "php-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$s = \"dunya\";\necho strpos($s, \"u\"), \" \", ucfirst($s);\n",
+      "lang": "php",
+      "options": [
+       "-1 Dunya",
+       "1 Dunya",
+       "0 Dunya",
+       "2 Dunya",
+       "3 Dunya"
+      ],
+      "correctIndex": 1,
+      "explanation": "substr($s, start, length) — start mövqeyindən length sayda simvol. Düzgün cavab: 1 Dunya"
+     },
+     {
+      "id": "php-b-q4-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «114» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = 11;\n$b = 4;\necho $a ___ $b;\n",
+      "lang": "php",
+      "options": [
+       "-",
+       "+",
+       "*",
+       ".",
+       "%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: ."
+     },
+     {
+      "id": "php-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ekrana mətn çıxarmaq üçün ən çox istifadə olunan konstruksiya hansıdır?",
+      "options": [
+       "printf_ln",
+       "echo",
+       "print_line",
+       "write",
+       "console.log"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: echo"
+     },
+     {
+      "id": "php-b-q4-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$s = \"server\";\necho substr($s, 4, 2), \" \", strlen($s);\n",
+      "lang": "php",
+      "options": [
+       "er 7",
+       "r 6",
+       "er 5",
+       "er 6",
+       "er 8"
+      ],
+      "correctIndex": 3,
+      "explanation": "substr($s, start, length) — start mövqeyindən length sayda simvol. Düzgün cavab: er 6"
+     },
+     {
+      "id": "php-b-q4-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$t = 0;\nfor ($i = 2; $i < 7; $i += 1) {\n    $t += $i;\n}\necho $t;\n",
+      "lang": "php",
+      "options": [
+       "18",
+       "27",
+       "21",
+       "20",
+       "19"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "php-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «245» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = 24;\n$b = 5;\necho $a ___ $b;\n",
+      "lang": "php",
+      "options": [
+       "+",
+       "-",
+       "%",
+       ".",
+       "*"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: ."
+     },
+     {
+      "id": "php-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 21;\nif ($x > 11) {\n    echo \"A\";\n} elseif ($x > 8) {\n    echo \"B\";\n} elseif ($x == 8) {\n    echo \"C\";\n} else {\n    echo \"D\";\n}\n",
+      "lang": "php",
+      "options": [
+       "A",
+       "D",
+       "C",
+       "B",
+       "AB"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "php-b-q4-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 12;\n$b = 2;\necho $a * $b + 7;\n",
+      "lang": "php",
+      "options": [
+       "7",
+       "13",
+       "17",
+       "31",
+       "32"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 31"
+     },
+     {
+      "id": "php-b-q4-11",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 21 / 3, \" \", intdiv(21, 3), \" \", 21 % 3;\n",
+      "lang": "php",
+      "answer": "7 7 0",
+      "explanation": "PHP-də / bölmə qalıqlı olduqda float, tam bölünəndə int qaytarır; intdiv tam bölmədir. Düzgün cavab: 7 7 0"
+     },
+     {
+      "id": "php-b-q4-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 28;\n$b = 5;\necho $a - $b + 9;\n",
+      "lang": "php",
+      "answer": "32",
+      "explanation": "Düzgün cavab: 32"
+     },
+     {
+      "id": "php-b-q4-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$n = 61;\n$k = 0;\nwhile ($n > 0) {\n    $n = intdiv($n, 3);\n    $k++;\n}\necho $k;\n",
+      "lang": "php",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "php-b-q4-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 30;\n$b = 5;\necho $a % $b + 6;\n",
+      "lang": "php",
+      "options": [
+       "7",
+       "6",
+       "156",
+       "31",
+       "12"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "php-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 27 / 8, \" \", intdiv(27, 8), \" \", 27 % 8;\n",
+      "lang": "php",
+      "options": [
+       "3.376 3 3",
+       "4.375 3 3",
+       "3.375 3 4",
+       "3.375 4 3",
+       "3.375 3 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "PHP-də / bölmə qalıqlı olduqda float, tam bölünəndə int qaytarır; intdiv tam bölmədir. Düzgün cavab: 3.375 3 3"
+     },
+     {
+      "id": "php-b-q4-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$t = 0;\nfor ($i = 1; $i < 7; $i += 1) {\n    $t += $i;\n}\necho $t;\n",
+      "lang": "php",
+      "answer": "21",
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "php-b-q4-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [26, 8, 4, 23, 17];\necho array_sum($a), \" \", max($a) - min($a);\n",
+      "lang": "php",
+      "answer": "78 22",
+      "explanation": "Düzgün cavab: 78 22"
+     },
+     {
+      "id": "php-b-q4-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 2 . 6;\n",
+      "lang": "php",
+      "options": [
+       "2+6",
+       "2 6",
+       "26",
+       "2.6",
+       "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "«.» sətir birləşdirmə, «+» isə ədədi toplama operatorudur (rəqəmli sətirlər ədədə çevrilir). Düzgün cavab: 26"
+     },
+     {
+      "id": "php-b-q4-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 23;\nif ($x > 11) {\n    echo \"A\";\n} elseif ($x > 9) {\n    echo \"B\";\n} elseif ($x == 9) {\n    echo \"C\";\n} else {\n    echo \"D\";\n}\n",
+      "lang": "php",
+      "options": [
+       "B",
+       "C",
+       "AB",
+       "D",
+       "A"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "php-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 19 / 8, \" \", intdiv(19, 8), \" \", 19 % 8;\n",
+      "lang": "php",
+      "options": [
+       "2.375 2 3",
+       "3.375 2 3",
+       "2.375 2 4",
+       "2.376 2 3",
+       "2.375 3 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "PHP-də / bölmə qalıqlı olduqda float, tam bölünəndə int qaytarır; intdiv tam bölmədir. Düzgün cavab: 2.375 2 3"
+     }
+    ],
+    [
+     {
+      "id": "php-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [21, 7, 6, 16, 9];\n$a[] = 46;\narray_shift($a);\necho count($a), \" \", $a[0];\n",
+      "lang": "php",
+      "options": [
+       "5 7",
+       "5 6",
+       "5 8",
+       "6 7",
+       "4 7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5 7"
+     },
+     {
+      "id": "php-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 24;\nif ($x > 4) {\n    echo \"A\";\n} elseif ($x > 1) {\n    echo \"B\";\n} elseif ($x == 1) {\n    echo \"C\";\n} else {\n    echo \"D\";\n}\n",
+      "lang": "php",
+      "options": [
+       "AB",
+       "D",
+       "C",
+       "A",
+       "B"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: A"
+     },
+     {
+      "id": "php-b-q5-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 9;\n$x += 8;\n$x *= 3;\n$x %= 7;\necho $x;\n",
+      "lang": "php",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "php-b-q5-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$s = \"qelem\";\necho strpos($s, \"l\"), \" \", ucfirst($s);\n",
+      "lang": "php",
+      "options": [
+       "4 Qelem",
+       "2 Qelem",
+       "0 Qelem",
+       "3 Qelem",
+       "1 Qelem"
+      ],
+      "correctIndex": 1,
+      "explanation": "substr($s, start, length) — start mövqeyindən length sayda simvol. Düzgün cavab: 2 Qelem"
+     },
+     {
+      "id": "php-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [20, 3, 8, 9, 5];\necho array_sum($a), \" \", max($a) - min($a);\n",
+      "lang": "php",
+      "options": [
+       "46 17",
+       "45 17",
+       "45 18",
+       "45 16",
+       "44 17"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 45 17"
+     },
+     {
+      "id": "php-b-q5-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 22 / 3, \" \", intdiv(22, 3), \" \", 22 % 3;\n",
+      "lang": "php",
+      "answer": "7.3333333333333 7 1",
+      "explanation": "PHP-də / bölmə qalıqlı olduqda float, tam bölünəndə int qaytarır; intdiv tam bölmədir. Düzgün cavab: 7.3333333333333 7 1"
+     },
+     {
+      "id": "php-b-q5-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho 25 / 5, \" \", intdiv(25, 5), \" \", 25 % 5;\n",
+      "lang": "php",
+      "options": [
+       "5 5 1",
+       "4 5 0",
+       "6 5 0",
+       "5 6 0",
+       "5 5 0"
+      ],
+      "correctIndex": 4,
+      "explanation": "PHP-də / bölmə qalıqlı olduqda float, tam bölünəndə int qaytarır; intdiv tam bölmədir. Düzgün cavab: 5 5 0"
+     },
+     {
+      "id": "php-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «210» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = 30;\n$b = 7;\necho $a ___ $b;\n",
+      "lang": "php",
+      "options": [
+       "%",
+       "*",
+       "-",
+       "+",
+       "."
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "php-b-q5-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = -1;\nif ($x > 9) {\n    echo \"A\";\n} elseif ($x > 3) {\n    echo \"B\";\n} elseif ($x == 3) {\n    echo \"C\";\n} else {\n    echo \"D\";\n}\n",
+      "lang": "php",
+      "options": [
+       "C",
+       "A",
+       "D",
+       "AB",
+       "B"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: D"
+     },
+     {
+      "id": "php-b-q5-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 25;\n$b = 2;\necho $a % $b + 2;\n",
+      "lang": "php",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "php-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho \"7\" . \"1\";\n",
+      "lang": "php",
+      "options": [
+       "8",
+       "7 1",
+       "71",
+       "7+1",
+       "7.1"
+      ],
+      "correctIndex": 2,
+      "explanation": "«.» sətir birləşdirmə, «+» isə ədədi toplama operatorudur (rəqəmli sətirlər ədədə çevrilir). Düzgün cavab: 71"
+     },
+     {
+      "id": "php-b-q5-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\necho \"8\" + \"5\";\n",
+      "lang": "php",
+      "options": [
+       "8.5",
+       "8 5",
+       "13",
+       "85",
+       "8+5"
+      ],
+      "correctIndex": 2,
+      "explanation": "«.» sətir birləşdirmə, «+» isə ədədi toplama operatorudur (rəqəmli sətirlər ədədə çevrilir). Düzgün cavab: 13"
+     },
+     {
+      "id": "php-b-q5-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [1, 29, 4, 25, 16];\necho array_sum($a), \" \", max($a) - min($a);\n",
+      "lang": "php",
+      "answer": "75 28",
+      "explanation": "Düzgün cavab: 75 28"
+     },
+     {
+      "id": "php-b-q5-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$t = 0;\nfor ($i = 1; $i < 10; $i += 3) {\n    $t += $i;\n}\necho $t;\n",
+      "lang": "php",
+      "options": [
+       "11",
+       "22",
+       "15",
+       "12",
+       "13"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "php-b-q5-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «0» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = 28;\n$b = 7;\necho $a ___ $b;\n",
+      "lang": "php",
+      "options": [
+       "+",
+       "*",
+       "%",
+       ".",
+       "-"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "php-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 24;\n$b = 4;\necho $a * $b + 1;\n",
+      "lang": "php",
+      "options": [
+       "97",
+       "21",
+       "98",
+       "1",
+       "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 97"
+     },
+     {
+      "id": "php-b-q5-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$t = 0;\nfor ($i = 2; $i < 12; $i += 2) {\n    $t += $i;\n}\necho $t;\n",
+      "lang": "php",
+      "answer": "30",
+      "explanation": "Düzgün cavab: 30"
+     },
+     {
+      "id": "php-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = 18;\n$b = 5;\necho $a - $b + 9;\n",
+      "lang": "php",
+      "options": [
+       "23",
+       "99",
+       "22",
+       "12",
+       "12.6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 22"
+     },
+     {
+      "id": "php-b-q5-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$t = 0;\nfor ($i = 2; $i < 11; $i += 2) {\n    $t += $i;\n}\necho $t;\n",
+      "lang": "php",
+      "options": [
+       "24",
+       "32",
+       "30",
+       "31",
+       "29"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 30"
+     },
+     {
+      "id": "php-b-q5-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Sətrin uzunluğunu hansı funksiya qaytarır?",
+      "options": [
+       "str_size()",
+       "len()",
+       "strlen()",
+       "count()",
+       "length()"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: strlen()"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "php-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "PDO nədir?",
+      "options": [
+       "sessiya meneceri",
+       "paket meneceri",
+       "verilənlər bazasına müraciət üçün vahid interfeys",
+       "şablon mühərriki",
+       "test kitabxanası"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: verilənlər bazasına müraciət üçün vahid interfeys"
+     },
+     {
+      "id": "php-i-q1-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$b = [\"Murad\" => 98, \"Ali\" => 69, \"Leyla\" => 53];\narsort($b);\necho array_key_first($b), \" \", array_sum($b);\n",
+      "lang": "php",
+      "options": [
+       "Murad 222",
+       "Murad 221",
+       "Murad 220",
+       "Murad 218",
+       "Murad 219"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: Murad 220"
+     },
+     {
+      "id": "php-i-q1-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [13, 9, 5, 7, 1, 14];\n$r = array_map(fn($x) => $x * $x, array_filter($a, fn($x) => $x % 3 == 0));\necho implode(\",\", $r);\n",
+      "lang": "php",
+      "options": [
+       "81",
+       "83",
+       "79",
+       "80",
+       "82"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 81"
+     },
+     {
+      "id": "php-i-q1-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$b = [\"Aysel\" => 63, \"Murad\" => 95, \"Ali\" => 92];\n$b[\"Aysel\"] += 10;\nunset($b[\"Murad\"]);\necho count($b), \" \", implode(\",\", array_keys($b));\n",
+      "lang": "php",
+      "options": [
+       "1 Aysel,Ali",
+       "0 Aysel,Ali",
+       "2 Aysel,Ali",
+       "3 Aysel,Ali",
+       "4 Aysel,Ali"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 2 Aysel,Ali"
+     },
+     {
+      "id": "php-i-q1-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$b = [\"Kamran\" => 80, \"Ali\" => 74, \"Leyla\" => 93];\narsort($b);\necho array_key_first($b), \" \", array_sum($b);\n",
+      "lang": "php",
+      "answer": "Leyla 247",
+      "explanation": "Düzgün cavab: Leyla 247"
+     },
+     {
+      "id": "php-i-q1-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = [1, 15, 10, 16, 3];\necho ___($a);\n",
+      "lang": "php",
+      "options": [
+       "array_sum",
+       "min",
+       "max",
+       "array_product",
+       "count"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: count"
+     },
+     {
+      "id": "php-i-q1-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [3, 1, 5, 4];\n$s = 0;\nforeach ($a as $i => $v) {\n    $s += $i * $v;\n}\necho $s;\n",
+      "lang": "php",
+      "answer": "23",
+      "explanation": "Düzgün cavab: 23"
+     },
+     {
+      "id": "php-i-q1-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, &$y) {\n    $x += 10;\n    $y += 10;\n}\n$a = 4;\n$b = 1;\nf($a, $b);\necho $a, \" \", $b;\n",
+      "lang": "php",
+      "options": [
+       "4 11",
+       "5 11",
+       "14 1",
+       "4 1",
+       "14 11"
+      ],
+      "correctIndex": 0,
+      "explanation": "& ilə ötürülən parametr çağıranın dəyişəninə istinad edir. Düzgün cavab: 4 11"
+     },
+     {
+      "id": "php-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 5, $z = 1) {\n    return $x * $y + $z;\n}\necho f(8), \" \", f(8, z: 5), \" \", f(8, 8);\n",
+      "lang": "php",
+      "options": [
+       "41 45 66",
+       "42 45 65",
+       "41 46 65",
+       "41 45 65",
+       "40 45 65"
+      ],
+      "correctIndex": 3,
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 41 45 65"
+     },
+     {
+      "id": "php-i-q1-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "isset() funksiyası nə yoxlayır?",
+      "options": [
+       "dəyişənin sabit olduğunu",
+       "dəyişənin massiv olduğunu",
+       "dəyişənin boş sətir olduğunu",
+       "dəyişənin mövcud olduğunu və null olmadığını",
+       "dəyişənin ədəd olduğunu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: dəyişənin mövcud olduğunu və null olmadığını"
+     },
+     {
+      "id": "php-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(9);\n$d = $c;\n$c->add(8)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "options": [
+       "18 18",
+       "10 10",
+       "17 17",
+       "19 18",
+       "18 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 18 18"
+     },
+     {
+      "id": "php-i-q1-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [9, 10, 7, 5, 8, 2];\n$r = array_map(fn($x) => $x * $x, array_filter($a, fn($x) => $x % 3 == 0));\necho implode(\",\", $r);\n",
+      "lang": "php",
+      "answer": "81",
+      "explanation": "Düzgün cavab: 81"
+     },
+     {
+      "id": "php-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = [8, 16, 15, 17, 14];\necho ___($a);\n",
+      "lang": "php",
+      "options": [
+       "array_product",
+       "array_sum",
+       "count",
+       "max",
+       "min"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: count"
+     },
+     {
+      "id": "php-i-q1-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$u = [\"ad\" => \"Ali\", \"yas\" => null];\necho $u[\"yas\"] ?? 8, \" \", $u[\"seher\"] ?? \"yox\", \" \", isset($u[\"yas\"]) ? 1 : 0;\n",
+      "lang": "php",
+      "options": [
+       "8 yox -1",
+       "8 yox 0",
+       "9 yox 0",
+       "8 yox 1",
+       "7 yox 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "?? sol tərəf mövcud deyilsə və ya null-dırsa sağ tərəfi qaytarır; isset null üçün false verir. Düzgün cavab: 8 yox 0"
+     },
+     {
+      "id": "php-i-q1-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(8);\n$d = $c;\n$c->add(8)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "answer": "17 17",
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 17 17"
+     },
+     {
+      "id": "php-i-q1-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [10, 4, 9, 2, 12, 5];\n$r = array_map(fn($x) => $x * $x, array_filter($a, fn($x) => $x % 3 == 0));\necho implode(\",\", $r);\n",
+      "lang": "php",
+      "options": [
+       "81,144",
+       "82,144",
+       "81,145",
+       "81,143",
+       "80,144"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 81,144"
+     },
+     {
+      "id": "php-i-q1-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(2);\n$d = $c;\n$c->add(3)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "options": [
+       "7 6",
+       "6 6",
+       "5 5",
+       "6 2",
+       "3 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 6 6"
+     },
+     {
+      "id": "php-i-q1-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(5);\n$d = $c;\n$c->add(4)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "answer": "10 10",
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 10 10"
+     },
+     {
+      "id": "php-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$p = explode(\" \", \"bir iki uc\");\necho count($p), \" \", implode(\"+\", array_reverse($p));\n",
+      "lang": "php",
+      "options": [
+       "1 uc+iki+bir",
+       "4 uc+iki+bir",
+       "3 uc+iki+bir",
+       "5 uc+iki+bir",
+       "2 uc+iki+bir"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3 uc+iki+bir"
+     },
+     {
+      "id": "php-i-q1-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$u = [\"ad\" => \"Ali\", \"yas\" => null];\necho $u[\"yas\"] ?? 7, \" \", $u[\"seher\"] ?? \"yox\", \" \", isset($u[\"yas\"]) ? 1 : 0;\n",
+      "lang": "php",
+      "options": [
+       "7 yox -1",
+       "6 yox 0",
+       "7 yox 0",
+       "7 yox 1",
+       "8 yox 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "?? sol tərəf mövcud deyilsə və ya null-dırsa sağ tərəfi qaytarır; isset null üçün false verir. Düzgün cavab: 7 yox 0"
+     }
+    ],
+    [
+     {
+      "id": "php-i-q2-01",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [8, 7, 4, 2];\n$s = 0;\nforeach ($a as $i => $v) {\n    $s += $i * $v;\n}\necho $s;\n",
+      "lang": "php",
+      "answer": "21",
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "php-i-q2-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 2, $z = 1) {\n    return $x * $y + $z;\n}\necho f(4), \" \", f(4, z: 2), \" \", f(4, 4);\n",
+      "lang": "php",
+      "options": [
+       "9 10 17",
+       "9 10 18",
+       "9 11 17",
+       "10 10 17",
+       "8 10 17"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 9 10 17"
+     },
+     {
+      "id": "php-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$b = [\"Leyla\" => 89, \"Ali\" => 55, \"Murad\" => 77];\narsort($b);\necho array_key_first($b), \" \", array_sum($b);\n",
+      "lang": "php",
+      "options": [
+       "Leyla 223",
+       "Leyla 219",
+       "Leyla 222",
+       "Leyla 220",
+       "Leyla 221"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: Leyla 221"
+     },
+     {
+      "id": "php-i-q2-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(4);\n$d = $c;\n$c->add(6)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "options": [
+       "5 5",
+       "11 11",
+       "11 4",
+       "10 10",
+       "12 11"
+      ],
+      "correctIndex": 1,
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 11 11"
+     },
+     {
+      "id": "php-i-q2-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «19» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = [7, 6, 17, 19, 8];\necho ___($a);\n",
+      "lang": "php",
+      "options": [
+       "array_sum",
+       "array_product",
+       "min",
+       "count",
+       "max"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: max"
+     },
+     {
+      "id": "php-i-q2-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(2);\n$d = $c;\n$c->add(4)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "answer": "7 7",
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 7 7"
+     },
+     {
+      "id": "php-i-q2-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [6, 8, 1, 3];\n$s = 0;\nforeach ($a as $i => $v) {\n    $s += $i * $v;\n}\necho $s;\n",
+      "lang": "php",
+      "answer": "19",
+      "explanation": "Düzgün cavab: 19"
+     },
+     {
+      "id": "php-i-q2-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$p = explode(\",\", \"10,20,30\");\necho count($p), \" \", implode(\"+\", array_reverse($p));\n",
+      "lang": "php",
+      "options": [
+       "3 31+20+10",
+       "4 30+20+10",
+       "3 30+20+11",
+       "3 30+21+10",
+       "3 30+20+10"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 3 30+20+10"
+     },
+     {
+      "id": "php-i-q2-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(5);\n$d = $c;\n$c->add(3)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "options": [
+       "9 5",
+       "6 6",
+       "8 8",
+       "10 9",
+       "9 9"
+      ],
+      "correctIndex": 4,
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 9 9"
+     },
+     {
+      "id": "php-i-q2-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$b = [\"Aysel\" => 97, \"Murad\" => 78, \"Kamran\" => 86];\narsort($b);\necho array_key_first($b), \" \", array_sum($b);\n",
+      "lang": "php",
+      "options": [
+       "Aysel 261",
+       "Aysel 259",
+       "Aysel 260",
+       "Aysel 263",
+       "Aysel 262"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Aysel 261"
+     },
+     {
+      "id": "php-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, &$y) {\n    $x += 10;\n    $y += 10;\n}\n$a = 6;\n$b = 7;\nf($a, $b);\necho $a, \" \", $b;\n",
+      "lang": "php",
+      "options": [
+       "16 17",
+       "6 7",
+       "16 7",
+       "6 17",
+       "7 17"
+      ],
+      "correctIndex": 3,
+      "explanation": "& ilə ötürülən parametr çağıranın dəyişəninə istinad edir. Düzgün cavab: 6 17"
+     },
+     {
+      "id": "php-i-q2-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 5, $z = 1) {\n    return $x * $y + $z;\n}\necho f(3), \" \", f(3, z: 5), \" \", f(3, 3);\n",
+      "lang": "php",
+      "answer": "16 20 10",
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 16 20 10"
+     },
+     {
+      "id": "php-i-q2-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sinfin xüsusiyyətinə obyekt daxilindən necə müraciət olunur?",
+      "options": [
+       "$self.ad",
+       "@ad",
+       "self->ad",
+       "$this->ad",
+       "this.ad"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: $this->ad"
+     },
+     {
+      "id": "php-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$u = [\"ad\" => \"Ali\", \"yas\" => null];\necho $u[\"yas\"] ?? 5, \" \", $u[\"seher\"] ?? \"yox\", \" \", isset($u[\"yas\"]) ? 1 : 0;\n",
+      "lang": "php",
+      "options": [
+       "5 yox -1",
+       "5 yox 0",
+       "6 yox 0",
+       "5 yox 1",
+       "4 yox 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "?? sol tərəf mövcud deyilsə və ya null-dırsa sağ tərəfi qaytarır; isset null üçün false verir. Düzgün cavab: 5 yox 0"
+     },
+     {
+      "id": "php-i-q2-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [12, 8, 11, 1, 4, 9];\n$r = array_map(fn($x) => $x * $x, array_filter($a, fn($x) => $x % 3 == 0));\necho implode(\",\", $r);\n",
+      "lang": "php",
+      "options": [
+       "144,81",
+       "144,80",
+       "144,82",
+       "143,81",
+       "145,81"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 144,81"
+     },
+     {
+      "id": "php-i-q2-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, &$y) {\n    $x += 10;\n    $y += 10;\n}\n$a = 5;\n$b = 4;\nf($a, $b);\necho $a, \" \", $b;\n",
+      "lang": "php",
+      "options": [
+       "15 14",
+       "15 4",
+       "6 14",
+       "5 4",
+       "5 14"
+      ],
+      "correctIndex": 4,
+      "explanation": "& ilə ötürülən parametr çağıranın dəyişəninə istinad edir. Düzgün cavab: 5 14"
+     },
+     {
+      "id": "php-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 3, $z = 1) {\n    return $x * $y + $z;\n}\necho f(3), \" \", f(3, z: 3), \" \", f(3, 3);\n",
+      "lang": "php",
+      "options": [
+       "11 12 10",
+       "10 13 10",
+       "9 12 10",
+       "10 12 11",
+       "10 12 10"
+      ],
+      "correctIndex": 4,
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 10 12 10"
+     },
+     {
+      "id": "php-i-q2-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$u = [\"ad\" => \"Ali\", \"yas\" => null];\necho $u[\"yas\"] ?? 6, \" \", $u[\"seher\"] ?? \"yox\", \" \", isset($u[\"yas\"]) ? 1 : 0;\n",
+      "lang": "php",
+      "options": [
+       "5 yox 0",
+       "6 yox 1",
+       "6 yox 0",
+       "6 yox -1",
+       "7 yox 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "?? sol tərəf mövcud deyilsə və ya null-dırsa sağ tərəfi qaytarır; isset null üçün false verir. Düzgün cavab: 6 yox 0"
+     },
+     {
+      "id": "php-i-q2-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$b = [\"Leyla\" => 75, \"Murad\" => 68, \"Kamran\" => 97];\narsort($b);\necho array_key_first($b), \" \", array_sum($b);\n",
+      "lang": "php",
+      "answer": "Kamran 240",
+      "explanation": "Düzgün cavab: Kamran 240"
+     },
+     {
+      "id": "php-i-q2-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = [14, 17, 3, 9, 5];\necho ___($a);\n",
+      "lang": "php",
+      "options": [
+       "min",
+       "count",
+       "array_product",
+       "array_sum",
+       "max"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: count"
+     }
+    ],
+    [
+     {
+      "id": "php-i-q3-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «1» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = [8, 14, 1, 5, 16];\necho ___($a);\n",
+      "lang": "php",
+      "options": [
+       "min",
+       "array_sum",
+       "array_product",
+       "count",
+       "max"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: min"
+     },
+     {
+      "id": "php-i-q3-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$p = explode(\"-\", \"a-b-c-d\");\necho count($p), \" \", implode(\"+\", array_reverse($p));\n",
+      "lang": "php",
+      "options": [
+       "6 d+c+b+a",
+       "4 d+c+b+a",
+       "2 d+c+b+a",
+       "3 d+c+b+a",
+       "5 d+c+b+a"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 4 d+c+b+a"
+     },
+     {
+      "id": "php-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, &$y) {\n    $x += 10;\n    $y += 10;\n}\n$a = 1;\n$b = 7;\nf($a, $b);\necho $a, \" \", $b;\n",
+      "lang": "php",
+      "options": [
+       "11 17",
+       "11 7",
+       "1 17",
+       "1 7",
+       "2 17"
+      ],
+      "correctIndex": 2,
+      "explanation": "& ilə ötürülən parametr çağıranın dəyişəninə istinad edir. Düzgün cavab: 1 17"
+     },
+     {
+      "id": "php-i-q3-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(1);\n$d = $c;\n$c->add(8)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "options": [
+       "9 9",
+       "2 2",
+       "11 10",
+       "10 10",
+       "10 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 10 10"
+     },
+     {
+      "id": "php-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sessiya dəyişənlərindən istifadə etməzdən əvvəl hansı funksiya çağırılmalıdır?",
+      "options": [
+       "session_init()",
+       "session_start()",
+       "start_session()",
+       "session_open()",
+       "session_begin()"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: session_start()"
+     },
+     {
+      "id": "php-i-q3-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(4);\n$d = $c;\n$c->add(7)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "answer": "12 12",
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 12 12"
+     },
+     {
+      "id": "php-i-q3-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, &$y) {\n    $x += 10;\n    $y += 10;\n}\n$a = 3;\n$b = 2;\nf($a, $b);\necho $a, \" \", $b;\n",
+      "lang": "php",
+      "options": [
+       "13 12",
+       "13 2",
+       "3 2",
+       "4 12",
+       "3 12"
+      ],
+      "correctIndex": 4,
+      "explanation": "& ilə ötürülən parametr çağıranın dəyişəninə istinad edir. Düzgün cavab: 3 12"
+     },
+     {
+      "id": "php-i-q3-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$u = [\"ad\" => \"Ali\", \"yas\" => null];\necho $u[\"yas\"] ?? 3, \" \", $u[\"seher\"] ?? \"yox\", \" \", isset($u[\"yas\"]) ? 1 : 0;\n",
+      "lang": "php",
+      "options": [
+       "2 yox 0",
+       "3 yox 1",
+       "3 yox -1",
+       "4 yox 0",
+       "3 yox 0"
+      ],
+      "correctIndex": 4,
+      "explanation": "?? sol tərəf mövcud deyilsə və ya null-dırsa sağ tərəfi qaytarır; isset null üçün false verir. Düzgün cavab: 3 yox 0"
+     },
+     {
+      "id": "php-i-q3-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(6);\n$d = $c;\n$c->add(3)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "answer": "10 10",
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 10 10"
+     },
+     {
+      "id": "php-i-q3-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [5, 1, 3, 6];\n$s = 0;\nforeach ($a as $i => $v) {\n    $s += $i * $v;\n}\necho $s;\n",
+      "lang": "php",
+      "answer": "25",
+      "explanation": "Düzgün cavab: 25"
+     },
+     {
+      "id": "php-i-q3-11",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(7);\n$d = $c;\n$c->add(9)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "answer": "17 17",
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 17 17"
+     },
+     {
+      "id": "php-i-q3-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [9, 3, 4, 7, 12, 13];\n$r = array_map(fn($x) => $x * $x, array_filter($a, fn($x) => $x % 2 == 0));\necho implode(\",\", $r);\n",
+      "lang": "php",
+      "options": [
+       "17,144",
+       "16,145",
+       "15,144",
+       "16,144",
+       "16,143"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 16,144"
+     },
+     {
+      "id": "php-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «5» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = [7, 13, 4, 6, 14];\necho ___($a);\n",
+      "lang": "php",
+      "options": [
+       "count",
+       "min",
+       "array_sum",
+       "max",
+       "array_product"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: count"
+     },
+     {
+      "id": "php-i-q3-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 2, $z = 1) {\n    return $x * $y + $z;\n}\necho f(8), \" \", f(8, z: 2), \" \", f(8, 8);\n",
+      "lang": "php",
+      "options": [
+       "17 18 66",
+       "18 18 65",
+       "17 19 65",
+       "16 18 65",
+       "17 18 65"
+      ],
+      "correctIndex": 4,
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 17 18 65"
+     },
+     {
+      "id": "php-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "trait nə üçündür?",
+      "options": [
+       "sabit təyin etmək üçün",
+       "istisna yaratmaq üçün",
+       "fayl qoşmaq üçün",
+       "metodları bir neçə sinifdə təkrar istifadə etmək üçün",
+       "sinfi abstrakt etmək üçün"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: metodları bir neçə sinifdə təkrar istifadə etmək üçün"
+     },
+     {
+      "id": "php-i-q3-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 5, $z = 1) {\n    return $x * $y + $z;\n}\necho f(7), \" \", f(7, z: 5), \" \", f(7, 7);\n",
+      "lang": "php",
+      "answer": "36 40 50",
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 36 40 50"
+     },
+     {
+      "id": "php-i-q3-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 6, $z = 1) {\n    return $x * $y + $z;\n}\necho f(8), \" \", f(8, z: 6), \" \", f(8, 8);\n",
+      "lang": "php",
+      "options": [
+       "50 54 65",
+       "48 54 65",
+       "49 55 65",
+       "49 54 66",
+       "49 54 65"
+      ],
+      "correctIndex": 4,
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 49 54 65"
+     },
+     {
+      "id": "php-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [9, 7, 10, 5, 11, 2];\n$r = array_map(fn($x) => $x * $x, array_filter($a, fn($x) => $x % 2 == 0));\necho implode(\",\", $r);\n",
+      "lang": "php",
+      "options": [
+       "100,3",
+       "100,5",
+       "100,4",
+       "101,4",
+       "99,4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 100,4"
+     },
+     {
+      "id": "php-i-q3-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(7);\n$d = $c;\n$c->add(6)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "options": [
+       "13 13",
+       "15 14",
+       "14 14",
+       "14 7",
+       "8 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 14 14"
+     },
+     {
+      "id": "php-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$b = [\"Kamran\" => 71, \"Ali\" => 54, \"Leyla\" => 61];\n$b[\"Kamran\"] += 10;\nunset($b[\"Ali\"]);\necho count($b), \" \", implode(\",\", array_keys($b));\n",
+      "lang": "php",
+      "options": [
+       "2 Kamran,Leyla",
+       "4 Kamran,Leyla",
+       "1 Kamran,Leyla",
+       "0 Kamran,Leyla",
+       "3 Kamran,Leyla"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 2 Kamran,Leyla"
+     }
+    ],
+    [
+     {
+      "id": "php-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$p = explode(\"::\", \"x::y::z\");\necho count($p), \" \", implode(\"+\", array_reverse($p));\n",
+      "lang": "php",
+      "options": [
+       "4 z+y+x",
+       "5 z+y+x",
+       "3 z+y+x",
+       "1 z+y+x",
+       "2 z+y+x"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3 z+y+x"
+     },
+     {
+      "id": "php-i-q4-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$b = [\"Ali\" => 87, \"Aysel\" => 53, \"Leyla\" => 66];\n$b[\"Ali\"] += 10;\nunset($b[\"Aysel\"]);\necho count($b), \" \", implode(\",\", array_keys($b));\n",
+      "lang": "php",
+      "options": [
+       "1 Ali,Leyla",
+       "4 Ali,Leyla",
+       "3 Ali,Leyla",
+       "0 Ali,Leyla",
+       "2 Ali,Leyla"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 2 Ali,Leyla"
+     },
+     {
+      "id": "php-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$u = [\"ad\" => \"Ali\", \"yas\" => null];\necho $u[\"yas\"] ?? 1, \" \", $u[\"seher\"] ?? \"yox\", \" \", isset($u[\"yas\"]) ? 1 : 0;\n",
+      "lang": "php",
+      "options": [
+       "2 yox 0",
+       "1 yox -1",
+       "1 yox 1",
+       "0 yox 0",
+       "1 yox 0"
+      ],
+      "correctIndex": 4,
+      "explanation": "?? sol tərəf mövcud deyilsə və ya null-dırsa sağ tərəfi qaytarır; isset null üçün false verir. Düzgün cavab: 1 yox 0"
+     },
+     {
+      "id": "php-i-q4-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$u = [\"ad\" => \"Ali\", \"yas\" => null];\necho $u[\"yas\"] ?? 9, \" \", $u[\"seher\"] ?? \"yox\", \" \", isset($u[\"yas\"]) ? 1 : 0;\n",
+      "lang": "php",
+      "options": [
+       "9 yox 0",
+       "8 yox 0",
+       "9 yox 1",
+       "9 yox -1",
+       "10 yox 0"
+      ],
+      "correctIndex": 0,
+      "explanation": "?? sol tərəf mövcud deyilsə və ya null-dırsa sağ tərəfi qaytarır; isset null üçün false verir. Düzgün cavab: 9 yox 0"
+     },
+     {
+      "id": "php-i-q4-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 3, $z = 1) {\n    return $x * $y + $z;\n}\necho f(2), \" \", f(2, z: 3), \" \", f(2, 2);\n",
+      "lang": "php",
+      "answer": "7 9 5",
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 7 9 5"
+     },
+     {
+      "id": "php-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [14, 12, 7, 9, 5, 4];\n$r = array_map(fn($x) => $x * $x, array_filter($a, fn($x) => $x % 2 == 0));\necho implode(\",\", $r);\n",
+      "lang": "php",
+      "options": [
+       "196,144,17",
+       "197,144,16",
+       "196,145,16",
+       "195,144,16",
+       "196,144,16"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 196,144,16"
+     },
+     {
+      "id": "php-i-q4-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$b = [\"Ali\" => 65, \"Aysel\" => 66, \"Leyla\" => 52];\narsort($b);\necho array_key_first($b), \" \", array_sum($b);\n",
+      "lang": "php",
+      "answer": "Aysel 183",
+      "explanation": "Düzgün cavab: Aysel 183"
+     },
+     {
+      "id": "php-i-q4-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Massivin sonuna element əlavə edən funksiya hansıdır?",
+      "options": [
+       "array_insert()",
+       "array_push()",
+       "array_append()",
+       "array_add()",
+       "push()"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: array_push()"
+     },
+     {
+      "id": "php-i-q4-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 3, $z = 1) {\n    return $x * $y + $z;\n}\necho f(9), \" \", f(9, z: 3), \" \", f(9, 9);\n",
+      "lang": "php",
+      "options": [
+       "28 30 83",
+       "28 31 82",
+       "27 30 82",
+       "29 30 82",
+       "28 30 82"
+      ],
+      "correctIndex": 4,
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 28 30 82"
+     },
+     {
+      "id": "php-i-q4-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «52» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = [7, 18, 17, 4, 6];\necho ___($a);\n",
+      "lang": "php",
+      "options": [
+       "max",
+       "min",
+       "count",
+       "array_sum",
+       "array_product"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: array_sum"
+     },
+     {
+      "id": "php-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, &$y) {\n    $x += 10;\n    $y += 10;\n}\n$a = 9;\n$b = 6;\nf($a, $b);\necho $a, \" \", $b;\n",
+      "lang": "php",
+      "options": [
+       "9 16",
+       "19 16",
+       "9 6",
+       "10 16",
+       "19 6"
+      ],
+      "correctIndex": 0,
+      "explanation": "& ilə ötürülən parametr çağıranın dəyişəninə istinad edir. Düzgün cavab: 9 16"
+     },
+     {
+      "id": "php-i-q4-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [2, 6, 8, 4];\n$s = 0;\nforeach ($a as $i => $v) {\n    $s += $i * $v;\n}\necho $s;\n",
+      "lang": "php",
+      "answer": "34",
+      "explanation": "Düzgün cavab: 34"
+     },
+     {
+      "id": "php-i-q4-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$b = [\"Ali\" => 87, \"Kamran\" => 78, \"Aysel\" => 95];\n$b[\"Ali\"] += 10;\nunset($b[\"Kamran\"]);\necho count($b), \" \", implode(\",\", array_keys($b));\n",
+      "lang": "php",
+      "options": [
+       "3 Ali,Aysel",
+       "2 Ali,Aysel",
+       "0 Ali,Aysel",
+       "4 Ali,Aysel",
+       "1 Ali,Aysel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2 Ali,Aysel"
+     },
+     {
+      "id": "php-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [10, 3, 2, 7, 9, 8];\n$r = array_map(fn($x) => $x * $x, array_filter($a, fn($x) => $x % 3 == 0));\necho implode(\",\", $r);\n",
+      "lang": "php",
+      "options": [
+       "8,81",
+       "10,81",
+       "9,81",
+       "9,80",
+       "9,82"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 9,81"
+     },
+     {
+      "id": "php-i-q4-15",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [5, 3, 4, 2];\n$s = 0;\nforeach ($a as $i => $v) {\n    $s += $i * $v;\n}\necho $s;\n",
+      "lang": "php",
+      "answer": "17",
+      "explanation": "Düzgün cavab: 17"
+     },
+     {
+      "id": "php-i-q4-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «1» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = [15, 1, 12, 16, 18];\necho ___($a);\n",
+      "lang": "php",
+      "options": [
+       "array_sum",
+       "count",
+       "min",
+       "array_product",
+       "max"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: min"
+     },
+     {
+      "id": "php-i-q4-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(2);\n$d = $c;\n$c->add(1)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "options": [
+       "5 4",
+       "4 4",
+       "4 5",
+       "3 3",
+       "4 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 4 4"
+     },
+     {
+      "id": "php-i-q4-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [1, 6, 7, 5];\n$s = 0;\nforeach ($a as $i => $v) {\n    $s += $i * $v;\n}\necho $s;\n",
+      "lang": "php",
+      "answer": "35",
+      "explanation": "Düzgün cavab: 35"
+     },
+     {
+      "id": "php-i-q4-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, &$y) {\n    $x += 10;\n    $y += 10;\n}\n$a = 4;\n$b = 8;\nf($a, $b);\necho $a, \" \", $b;\n",
+      "lang": "php",
+      "options": [
+       "14 8",
+       "14 18",
+       "4 18",
+       "5 18",
+       "4 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "& ilə ötürülən parametr çağıranın dəyişəninə istinad edir. Düzgün cavab: 4 18"
+     },
+     {
+      "id": "php-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 2, $z = 1) {\n    return $x * $y + $z;\n}\necho f(9), \" \", f(9, z: 2), \" \", f(9, 9);\n",
+      "lang": "php",
+      "options": [
+       "19 21 82",
+       "18 20 82",
+       "19 20 83",
+       "19 20 82",
+       "20 20 82"
+      ],
+      "correctIndex": 3,
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 19 20 82"
+     }
+    ],
+    [
+     {
+      "id": "php-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqramın çıxışı «18» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "<?php\n$a = [5, 18, 1, 11, 12];\necho ___($a);\n",
+      "lang": "php",
+      "options": [
+       "min",
+       "count",
+       "max",
+       "array_sum",
+       "array_product"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: max"
+     },
+     {
+      "id": "php-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Interfeysi reallaşdırmaq üçün hansı açar söz istifadə olunur?",
+      "options": [
+       "extends",
+       "uses",
+       "interface",
+       "implements",
+       "inherits"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: implements"
+     },
+     {
+      "id": "php-i-q5-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 5, $z = 1) {\n    return $x * $y + $z;\n}\necho f(6), \" \", f(6, z: 5), \" \", f(6, 6);\n",
+      "lang": "php",
+      "options": [
+       "32 35 37",
+       "31 36 37",
+       "30 35 37",
+       "31 35 37",
+       "31 35 38"
+      ],
+      "correctIndex": 3,
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 31 35 37"
+     },
+     {
+      "id": "php-i-q5-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(7);\n$d = $c;\n$c->add(8)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "answer": "16 16",
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 16 16"
+     },
+     {
+      "id": "php-i-q5-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$b = [\"Leyla\" => 81, \"Kamran\" => 59, \"Murad\" => 60];\n$b[\"Leyla\"] += 10;\nunset($b[\"Kamran\"]);\necho count($b), \" \", implode(\",\", array_keys($b));\n",
+      "lang": "php",
+      "options": [
+       "1 Leyla,Murad",
+       "3 Leyla,Murad",
+       "4 Leyla,Murad",
+       "0 Leyla,Murad",
+       "2 Leyla,Murad"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 2 Leyla,Murad"
+     },
+     {
+      "id": "php-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, &$y) {\n    $x += 10;\n    $y += 10;\n}\n$a = 9;\n$b = 5;\nf($a, $b);\necho $a, \" \", $b;\n",
+      "lang": "php",
+      "options": [
+       "19 15",
+       "9 15",
+       "19 5",
+       "9 5",
+       "10 15"
+      ],
+      "correctIndex": 1,
+      "explanation": "& ilə ötürülən parametr çağıranın dəyişəninə istinad edir. Düzgün cavab: 9 15"
+     },
+     {
+      "id": "php-i-q5-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [7, 12, 14, 2, 5, 11];\n$r = array_map(fn($x) => $x * $x, array_filter($a, fn($x) => $x % 3 == 0));\necho implode(\",\", $r);\n",
+      "lang": "php",
+      "options": [
+       "145",
+       "144",
+       "142",
+       "146",
+       "143"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 144"
+     },
+     {
+      "id": "php-i-q5-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 5, $z = 1) {\n    return $x * $y + $z;\n}\necho f(9), \" \", f(9, z: 5), \" \", f(9, 9);\n",
+      "lang": "php",
+      "options": [
+       "46 50 82",
+       "46 51 82",
+       "47 50 82",
+       "46 50 83",
+       "45 50 82"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 46 50 82"
+     },
+     {
+      "id": "php-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, &$y) {\n    $x += 10;\n    $y += 10;\n}\n$a = 2;\n$b = 8;\nf($a, $b);\necho $a, \" \", $b;\n",
+      "lang": "php",
+      "options": [
+       "2 8",
+       "12 8",
+       "2 18",
+       "3 18",
+       "12 18"
+      ],
+      "correctIndex": 2,
+      "explanation": "& ilə ötürülən parametr çağıranın dəyişəninə istinad edir. Düzgün cavab: 2 18"
+     },
+     {
+      "id": "php-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(5);\n$d = $c;\n$c->add(7)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "options": [
+       "12 12",
+       "6 6",
+       "14 13",
+       "13 5",
+       "13 13"
+      ],
+      "correctIndex": 4,
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 13 13"
+     },
+     {
+      "id": "php-i-q5-11",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$b = [\"Leyla\" => 76, \"Ali\" => 56, \"Aysel\" => 81];\narsort($b);\necho array_key_first($b), \" \", array_sum($b);\n",
+      "lang": "php",
+      "answer": "Aysel 213",
+      "explanation": "Düzgün cavab: Aysel 213"
+     },
+     {
+      "id": "php-i-q5-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [14, 10, 7, 9, 11, 3];\n$r = array_map(fn($x) => $x * $x, array_filter($a, fn($x) => $x % 3 == 0));\necho implode(\",\", $r);\n",
+      "lang": "php",
+      "options": [
+       "81,10",
+       "81,8",
+       "81,9",
+       "80,9",
+       "82,9"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 81,9"
+     },
+     {
+      "id": "php-i-q5-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(2);\n$d = $c;\n$c->add(6)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "options": [
+       "3 3",
+       "8 8",
+       "9 9",
+       "10 9",
+       "9 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 9 9"
+     },
+     {
+      "id": "php-i-q5-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 4, $z = 1) {\n    return $x * $y + $z;\n}\necho f(7), \" \", f(7, z: 4), \" \", f(7, 7);\n",
+      "lang": "php",
+      "answer": "29 32 50",
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 29 32 50"
+     },
+     {
+      "id": "php-i-q5-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "include ilə require arasındakı fərq nədir?",
+      "options": [
+       "require yalnız sinifləri qoşur",
+       "include faylı iki dəfə qoşur",
+       "fayl tapılmadıqda include xəbərdarlıq verib davam edir, require isə dayanır",
+       "require xəbərdarlıq verir",
+       "fərq yoxdur"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: fayl tapılmadıqda include xəbərdarlıq verib davam edir, require isə dayanır"
+     },
+     {
+      "id": "php-i-q5-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$b = [\"Murad\" => 79, \"Ali\" => 96, \"Kamran\" => 93];\n$b[\"Murad\"] += 10;\nunset($b[\"Ali\"]);\necho count($b), \" \", implode(\",\", array_keys($b));\n",
+      "lang": "php",
+      "options": [
+       "3 Murad,Kamran",
+       "0 Murad,Kamran",
+       "1 Murad,Kamran",
+       "2 Murad,Kamran",
+       "4 Murad,Kamran"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 2 Murad,Kamran"
+     },
+     {
+      "id": "php-i-q5-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x, $y = 3, $z = 1) {\n    return $x * $y + $z;\n}\necho f(6), \" \", f(6, z: 3), \" \", f(6, 6);\n",
+      "lang": "php",
+      "answer": "19 21 37",
+      "explanation": "Adlı arqumentlər (z: ...) PHP 8-dən dəstəklənir. Düzgün cavab: 19 21 37"
+     },
+     {
+      "id": "php-i-q5-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$u = [\"ad\" => \"Ali\", \"yas\" => null];\necho $u[\"yas\"] ?? 2, \" \", $u[\"seher\"] ?? \"yox\", \" \", isset($u[\"yas\"]) ? 1 : 0;\n",
+      "lang": "php",
+      "options": [
+       "1 yox 0",
+       "2 yox 0",
+       "3 yox 0",
+       "2 yox -1",
+       "2 yox 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "?? sol tərəf mövcud deyilsə və ya null-dırsa sağ tərəfi qaytarır; isset null üçün false verir. Düzgün cavab: 2 yox 0"
+     },
+     {
+      "id": "php-i-q5-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass Counter {\n    private int $n;\n    public function __construct(int $s) { $this->n = $s; }\n    public function add(int $k): static { $this->n += $k; return $this; }\n    public function get(): int { return $this->n; }\n}\n$c = new Counter(3);\n$d = $c;\n$c->add(4)->add(1);\necho $c->get(), \" \", $d->get();\n",
+      "lang": "php",
+      "answer": "8 8",
+      "explanation": "Obyektlər istinadla mənimsədilir: $d və $c eyni obyektdir. Düzgün cavab: 8 8"
+     },
+     {
+      "id": "php-i-q5-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$a = [9, 13, 3, 14, 1, 8];\n$r = array_map(fn($x) => $x * $x, array_filter($a, fn($x) => $x % 3 == 0));\necho implode(\",\", $r);\n",
+      "lang": "php",
+      "options": [
+       "81,10",
+       "81,8",
+       "80,9",
+       "81,9",
+       "82,9"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 81,9"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "php-a-q1-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 4;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 11;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "options": [
+       "23 B",
+       "22 B",
+       "20 B",
+       "24 B",
+       "21 B"
+      ],
+      "correctIndex": 1,
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 22 B"
+     },
+     {
+      "id": "php-a-q1-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "enum (PHP 8.1) haqqında hansı doğrudur?",
+      "options": [
+       "yalnız ədədləri saxlayır",
+       "massivin növüdür",
+       "sinifdən miras alır",
+       "sabit hallar dəstini təyin edir və backed enum dəyərə malik ola bilər",
+       "interfeysi əvəz edir"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: sabit hallar dəstini təyin edir və backed enum dəyərə malik ola bilər"
+     },
+     {
+      "id": "php-a-q1-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction counter($c) {\n    return function () use (&$c) {\n        $c += 4;\n        return $c;\n    };\n}\n$f = counter(3);\n$g = counter(3);\n$f();\n$f();\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "answer": "15 7",
+      "explanation": "use (&$c) dəyişəni istinadla tutur. Düzgün cavab: 15 7"
+     },
+     {
+      "id": "php-a-q1-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(26972);\n",
+      "lang": "php",
+      "answer": "26",
+      "explanation": "Düzgün cavab: 26"
+     },
+     {
+      "id": "php-a-q1-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "SQL injection-dan qorunmaq üçün PDO-da nə istifadə olunmalıdır?",
+      "options": [
+       "hazır (prepared) sorğular və parametr bağlama",
+       "mysql_query()",
+       "addslashes() həmişə kifayətdir",
+       "sorğunu böyük hərflə yazmaq",
+       "eval()"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: hazır (prepared) sorğular və parametr bağlama"
+     },
+     {
+      "id": "php-a-q1-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 8;\n$f = function () use ($x) { return $x * 2; };\n$g = fn() => $x * 3;\n$x = 100;\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "options": [
+       "16 24",
+       "16 300",
+       "200 300",
+       "17 24",
+       "200 24"
+      ],
+      "correctIndex": 0,
+      "explanation": "use ($x) və ox funksiyası dəyəri yaradılma anında surətləyir. Düzgün cavab: 16 24"
+     },
+     {
+      "id": "php-a-q1-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 2;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 7;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "14 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 14 B"
+     },
+     {
+      "id": "php-a-q1-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(70156);\n",
+      "lang": "php",
+      "answer": "19",
+      "explanation": "Düzgün cavab: 19"
+     },
+     {
+      "id": "php-a-q1-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction counter($c) {\n    return function () use (&$c) {\n        $c += 2;\n        return $c;\n    };\n}\n$f = counter(4);\n$g = counter(4);\n$f();\n$f();\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "options": [
+       "9 6",
+       "10 6",
+       "10 7",
+       "11 6",
+       "10 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "use (&$c) dəyişəni istinadla tutur. Düzgün cavab: 10 6"
+     },
+     {
+      "id": "php-a-q1-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 8;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 11;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "options": [
+       "22 B",
+       "21 B",
+       "23 B",
+       "20 B",
+       "24 B"
+      ],
+      "correctIndex": 0,
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 22 B"
+     },
+     {
+      "id": "php-a-q1-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction counter($c) {\n    return function () use (&$c) {\n        $c += 2;\n        return $c;\n    };\n}\n$f = counter(5);\n$g = counter(5);\n$f();\n$f();\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "answer": "11 7",
+      "explanation": "use (&$c) dəyişəni istinadla tutur. Düzgün cavab: 11 7"
+     },
+     {
+      "id": "php-a-q1-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction counter($c) {\n    return function () use (&$c) {\n        $c += 2;\n        return $c;\n    };\n}\n$f = counter(1);\n$g = counter(1);\n$f();\n$f();\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "options": [
+       "8 3",
+       "7 2",
+       "7 3",
+       "7 4",
+       "6 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "use (&$c) dəyişəni istinadla tutur. Düzgün cavab: 7 3"
+     },
+     {
+      "id": "php-a-q1-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [5, 7, 8];\necho s(...$a, ...[5, 3]);\n",
+      "lang": "php",
+      "answer": "140",
+      "explanation": "Düzgün cavab: 140"
+     },
+     {
+      "id": "php-a-q1-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(52105);\n",
+      "lang": "php",
+      "answer": "13",
+      "explanation": "Düzgün cavab: 13"
+     },
+     {
+      "id": "php-a-q1-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction counter($c) {\n    return function () use (&$c) {\n        $c += 3;\n        return $c;\n    };\n}\n$f = counter(1);\n$g = counter(1);\n$f();\n$f();\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "options": [
+       "10 5",
+       "9 4",
+       "11 4",
+       "10 3",
+       "10 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "use (&$c) dəyişəni istinadla tutur. Düzgün cavab: 10 4"
+     },
+     {
+      "id": "php-a-q1-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 8;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 9;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "18 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 18 B"
+     },
+     {
+      "id": "php-a-q1-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [4, 2, 5];\necho s(...$a, ...[3, 6]);\n",
+      "lang": "php",
+      "options": [
+       "98",
+       "100",
+       "101",
+       "102",
+       "99"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 100"
+     },
+     {
+      "id": "php-a-q1-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 1;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 9;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "18 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 18 B"
+     },
+     {
+      "id": "php-a-q1-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [7, 8, 2];\necho s(...$a, ...[2, 3]);\n",
+      "lang": "php",
+      "answer": "110",
+      "explanation": "Düzgün cavab: 110"
+     },
+     {
+      "id": "php-a-q1-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 3;\n$f = function () use ($x) { return $x * 2; };\n$g = fn() => $x * 3;\n$x = 100;\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "options": [
+       "200 300",
+       "6 300",
+       "200 9",
+       "6 9",
+       "7 9"
+      ],
+      "correctIndex": 3,
+      "explanation": "use ($x) və ox funksiyası dəyəri yaradılma anında surətləyir. Düzgün cavab: 6 9"
+     }
+    ],
+    [
+     {
+      "id": "php-a-q2-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [1, 8, 5];\necho s(...$a, ...[3, 8]);\n",
+      "lang": "php",
+      "answer": "125",
+      "explanation": "Düzgün cavab: 125"
+     },
+     {
+      "id": "php-a-q2-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 5;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 7;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "options": [
+       "13 B",
+       "16 B",
+       "12 B",
+       "15 B",
+       "14 B"
+      ],
+      "correctIndex": 4,
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 14 B"
+     },
+     {
+      "id": "php-a-q2-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$p = [[\"n\" => \"Murad\", \"a\" => 27], [\"n\" => \"Aysel\", \"a\" => 23], [\"n\" => \"Ali\", \"a\" => 25], [\"n\" => \"Nigar\", \"a\" => 23]];\nusort($p, fn($x, $y) => $y[\"a\"] <=> $x[\"a\"] ?: strcmp($x[\"n\"], $y[\"n\"]));\necho $p[0][\"n\"], \" \", $p[3][\"a\"];\n",
+      "lang": "php",
+      "options": [
+       "Murad 22",
+       "Murad 25",
+       "Murad 24",
+       "Murad 21",
+       "Murad 23"
+      ],
+      "correctIndex": 4,
+      "explanation": "<=> (spaceship) operatoru -1, 0 və ya 1 qaytarır. Düzgün cavab: Murad 23"
+     },
+     {
+      "id": "php-a-q2-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction counter($c) {\n    return function () use (&$c) {\n        $c += 2;\n        return $c;\n    };\n}\n$f = counter(2);\n$g = counter(2);\n$f();\n$f();\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "answer": "8 4",
+      "explanation": "use (&$c) dəyişəni istinadla tutur. Düzgün cavab: 8 4"
+     },
+     {
+      "id": "php-a-q2-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "PSR-4 standartı nəyi müəyyən edir?",
+      "options": [
+       "keş interfeysini",
+       "ad fəzaları ilə fayl yollarının avtomatik yüklənmə (autoload) qaydasını",
+       "loqlama interfeysini",
+       "kod üslubunu",
+       "HTTP mesajlarını"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: ad fəzaları ilə fayl yollarının avtomatik yüklənmə (autoload) qaydasını"
+     },
+     {
+      "id": "php-a-q2-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass C {\n    public static int $count = 0;\n    public int $id;\n    public function __construct() {\n        self::$count++;\n        $this->id = self::$count * 5;\n    }\n}\n$x = new C();\n$y = new C();\necho $x->id, \" \", $y->id, \" \", C::$count;\n",
+      "lang": "php",
+      "options": [
+       "5 10 2",
+       "5 11 2",
+       "5 10 3",
+       "6 10 2",
+       "4 10 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5 10 2"
+     },
+     {
+      "id": "php-a-q2-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "htmlspecialchars() funksiyasının əsas məqsədi nədir?",
+      "options": [
+       "sətri şifrələmək",
+       "çıxışda XSS-in qarşısını almaq üçün xüsusi HTML simvollarını entity-lərə çevirmək",
+       "SQL injection-u dayandırmaq",
+       "HTML-i silmək",
+       "faylı yükləmək"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: çıxışda XSS-in qarşısını almaq üçün xüsusi HTML simvollarını entity-lərə çevirmək"
+     },
+     {
+      "id": "php-a-q2-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(37872);\n",
+      "lang": "php",
+      "answer": "27",
+      "explanation": "Düzgün cavab: 27"
+     },
+     {
+      "id": "php-a-q2-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(99739);\n",
+      "lang": "php",
+      "answer": "37",
+      "explanation": "Düzgün cavab: 37"
+     },
+     {
+      "id": "php-a-q2-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$p = [[\"n\" => \"Ali\", \"a\" => 24], [\"n\" => \"Aysel\", \"a\" => 25], [\"n\" => \"Nigar\", \"a\" => 18], [\"n\" => \"Leyla\", \"a\" => 28]];\nusort($p, fn($x, $y) => $y[\"a\"] <=> $x[\"a\"] ?: strcmp($x[\"n\"], $y[\"n\"]));\necho $p[0][\"n\"], \" \", $p[3][\"a\"];\n",
+      "lang": "php",
+      "options": [
+       "Leyla 18",
+       "Leyla 20",
+       "Leyla 19",
+       "Leyla 17",
+       "Leyla 16"
+      ],
+      "correctIndex": 0,
+      "explanation": "<=> (spaceship) operatoru -1, 0 və ya 1 qaytarır. Düzgün cavab: Leyla 18"
+     },
+     {
+      "id": "php-a-q2-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction gen($n) {\n    for ($i = 0; $i < $n; $i++) {\n        if ($i % 2) yield $i => $i * $i;\n    }\n}\n$s = 0;\nforeach (gen(7) as $k => $v) {\n    $s += $k + $v;\n}\necho $s;\n",
+      "lang": "php",
+      "options": [
+       "45",
+       "43",
+       "42",
+       "46",
+       "44"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 44"
+     },
+     {
+      "id": "php-a-q2-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [7, 6, 8];\necho s(...$a, ...[8, 5]);\n",
+      "lang": "php",
+      "answer": "170",
+      "explanation": "Düzgün cavab: 170"
+     },
+     {
+      "id": "php-a-q2-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(72308);\n",
+      "lang": "php",
+      "answer": "20",
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "php-a-q2-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 3;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 10;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "20 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 20 B"
+     },
+     {
+      "id": "php-a-q2-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 7;\n$f = function () use ($x) { return $x * 2; };\n$g = fn() => $x * 3;\n$x = 100;\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "options": [
+       "200 21",
+       "14 300",
+       "15 21",
+       "200 300",
+       "14 21"
+      ],
+      "correctIndex": 4,
+      "explanation": "use ($x) və ox funksiyası dəyəri yaradılma anında surətləyir. Düzgün cavab: 14 21"
+     },
+     {
+      "id": "php-a-q2-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 3;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 4;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "8 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 8 B"
+     },
+     {
+      "id": "php-a-q2-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 8;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 13;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "26 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 26 B"
+     },
+     {
+      "id": "php-a-q2-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [2, 6, 7];\necho s(...$a, ...[4, 1]);\n",
+      "lang": "php",
+      "answer": "100",
+      "explanation": "Düzgün cavab: 100"
+     },
+     {
+      "id": "php-a-q2-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 1;\n$f = function () use ($x) { return $x * 2; };\n$g = fn() => $x * 3;\n$x = 100;\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "options": [
+       "200 300",
+       "200 3",
+       "3 3",
+       "2 300",
+       "2 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "use ($x) və ox funksiyası dəyəri yaradılma anında surətləyir. Düzgün cavab: 2 3"
+     },
+     {
+      "id": "php-a-q2-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 4;\n$f = function () use ($x) { return $x * 2; };\n$g = fn() => $x * 3;\n$x = 100;\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "options": [
+       "9 12",
+       "8 12",
+       "200 12",
+       "200 300",
+       "8 300"
+      ],
+      "correctIndex": 1,
+      "explanation": "use ($x) və ox funksiyası dəyəri yaradılma anında surətləyir. Düzgün cavab: 8 12"
+     }
+    ],
+    [
+     {
+      "id": "php-a-q3-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$p = [[\"n\" => \"Aysel\", \"a\" => 21], [\"n\" => \"Kamran\", \"a\" => 25], [\"n\" => \"Leyla\", \"a\" => 22], [\"n\" => \"Murad\", \"a\" => 22]];\nusort($p, fn($x, $y) => $y[\"a\"] <=> $x[\"a\"] ?: strcmp($x[\"n\"], $y[\"n\"]));\necho $p[0][\"n\"], \" \", $p[3][\"a\"];\n",
+      "lang": "php",
+      "options": [
+       "Kamran 22",
+       "Kamran 20",
+       "Kamran 23",
+       "Kamran 19",
+       "Kamran 21"
+      ],
+      "correctIndex": 4,
+      "explanation": "<=> (spaceship) operatoru -1, 0 və ya 1 qaytarır. Düzgün cavab: Kamran 21"
+     },
+     {
+      "id": "php-a-q3-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [3, 4, 8];\necho s(...$a, ...[4, 8]);\n",
+      "lang": "php",
+      "options": [
+       "137",
+       "134",
+       "135",
+       "136",
+       "133"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 135"
+     },
+     {
+      "id": "php-a-q3-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 9;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 10;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "20 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 20 B"
+     },
+     {
+      "id": "php-a-q3-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 6;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 14;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "options": [
+       "30 B",
+       "26 B",
+       "28 B",
+       "29 B",
+       "27 B"
+      ],
+      "correctIndex": 2,
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 28 B"
+     },
+     {
+      "id": "php-a-q3-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction counter($c) {\n    return function () use (&$c) {\n        $c += 4;\n        return $c;\n    };\n}\n$f = counter(5);\n$g = counter(5);\n$f();\n$f();\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "options": [
+       "17 9",
+       "17 8",
+       "16 9",
+       "18 9",
+       "17 10"
+      ],
+      "correctIndex": 0,
+      "explanation": "use (&$c) dəyişəni istinadla tutur. Düzgün cavab: 17 9"
+     },
+     {
+      "id": "php-a-q3-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «3» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "<?php\nfunction f($n) {\n    return $n <= 1 ? 1 : $n * f($n - 1);\n}\necho f(___) % 7;\n",
+      "lang": "php",
+      "options": [
+       "1",
+       "0",
+       "4",
+       "3",
+       "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "php-a-q3-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(24620);\n",
+      "lang": "php",
+      "answer": "14",
+      "explanation": "Düzgün cavab: 14"
+     },
+     {
+      "id": "php-a-q3-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [3, 5, 2];\necho s(...$a, ...[6, 2]);\n",
+      "lang": "php",
+      "answer": "90",
+      "explanation": "Düzgün cavab: 90"
+     },
+     {
+      "id": "php-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(43170);\n",
+      "lang": "php",
+      "answer": "15",
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "php-a-q3-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [6, 8, 2];\necho s(...$a, ...[4, 7]);\n",
+      "lang": "php",
+      "answer": "135",
+      "explanation": "Düzgün cavab: 135"
+     },
+     {
+      "id": "php-a-q3-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(14660);\n",
+      "lang": "php",
+      "answer": "17",
+      "explanation": "Düzgün cavab: 17"
+     },
+     {
+      "id": "php-a-q3-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$p = [[\"n\" => \"Nigar\", \"a\" => 23], [\"n\" => \"Murad\", \"a\" => 30], [\"n\" => \"Aysel\", \"a\" => 21], [\"n\" => \"Leyla\", \"a\" => 24]];\nusort($p, fn($x, $y) => $y[\"a\"] <=> $x[\"a\"] ?: strcmp($x[\"n\"], $y[\"n\"]));\necho $p[0][\"n\"], \" \", $p[3][\"a\"];\n",
+      "lang": "php",
+      "options": [
+       "Murad 20",
+       "Murad 23",
+       "Murad 21",
+       "Murad 22",
+       "Murad 19"
+      ],
+      "correctIndex": 2,
+      "explanation": "<=> (spaceship) operatoru -1, 0 və ya 1 qaytarır. Düzgün cavab: Murad 21"
+     },
+     {
+      "id": "php-a-q3-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 7;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 15;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "30 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 30 B"
+     },
+     {
+      "id": "php-a-q3-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 9;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 11;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "22 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 22 B"
+     },
+     {
+      "id": "php-a-q3-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Composer nədir?",
+      "options": [
+       "PHP üçün asılılıq meneceri",
+       "kod redaktoru",
+       "keş sistemi",
+       "veb server",
+       "verilənlər bazası"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: PHP üçün asılılıq meneceri"
+     },
+     {
+      "id": "php-a-q3-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x) {\n    try {\n        return intdiv(10, $x);\n    } catch (DivisionByZeroError $e) {\n        return -1;\n    } finally {\n        echo \"F \";\n    }\n}\necho f(2) + f(5);\n",
+      "lang": "php",
+      "options": [
+       "F F 9",
+       "F F 5",
+       "F F 7",
+       "F F 8",
+       "F F 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "finally bloku return-dən əvvəl icra olunur. Düzgün cavab: F F 7"
+     },
+     {
+      "id": "php-a-q3-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [2, 6, 5];\necho s(...$a, ...[5, 7]);\n",
+      "lang": "php",
+      "options": [
+       "125",
+       "124",
+       "126",
+       "123",
+       "127"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 125"
+     },
+     {
+      "id": "php-a-q3-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [4, 7, 2];\necho s(...$a, ...[3, 7]);\n",
+      "lang": "php",
+      "answer": "115",
+      "explanation": "Düzgün cavab: 115"
+     },
+     {
+      "id": "php-a-q3-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($x) {\n    try {\n        return intdiv(10, $x);\n    } catch (DivisionByZeroError $e) {\n        return -1;\n    } finally {\n        echo \"F \";\n    }\n}\necho f(0) + f(5);\n",
+      "lang": "php",
+      "options": [
+       "F F 0",
+       "F F 3",
+       "F F 2",
+       "F F 1",
+       "F F -1"
+      ],
+      "correctIndex": 3,
+      "explanation": "finally bloku return-dən əvvəl icra olunur. Düzgün cavab: F F 1"
+     },
+     {
+      "id": "php-a-q3-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction counter($c) {\n    return function () use (&$c) {\n        $c += 3;\n        return $c;\n    };\n}\n$f = counter(0);\n$g = counter(0);\n$f();\n$f();\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "answer": "9 3",
+      "explanation": "use (&$c) dəyişəni istinadla tutur. Düzgün cavab: 9 3"
+     }
+    ],
+    [
+     {
+      "id": "php-a-q4-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass C {\n    public static int $count = 0;\n    public int $id;\n    public function __construct() {\n        self::$count++;\n        $this->id = self::$count * 4;\n    }\n}\n$x = new C();\n$y = new C();\necho $x->id, \" \", $y->id, \" \", C::$count;\n",
+      "lang": "php",
+      "options": [
+       "4 9 2",
+       "4 8 3",
+       "3 8 2",
+       "4 8 2",
+       "5 8 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 4 8 2"
+     },
+     {
+      "id": "php-a-q4-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [1, 6, 8];\necho s(...$a, ...[7, 1]);\n",
+      "lang": "php",
+      "answer": "115",
+      "explanation": "Düzgün cavab: 115"
+     },
+     {
+      "id": "php-a-q4-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [4, 5, 7];\necho s(...$a, ...[7, 4]);\n",
+      "lang": "php",
+      "options": [
+       "134",
+       "135",
+       "136",
+       "133",
+       "137"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 135"
+     },
+     {
+      "id": "php-a-q4-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(3173);\n",
+      "lang": "php",
+      "answer": "14",
+      "explanation": "Düzgün cavab: 14"
+     },
+     {
+      "id": "php-a-q4-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(5432);\n",
+      "lang": "php",
+      "answer": "14",
+      "explanation": "Düzgün cavab: 14"
+     },
+     {
+      "id": "php-a-q4-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [3, 5, 8];\necho s(...$a, ...[6, 1]);\n",
+      "lang": "php",
+      "answer": "115",
+      "explanation": "Düzgün cavab: 115"
+     },
+     {
+      "id": "php-a-q4-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 9;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 15;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "30 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 30 B"
+     },
+     {
+      "id": "php-a-q4-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction counter($c) {\n    return function () use (&$c) {\n        $c += 4;\n        return $c;\n    };\n}\n$f = counter(1);\n$g = counter(1);\n$f();\n$f();\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "answer": "13 5",
+      "explanation": "use (&$c) dəyişəni istinadla tutur. Düzgün cavab: 13 5"
+     },
+     {
+      "id": "php-a-q4-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$x = 5;\n$f = function () use ($x) { return $x * 2; };\n$g = fn() => $x * 3;\n$x = 100;\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "options": [
+       "11 15",
+       "200 15",
+       "10 15",
+       "10 300",
+       "200 300"
+      ],
+      "correctIndex": 2,
+      "explanation": "use ($x) və ox funksiyası dəyəri yaradılma anında surətləyir. Düzgün cavab: 10 15"
+     },
+     {
+      "id": "php-a-q4-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 3;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 12;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "24 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 24 B"
+     },
+     {
+      "id": "php-a-q4-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(45888);\n",
+      "lang": "php",
+      "answer": "33",
+      "explanation": "Düzgün cavab: 33"
+     },
+     {
+      "id": "php-a-q4-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [1, 7, 8];\necho s(...$a, ...[6, 8]);\n",
+      "lang": "php",
+      "answer": "150",
+      "explanation": "Düzgün cavab: 150"
+     },
+     {
+      "id": "php-a-q4-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass C {\n    public static int $count = 0;\n    public int $id;\n    public function __construct() {\n        self::$count++;\n        $this->id = self::$count * 2;\n    }\n}\n$x = new C();\n$y = new C();\necho $x->id, \" \", $y->id, \" \", C::$count;\n",
+      "lang": "php",
+      "options": [
+       "2 5 2",
+       "2 4 3",
+       "2 4 2",
+       "1 4 2",
+       "3 4 2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 2 4 2"
+     },
+     {
+      "id": "php-a-q4-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «2» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "<?php\nfunction f($n) {\n    return $n <= 1 ? 1 : $n * f($n - 1);\n}\necho f(___) % 7;\n",
+      "lang": "php",
+      "options": [
+       "2",
+       "4",
+       "1",
+       "3",
+       "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "php-a-q4-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqramın çıxışı «6» olması üçün ___ yerinə hansı tam ədəd yazılmalıdır?",
+      "code": "<?php\nfunction f($n) {\n    return $n <= 1 ? 1 : $n * f($n - 1);\n}\necho f(___) % 7;\n",
+      "lang": "php",
+      "options": [
+       "4",
+       "0",
+       "1",
+       "3",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "php-a-q4-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 9;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 17;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "34 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 34 B"
+     },
+     {
+      "id": "php-a-q4-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$p = [[\"n\" => \"Aysel\", \"a\" => 18], [\"n\" => \"Kamran\", \"a\" => 29], [\"n\" => \"Ali\", \"a\" => 26], [\"n\" => \"Murad\", \"a\" => 27]];\nusort($p, fn($x, $y) => $y[\"a\"] <=> $x[\"a\"] ?: strcmp($x[\"n\"], $y[\"n\"]));\necho $p[0][\"n\"], \" \", $p[3][\"a\"];\n",
+      "lang": "php",
+      "options": [
+       "Kamran 17",
+       "Kamran 19",
+       "Kamran 16",
+       "Kamran 18",
+       "Kamran 20"
+      ],
+      "correctIndex": 3,
+      "explanation": "<=> (spaceship) operatoru -1, 0 və ya 1 qaytarır. Düzgün cavab: Kamran 18"
+     },
+     {
+      "id": "php-a-q4-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction gen($n) {\n    for ($i = 0; $i < $n; $i++) {\n        if ($i % 2) yield $i => $i * $i;\n    }\n}\n$s = 0;\nforeach (gen(4) as $k => $v) {\n    $s += $k + $v;\n}\necho $s;\n",
+      "lang": "php",
+      "options": [
+       "14",
+       "16",
+       "15",
+       "13",
+       "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 14"
+     },
+     {
+      "id": "php-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "OPcache nə edir?",
+      "options": [
+       "şəkilləri sıxır",
+       "kompilyasiya olunmuş bayt-kodu yaddaşda saxlayaraq performansı artırır",
+       "xətaları loqlayır",
+       "sessiyaları saxlayır",
+       "verilənlər bazasını keşləyir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: kompilyasiya olunmuş bayt-kodu yaddaşda saxlayaraq performansı artırır"
+     },
+     {
+      "id": "php-a-q4-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [4, 5, 1];\necho s(...$a, ...[4, 7]);\n",
+      "lang": "php",
+      "options": [
+       "104",
+       "105",
+       "106",
+       "103",
+       "107"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 105"
+     }
+    ],
+    [
+     {
+      "id": "php-a-q5-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 1;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 6;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "options": [
+       "12 B",
+       "10 B",
+       "14 B",
+       "11 B",
+       "13 B"
+      ],
+      "correctIndex": 0,
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 12 B"
+     },
+     {
+      "id": "php-a-q5-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [1, 4, 8];\necho s(...$a, ...[6, 4]);\n",
+      "lang": "php",
+      "answer": "115",
+      "explanation": "Düzgün cavab: 115"
+     },
+     {
+      "id": "php-a-q5-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass C {\n    public static int $count = 0;\n    public int $id;\n    public function __construct() {\n        self::$count++;\n        $this->id = self::$count * 1;\n    }\n}\n$x = new C();\n$y = new C();\necho $x->id, \" \", $y->id, \" \", C::$count;\n",
+      "lang": "php",
+      "options": [
+       "1 3 2",
+       "0 2 2",
+       "2 2 2",
+       "1 2 3",
+       "1 2 2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 1 2 2"
+     },
+     {
+      "id": "php-a-q5-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 1;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 4;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "options": [
+       "7 B",
+       "9 B",
+       "10 B",
+       "8 B",
+       "6 B"
+      ],
+      "correctIndex": 3,
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 8 B"
+     },
+     {
+      "id": "php-a-q5-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 6;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 10;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "20 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 20 B"
+     },
+     {
+      "id": "php-a-q5-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass C {\n    public static int $count = 0;\n    public int $id;\n    public function __construct() {\n        self::$count++;\n        $this->id = self::$count * 3;\n    }\n}\n$x = new C();\n$y = new C();\necho $x->id, \" \", $y->id, \" \", C::$count;\n",
+      "lang": "php",
+      "options": [
+       "3 6 2",
+       "4 6 2",
+       "3 6 3",
+       "2 6 2",
+       "3 7 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 6 2"
+     },
+     {
+      "id": "php-a-q5-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(84216);\n",
+      "lang": "php",
+      "answer": "21",
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "php-a-q5-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(42834);\n",
+      "lang": "php",
+      "answer": "21",
+      "explanation": "Düzgün cavab: 21"
+     },
+     {
+      "id": "php-a-q5-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [2, 6, 1];\necho s(...$a, ...[1, 8]);\n",
+      "lang": "php",
+      "answer": "90",
+      "explanation": "Düzgün cavab: 90"
+     },
+     {
+      "id": "php-a-q5-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction f($n) {\n    return $n == 0 ? 0 : $n % 10 + f(intdiv($n, 10));\n}\necho f(25937);\n",
+      "lang": "php",
+      "answer": "26",
+      "explanation": "Düzgün cavab: 26"
+     },
+     {
+      "id": "php-a-q5-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction counter($c) {\n    return function () use (&$c) {\n        $c += 4;\n        return $c;\n    };\n}\n$f = counter(0);\n$g = counter(0);\n$f();\n$f();\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "answer": "12 4",
+      "explanation": "use (&$c) dəyişəni istinadla tutur. Düzgün cavab: 12 4"
+     },
+     {
+      "id": "php-a-q5-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction gen($n) {\n    for ($i = 0; $i < $n; $i++) {\n        if ($i % 2) yield $i => $i * $i;\n    }\n}\n$s = 0;\nforeach (gen(6) as $k => $v) {\n    $s += $k + $v;\n}\necho $s;\n",
+      "lang": "php",
+      "options": [
+       "46",
+       "43",
+       "45",
+       "42",
+       "44"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 44"
+     },
+     {
+      "id": "php-a-q5-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\n$p = [[\"n\" => \"Murad\", \"a\" => 19], [\"n\" => \"Aysel\", \"a\" => 21], [\"n\" => \"Leyla\", \"a\" => 19], [\"n\" => \"Kamran\", \"a\" => 19]];\nusort($p, fn($x, $y) => $y[\"a\"] <=> $x[\"a\"] ?: strcmp($x[\"n\"], $y[\"n\"]));\necho $p[0][\"n\"], \" \", $p[3][\"a\"];\n",
+      "lang": "php",
+      "options": [
+       "Aysel 19",
+       "Aysel 21",
+       "Aysel 17",
+       "Aysel 20",
+       "Aysel 18"
+      ],
+      "correctIndex": 0,
+      "explanation": "<=> (spaceship) operatoru -1, 0 və ya 1 qaytarır. Düzgün cavab: Aysel 19"
+     },
+     {
+      "id": "php-a-q5-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [7, 8, 3];\necho s(...$a, ...[4, 8]);\n",
+      "lang": "php",
+      "options": [
+       "152",
+       "149",
+       "151",
+       "148",
+       "150"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 150"
+     },
+     {
+      "id": "php-a-q5-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 8;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 10;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "20 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 20 B"
+     },
+     {
+      "id": "php-a-q5-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction counter($c) {\n    return function () use (&$c) {\n        $c += 3;\n        return $c;\n    };\n}\n$f = counter(3);\n$g = counter(3);\n$f();\n$f();\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "options": [
+       "11 6",
+       "12 7",
+       "12 6",
+       "13 6",
+       "12 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "use (&$c) dəyişəni istinadla tutur. Düzgün cavab: 12 6"
+     },
+     {
+      "id": "php-a-q5-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nclass A {\n    protected int $v = 6;\n    public function get(): int { return $this->v; }\n    public static function make(): static { return new static(); }\n}\nclass B extends A {\n    protected int $v = 9;\n    public function get(): int { return parent::get() * 2; }\n}\n$x = B::make();\necho $x->get(), \" \", get_class($x);\n",
+      "lang": "php",
+      "answer": "18 B",
+      "explanation": "new static() çağırışın edildiyi sinfi (late static binding) yaradır. Düzgün cavab: 18 B"
+     },
+     {
+      "id": "php-a-q5-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction s(...$n) { return array_sum($n) * count($n); }\n$a = [8, 1, 4];\necho s(...$a, ...[2, 6]);\n",
+      "lang": "php",
+      "answer": "105",
+      "explanation": "Düzgün cavab: 105"
+     },
+     {
+      "id": "php-a-q5-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction counter($c) {\n    return function () use (&$c) {\n        $c += 4;\n        return $c;\n    };\n}\n$f = counter(4);\n$g = counter(4);\n$f();\n$f();\necho $f(), \" \", $g();\n",
+      "lang": "php",
+      "options": [
+       "15 8",
+       "16 9",
+       "16 7",
+       "16 8",
+       "17 8"
+      ],
+      "correctIndex": 3,
+      "explanation": "use (&$c) dəyişəni istinadla tutur. Düzgün cavab: 16 8"
+     },
+     {
+      "id": "php-a-q5-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "<?php\nfunction gen($n) {\n    for ($i = 0; $i < $n; $i++) {\n        if ($i % 2) yield $i => $i * $i;\n    }\n}\n$s = 0;\nforeach (gen(5) as $k => $v) {\n    $s += $k + $v;\n}\necho $s;\n",
+      "lang": "php",
+      "options": [
+       "12",
+       "15",
+       "16",
+       "14",
+       "13"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 14"
+     }
+    ]
+   ]
+  }
+ ]
+}

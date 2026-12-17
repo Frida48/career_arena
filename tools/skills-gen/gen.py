@@ -11,7 +11,11 @@ OUT = os.path.join(os.path.dirname(__file__), "..", "..", "src", "data", "skills
 TRACKS = [("python", "Python", "t_python"), ("js", "JavaScript", "t_js"), ("java", "Java", "t_java"),
           ("cpp", "C++", "t_cpp"), ("csharp", "C#", "t_csharp"), ("sql", "SQL", "t_sql"),
           ("html", "HTML", "t_html"), ("css", "CSS", "t_css"), ("logic", "Məntiq", "t_logic"),
-          ("analytic", "Analitik düşünmə", "t_analytic")]
+          ("analytic", "Analitik düşünmə", "t_analytic"),
+          ("go", "Go", "t_go"), ("rust", "Rust", "t_rust"), ("php", "PHP", "t_php"), ("ts", "TypeScript", "t_ts"),
+          ("dsa", "Verilənlər strukturu və alqoritmlər", "t_dsa"), ("oop", "Obyekt yönümlü proqramlaşdırma (OOP)", "t_oop"),
+          ("git", "Git", "t_git"), ("linux", "Linux", "t_linux"), ("network", "Şəbəkələr", "t_network"),
+          ("docker", "Docker", "t_docker"), ("excel", "Excel", "t_excel"), ("devops", "Cloud və DevOps", "t_devops")]
 
 
 SEEDS = {1: 2026, 2: 2027}

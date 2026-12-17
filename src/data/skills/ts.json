@@ -1,0 +1,4407 @@
+{
+ "track": "ts",
+ "name": "TypeScript",
+ "set": 1,
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "ts-b-q1-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let x: number = 5;\nx += 6;\nx *= 2;\nx %= 7;\nconsole.log(x);",
+      "lang": "ts",
+      "answer": "1",
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "ts-b-q1-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(x: number, y: number = 5, z?: number): number {\n  return x * y + (z ?? 1);\n}\nconsole.log(f(6), f(6, 6), f(6, undefined, 0));",
+      "lang": "ts",
+      "options": [
+       "32 37 30",
+       "30 37 30",
+       "31 37 30",
+       "31 38 30",
+       "31 37 31"
+      ],
+      "correctIndex": 2,
+      "explanation": "Defolt parametr undefined ötürüləndə də işləyir; ?? null/undefined üçün sağ tərəfi seçir. Düzgün cavab: 31 37 30"
+     },
+     {
+      "id": "ts-b-q1-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(x: number, y: number = 5, z?: number): number {\n  return x * y + (z ?? 1);\n}\nconsole.log(f(8), f(8, 8), f(8, undefined, 0));",
+      "lang": "ts",
+      "options": [
+       "40 65 40",
+       "41 66 40",
+       "41 65 40",
+       "41 65 41",
+       "42 65 40"
+      ],
+      "correctIndex": 2,
+      "explanation": "Defolt parametr undefined ötürüləndə də işləyir; ?? null/undefined üçün sağ tərəfi seçir. Düzgün cavab: 41 65 40"
+     },
+     {
+      "id": "ts-b-q1-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let n: number = 27, k: number = 0;\nwhile (n > 0) {\n  n = Math.floor(n / 2);\n  k++;\n}\nconsole.log(k);",
+      "lang": "ts",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "ts-b-q1-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 30;\nconst b: number = 2;\nconsole.log(a % b + 9);",
+      "lang": "ts",
+      "options": [
+       "69",
+       "24",
+       "10",
+       "37",
+       "9"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "ts-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(x: number, y: number = 4, z?: number): number {\n  return x * y + (z ?? 1);\n}\nconsole.log(f(8), f(8, 8), f(8, undefined, 0));",
+      "lang": "ts",
+      "options": [
+       "34 65 32",
+       "32 65 32",
+       "33 66 32",
+       "33 65 33",
+       "33 65 32"
+      ],
+      "correctIndex": 4,
+      "explanation": "Defolt parametr undefined ötürüləndə də işləyir; ?? null/undefined üçün sağ tərəfi seçir. Düzgün cavab: 33 65 32"
+     },
+     {
+      "id": "ts-b-q1-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 40;\nconst b: number = 6;\nconsole.log(a * b + 8);",
+      "lang": "ts",
+      "options": [
+       "249",
+       "42",
+       "12",
+       "248",
+       "14.666666666666668"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 248"
+     },
+     {
+      "id": "ts-b-q1-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t: number = 0;\nfor (let i = 2; i < 8; i += 3) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "ts",
+      "options": [
+       "9",
+       "6",
+       "7",
+       "15",
+       "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "ts-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «203» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a: number = 29, b: number = 7;\nconsole.log(a ___ b);",
+      "lang": "ts",
+      "options": [
+       "-",
+       "*",
+       "+",
+       "%",
+       "**"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "ts-b-q1-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 38;\nconst b: number = 3;\nconsole.log(a - b + 5);",
+      "lang": "ts",
+      "options": [
+       "17.666666666666664",
+       "119",
+       "41",
+       "40",
+       "7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 40"
+     },
+     {
+      "id": "ts-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 20;\nconst b: number = 9;\nconsole.log(a % b + 8);",
+      "lang": "ts",
+      "options": [
+       "19",
+       "11",
+       "10.222222222222221",
+       "188",
+       "10"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 10"
+     },
+     {
+      "id": "ts-b-q1-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s: string = \"typescript\";\nconsole.log(s.length, s.slice(3, 5).toUpperCase());",
+      "lang": "ts",
+      "options": [
+       "10 ESC",
+       "11 ES",
+       "10 ES",
+       "9 ES",
+       "12 ES"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 10 ES"
+     },
+     {
+      "id": "ts-b-q1-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(x: number, y: number = 3, z?: number): number {\n  return x * y + (z ?? 1);\n}\nconsole.log(f(9), f(9, 9), f(9, undefined, 0));",
+      "lang": "ts",
+      "options": [
+       "27 82 27",
+       "28 82 27",
+       "28 83 27",
+       "29 82 27",
+       "28 82 28"
+      ],
+      "correctIndex": 1,
+      "explanation": "Defolt parametr undefined ötürüləndə də işləyir; ?? null/undefined üçün sağ tərəfi seçir. Düzgün cavab: 28 82 27"
+     },
+     {
+      "id": "ts-b-q1-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 22;\nconst b: number = 3;\nconsole.log(a % b + 5);",
+      "lang": "ts",
+      "options": [
+       "6",
+       "24",
+       "71",
+       "12.333333333333332",
+       "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "ts-b-q1-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "TypeScript nədir?",
+      "options": [
+       "verilənlər bazası",
+       "JavaScript-in statik tipləşdirmə əlavə olunmuş üst dəsti",
+       "CSS önişlemcisi",
+       "tamamilə yeni proqramlaşdırma dili, JavaScript-lə əlaqəsi yoxdur",
+       "brauzer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: JavaScript-in statik tipləşdirmə əlavə olunmuş üst dəsti"
+     },
+     {
+      "id": "ts-b-q1-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 13;\nconst b: number = 8;\nconsole.log(a * b + 2);",
+      "lang": "ts",
+      "answer": "106",
+      "explanation": "Düzgün cavab: 106"
+     },
+     {
+      "id": "ts-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x: unknown = [1, 2];\nconst y: unknown = 42;\nconsole.log(typeof x, typeof y);",
+      "lang": "ts",
+      "options": [
+       "array string",
+       "object number",
+       "unknown string",
+       "boolean object",
+       "object unknown"
+      ],
+      "correctIndex": 1,
+      "explanation": "typeof icra zamanı JavaScript tipini qaytarır; TypeScript tipləri icra zamanı yoxdur. Düzgün cavab: object number"
+     },
+     {
+      "id": "ts-b-q1-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t: number = 0;\nfor (let i = 1; i < 6; i += 3) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "ts",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "ts-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [29, 16, 14, 15, 21];\na.push(33);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "options": [
+       "5 29 17",
+       "6 29 16",
+       "5 30 16",
+       "5 29 16",
+       "4 29 16"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 5 29 16"
+     },
+     {
+      "id": "ts-b-q1-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t: number = 0;\nfor (let i = 1; i < 7; i += 2) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "ts",
+      "answer": "9",
+      "explanation": "Düzgün cavab: 9"
+     }
+    ],
+    [
+     {
+      "id": "ts-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «3» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a: number = 21, b: number = 6;\nconsole.log(a ___ b);",
+      "lang": "ts",
+      "options": [
+       "%",
+       "-",
+       "*",
+       "**",
+       "+"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "ts-b-q2-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [6, 26, 4, 17, 24];\na.push(56);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "options": [
+       "5 6 26",
+       "5 7 26",
+       "6 6 26",
+       "4 6 26",
+       "5 6 27"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5 6 26"
+     },
+     {
+      "id": "ts-b-q2-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t: number = 0;\nfor (let i = 3; i < 7; i += 3) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "ts",
+      "options": [
+       "9",
+       "11",
+       "8",
+       "4",
+       "10"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "ts-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [13, 7, 17, 11, 26];\na.push(42);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "options": [
+       "6 13 7",
+       "5 13 8",
+       "5 13 7",
+       "5 14 7",
+       "4 13 7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5 13 7"
+     },
+     {
+      "id": "ts-b-q2-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [15, 1, 7, 18, 13];\na.push(40);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "options": [
+       "6 15 1",
+       "5 15 1",
+       "5 15 2",
+       "5 16 1",
+       "4 15 1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 5 15 1"
+     },
+     {
+      "id": "ts-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s: string = \"alma\";\nconsole.log(s.length, s.slice(1, 2).toUpperCase());",
+      "lang": "ts",
+      "options": [
+       "4 L",
+       "6 L",
+       "5 L",
+       "4 LM",
+       "3 L"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4 L"
+     },
+     {
+      "id": "ts-b-q2-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let x: number = 3;\nx += 9;\nx *= 2;\nx %= 7;\nconsole.log(x);",
+      "lang": "ts",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "ts-b-q2-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t: number = 0;\nfor (let i = 2; i < 6; i += 2) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "ts",
+      "options": [
+       "8",
+       "7",
+       "12",
+       "5",
+       "6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "ts-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x: unknown = \"42\";\nconst y: unknown = [1, 2];\nconsole.log(typeof x, typeof y);",
+      "lang": "ts",
+      "options": [
+       "array string",
+       "number number",
+       "string object",
+       "object null",
+       "number undefined"
+      ],
+      "correctIndex": 2,
+      "explanation": "typeof icra zamanı JavaScript tipini qaytarır; TypeScript tipləri icra zamanı yoxdur. Düzgün cavab: string object"
+     },
+     {
+      "id": "ts-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 22;\nconst b: number = 3;\nconsole.log(a - b + 5);",
+      "lang": "ts",
+      "options": [
+       "25",
+       "71",
+       "24",
+       "6",
+       "12.333333333333332"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 24"
+     },
+     {
+      "id": "ts-b-q2-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [11, 24, 12, 3, 13];\na.push(45);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "options": [
+       "4 11 24",
+       "5 11 25",
+       "6 11 24",
+       "5 12 24",
+       "5 11 24"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5 11 24"
+     },
+     {
+      "id": "ts-b-q2-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 36;\nconst b: number = 6;\nconsole.log(a - b + 7);",
+      "lang": "ts",
+      "answer": "37",
+      "explanation": "Düzgün cavab: 37"
+     },
+     {
+      "id": "ts-b-q2-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t: number = 0;\nfor (let i = 3; i < 12; i += 3) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "ts",
+      "options": [
+       "17",
+       "30",
+       "21",
+       "19",
+       "18"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "ts-b-q2-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [29, 4, 15, 9, 2];\na.push(44);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "options": [
+       "5 29 4",
+       "4 29 4",
+       "5 29 5",
+       "6 29 4",
+       "5 30 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5 29 4"
+     },
+     {
+      "id": "ts-b-q2-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t: number = 0;\nfor (let i = 1; i < 9; i += 2) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "ts",
+      "options": [
+       "16",
+       "17",
+       "20",
+       "25",
+       "15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 16"
+     },
+     {
+      "id": "ts-b-q2-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let n: number = 64, k: number = 0;\nwhile (n > 0) {\n  n = Math.floor(n / 3);\n  k++;\n}\nconsole.log(k);",
+      "lang": "ts",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "ts-b-q2-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [20, 17, 25, 22, 21];\na.push(52);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "answer": "5 20 17",
+      "explanation": "Düzgün cavab: 5 20 17"
+     },
+     {
+      "id": "ts-b-q2-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let x: number = 9;\nx += 3;\nx *= 2;\nx %= 7;\nconsole.log(x);",
+      "lang": "ts",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "ts-b-q2-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "TypeScript faylının uzantısı nədir?",
+      "options": [
+       ".js",
+       ".tjs",
+       ".tsx yalnız",
+       ".ts",
+       ".type"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: .ts"
+     },
+     {
+      "id": "ts-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(x: number, y: number = 4, z?: number): number {\n  return x * y + (z ?? 1);\n}\nconsole.log(f(2), f(2, 2), f(2, undefined, 0));",
+      "lang": "ts",
+      "options": [
+       "9 5 8",
+       "9 5 9",
+       "10 5 8",
+       "8 5 8",
+       "9 6 8"
+      ],
+      "correctIndex": 0,
+      "explanation": "Defolt parametr undefined ötürüləndə də işləyir; ?? null/undefined üçün sağ tərəfi seçir. Düzgün cavab: 9 5 8"
+     }
+    ],
+    [
+     {
+      "id": "ts-b-q3-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let n: number = 86, k: number = 0;\nwhile (n > 0) {\n  n = Math.floor(n / 2);\n  k++;\n}\nconsole.log(k);",
+      "lang": "ts",
+      "answer": "7",
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "ts-b-q3-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bir neçə tipdən biri ola bilən tip (union) necə yazılır?",
+      "options": [
+       "string & number",
+       "string or number",
+       "string, number",
+       "string | number",
+       "<string, number>"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: string | number"
+     },
+     {
+      "id": "ts-b-q3-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 38;\nconst b: number = 7;\nconsole.log(a - b + 5);",
+      "lang": "ts",
+      "options": [
+       "37",
+       "8",
+       "10.428571428571429",
+       "36",
+       "271"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 36"
+     },
+     {
+      "id": "ts-b-q3-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s: string = \"typescript\";\nconsole.log(s.length, s.slice(2, 5).toUpperCase());",
+      "lang": "ts",
+      "options": [
+       "11 PES",
+       "12 PES",
+       "10 PES",
+       "10 PESC",
+       "9 PES"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 10 PES"
+     },
+     {
+      "id": "ts-b-q3-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(x: number, y: number = 4, z?: number): number {\n  return x * y + (z ?? 1);\n}\nconsole.log(f(6), f(6, 6), f(6, undefined, 0));",
+      "lang": "ts",
+      "answer": "25 37 24",
+      "explanation": "Defolt parametr undefined ötürüləndə də işləyir; ?? null/undefined üçün sağ tərəfi seçir. Düzgün cavab: 25 37 24"
+     },
+     {
+      "id": "ts-b-q3-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [22, 20, 19, 26, 16];\na.push(46);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "answer": "5 22 20",
+      "explanation": "Düzgün cavab: 5 22 20"
+     },
+     {
+      "id": "ts-b-q3-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «2» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a: number = 17, b: number = 5;\nconsole.log(a ___ b);",
+      "lang": "ts",
+      "options": [
+       "-",
+       "*",
+       "%",
+       "+",
+       "**"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "ts-b-q3-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t: number = 0;\nfor (let i = 1; i < 12; i += 1) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "ts",
+      "options": [
+       "78",
+       "67",
+       "68",
+       "65",
+       "66"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 66"
+     },
+     {
+      "id": "ts-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Status {\n  Gozleyir,\n  Aktiv,\n  Bagli,\n}\nconsole.log(Status.Bagli, Status[Status.Aktiv]);",
+      "lang": "ts",
+      "options": [
+       "Bagli 1",
+       "1 Aktiv",
+       "3 Aktiv",
+       "2 Aktiv",
+       "2 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rəqəmli enum üzvləri əvvəlkindən 1 artaraq dəyər alır; Status[dəyər] isə adı qaytarır (tərs xəritə). Düzgün cavab: 2 Aktiv"
+     },
+     {
+      "id": "ts-b-q3-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x: unknown = undefined;\nconst y: unknown = \"42\";\nconsole.log(typeof x, typeof y);",
+      "lang": "ts",
+      "options": [
+       "undefined string",
+       "object undefined",
+       "boolean boolean",
+       "number boolean",
+       "boolean object"
+      ],
+      "correctIndex": 0,
+      "explanation": "typeof icra zamanı JavaScript tipini qaytarır; TypeScript tipləri icra zamanı yoxdur. Düzgün cavab: undefined string"
+     },
+     {
+      "id": "ts-b-q3-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "any tipi nə deməkdir?",
+      "options": [
+       "null və undefined",
+       "yalnız obyekt",
+       "yalnız ədəd",
+       "tip yoxlaması söndürülür, istənilən dəyər ola bilər",
+       "heç bir dəyər ola bilməz"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: tip yoxlaması söndürülür, istənilən dəyər ola bilər"
+     },
+     {
+      "id": "ts-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [21, 16, 12, 23, 17];\na.push(54);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "options": [
+       "6 21 16",
+       "4 21 16",
+       "5 22 16",
+       "5 21 17",
+       "5 21 16"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5 21 16"
+     },
+     {
+      "id": "ts-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Status {\n  Gozleyir = 1,\n  Aktiv,\n  Bagli,\n}\nconsole.log(Status.Bagli, Status[Status.Aktiv]);",
+      "lang": "ts",
+      "options": [
+       "2 Aktiv",
+       "Bagli 2",
+       "3 2",
+       "4 Aktiv",
+       "3 Aktiv"
+      ],
+      "correctIndex": 4,
+      "explanation": "Rəqəmli enum üzvləri əvvəlkindən 1 artaraq dəyər alır; Status[dəyər] isə adı qaytarır (tərs xəritə). Düzgün cavab: 3 Aktiv"
+     },
+     {
+      "id": "ts-b-q3-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let n: number = 82, k: number = 0;\nwhile (n > 0) {\n  n = Math.floor(n / 3);\n  k++;\n}\nconsole.log(k);",
+      "lang": "ts",
+      "answer": "5",
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "ts-b-q3-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "TypeScript kodunu JavaScript-ə çevirən kompilyator əmri hansıdır?",
+      "options": [
+       "jsc",
+       "tsx-run",
+       "npm build",
+       "node",
+       "tsc"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: tsc"
+     },
+     {
+      "id": "ts-b-q3-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 15;\nconst b: number = 3;\nconsole.log(a * b + 7);",
+      "lang": "ts",
+      "answer": "52",
+      "explanation": "Düzgün cavab: 52"
+     },
+     {
+      "id": "ts-b-q3-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(x: number, y: number = 3, z?: number): number {\n  return x * y + (z ?? 1);\n}\nconsole.log(f(4), f(4, 4), f(4, undefined, 0));",
+      "lang": "ts",
+      "options": [
+       "12 17 12",
+       "13 17 13",
+       "14 17 12",
+       "13 18 12",
+       "13 17 12"
+      ],
+      "correctIndex": 4,
+      "explanation": "Defolt parametr undefined ötürüləndə də işləyir; ?? null/undefined üçün sağ tərəfi seçir. Düzgün cavab: 13 17 12"
+     },
+     {
+      "id": "ts-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Funksiyanın heç nə qaytarmadığını göstərən tip hansıdır?",
+      "options": [
+       "undefined[]",
+       "never",
+       "empty",
+       "void",
+       "null"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: void"
+     },
+     {
+      "id": "ts-b-q3-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Status {\n  Gozleyir = 10,\n  Aktiv,\n  Bagli,\n}\nconsole.log(Status.Bagli, Status[Status.Aktiv]);",
+      "lang": "ts",
+      "options": [
+       "11 Aktiv",
+       "12 11",
+       "12 Aktiv",
+       "2 Aktiv",
+       "Bagli 11"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rəqəmli enum üzvləri əvvəlkindən 1 artaraq dəyər alır; Status[dəyər] isə adı qaytarır (tərs xəritə). Düzgün cavab: 12 Aktiv"
+     },
+     {
+      "id": "ts-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "enum Status {\n  Gozleyir = 5,\n  Aktiv,\n  Bagli,\n}\nconsole.log(Status.Bagli, Status[Status.Aktiv]);",
+      "lang": "ts",
+      "options": [
+       "2 Aktiv",
+       "6 Aktiv",
+       "7 Aktiv",
+       "Bagli 6",
+       "7 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rəqəmli enum üzvləri əvvəlkindən 1 artaraq dəyər alır; Status[dəyər] isə adı qaytarır (tərs xəritə). Düzgün cavab: 7 Aktiv"
+     }
+    ],
+    [
+     {
+      "id": "ts-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s: string = \"telefon\";\nconsole.log(s.length, s.slice(2, 6).toUpperCase());",
+      "lang": "ts",
+      "options": [
+       "7 LEFON",
+       "6 LEFO",
+       "9 LEFO",
+       "7 LEFO",
+       "8 LEFO"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 7 LEFO"
+     },
+     {
+      "id": "ts-b-q4-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x: unknown = undefined;\nconst y: unknown = [1, 2];\nconsole.log(typeof x, typeof y);",
+      "lang": "ts",
+      "options": [
+       "undefined object",
+       "number string",
+       "null null",
+       "unknown unknown",
+       "number number"
+      ],
+      "correctIndex": 0,
+      "explanation": "typeof icra zamanı JavaScript tipini qaytarır; TypeScript tipləri icra zamanı yoxdur. Düzgün cavab: undefined object"
+     },
+     {
+      "id": "ts-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [17, 15, 3, 8, 10];\na.push(52);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "options": [
+       "5 17 15",
+       "5 17 16",
+       "5 18 15",
+       "6 17 15",
+       "4 17 15"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5 17 15"
+     },
+     {
+      "id": "ts-b-q4-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «17249876309» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a: number = 29, b: number = 7;\nconsole.log(a ___ b);",
+      "lang": "ts",
+      "options": [
+       "*",
+       "%",
+       "+",
+       "**",
+       "-"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: **"
+     },
+     {
+      "id": "ts-b-q4-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(x: number, y: number = 6, z?: number): number {\n  return x * y + (z ?? 1);\n}\nconsole.log(f(7), f(7, 7), f(7, undefined, 0));",
+      "lang": "ts",
+      "answer": "43 50 42",
+      "explanation": "Defolt parametr undefined ötürüləndə də işləyir; ?? null/undefined üçün sağ tərəfi seçir. Düzgün cavab: 43 50 42"
+     },
+     {
+      "id": "ts-b-q4-06",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 7;\nconst b: number = 3;\nconsole.log(a % b + 8);",
+      "lang": "ts",
+      "answer": "9",
+      "explanation": "Düzgün cavab: 9"
+     },
+     {
+      "id": "ts-b-q4-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 11;\nconst b: number = 4;\nconsole.log(a % b + 7);",
+      "lang": "ts",
+      "answer": "10",
+      "explanation": "Düzgün cavab: 10"
+     },
+     {
+      "id": "ts-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(x: number, y: number = 3, z?: number): number {\n  return x * y + (z ?? 1);\n}\nconsole.log(f(7), f(7, 7), f(7, undefined, 0));",
+      "lang": "ts",
+      "options": [
+       "22 50 22",
+       "22 50 21",
+       "23 50 21",
+       "21 50 21",
+       "22 51 21"
+      ],
+      "correctIndex": 1,
+      "explanation": "Defolt parametr undefined ötürüləndə də işləyir; ?? null/undefined üçün sağ tərəfi seçir. Düzgün cavab: 22 50 21"
+     },
+     {
+      "id": "ts-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s: string = \"kitab\";\nconsole.log(s.length, s.slice(2, 3).toUpperCase());",
+      "lang": "ts",
+      "options": [
+       "7 T",
+       "6 T",
+       "5 TA",
+       "4 T",
+       "5 T"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5 T"
+     },
+     {
+      "id": "ts-b-q4-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «0» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a: number = 30, b: number = 3;\nconsole.log(a ___ b);",
+      "lang": "ts",
+      "options": [
+       "-",
+       "**",
+       "+",
+       "%",
+       "*"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "ts-b-q4-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «16» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a: number = 12, b: number = 4;\nconsole.log(a ___ b);",
+      "lang": "ts",
+      "options": [
+       "-",
+       "%",
+       "+",
+       "**",
+       "*"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: +"
+     },
+     {
+      "id": "ts-b-q4-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [18, 1, 17, 10, 4];\na.push(51);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "answer": "5 18 1",
+      "explanation": "Düzgün cavab: 5 18 1"
+     },
+     {
+      "id": "ts-b-q4-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s: string = \"proqram\";\nconsole.log(s.length, s.slice(5, 6).toUpperCase());",
+      "lang": "ts",
+      "options": [
+       "8 A",
+       "6 A",
+       "9 A",
+       "7 AM",
+       "7 A"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 7 A"
+     },
+     {
+      "id": "ts-b-q4-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «104» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a: number = 26, b: number = 4;\nconsole.log(a ___ b);",
+      "lang": "ts",
+      "options": [
+       "**",
+       "-",
+       "+",
+       "*",
+       "%"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: *"
+     },
+     {
+      "id": "ts-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 12;\nconst b: number = 5;\nconsole.log(a * b + 2);",
+      "lang": "ts",
+      "options": [
+       "9",
+       "62",
+       "4.4",
+       "63",
+       "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 62"
+     },
+     {
+      "id": "ts-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t: number = 0;\nfor (let i = 0; i < 6; i += 3) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "ts",
+      "options": [
+       "2",
+       "9",
+       "4",
+       "5",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "ts-b-q4-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t: number = 0;\nfor (let i = 3; i < 8; i += 2) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "ts",
+      "answer": "15",
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "ts-b-q4-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «19» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a: number = 23, b: number = 4;\nconsole.log(a ___ b);",
+      "lang": "ts",
+      "options": [
+       "+",
+       "**",
+       "-",
+       "*",
+       "%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: -"
+     },
+     {
+      "id": "ts-b-q4-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s: string = \"kitab\";\nconsole.log(s.length, s.slice(0, 2).toUpperCase());",
+      "lang": "ts",
+      "options": [
+       "4 KI",
+       "6 KI",
+       "5 KIT",
+       "7 KI",
+       "5 KI"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5 KI"
+     },
+     {
+      "id": "ts-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Massiv tipi necə yazılır?",
+      "options": [
+       "array<number>()",
+       "Array(number)",
+       "numbers",
+       "[number]s",
+       "number[]"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: number[]"
+     }
+    ],
+    [
+     {
+      "id": "ts-b-q5-01",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [29, 9, 6, 24, 11];\na.push(60);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "answer": "5 29 9",
+      "explanation": "Düzgün cavab: 5 29 9"
+     },
+     {
+      "id": "ts-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kodun tip xətası olmadan kompilyasiya olunub «true» çap etməsi üçün ___ yerinə hansı tip yazılmalıdır?",
+      "code": "const x: ___ = true;\nconsole.log(x);",
+      "lang": "ts",
+      "options": [
+       "never",
+       "boolean",
+       "number",
+       "string",
+       "null"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: boolean"
+     },
+     {
+      "id": "ts-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x: unknown = true;\nconst y: unknown = [1, 2];\nconsole.log(typeof x, typeof y);",
+      "lang": "ts",
+      "options": [
+       "undefined boolean",
+       "boolean object",
+       "unknown string",
+       "boolean string",
+       "null null"
+      ],
+      "correctIndex": 1,
+      "explanation": "typeof icra zamanı JavaScript tipini qaytarır; TypeScript tipləri icra zamanı yoxdur. Düzgün cavab: boolean object"
+     },
+     {
+      "id": "ts-b-q5-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x: unknown = undefined;\nconst y: unknown = 42;\nconsole.log(typeof x, typeof y);",
+      "lang": "ts",
+      "options": [
+       "array array",
+       "object unknown",
+       "undefined number",
+       "string array",
+       "number boolean"
+      ],
+      "correctIndex": 2,
+      "explanation": "typeof icra zamanı JavaScript tipini qaytarır; TypeScript tipləri icra zamanı yoxdur. Düzgün cavab: undefined number"
+     },
+     {
+      "id": "ts-b-q5-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let x: number = 8;\nx += 6;\nx *= 5;\nx %= 7;\nconsole.log(x);",
+      "lang": "ts",
+      "answer": "0",
+      "explanation": "Düzgün cavab: 0"
+     },
+     {
+      "id": "ts-b-q5-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const s: string = \"dunya\";\nconsole.log(s.length, s.slice(1, 4).toUpperCase());",
+      "lang": "ts",
+      "options": [
+       "4 UNY",
+       "5 UNYA",
+       "6 UNY",
+       "7 UNY",
+       "5 UNY"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5 UNY"
+     },
+     {
+      "id": "ts-b-q5-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(x: number, y: number = 2, z?: number): number {\n  return x * y + (z ?? 1);\n}\nconsole.log(f(8), f(8, 8), f(8, undefined, 0));",
+      "lang": "ts",
+      "answer": "17 65 16",
+      "explanation": "Defolt parametr undefined ötürüləndə də işləyir; ?? null/undefined üçün sağ tərəfi seçir. Düzgün cavab: 17 65 16"
+     },
+     {
+      "id": "ts-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x: unknown = null;\nconst y: unknown = 42;\nconsole.log(typeof x, typeof y);",
+      "lang": "ts",
+      "options": [
+       "object string",
+       "array null",
+       "null boolean",
+       "unknown string",
+       "object number"
+      ],
+      "correctIndex": 4,
+      "explanation": "typeof icra zamanı JavaScript tipini qaytarır; TypeScript tipləri icra zamanı yoxdur. Düzgün cavab: object number"
+     },
+     {
+      "id": "ts-b-q5-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const x: unknown = [1, 2];\nconst y: unknown = null;\nconsole.log(typeof x, typeof y);",
+      "lang": "ts",
+      "options": [
+       "object object",
+       "object number",
+       "string array",
+       "null object",
+       "undefined string"
+      ],
+      "correctIndex": 0,
+      "explanation": "typeof icra zamanı JavaScript tipini qaytarır; TypeScript tipləri icra zamanı yoxdur. Düzgün cavab: object object"
+     },
+     {
+      "id": "ts-b-q5-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number = 39;\nconst b: number = 6;\nconsole.log(a % b + 8);",
+      "lang": "ts",
+      "options": [
+       "11",
+       "14.5",
+       "12",
+       "242",
+       "41"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 11"
+     },
+     {
+      "id": "ts-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqramın çıxışı «2» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "const a: number = 16, b: number = 7;\nconsole.log(a ___ b);",
+      "lang": "ts",
+      "options": [
+       "+",
+       "%",
+       "-",
+       "**",
+       "*"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: %"
+     },
+     {
+      "id": "ts-b-q5-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [18, 12, 11, 25, 13];\na.push(39);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "answer": "5 18 12",
+      "explanation": "Düzgün cavab: 5 18 12"
+     },
+     {
+      "id": "ts-b-q5-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [25, 18, 14, 11, 16];\na.push(55);\nconst first = a.shift();\nconsole.log(a.length, first, a[0]);",
+      "lang": "ts",
+      "options": [
+       "5 25 18",
+       "5 26 18",
+       "5 25 19",
+       "6 25 18",
+       "4 25 18"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5 25 18"
+     },
+     {
+      "id": "ts-b-q5-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kodun tip xətası olmadan kompilyasiya olunub «42» çap etməsi üçün ___ yerinə hansı tip yazılmalıdır?",
+      "code": "const x: ___ = 42;\nconsole.log(x);",
+      "lang": "ts",
+      "options": [
+       "null",
+       "number",
+       "string",
+       "never",
+       "boolean"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: number"
+     },
+     {
+      "id": "ts-b-q5-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(x: number, y: number = 4, z?: number): number {\n  return x * y + (z ?? 1);\n}\nconsole.log(f(3), f(3, 3), f(3, undefined, 0));",
+      "lang": "ts",
+      "options": [
+       "13 11 12",
+       "13 10 12",
+       "12 10 12",
+       "14 10 12",
+       "13 10 13"
+      ],
+      "correctIndex": 1,
+      "explanation": "Defolt parametr undefined ötürüləndə də işləyir; ?? null/undefined üçün sağ tərəfi seçir. Düzgün cavab: 13 10 12"
+     },
+     {
+      "id": "ts-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Kodun tip xətası olmadan kompilyasiya olunub «salam» çap etməsi üçün ___ yerinə hansı tip yazılmalıdır?",
+      "code": "const x: ___ = \"salam\";\nconsole.log(x);",
+      "lang": "ts",
+      "options": [
+       "number",
+       "string",
+       "never",
+       "boolean",
+       "null"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: string"
+     },
+     {
+      "id": "ts-b-q5-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t: number = 0;\nfor (let i = 3; i < 9; i += 2) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "ts",
+      "options": [
+       "24",
+       "18",
+       "14",
+       "16",
+       "15"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 15"
+     },
+     {
+      "id": "ts-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Dəyişənin istəyə bağlı (optional) xassəsi necə göstərilir?",
+      "options": [
+       "?email: string",
+       "email: string?",
+       "optional email: string",
+       "email!: string",
+       "email?: string"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: email?: string"
+     },
+     {
+      "id": "ts-b-q5-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function f(x: number, y: number = 6, z?: number): number {\n  return x * y + (z ?? 1);\n}\nconsole.log(f(4), f(4, 4), f(4, undefined, 0));",
+      "lang": "ts",
+      "options": [
+       "25 18 24",
+       "26 17 24",
+       "25 17 24",
+       "25 17 25",
+       "24 17 24"
+      ],
+      "correctIndex": 2,
+      "explanation": "Defolt parametr undefined ötürüləndə də işləyir; ?? null/undefined üçün sağ tərəfi seçir. Düzgün cavab: 25 17 24"
+     },
+     {
+      "id": "ts-b-q5-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "let t: number = 0;\nfor (let i = 3; i < 6; i += 1) {\n  t += i;\n}\nconsole.log(t);",
+      "lang": "ts",
+      "answer": "12",
+      "explanation": "Düzgün cavab: 12"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "ts-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [4, 5, 2];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "options": [
+       "4 4",
+       "2 4",
+       "3 5",
+       "3 4",
+       "3 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q1-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(2);\nconst d = c;\nc.add(9).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "options": [
+       "12 2",
+       "11 11",
+       "13 12",
+       "12 12",
+       "2 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 12 12"
+     },
+     {
+      "id": "ts-i-q1-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "enum-un alternativi kimi çox istifadə olunan konstruksiya hansıdır?",
+      "options": [
+       "sətir literal tiplərinin birliyi: \"a\" | \"b\"",
+       "any",
+       "namespace",
+       "Symbol tipi",
+       "class"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: sətir literal tiplərinin birliyi: \"a\" | \"b\""
+     },
+     {
+      "id": "ts-i-q1-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function last<T>(arr: T[]): T | undefined {\n  return arr[arr.length - 1];\n}\n\nconst a = last([1, 17, 23, 6]);\nconst b = last(['telefon', 'typescript', 'baki']);\nconst c = last<number>([]);\nconsole.log(a, b, c);",
+      "lang": "ts",
+      "options": [
+       "7 baki undefined",
+       "5 baki undefined",
+       "4 baki undefined",
+       "6 baki undefined",
+       "8 baki undefined"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 6 baki undefined"
+     },
+     {
+      "id": "ts-i-q1-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(3);\nconst d = c;\nc.add(7).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "answer": "11 11",
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 11 11"
+     },
+     {
+      "id": "ts-i-q1-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Murad\", 7, false];\nconst [name, num] = t;\nconst arr = [...t, 6];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "options": [
+       "12 4",
+       "11 4",
+       "12 3",
+       "13 4",
+       "12 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 12 4"
+     },
+     {
+      "id": "ts-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Kamran\", 9, false];\nconst [name, num] = t;\nconst arr = [...t, 6];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "options": [
+       "15 5",
+       "15 3",
+       "15 4",
+       "14 4",
+       "16 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 15 4"
+     },
+     {
+      "id": "ts-i-q1-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(9);\nconst d = c;\nc.add(1).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "answer": "11 11",
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 11 11"
+     },
+     {
+      "id": "ts-i-q1-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(4);\nconst d = c;\nc.add(7).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "answer": "12 12",
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 12 12"
+     },
+     {
+      "id": "ts-i-q1-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(8);\nconst d = c;\nc.add(7).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "answer": "16 16",
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 16 16"
+     },
+     {
+      "id": "ts-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function last<T>(arr: T[]): T | undefined {\n  return arr[arr.length - 1];\n}\n\nconst a = last([7, 26, 11, 23]);\nconst b = last(['kitab', 'baki', 'proqram']);\nconst c = last<number>([]);\nconsole.log(a, b, c);",
+      "lang": "ts",
+      "options": [
+       "23 proqram undefined",
+       "21 proqram undefined",
+       "24 proqram undefined",
+       "22 proqram undefined",
+       "25 proqram undefined"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 23 proqram undefined"
+     },
+     {
+      "id": "ts-i-q1-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [\"kitab\", 19, \"dunya\", \"typescript\", \"server\"];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "options": [
+       "64",
+       "63",
+       "66",
+       "62",
+       "65"
+      ],
+      "correctIndex": 0,
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 64"
+     },
+     {
+      "id": "ts-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Generic (ümumiləşdirilmiş) funksiya necə elan olunur?",
+      "options": [
+       "function f(x: T): T",
+       "function<T> f(x)",
+       "generic function f(x)",
+       "function f<T>(x: T): T",
+       "function f(x: any<T>)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: function f<T>(x: T): T"
+     },
+     {
+      "id": "ts-i-q1-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(2);\nconst d = c;\nc.add(5).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "options": [
+       "9 8",
+       "2 2",
+       "7 7",
+       "8 8",
+       "8 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 8 8"
+     },
+     {
+      "id": "ts-i-q1-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  email?: string;\n}\n\nfunction describe(u: User): string {\n  return `${u.name}:${u.age + 9}:${u.email ?? \"yox\"}`;\n}\n\nconst u: User = { name: \"Kamran\", age: 28 };\nconsole.log(describe(u));",
+      "lang": "ts",
+      "options": [
+       "Kamran:35:yox",
+       "Kamran:38:yox",
+       "Kamran:39:yox",
+       "Kamran:37:yox",
+       "Kamran:36:yox"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: Kamran:37:yox"
+     },
+     {
+      "id": "ts-i-q1-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(6);\nconst d = c;\nc.add(9).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "answer": "16 16",
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 16 16"
+     },
+     {
+      "id": "ts-i-q1-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(3);\nconst d = c;\nc.add(1).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "options": [
+       "5 5",
+       "5 3",
+       "4 4",
+       "6 5",
+       "3 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 5 5"
+     },
+     {
+      "id": "ts-i-q1-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Kamran\", 9, false];\nconst [name, num] = t;\nconst arr = [...t, 1];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "options": [
+       "14 4",
+       "15 4",
+       "16 4",
+       "15 5",
+       "15 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 15 4"
+     },
+     {
+      "id": "ts-i-q1-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const m: Record<string, number> = {};\nfor (const ch of \"abracadabra\") {\n  m[ch] = (m[ch] ?? 0) + 1;\n}\nconsole.log(Object.keys(m).length, Math.max(...Object.values(m)));",
+      "lang": "ts",
+      "options": [
+       "4 5",
+       "5 4",
+       "5 6",
+       "6 5",
+       "5 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5 5"
+     },
+     {
+      "id": "ts-i-q1-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [7, 4, 2];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "options": [
+       "3 3",
+       "3 4",
+       "4 4",
+       "3 5",
+       "2 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 3 4"
+     }
+    ],
+    [
+     {
+      "id": "ts-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  email?: string;\n}\n\nfunction describe(u: User): string {\n  return `${u.name}:${u.age + 8}:${u.email ?? \"yox\"}`;\n}\n\nconst u: User = { name: \"Aysel\", age: 33 };\nconsole.log(describe(u));",
+      "lang": "ts",
+      "options": [
+       "Aysel:42:yox",
+       "Aysel:41:yox",
+       "Aysel:43:yox",
+       "Aysel:39:yox",
+       "Aysel:40:yox"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: Aysel:41:yox"
+     },
+     {
+      "id": "ts-i-q2-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const m: Record<string, number> = {};\nfor (const ch of \"mississippi\") {\n  m[ch] = (m[ch] ?? 0) + 1;\n}\nconsole.log(Object.keys(m).length, Math.max(...Object.values(m)));",
+      "lang": "ts",
+      "options": [
+       "4 3",
+       "4 5",
+       "5 4",
+       "4 4",
+       "3 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 4 4"
+     },
+     {
+      "id": "ts-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [3, 4, 7];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "options": [
+       "3 5",
+       "3 4",
+       "3 3",
+       "2 4",
+       "4 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q2-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(5);\nconst d = c;\nc.add(7).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "options": [
+       "14 13",
+       "5 5",
+       "12 12",
+       "13 13",
+       "13 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 13 13"
+     },
+     {
+      "id": "ts-i-q2-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [7, 5, 1];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "options": [
+       "3 4",
+       "3 3",
+       "3 5",
+       "2 4",
+       "4 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q2-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [2, 9, 3, 6];\nconsole.log(a.reduce((s: number, x: number, i: number) => s + x * i, 0));",
+      "lang": "ts",
+      "answer": "33",
+      "explanation": "Düzgün cavab: 33"
+     },
+     {
+      "id": "ts-i-q2-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [2, 4, 3, 6];\nconsole.log(a.reduce((s: number, x: number, i: number) => s + x * i, 0));",
+      "lang": "ts",
+      "answer": "28",
+      "explanation": "Düzgün cavab: 28"
+     },
+     {
+      "id": "ts-i-q2-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [2, 8, 1, 5];\nconsole.log(a.reduce((s: number, x: number, i: number) => s + x * i, 0));",
+      "lang": "ts",
+      "answer": "25",
+      "explanation": "Düzgün cavab: 25"
+     },
+     {
+      "id": "ts-i-q2-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [7, \"typescript\", \"dunya\", \"alma\", \"kitab\"];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "options": [
+       "37",
+       "38",
+       "36",
+       "40",
+       "39"
+      ],
+      "correctIndex": 1,
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 38"
+     },
+     {
+      "id": "ts-i-q2-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Aysel\", 6, false];\nconst [name, num] = t;\nconst arr = [...t, 2];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "options": [
+       "11 5",
+       "11 4",
+       "10 4",
+       "11 3",
+       "12 4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 11 4"
+     },
+     {
+      "id": "ts-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Non-null assertion operatoru (!) nə edir?",
+      "options": [
+       "icra zamanı yoxlama aparır",
+       "kompilyatora dəyərin null/undefined olmadığını bildirir",
+       "dəyəri inkar edir",
+       "dəyəri kopyalayır",
+       "dəyəri null edir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: kompilyatora dəyərin null/undefined olmadığını bildirir"
+     },
+     {
+      "id": "ts-i-q2-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Kodun xətasız kompilyasiya olunub «9» çap etməsi üçün ___ yerinə hansı açar söz yazılmalıdır?",
+      "code": "interface Shape {\n  area(): number;\n}\n\nclass Sq ___ Shape {\n  constructor(private s: number) {}\n  area(): number {\n    return this.s * this.s;\n  }\n}\n\nconsole.log(new Sq(3).area());",
+      "lang": "ts",
+      "options": [
+       "implements",
+       "inherits",
+       "with",
+       "extends",
+       "uses"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: implements"
+     },
+     {
+      "id": "ts-i-q2-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [9, 5, 3, 4];\nconsole.log(a.reduce((s: number, x: number, i: number) => s + x * i, 0));",
+      "lang": "ts",
+      "answer": "23",
+      "explanation": "Düzgün cavab: 23"
+     },
+     {
+      "id": "ts-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [19, 15, \"alma\", 17, 4];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "options": [
+       "113",
+       "115",
+       "112",
+       "114",
+       "116"
+      ],
+      "correctIndex": 3,
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 114"
+     },
+     {
+      "id": "ts-i-q2-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [\"telefon\", \"proqram\", \"dunya\", \"baki\", 16];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "options": [
+       "53",
+       "57",
+       "54",
+       "56",
+       "55"
+      ],
+      "correctIndex": 4,
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 55"
+     },
+     {
+      "id": "ts-i-q2-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  email?: string;\n}\n\nfunction describe(u: User): string {\n  return `${u.name}:${u.age + 4}:${u.email ?? \"yox\"}`;\n}\n\nconst u: User = { name: \"Leyla\", age: 23 };\nconsole.log(describe(u));",
+      "lang": "ts",
+      "options": [
+       "Leyla:26:yox",
+       "Leyla:25:yox",
+       "Leyla:29:yox",
+       "Leyla:28:yox",
+       "Leyla:27:yox"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: Leyla:27:yox"
+     },
+     {
+      "id": "ts-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function last<T>(arr: T[]): T | undefined {\n  return arr[arr.length - 1];\n}\n\nconst a = last([17, 22, 27, 20]);\nconst b = last(['typescript', 'baki', 'dunya']);\nconst c = last<number>([]);\nconsole.log(a, b, c);",
+      "lang": "ts",
+      "options": [
+       "18 dunya undefined",
+       "20 dunya undefined",
+       "22 dunya undefined",
+       "19 dunya undefined",
+       "21 dunya undefined"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 20 dunya undefined"
+     },
+     {
+      "id": "ts-i-q2-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Ali\", 3, false];\nconst [name, num] = t;\nconst arr = [...t, 1];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "options": [
+       "6 3",
+       "6 5",
+       "6 4",
+       "7 4",
+       "5 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 6 4"
+     },
+     {
+      "id": "ts-i-q2-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: number[] = [5, 1, 4, 3];\nconsole.log(a.reduce((s: number, x: number, i: number) => s + x * i, 0));",
+      "lang": "ts",
+      "answer": "18",
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "ts-i-q2-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function last<T>(arr: T[]): T | undefined {\n  return arr[arr.length - 1];\n}\n\nconst a = last([28, 20, 8, 12]);\nconst b = last(['dunya', 'telefon', 'proqram']);\nconst c = last<number>([]);\nconsole.log(a, b, c);",
+      "lang": "ts",
+      "options": [
+       "14 proqram undefined",
+       "10 proqram undefined",
+       "11 proqram undefined",
+       "12 proqram undefined",
+       "13 proqram undefined"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 12 proqram undefined"
+     }
+    ],
+    [
+     {
+      "id": "ts-i-q3-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function last<T>(arr: T[]): T | undefined {\n  return arr[arr.length - 1];\n}\n\nconst a = last([20, 21, 15, 6]);\nconst b = last(['server', 'proqram', 'telefon']);\nconst c = last<number>([]);\nconsole.log(a, b, c);",
+      "lang": "ts",
+      "options": [
+       "7 telefon undefined",
+       "8 telefon undefined",
+       "6 telefon undefined",
+       "5 telefon undefined",
+       "4 telefon undefined"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 6 telefon undefined"
+     },
+     {
+      "id": "ts-i-q3-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  email?: string;\n}\n\nfunction describe(u: User): string {\n  return `${u.name}:${u.age + 4}:${u.email ?? \"yox\"}`;\n}\n\nconst u: User = { name: \"Aysel\", age: 33 };\nconsole.log(describe(u));",
+      "lang": "ts",
+      "options": [
+       "Aysel:37:yox",
+       "Aysel:38:yox",
+       "Aysel:36:yox",
+       "Aysel:39:yox",
+       "Aysel:35:yox"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: Aysel:37:yox"
+     },
+     {
+      "id": "ts-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "tsconfig.json-da strict: true nə edir?",
+      "options": [
+       "kodu kiçildir",
+       "kompilyasiyanı sürətləndirir",
+       "JavaScript-i qadağan edir",
+       "testləri işə salır",
+       "bir sıra ciddi tip yoxlamalarını (strictNullChecks və s.) aktivləşdirir"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: bir sıra ciddi tip yoxlamalarını (strictNullChecks və s.) aktivləşdirir"
+     },
+     {
+      "id": "ts-i-q3-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [6, 2, 8];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "options": [
+       "3 4",
+       "3 5",
+       "2 4",
+       "3 3",
+       "4 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(5);\nconst d = c;\nc.add(5).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "options": [
+       "10 10",
+       "11 11",
+       "5 5",
+       "11 5",
+       "12 11"
+      ],
+      "correctIndex": 1,
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 11 11"
+     },
+     {
+      "id": "ts-i-q3-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [6, 7, 2];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "answer": "3 4",
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q3-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function last<T>(arr: T[]): T | undefined {\n  return arr[arr.length - 1];\n}\n\nconst a = last([10, 17, 12, 4]);\nconst b = last(['server', 'baki', 'proqram']);\nconst c = last<number>([]);\nconsole.log(a, b, c);",
+      "lang": "ts",
+      "options": [
+       "2 proqram undefined",
+       "5 proqram undefined",
+       "6 proqram undefined",
+       "4 proqram undefined",
+       "3 proqram undefined"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 4 proqram undefined"
+     },
+     {
+      "id": "ts-i-q3-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  email?: string;\n}\n\nfunction describe(u: User): string {\n  return `${u.name}:${u.age + 3}:${u.email ?? \"yox\"}`;\n}\n\nconst u: User = { name: \"Ali\", age: 26 };\nconsole.log(describe(u));",
+      "lang": "ts",
+      "options": [
+       "Ali:31:yox",
+       "Ali:29:yox",
+       "Ali:30:yox",
+       "Ali:27:yox",
+       "Ali:28:yox"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: Ali:29:yox"
+     },
+     {
+      "id": "ts-i-q3-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(2);\nconst d = c;\nc.add(2).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "options": [
+       "5 2",
+       "2 2",
+       "6 5",
+       "4 4",
+       "5 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 5 5"
+     },
+     {
+      "id": "ts-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [19, 1, \"typescript\", 4, 19];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "options": [
+       "98",
+       "94",
+       "97",
+       "95",
+       "96"
+      ],
+      "correctIndex": 4,
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 96"
+     },
+     {
+      "id": "ts-i-q3-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Aysel\", 4, false];\nconst [name, num] = t;\nconst arr = [...t, 1];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "options": [
+       "8 4",
+       "9 5",
+       "9 3",
+       "10 4",
+       "9 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 9 4"
+     },
+     {
+      "id": "ts-i-q3-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [4, 5, 3];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "options": [
+       "3 3",
+       "3 4",
+       "4 4",
+       "2 4",
+       "3 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(5);\nconst d = c;\nc.add(9).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "options": [
+       "16 15",
+       "5 5",
+       "15 5",
+       "14 14",
+       "15 15"
+      ],
+      "correctIndex": 4,
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 15 15"
+     },
+     {
+      "id": "ts-i-q3-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [8, 3, 4];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "answer": "3 4",
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Murad\", 3, false];\nconst [name, num] = t;\nconst arr = [...t, 2];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "options": [
+       "8 4",
+       "8 3",
+       "8 5",
+       "7 4",
+       "9 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 8 4"
+     },
+     {
+      "id": "ts-i-q3-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [5, 4, 7];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "answer": "3 4",
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q3-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [1, 3, 2];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "answer": "3 4",
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q3-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [\"typescript\", \"alma\", \"baki\", \"telefon\", 17];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "options": [
+       "61",
+       "58",
+       "59",
+       "60",
+       "57"
+      ],
+      "correctIndex": 2,
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 59"
+     },
+     {
+      "id": "ts-i-q3-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [1, 8, 5];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "answer": "3 4",
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "as açar sözü nə edir?",
+      "options": [
+       "tip təsdiqi (type assertion) — kompilyatora tipi bildirir",
+       "modulu idxal edir",
+       "dəyəri icra zamanı çevirir",
+       "dəyişən yaradır",
+       "tipi silir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: tip təsdiqi (type assertion) — kompilyatora tipi bildirir"
+     }
+    ],
+    [
+     {
+      "id": "ts-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(1);\nconst d = c;\nc.add(7).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "options": [
+       "8 8",
+       "10 9",
+       "9 1",
+       "1 1",
+       "9 9"
+      ],
+      "correctIndex": 4,
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 9 9"
+     },
+     {
+      "id": "ts-i-q4-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Nigar\", 1, false];\nconst [name, num] = t;\nconst arr = [...t, 3];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "answer": "6 4",
+      "explanation": "Düzgün cavab: 6 4"
+     },
+     {
+      "id": "ts-i-q4-03",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Murad\", 4, false];\nconst [name, num] = t;\nconst arr = [...t, 4];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "answer": "9 4",
+      "explanation": "Düzgün cavab: 9 4"
+     },
+     {
+      "id": "ts-i-q4-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "private ilə #private sahələrin fərqi nədir?",
+      "options": [
+       "fərq yoxdur",
+       "private yalnız kompilyasiya zamanı, #private isə icra zamanı da gizlidir",
+       "#private miras alınır",
+       "private icra zamanı gizlidir",
+       "#private yalnız TypeScript-də var"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: private yalnız kompilyasiya zamanı, #private isə icra zamanı da gizlidir"
+     },
+     {
+      "id": "ts-i-q4-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [8, 2, 6];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "options": [
+       "3 3",
+       "3 5",
+       "4 4",
+       "2 4",
+       "3 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [2, 18, 2, \"baki\", \"kitab\"];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "options": [
+       "51",
+       "52",
+       "53",
+       "54",
+       "55"
+      ],
+      "correctIndex": 2,
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 53"
+     },
+     {
+      "id": "ts-i-q4-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Ali\", 5, false];\nconst [name, num] = t;\nconst arr = [...t, 9];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "options": [
+       "9 4",
+       "8 3",
+       "8 5",
+       "7 4",
+       "8 4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 8 4"
+     },
+     {
+      "id": "ts-i-q4-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  email?: string;\n}\n\nfunction describe(u: User): string {\n  return `${u.name}:${u.age + 6}:${u.email ?? \"yox\"}`;\n}\n\nconst u: User = { name: \"Leyla\", age: 31 };\nconsole.log(describe(u));",
+      "lang": "ts",
+      "options": [
+       "Leyla:39:yox",
+       "Leyla:38:yox",
+       "Leyla:37:yox",
+       "Leyla:36:yox",
+       "Leyla:35:yox"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: Leyla:37:yox"
+     },
+     {
+      "id": "ts-i-q4-09",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Murad\", 5, false];\nconst [name, num] = t;\nconst arr = [...t, 7];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "answer": "10 4",
+      "explanation": "Düzgün cavab: 10 4"
+     },
+     {
+      "id": "ts-i-q4-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Murad\", 9, false];\nconst [name, num] = t;\nconst arr = [...t, 6];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "options": [
+       "14 4",
+       "14 5",
+       "13 4",
+       "14 3",
+       "15 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 14 4"
+     },
+     {
+      "id": "ts-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  email?: string;\n}\n\nfunction describe(u: User): string {\n  return `${u.name}:${u.age + 8}:${u.email ?? \"yox\"}`;\n}\n\nconst u: User = { name: \"Murad\", age: 21 };\nconsole.log(describe(u));",
+      "lang": "ts",
+      "options": [
+       "Murad:27:yox",
+       "Murad:29:yox",
+       "Murad:30:yox",
+       "Murad:31:yox",
+       "Murad:28:yox"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: Murad:29:yox"
+     },
+     {
+      "id": "ts-i-q4-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Leyla\", 2, false];\nconst [name, num] = t;\nconst arr = [...t, 7];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "answer": "7 4",
+      "explanation": "Düzgün cavab: 7 4"
+     },
+     {
+      "id": "ts-i-q4-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(7);\nconst d = c;\nc.add(9).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "options": [
+       "17 7",
+       "18 17",
+       "16 16",
+       "17 17",
+       "7 7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 17 17"
+     },
+     {
+      "id": "ts-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function last<T>(arr: T[]): T | undefined {\n  return arr[arr.length - 1];\n}\n\nconst a = last([24, 14, 19, 22]);\nconst b = last(['server', 'telefon', 'proqram']);\nconst c = last<number>([]);\nconsole.log(a, b, c);",
+      "lang": "ts",
+      "options": [
+       "24 proqram undefined",
+       "23 proqram undefined",
+       "21 proqram undefined",
+       "22 proqram undefined",
+       "20 proqram undefined"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 22 proqram undefined"
+     },
+     {
+      "id": "ts-i-q4-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [\"baki\", 18, 2, \"proqram\", 14];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "options": [
+       "81",
+       "77",
+       "78",
+       "79",
+       "80"
+      ],
+      "correctIndex": 3,
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 79"
+     },
+     {
+      "id": "ts-i-q4-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function last<T>(arr: T[]): T | undefined {\n  return arr[arr.length - 1];\n}\n\nconst a = last([15, 12, 28, 6]);\nconst b = last(['alma', 'typescript', 'kitab']);\nconst c = last<number>([]);\nconsole.log(a, b, c);",
+      "lang": "ts",
+      "options": [
+       "8 kitab undefined",
+       "5 kitab undefined",
+       "4 kitab undefined",
+       "6 kitab undefined",
+       "7 kitab undefined"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 6 kitab undefined"
+     },
+     {
+      "id": "ts-i-q4-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "interface ilə type alias arasındakı fərqlərdən biri hansıdır?",
+      "options": [
+       "interface eyni adla təkrar elan olunanda birləşir (declaration merging)",
+       "fərq yoxdur",
+       "type obyekt tipini təsvir edə bilməz",
+       "type yalnız ədədlər üçündür",
+       "interface union tipi ola bilər"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: interface eyni adla təkrar elan olunanda birləşir (declaration merging)"
+     },
+     {
+      "id": "ts-i-q4-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function last<T>(arr: T[]): T | undefined {\n  return arr[arr.length - 1];\n}\n\nconst a = last([28, 9, 25, 15]);\nconst b = last(['typescript', 'server', 'kitab']);\nconst c = last<number>([]);\nconsole.log(a, b, c);",
+      "lang": "ts",
+      "options": [
+       "15 kitab undefined",
+       "13 kitab undefined",
+       "17 kitab undefined",
+       "16 kitab undefined",
+       "14 kitab undefined"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 15 kitab undefined"
+     },
+     {
+      "id": "ts-i-q4-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Kamran\", 3, false];\nconst [name, num] = t;\nconst arr = [...t, 9];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "answer": "9 4",
+      "explanation": "Düzgün cavab: 9 4"
+     },
+     {
+      "id": "ts-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const m: Record<string, number> = {};\nfor (const ch of \"programming\") {\n  m[ch] = (m[ch] ?? 0) + 1;\n}\nconsole.log(Object.keys(m).length, Math.max(...Object.values(m)));",
+      "lang": "ts",
+      "options": [
+       "9 2",
+       "8 2",
+       "8 1",
+       "7 2",
+       "8 3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 8 2"
+     }
+    ],
+    [
+     {
+      "id": "ts-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  email?: string;\n}\n\nfunction describe(u: User): string {\n  return `${u.name}:${u.age + 1}:${u.email ?? \"yox\"}`;\n}\n\nconst u: User = { name: \"Murad\", age: 30 };\nconsole.log(describe(u));",
+      "lang": "ts",
+      "options": [
+       "Murad:32:yox",
+       "Murad:33:yox",
+       "Murad:31:yox",
+       "Murad:30:yox",
+       "Murad:29:yox"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: Murad:31:yox"
+     },
+     {
+      "id": "ts-i-q5-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [2, 4, 1];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "options": [
+       "3 4",
+       "3 5",
+       "3 3",
+       "2 4",
+       "4 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q5-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const t: [string, number, boolean] = [\"Ali\", 5, false];\nconst [name, num] = t;\nconst arr = [...t, 5];\nconsole.log(name.length + num, arr.length);",
+      "lang": "ts",
+      "options": [
+       "8 4",
+       "7 4",
+       "8 3",
+       "9 4",
+       "8 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 8 4"
+     },
+     {
+      "id": "ts-i-q5-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function last<T>(arr: T[]): T | undefined {\n  return arr[arr.length - 1];\n}\n\nconst a = last([20, 2, 7, 6]);\nconst b = last(['kitab', 'telefon', 'baki']);\nconst c = last<number>([]);\nconsole.log(a, b, c);",
+      "lang": "ts",
+      "options": [
+       "8 baki undefined",
+       "4 baki undefined",
+       "5 baki undefined",
+       "7 baki undefined",
+       "6 baki undefined"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 6 baki undefined"
+     },
+     {
+      "id": "ts-i-q5-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [3, 5, 6];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "options": [
+       "3 3",
+       "2 4",
+       "4 4",
+       "3 4",
+       "3 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const a: readonly number[] = [8, 7, 6];\nconst b = [...a];\nb.push(0);\nconsole.log(a.length, b.length);",
+      "lang": "ts",
+      "options": [
+       "4 4",
+       "3 3",
+       "3 4",
+       "2 4",
+       "3 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3 4"
+     },
+     {
+      "id": "ts-i-q5-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  email?: string;\n}\n\nfunction describe(u: User): string {\n  return `${u.name}:${u.age + 4}:${u.email ?? \"yox\"}`;\n}\n\nconst u: User = { name: \"Kamran\", age: 33 };\nconsole.log(describe(u));",
+      "lang": "ts",
+      "options": [
+       "Kamran:35:yox",
+       "Kamran:39:yox",
+       "Kamran:38:yox",
+       "Kamran:37:yox",
+       "Kamran:36:yox"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: Kamran:37:yox"
+     },
+     {
+      "id": "ts-i-q5-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [13, 12, \"telefon\", \"proqram\", \"server\"];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "answer": "70",
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 70"
+     },
+     {
+      "id": "ts-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [1, 20, \"kitab\", \"baki\", 19];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "options": [
+       "87",
+       "89",
+       "88",
+       "91",
+       "90"
+      ],
+      "correctIndex": 1,
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 89"
+     },
+     {
+      "id": "ts-i-q5-10",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [12, 13, 13, \"alma\", 14];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "answer": "108",
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 108"
+     },
+     {
+      "id": "ts-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function last<T>(arr: T[]): T | undefined {\n  return arr[arr.length - 1];\n}\n\nconst a = last([26, 19, 11, 28]);\nconst b = last(['proqram', 'server', 'telefon']);\nconst c = last<number>([]);\nconsole.log(a, b, c);",
+      "lang": "ts",
+      "options": [
+       "28 telefon undefined",
+       "27 telefon undefined",
+       "30 telefon undefined",
+       "29 telefon undefined",
+       "26 telefon undefined"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 28 telefon undefined"
+     },
+     {
+      "id": "ts-i-q5-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  email?: string;\n}\n\nfunction describe(u: User): string {\n  return `${u.name}:${u.age + 7}:${u.email ?? \"yox\"}`;\n}\n\nconst u: User = { name: \"Leyla\", age: 30 };\nconsole.log(describe(u));",
+      "lang": "ts",
+      "options": [
+       "Leyla:38:yox",
+       "Leyla:39:yox",
+       "Leyla:35:yox",
+       "Leyla:36:yox",
+       "Leyla:37:yox"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: Leyla:37:yox"
+     },
+     {
+      "id": "ts-i-q5-13",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [5, \"baki\", 13, \"kitab\", 12];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "answer": "69",
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 69"
+     },
+     {
+      "id": "ts-i-q5-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "const m: Record<string, number> = {};\nfor (const ch of \"banana\") {\n  m[ch] = (m[ch] ?? 0) + 1;\n}\nconsole.log(Object.keys(m).length, Math.max(...Object.values(m)));",
+      "lang": "ts",
+      "options": [
+       "3 3",
+       "3 2",
+       "3 4",
+       "2 3",
+       "4 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 3 3"
+     },
+     {
+      "id": "ts-i-q5-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(8);\nconst d = c;\nc.add(5).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "options": [
+       "15 14",
+       "8 8",
+       "14 14",
+       "13 13",
+       "14 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 14 14"
+     },
+     {
+      "id": "ts-i-q5-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [\"baki\", \"proqram\", \"baki\", \"proqram\", 19];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "answer": "60",
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 60"
+     },
+     {
+      "id": "ts-i-q5-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "unknown tipi any-dən nə ilə fərqlənir?",
+      "options": [
+       "fərq yoxdur",
+       "unknown dəyərdən istifadə etməzdən əvvəl tip yoxlaması tələb edir",
+       "unknown yalnız null ola bilər",
+       "unknown istənilən əməliyyata icazə verir",
+       "any daha təhlükəsizdir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: unknown dəyərdən istifadə etməzdən əvvəl tip yoxlaması tələb edir"
+     },
+     {
+      "id": "ts-i-q5-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "class Counter {\n  private n: number;\n  constructor(start: number) {\n    this.n = start;\n  }\n  add(k: number): this {\n    this.n += k;\n    return this;\n  }\n  get value(): number {\n    return this.n;\n  }\n}\n\nconst c = new Counter(7);\nconst d = c;\nc.add(3).add(1);\nconsole.log(c.value, d.value);",
+      "lang": "ts",
+      "options": [
+       "11 7",
+       "11 11",
+       "10 10",
+       "7 7",
+       "12 11"
+      ],
+      "correctIndex": 1,
+      "explanation": "Obyektlər istinadla mənimsədilir. Düzgün cavab: 11 11"
+     },
+     {
+      "id": "ts-i-q5-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [8, 3, 11, \"typescript\", \"proqram\"];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "options": [
+       "63",
+       "60",
+       "59",
+       "61",
+       "62"
+      ],
+      "correctIndex": 3,
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 61"
+     },
+     {
+      "id": "ts-i-q5-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function size(v: number | string): number {\n  if (typeof v === \"string\") {\n    return v.length;\n  }\n  return v * 2;\n}\n\nconst items: (number | string)[] = [2, 6, 17, \"dunya\", \"dunya\"];\nconsole.log(items.map(size).reduce((s, x) => s + x, 0));",
+      "lang": "ts",
+      "answer": "60",
+      "explanation": "typeof ilə yoxlama tipi daraldır (narrowing): blokda v string sayılır. Düzgün cavab: 60"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "ts-a-q1-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "async function f(x: number): Promise<number> {\n  return x * 2;\n}\n\nasync function main(): Promise<void> {\n  const [p, q] = await Promise.all([f(6), f(2)]);\n  console.log(p + q);\n}\n\nmain();",
+      "lang": "ts",
+      "answer": "16",
+      "explanation": "Düzgün cavab: 16"
+     },
+     {
+      "id": "ts-a-q1-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 5 }, { kind: \"rect\", w: 5, h: 3 }, { kind: \"tri\", b: 10, h: 3 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "options": [
+       "25+16+15",
+       "26+15+15",
+       "25+15+15",
+       "25+15+16",
+       "24+15+15"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 25+15+15"
+     },
+     {
+      "id": "ts-a-q1-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "async function f(x: number): Promise<number> {\n  return x * 2;\n}\n\nasync function main(): Promise<void> {\n  const [p, q] = await Promise.all([f(1), f(3)]);\n  console.log(p + q);\n}\n\nmain();",
+      "lang": "ts",
+      "answer": "8",
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "ts-a-q1-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 6, y: 2, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "options": [
+       "7 5",
+       "8 4",
+       "9 5",
+       "8 6",
+       "8 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 8 5"
+     },
+     {
+      "id": "ts-a-q1-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "async function f(x: number): Promise<number> {\n  return x * 2;\n}\n\nasync function main(): Promise<void> {\n  const [p, q] = await Promise.all([f(2), f(5)]);\n  console.log(p + q);\n}\n\nmain();",
+      "lang": "ts",
+      "answer": "14",
+      "explanation": "Düzgün cavab: 14"
+     },
+     {
+      "id": "ts-a-q1-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "async function f(x: number): Promise<number> {\n  return x * 2;\n}\n\nasync function main(): Promise<void> {\n  const [p, q] = await Promise.all([f(5), f(9)]);\n  console.log(p + q);\n}\n\nmain();",
+      "lang": "ts",
+      "answer": "28",
+      "explanation": "Düzgün cavab: 28"
+     },
+     {
+      "id": "ts-a-q1-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "async function f(x: number): Promise<number> {\n  return x * 2;\n}\n\nasync function main(): Promise<void> {\n  const [p, q] = await Promise.all([f(6), f(7)]);\n  console.log(p + q);\n}\n\nmain();",
+      "lang": "ts",
+      "answer": "26",
+      "explanation": "Düzgün cavab: 26"
+     },
+     {
+      "id": "ts-a-q1-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 4 }, { kind: \"rect\", w: 4, h: 8 }, { kind: \"tri\", b: 8, h: 8 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "options": [
+       "16+32+32",
+       "17+32+32",
+       "16+32+33",
+       "15+32+32",
+       "16+33+32"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 16+32+32"
+     },
+     {
+      "id": "ts-a-q1-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "async function f(x: number): Promise<number> {\n  return x * 2;\n}\n\nasync function main(): Promise<void> {\n  const [p, q] = await Promise.all([f(8), f(3)]);\n  console.log(p + q);\n}\n\nmain();",
+      "lang": "ts",
+      "answer": "22",
+      "explanation": "Düzgün cavab: 22"
+     },
+     {
+      "id": "ts-a-q1-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "async function f(x: number): Promise<number> {\n  return x * 2;\n}\n\nasync function main(): Promise<void> {\n  const [p, q] = await Promise.all([f(3), f(4)]);\n  console.log(p + q);\n}\n\nmain();",
+      "lang": "ts",
+      "answer": "14",
+      "explanation": "Düzgün cavab: 14"
+     },
+     {
+      "id": "ts-a-q1-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "async function f(x: number): Promise<number> {\n  return x * 2;\n}\n\nasync function main(): Promise<void> {\n  const [p, q] = await Promise.all([f(2), f(1)]);\n  console.log(p + q);\n}\n\nmain();",
+      "lang": "ts",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "ts-a-q1-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function norm(v: string | number | null | undefined): string {\n  if (v == null) return \"boş\";\n  if (typeof v === \"number\") return v === 0 ? \"sıfır\" : `n${v}`;\n  return v.length ? v.toUpperCase() : \"boş sətir\";\n}\n\nconsole.log(norm(null));",
+      "lang": "ts",
+      "options": [
+       "ABC",
+       "boş",
+       "sıfır",
+       "boş sətir",
+       "n5"
+      ],
+      "correctIndex": 1,
+      "explanation": "v == null həm null, həm undefined üçün doğrudur. Düzgün cavab: boş"
+     },
+     {
+      "id": "ts-a-q1-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 6, y: 5, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "options": [
+       "10 5",
+       "11 5",
+       "11 4",
+       "12 5",
+       "11 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 11 5"
+     },
+     {
+      "id": "ts-a-q1-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "async function f(x: number): Promise<number> {\n  return x * 2;\n}\n\nasync function main(): Promise<void> {\n  const [p, q] = await Promise.all([f(7), f(5)]);\n  console.log(p + q);\n}\n\nmain();",
+      "lang": "ts",
+      "answer": "24",
+      "explanation": "Düzgün cavab: 24"
+     },
+     {
+      "id": "ts-a-q1-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 3, y: 6, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "options": [
+       "9 5",
+       "8 5",
+       "9 4",
+       "9 6",
+       "10 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 9 5"
+     },
+     {
+      "id": "ts-a-q1-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function norm(v: string | number | null | undefined): string {\n  if (v == null) return \"boş\";\n  if (typeof v === \"number\") return v === 0 ? \"sıfır\" : `n${v}`;\n  return v.length ? v.toUpperCase() : \"boş sətir\";\n}\n\nconsole.log(norm(undefined));",
+      "lang": "ts",
+      "options": [
+       "n5",
+       "ABC",
+       "sıfır",
+       "boş sətir",
+       "boş"
+      ],
+      "correctIndex": 4,
+      "explanation": "v == null həm null, həm undefined üçün doğrudur. Düzgün cavab: boş"
+     },
+     {
+      "id": "ts-a-q1-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"proqram\", \"server\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "options": [
+       "proqram 4",
+       "proqram 1",
+       "proqram 2",
+       "proqram 5",
+       "proqram 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: proqram 3"
+     },
+     {
+      "id": "ts-a-q1-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "never tipi nəyi ifadə edir?",
+      "options": [
+       "void-in sinonimini",
+       "null-u",
+       "boş massivi",
+       "heç vaxt baş verməyən dəyəri (məs. həmişə xəta atan funksiyanın nəticəsi)",
+       "istənilən dəyəri"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: heç vaxt baş verməyən dəyəri (məs. həmişə xəta atan funksiyanın nəticəsi)"
+     },
+     {
+      "id": "ts-a-q1-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Nigar\", age: 26, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 27 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "options": [
+       "2 26 Bakı",
+       "1 27 Bakı",
+       "2 27 Bakı",
+       "3 27 Bakı",
+       "2 28 Bakı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 27 Bakı"
+     },
+     {
+      "id": "ts-a-q1-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "async function f(x: number): Promise<number> {\n  return x * 2;\n}\n\nasync function main(): Promise<void> {\n  const [p, q] = await Promise.all([f(5), f(2)]);\n  console.log(p + q);\n}\n\nmain();",
+      "lang": "ts",
+      "answer": "14",
+      "explanation": "Düzgün cavab: 14"
+     }
+    ],
+    [
+     {
+      "id": "ts-a-q2-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 4 }, { kind: \"rect\", w: 4, h: 5 }, { kind: \"tri\", b: 8, h: 5 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "answer": "16+20+20",
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 16+20+20"
+     },
+     {
+      "id": "ts-a-q2-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Nigar\", age: 39, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 40 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "options": [
+       "1 40 Bakı",
+       "2 40 Bakı",
+       "3 40 Bakı",
+       "2 41 Bakı",
+       "2 39 Bakı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 40 Bakı"
+     },
+     {
+      "id": "ts-a-q2-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 8 }, { kind: \"rect\", w: 8, h: 4 }, { kind: \"tri\", b: 16, h: 4 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "answer": "64+32+32",
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 64+32+32"
+     },
+     {
+      "id": "ts-a-q2-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 6 }, { kind: \"rect\", w: 6, h: 4 }, { kind: \"tri\", b: 12, h: 4 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "options": [
+       "36+25+24",
+       "35+24+24",
+       "36+24+25",
+       "36+24+24",
+       "37+24+24"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 36+24+24"
+     },
+     {
+      "id": "ts-a-q2-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 8, y: 3, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "options": [
+       "10 5",
+       "11 6",
+       "11 4",
+       "11 5",
+       "12 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 11 5"
+     },
+     {
+      "id": "ts-a-q2-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 3 }, { kind: \"rect\", w: 3, h: 7 }, { kind: \"tri\", b: 6, h: 7 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "answer": "9+21+21",
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 9+21+21"
+     },
+     {
+      "id": "ts-a-q2-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 5 }, { kind: \"rect\", w: 5, h: 4 }, { kind: \"tri\", b: 10, h: 4 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "answer": "25+20+20",
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 25+20+20"
+     },
+     {
+      "id": "ts-a-q2-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 6 }, { kind: \"rect\", w: 6, h: 9 }, { kind: \"tri\", b: 12, h: 9 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "answer": "36+54+54",
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 36+54+54"
+     },
+     {
+      "id": "ts-a-q2-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 5 }, { kind: \"rect\", w: 5, h: 8 }, { kind: \"tri\", b: 10, h: 8 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "answer": "25+40+40",
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 25+40+40"
+     },
+     {
+      "id": "ts-a-q2-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function norm(v: string | number | null | undefined): string {\n  if (v == null) return \"boş\";\n  if (typeof v === \"number\") return v === 0 ? \"sıfır\" : `n${v}`;\n  return v.length ? v.toUpperCase() : \"boş sətir\";\n}\n\nconsole.log(norm(0));",
+      "lang": "ts",
+      "options": [
+       "n5",
+       "boş sətir",
+       "boş",
+       "sıfır",
+       "ABC"
+      ],
+      "correctIndex": 3,
+      "explanation": "v == null həm null, həm undefined üçün doğrudur. Düzgün cavab: sıfır"
+     },
+     {
+      "id": "ts-a-q2-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Mapped type nümunəsi hansıdır?",
+      "options": [
+       "Array<keyof T>",
+       "T extends K",
+       "{ [K in keyof T]: T[K] | null }",
+       "T[] | null",
+       "keyof T[]"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: { [K in keyof T]: T[K] | null }"
+     },
+     {
+      "id": "ts-a-q2-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"dunya\", \"kitab\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "options": [
+       "dunya 5",
+       "dunya 1",
+       "dunya 2",
+       "dunya 3",
+       "dunya 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: dunya 3"
+     },
+     {
+      "id": "ts-a-q2-13",
+      "level": "advanced",
+      "type": "single",
+      "text": ".d.ts faylları nədir?",
+      "options": [
+       "yalnız tip elanlarını saxlayan fayllar",
+       "konfiqurasiya faylları",
+       "test faylları",
+       "kompilyasiya olunmuş JavaScript",
+       "şablon faylları"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: yalnız tip elanlarını saxlayan fayllar"
+     },
+     {
+      "id": "ts-a-q2-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Kodun xətasız (strict) kompilyasiya olunub «6» çap etməsi üçün ___ yerinə hansı tip yazılmalıdır?",
+      "code": "function first<T>(arr: T[]): ___ {\n  return arr[0];\n}\n\nconst x = first([3, 1, 2]);\nconsole.log(x * 2);",
+      "lang": "ts",
+      "options": [
+       "never",
+       "T[]",
+       "string",
+       "T",
+       "void"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: T"
+     },
+     {
+      "id": "ts-a-q2-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Şərti tip (conditional type) necə yazılır?",
+      "options": [
+       "T ? A : B",
+       "conditional<T, A, B>",
+       "if T is string then A else B",
+       "T extends string ? A : B",
+       "T == string ? A : B"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: T extends string ? A : B"
+     },
+     {
+      "id": "ts-a-q2-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 2 }, { kind: \"rect\", w: 2, h: 5 }, { kind: \"tri\", b: 4, h: 5 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "answer": "4+10+10",
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 4+10+10"
+     },
+     {
+      "id": "ts-a-q2-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 9 }, { kind: \"rect\", w: 9, h: 8 }, { kind: \"tri\", b: 18, h: 8 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "answer": "81+72+72",
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 81+72+72"
+     },
+     {
+      "id": "ts-a-q2-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 7 }, { kind: \"rect\", w: 7, h: 2 }, { kind: \"tri\", b: 14, h: 2 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "answer": "49+14+14",
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 49+14+14"
+     },
+     {
+      "id": "ts-a-q2-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram çap etdiyi sətirləri hansı ardıcıllıqla çıxaracaq? (sətirlər boşluqla ayrılıb)",
+      "code": "console.log(\"A\");\nsetTimeout(() => console.log(\"B\"), 0);\nPromise.resolve().then(() => console.log(\"C\"));\nqueueMicrotask(() => console.log(\"D\"));\nconsole.log(\"E\");",
+      "lang": "ts",
+      "options": [
+       "A E C D B",
+       "A E B C D",
+       "A E D C B",
+       "A C D E B",
+       "A B C D E"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: A E C D B"
+     },
+     {
+      "id": "ts-a-q2-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 8 }, { kind: \"rect\", w: 8, h: 3 }, { kind: \"tri\", b: 16, h: 3 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "answer": "64+24+24",
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 64+24+24"
+     }
+    ],
+    [
+     {
+      "id": "ts-a-q3-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"dunya\", \"baki\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "answer": "dunya 3",
+      "explanation": "Düzgün cavab: dunya 3"
+     },
+     {
+      "id": "ts-a-q3-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"telefon\", \"kitab\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "answer": "telefon 3",
+      "explanation": "Düzgün cavab: telefon 3"
+     },
+     {
+      "id": "ts-a-q3-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"proqram\", \"alma\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "answer": "proqram 3",
+      "explanation": "Düzgün cavab: proqram 3"
+     },
+     {
+      "id": "ts-a-q3-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 6, y: 9, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "options": [
+       "14 5",
+       "15 6",
+       "15 4",
+       "16 5",
+       "15 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 15 5"
+     },
+     {
+      "id": "ts-a-q3-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Kamran\", age: 19, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 20 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "options": [
+       "2 19 Bakı",
+       "1 20 Bakı",
+       "2 21 Bakı",
+       "2 20 Bakı",
+       "3 20 Bakı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 20 Bakı"
+     },
+     {
+      "id": "ts-a-q3-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function norm(v: string | number | null | undefined): string {\n  if (v == null) return \"boş\";\n  if (typeof v === \"number\") return v === 0 ? \"sıfır\" : `n${v}`;\n  return v.length ? v.toUpperCase() : \"boş sətir\";\n}\n\nconsole.log(norm(\"\"));",
+      "lang": "ts",
+      "options": [
+       "n5",
+       "boş",
+       "boş sətir",
+       "ABC",
+       "sıfır"
+      ],
+      "correctIndex": 2,
+      "explanation": "v == null həm null, həm undefined üçün doğrudur. Düzgün cavab: boş sətir"
+     },
+     {
+      "id": "ts-a-q3-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Ali\", age: 23, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 24 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "options": [
+       "2 25 Bakı",
+       "3 24 Bakı",
+       "1 24 Bakı",
+       "2 24 Bakı",
+       "2 23 Bakı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 24 Bakı"
+     },
+     {
+      "id": "ts-a-q3-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"typescript\", \"kitab\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "answer": "typescript 3",
+      "explanation": "Düzgün cavab: typescript 3"
+     },
+     {
+      "id": "ts-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"dunya\", \"telefon\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "answer": "telefon 3",
+      "explanation": "Düzgün cavab: telefon 3"
+     },
+     {
+      "id": "ts-a-q3-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"typescript\", \"telefon\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "options": [
+       "typescript 3",
+       "typescript 4",
+       "typescript 1",
+       "typescript 5",
+       "typescript 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: typescript 3"
+     },
+     {
+      "id": "ts-a-q3-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"telefon\", \"baki\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "options": [
+       "telefon 4",
+       "telefon 5",
+       "telefon 1",
+       "telefon 2",
+       "telefon 3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: telefon 3"
+     },
+     {
+      "id": "ts-a-q3-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 9 }, { kind: \"rect\", w: 9, h: 9 }, { kind: \"tri\", b: 18, h: 9 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "options": [
+       "81+81+82",
+       "81+81+81",
+       "82+81+81",
+       "80+81+81",
+       "81+82+81"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 81+81+81"
+     },
+     {
+      "id": "ts-a-q3-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"telefon\", \"server\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "answer": "telefon 3",
+      "explanation": "Düzgün cavab: telefon 3"
+     },
+     {
+      "id": "ts-a-q3-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "satisfies operatoru (TS 4.9) nə edir?",
+      "options": [
+       "dəyəri icra zamanı yoxlayır",
+       "tipi any-yə çevirir",
+       "tipi silir",
+       "ifadənin tipə uyğunluğunu yoxlayır, amma çıxarılmış dar tipi saxlayır",
+       "interfeys yaradır"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: ifadənin tipə uyğunluğunu yoxlayır, amma çıxarılmış dar tipi saxlayır"
+     },
+     {
+      "id": "ts-a-q3-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Leyla\", age: 20, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 21 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "options": [
+       "3 21 Bakı",
+       "2 22 Bakı",
+       "2 20 Bakı",
+       "1 21 Bakı",
+       "2 21 Bakı"
+      ],
+      "correctIndex": 4,
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 21 Bakı"
+     },
+     {
+      "id": "ts-a-q3-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"alma\", \"telefon\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "answer": "telefon 3",
+      "explanation": "Düzgün cavab: telefon 3"
+     },
+     {
+      "id": "ts-a-q3-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"proqram\", \"typescript\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "answer": "typescript 3",
+      "explanation": "Düzgün cavab: typescript 3"
+     },
+     {
+      "id": "ts-a-q3-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Aysel\", age: 23, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 24 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "options": [
+       "2 24 Bakı",
+       "3 24 Bakı",
+       "1 24 Bakı",
+       "2 25 Bakı",
+       "2 23 Bakı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 24 Bakı"
+     },
+     {
+      "id": "ts-a-q3-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"server\", \"baki\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "answer": "server 3",
+      "explanation": "Düzgün cavab: server 3"
+     },
+     {
+      "id": "ts-a-q3-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"kitab\", \"telefon\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "answer": "telefon 3",
+      "explanation": "Düzgün cavab: telefon 3"
+     }
+    ],
+    [
+     {
+      "id": "ts-a-q4-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 4, y: 8, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "options": [
+       "12 6",
+       "13 5",
+       "11 5",
+       "12 4",
+       "12 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 12 5"
+     },
+     {
+      "id": "ts-a-q4-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 3, y: 5, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "options": [
+       "7 5",
+       "9 5",
+       "8 4",
+       "8 5",
+       "8 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 8 5"
+     },
+     {
+      "id": "ts-a-q4-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 2, y: 6, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "answer": "8 5",
+      "explanation": "Düzgün cavab: 8 5"
+     },
+     {
+      "id": "ts-a-q4-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Leyla\", age: 38, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 39 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "options": [
+       "2 38 Bakı",
+       "2 40 Bakı",
+       "2 39 Bakı",
+       "1 39 Bakı",
+       "3 39 Bakı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 39 Bakı"
+     },
+     {
+      "id": "ts-a-q4-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 9, y: 9, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "answer": "18 5",
+      "explanation": "Düzgün cavab: 18 5"
+     },
+     {
+      "id": "ts-a-q4-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 2 }, { kind: \"rect\", w: 2, h: 9 }, { kind: \"tri\", b: 4, h: 9 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "options": [
+       "3+18+18",
+       "4+18+19",
+       "4+19+18",
+       "4+18+18",
+       "5+18+18"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 4+18+18"
+     },
+     {
+      "id": "ts-a-q4-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 8, y: 6, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "answer": "14 5",
+      "explanation": "Düzgün cavab: 14 5"
+     },
+     {
+      "id": "ts-a-q4-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"typescript\", \"dunya\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "options": [
+       "typescript 1",
+       "typescript 3",
+       "typescript 4",
+       "typescript 5",
+       "typescript 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: typescript 3"
+     },
+     {
+      "id": "ts-a-q4-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 7, y: 3, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "answer": "10 5",
+      "explanation": "Düzgün cavab: 10 5"
+     },
+     {
+      "id": "ts-a-q4-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 5, y: 1, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "answer": "6 5",
+      "explanation": "Düzgün cavab: 6 5"
+     },
+     {
+      "id": "ts-a-q4-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function norm(v: string | number | null | undefined): string {\n  if (v == null) return \"boş\";\n  if (typeof v === \"number\") return v === 0 ? \"sıfır\" : `n${v}`;\n  return v.length ? v.toUpperCase() : \"boş sətir\";\n}\n\nconsole.log(norm(5));",
+      "lang": "ts",
+      "options": [
+       "sıfır",
+       "boş sətir",
+       "boş",
+       "n5",
+       "ABC"
+      ],
+      "correctIndex": 3,
+      "explanation": "v == null həm null, həm undefined üçün doğrudur. Düzgün cavab: n5"
+     },
+     {
+      "id": "ts-a-q4-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 4, y: 2, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "answer": "6 5",
+      "explanation": "Düzgün cavab: 6 5"
+     },
+     {
+      "id": "ts-a-q4-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 7, y: 2, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "answer": "9 5",
+      "explanation": "Düzgün cavab: 9 5"
+     },
+     {
+      "id": "ts-a-q4-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 5, y: 5, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "answer": "10 5",
+      "explanation": "Düzgün cavab: 10 5"
+     },
+     {
+      "id": "ts-a-q4-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 4, y: 7, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "answer": "11 5",
+      "explanation": "Düzgün cavab: 11 5"
+     },
+     {
+      "id": "ts-a-q4-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 3 }, { kind: \"rect\", w: 3, h: 2 }, { kind: \"tri\", b: 6, h: 2 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "options": [
+       "9+6+6",
+       "9+6+7",
+       "10+6+6",
+       "8+6+6",
+       "9+7+6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 9+6+6"
+     },
+     {
+      "id": "ts-a-q4-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 5, y: 9, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "answer": "14 5",
+      "explanation": "Düzgün cavab: 14 5"
+     },
+     {
+      "id": "ts-a-q4-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 3 }, { kind: \"rect\", w: 3, h: 6 }, { kind: \"tri\", b: 6, h: 6 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "options": [
+       "9+19+18",
+       "8+18+18",
+       "9+18+19",
+       "10+18+18",
+       "9+18+18"
+      ],
+      "correctIndex": 4,
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 9+18+18"
+     },
+     {
+      "id": "ts-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 9 }, { kind: \"rect\", w: 9, h: 4 }, { kind: \"tri\", b: 18, h: 4 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "options": [
+       "81+36+36",
+       "81+37+36",
+       "80+36+36",
+       "81+36+37",
+       "82+36+36"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 81+36+36"
+     },
+     {
+      "id": "ts-a-q4-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "declare açar sözü nə üçündür?",
+      "options": [
+       "funksiyanı çağırmaq üçün",
+       "başqa yerdə (məs. JavaScript-də) mövcud olan dəyişən və ya modulun tipini bildirmək üçün",
+       "modulu silmək üçün",
+       "dəyişən yaratmaq üçün",
+       "kodu kompilyasiya etmək üçün"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: başqa yerdə (məs. JavaScript-də) mövcud olan dəyişən və ya modulun tipini bildirmək üçün"
+     }
+    ],
+    [
+     {
+      "id": "ts-a-q5-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Nigar\", age: 29, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 30 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "answer": "2 30 Bakı",
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 30 Bakı"
+     },
+     {
+      "id": "ts-a-q5-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Aysel\", age: 18, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 19 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "answer": "2 19 Bakı",
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 19 Bakı"
+     },
+     {
+      "id": "ts-a-q5-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Template literal type nümunəsi hansıdır?",
+      "options": [
+       "type Ev = 'on' + string",
+       "type Ev = `on${Capitalize<string>}`",
+       "type Ev = template<string>",
+       "type Ev = `${on}`()",
+       "type Ev = string.concat('on')"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: type Ev = `on${Capitalize<string>}`"
+     },
+     {
+      "id": "ts-a-q5-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function norm(v: string | number | null | undefined): string {\n  if (v == null) return \"boş\";\n  if (typeof v === \"number\") return v === 0 ? \"sıfır\" : `n${v}`;\n  return v.length ? v.toUpperCase() : \"boş sətir\";\n}\n\nconsole.log(norm(\"abc\"));",
+      "lang": "ts",
+      "options": [
+       "sıfır",
+       "boş sətir",
+       "boş",
+       "ABC",
+       "n5"
+      ],
+      "correctIndex": 3,
+      "explanation": "v == null həm null, həm undefined üçün doğrudur. Düzgün cavab: ABC"
+     },
+     {
+      "id": "ts-a-q5-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Murad\", age: 35, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 36 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "answer": "2 36 Bakı",
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 36 Bakı"
+     },
+     {
+      "id": "ts-a-q5-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Kamran\", age: 38, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 39 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "answer": "2 39 Bakı",
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 39 Bakı"
+     },
+     {
+      "id": "ts-a-q5-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Murad\", age: 32, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 33 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "answer": "2 33 Bakı",
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 33 Bakı"
+     },
+     {
+      "id": "ts-a-q5-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"alma\", \"kitab\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "options": [
+       "kitab 3",
+       "kitab 5",
+       "kitab 4",
+       "kitab 1",
+       "kitab 2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: kitab 3"
+     },
+     {
+      "id": "ts-a-q5-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Leyla\", age: 33, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 34 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "answer": "2 34 Bakı",
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 34 Bakı"
+     },
+     {
+      "id": "ts-a-q5-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Leyla\", age: 40, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 41 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "answer": "2 41 Bakı",
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 41 Bakı"
+     },
+     {
+      "id": "ts-a-q5-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface P {\n  x: number;\n  y: number;\n  label: string;\n}\n\nfunction get<T, K extends keyof T>(obj: T, key: K): T[K] {\n  return obj[key];\n}\n\nconst p: P = { x: 6, y: 7, label: \"nöqtə\" };\nconst k: keyof P = \"y\";\nconsole.log(get(p, \"x\") + get(p, k as \"y\"), get(p, \"label\").length);",
+      "lang": "ts",
+      "options": [
+       "12 5",
+       "13 6",
+       "14 5",
+       "13 4",
+       "13 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 13 5"
+     },
+     {
+      "id": "ts-a-q5-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"kitab\", \"baki\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "options": [
+       "kitab 1",
+       "kitab 5",
+       "kitab 2",
+       "kitab 3",
+       "kitab 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: kitab 3"
+     },
+     {
+      "id": "ts-a-q5-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "infer açar sözü harada istifadə olunur?",
+      "options": [
+       "modul idxalında",
+       "dəyişən elanında",
+       "sinif konstruktorunda",
+       "şərti tiplərdə tipi çıxarmaq üçün",
+       "funksiya çağırışında"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: şərti tiplərdə tipi çıxarmaq üçün"
+     },
+     {
+      "id": "ts-a-q5-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "type Shape =\n  | { kind: \"sq\"; s: number }\n  | { kind: \"rect\"; w: number; h: number }\n  | { kind: \"tri\"; b: number; h: number };\n\nfunction area(s: Shape): number {\n  switch (s.kind) {\n    case \"sq\": return s.s * s.s;\n    case \"rect\": return s.w * s.h;\n    case \"tri\": return (s.b * s.h) / 2;\n  }\n}\n\nconst list: Shape[] = [{ kind: \"sq\", s: 9 }, { kind: \"rect\", w: 9, h: 6 }, { kind: \"tri\", b: 18, h: 6 }];\nconsole.log(list.map(area).join(\"+\"));",
+      "lang": "ts",
+      "options": [
+       "80+54+54",
+       "81+54+55",
+       "82+54+54",
+       "81+55+54",
+       "81+54+54"
+      ],
+      "correctIndex": 4,
+      "explanation": "Ümumi kind sahəsi ilə birlik tipi (discriminated union) switch-də avtomatik daralır. Düzgün cavab: 81+54+54"
+     },
+     {
+      "id": "ts-a-q5-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Leyla\", age: 31, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 32 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "answer": "2 32 Bakı",
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 32 Bakı"
+     },
+     {
+      "id": "ts-a-q5-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"baki\", \"telefon\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "options": [
+       "telefon 3",
+       "telefon 1",
+       "telefon 5",
+       "telefon 2",
+       "telefon 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: telefon 3"
+     },
+     {
+      "id": "ts-a-q5-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "function longest<T extends { length: number }>(a: T, b: T): T {\n  return a.length >= b.length ? a : b;\n}\n\nconsole.log(longest(\"baki\", \"alma\"), longest([1, 2, 3], [4, 5]).length);",
+      "lang": "ts",
+      "options": [
+       "baki 2",
+       "baki 4",
+       "baki 1",
+       "baki 3",
+       "baki 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: baki 3"
+     },
+     {
+      "id": "ts-a-q5-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Nigar\", age: 32, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 33 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "answer": "2 33 Bakı",
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 33 Bakı"
+     },
+     {
+      "id": "ts-a-q5-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Aysel\", age: 25, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 26 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "answer": "2 26 Bakı",
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 26 Bakı"
+     },
+     {
+      "id": "ts-a-q5-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Proqram icra olunduqda ekranda nə çap olunacaq?",
+      "code": "interface User {\n  name: string;\n  age: number;\n  city: string;\n}\n\nconst base: User = { name: \"Ali\", age: 37, city: \"Bakı\" };\nconst patch: Partial<User> = { age: 38 };\nconst u: User = { ...base, ...patch };\nconst short: Pick<User, \"name\" | \"age\"> = { name: u.name, age: u.age };\nconsole.log(Object.keys(short).length, u.age, u.city);",
+      "lang": "ts",
+      "options": [
+       "3 38 Bakı",
+       "2 37 Bakı",
+       "2 38 Bakı",
+       "2 39 Bakı",
+       "1 38 Bakı"
+      ],
+      "correctIndex": 2,
+      "explanation": "Partial<T> bütün sahələri istəyə bağlı, Pick<T, K> isə yalnız seçilmiş sahələri saxlayır. Düzgün cavab: 2 38 Bakı"
+     }
+    ]
+   ]
+  }
+ ]
+}

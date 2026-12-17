@@ -1,0 +1,4403 @@
+{
+ "track": "linux",
+ "name": "Linux",
+ "set": 1,
+ "levels": [
+  {
+   "level": "beginner",
+   "name": "Başlanğıc",
+   "quizzes": [
+    [
+     {
+      "id": "linux-b-q1-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt\nmkdir qovluq0 qovluq1\nls -d */ | wc -l",
+      "lang": "bash",
+      "options": [
+       "3",
+       "1",
+       "2",
+       "4",
+       "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-b-q1-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' nar erik alma banan uzum heyva > meyve.txt\nwc -c < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "6",
+       "32",
+       "33",
+       "30",
+       "31"
+      ],
+      "correctIndex": 4,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 31"
+     },
+     {
+      "id": "linux-b-q1-03",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho sətir1 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\necho son1 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "answer": "3",
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-b-q1-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt fayl2.txt\nmkdir qovluq0 qovluq1\nls | wc -l",
+      "lang": "bash",
+      "options": [
+       "7",
+       "4",
+       "6",
+       "3",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q1-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' gilas erik banan heyva nar uzum alma > meyve.txt\nwc -l < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "9",
+       "6",
+       "8",
+       "7",
+       "37"
+      ],
+      "correctIndex": 3,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 7"
+     },
+     {
+      "id": "linux-b-q1-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho sətir1 >> log.txt\necho sətir2 >> log.txt\necho sətir3 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\necho son1 >> log.txt\necho son2 >> log.txt\necho son3 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "3",
+       "7",
+       "4",
+       "5",
+       "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q1-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt\nmkdir qovluq0 qovluq1 qovluq2\nls | wc -l",
+      "lang": "bash",
+      "options": [
+       "6",
+       "4",
+       "7",
+       "3",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q1-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' gilas heyva banan armud nar > meyve.txt\nwc -w < meyve.txt",
+      "lang": "bash",
+      "answer": "5",
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q1-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Faylın adını dəyişən və ya yerini dəyişdirən əmr hansıdır?",
+      "options": [
+       "rename-all",
+       "ren",
+       "cp",
+       "mv",
+       "move-file"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: mv"
+     },
+     {
+      "id": "linux-b-q1-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt fayl2.txt\nmkdir qovluq0\nls -d */ | wc -l",
+      "lang": "bash",
+      "options": [
+       "2",
+       "3",
+       "1",
+       "0",
+       "-1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "linux-b-q1-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt\nmkdir qovluq0 qovluq1\nls | wc -l",
+      "lang": "bash",
+      "options": [
+       "4",
+       "5",
+       "6",
+       "2",
+       "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-b-q1-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "ad=Murad\nsalam=\"Salam $ad\"\necho '$ad' \"$salam\" ${#ad}",
+      "lang": "bash",
+      "options": [
+       "$ad Salam Murad 3",
+       "$ad Salam Murad 6",
+       "$ad Salam Murad 4",
+       "$ad Salam Murad 5",
+       "$ad Salam Murad 7"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tək dırnaq içində dəyişən açılmır, cüt dırnaqda açılır; ${#ad} uzunluqdur. Düzgün cavab: $ad Salam Murad 5"
+     },
+     {
+      "id": "linux-b-q1-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt fayl2.txt fayl3.txt\nmkdir qovluq0\nls | wc -l",
+      "lang": "bash",
+      "options": [
+       "4",
+       "5",
+       "3",
+       "6",
+       "7"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q1-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt fayl2.txt\nmkdir qovluq0 qovluq1\nls -d */ | wc -l",
+      "lang": "bash",
+      "options": [
+       "4",
+       "0",
+       "3",
+       "2",
+       "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-b-q1-15",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' armud alma erik uzum heyva > meyve.txt\nwc -c < meyve.txt",
+      "lang": "bash",
+      "answer": "27",
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 27"
+     },
+     {
+      "id": "linux-b-q1-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho sətir1 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\necho son1 >> log.txt\necho son2 >> log.txt\necho son3 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "7",
+       "4",
+       "5",
+       "3",
+       "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q1-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt fayl2.txt\nmkdir qovluq0\nls | wc -l",
+      "lang": "bash",
+      "options": [
+       "3",
+       "5",
+       "4",
+       "6",
+       "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-b-q1-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=21\nb=6\necho $(( a * b + 3 ))",
+      "lang": "bash",
+      "answer": "129",
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 129"
+     },
+     {
+      "id": "linux-b-q1-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt fayl2.txt fayl3.txt\nmkdir qovluq0\nls -d */ | wc -l",
+      "lang": "bash",
+      "options": [
+       "-1",
+       "3",
+       "1",
+       "2",
+       "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 1"
+     },
+     {
+      "id": "linux-b-q1-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' banan armud uzum heyva alma gilas > f.txt\nhead -n 2 f.txt | tail -n 1",
+      "lang": "bash",
+      "answer": "armud",
+      "explanation": "Düzgün cavab: armud"
+     }
+    ],
+    [
+     {
+      "id": "linux-b-q2-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Faylın məzmununu ekrana çıxaran əmr hansıdır?",
+      "options": [
+       "show",
+       "print",
+       "echo",
+       "cat",
+       "type"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: cat"
+     },
+     {
+      "id": "linux-b-q2-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' nar banan erik alma heyva > meyve.txt\nwc -l < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "4",
+       "26",
+       "6",
+       "7",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q2-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho sətir1 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "4",
+       "3",
+       "1",
+       "0",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-b-q2-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' uzum banan armud alma erik gilas heyva > meyve.txt\nwc -c < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "7",
+       "38",
+       "40",
+       "39",
+       "41"
+      ],
+      "correctIndex": 3,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 39"
+     },
+     {
+      "id": "linux-b-q2-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=20\nb=4\necho $(( a / b + 2 ))",
+      "lang": "bash",
+      "answer": "7",
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 7"
+     },
+     {
+      "id": "linux-b-q2-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' heyva erik banan > meyve.txt\nwc -w < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "17",
+       "2",
+       "4",
+       "5",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-b-q2-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "touch skript.sh\nchmod 750 skript.sh\nstat -c %A skript.sh",
+      "lang": "bash",
+      "answer": "-rwxr-x---",
+      "explanation": "Hər rəqəm r=4, w=2, x=1 cəmidir: sahib, qrup, digərləri. Düzgün cavab: -rwxr-x---"
+     },
+     {
+      "id": "linux-b-q2-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Əmr haqqında kömək (təlimat) səhifəsini açan əmr hansıdır?",
+      "options": [
+       "man",
+       "guide",
+       "doc",
+       "help-me",
+       "info-all"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: man"
+     },
+     {
+      "id": "linux-b-q2-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Faylı köçürən (kopyalayan) əmr hansıdır?",
+      "options": [
+       "copy",
+       "dup",
+       "cp",
+       "clone",
+       "mv"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: cp"
+     },
+     {
+      "id": "linux-b-q2-10",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=6\nb=4\necho $(( a - b + 3 ))",
+      "lang": "bash",
+      "options": [
+       "5",
+       "6",
+       "27",
+       "7",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q2-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho sətir1 >> log.txt\necho sətir2 >> log.txt\necho sətir3 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "4",
+       "1",
+       "0",
+       "2",
+       "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-b-q2-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Ev (home) qovluğunu ifadə edən simvol hansıdır?",
+      "options": [
+       "..",
+       "~",
+       "/",
+       "$",
+       "."
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: ~"
+     },
+     {
+      "id": "linux-b-q2-13",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "answer": "2",
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-b-q2-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Bir əmrin çıxışını digərinin girişinə ötürən simvol hansıdır?",
+      "options": [
+       "&",
+       ">",
+       "<<",
+       ";",
+       "|"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: |"
+     },
+     {
+      "id": "linux-b-q2-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Qovluğun məzmununu göstərən əmr hansıdır?",
+      "options": [
+       "ls",
+       "dir-list",
+       "show",
+       "pwd",
+       "cat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: ls"
+     },
+     {
+      "id": "linux-b-q2-16",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' armud banan nar > meyve.txt\nwc -w < meyve.txt",
+      "lang": "bash",
+      "answer": "3",
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-b-q2-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=6\nb=7\necho $(( a / b + 5 ))",
+      "lang": "bash",
+      "options": [
+       "5",
+       "6",
+       "11",
+       "47",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q2-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=10\nb=5\necho $(( a * b + 7 ))",
+      "lang": "bash",
+      "answer": "57",
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 57"
+     },
+     {
+      "id": "linux-b-q2-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Yeni qovluq yaradan əmr hansıdır?",
+      "options": [
+       "md-create",
+       "newdir",
+       "mk",
+       "touch",
+       "mkdir"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: mkdir"
+     },
+     {
+      "id": "linux-b-q2-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "ad=Ali\nsalam=\"Salam $ad\"\necho '$ad' \"$salam\" ${#ad}",
+      "lang": "bash",
+      "options": [
+       "$ad Salam Ali 4",
+       "$ad Salam Ali 3",
+       "$ad Salam Ali 5",
+       "$ad Salam Ali 1",
+       "$ad Salam Ali 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tək dırnaq içində dəyişən açılmır, cüt dırnaqda açılır; ${#ad} uzunluqdur. Düzgün cavab: $ad Salam Ali 3"
+     }
+    ],
+    [
+     {
+      "id": "linux-b-q3-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' heyva alma gilas banan armud nar > meyve.txt\nwc -c < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "34",
+       "33",
+       "6",
+       "35",
+       "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 33"
+     },
+     {
+      "id": "linux-b-q3-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' nar gilas banan uzum armud heyva > meyve.txt\nwc -l < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "8",
+       "7",
+       "6",
+       "33",
+       "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 6"
+     },
+     {
+      "id": "linux-b-q3-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' gilas alma nar armud uzum banan heyva > meyve.txt\nwc -l < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "38",
+       "6",
+       "8",
+       "7",
+       "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 7"
+     },
+     {
+      "id": "linux-b-q3-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=25\nb=6\necho $(( a - b + 8 ))",
+      "lang": "bash",
+      "answer": "27",
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 27"
+     },
+     {
+      "id": "linux-b-q3-05",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=18\nb=3\necho $(( a - b + 2 ))",
+      "lang": "bash",
+      "answer": "17",
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 17"
+     },
+     {
+      "id": "linux-b-q3-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=12\nb=6\necho $(( a % b + 9 ))",
+      "lang": "bash",
+      "options": [
+       "81",
+       "9",
+       "15",
+       "11",
+       "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 9"
+     },
+     {
+      "id": "linux-b-q3-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' uzum alma armud > meyve.txt\nwc -w < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "2",
+       "4",
+       "3",
+       "16",
+       "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-b-q3-08",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "touch skript.sh\nchmod 755 skript.sh\nstat -c %A skript.sh",
+      "lang": "bash",
+      "answer": "-rwxr-xr-x",
+      "explanation": "Hər rəqəm r=4, w=2, x=1 cəmidir: sahib, qrup, digərləri. Düzgün cavab: -rwxr-xr-x"
+     },
+     {
+      "id": "linux-b-q3-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' erik alma heyva uzum > meyve.txt\nwc -l < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "21",
+       "6",
+       "5",
+       "4",
+       "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-b-q3-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' nar armud alma gilas banan heyva > f.txt\ntail -n 2 f.txt | tail -n 1",
+      "lang": "bash",
+      "answer": "heyva",
+      "explanation": "Düzgün cavab: heyva"
+     },
+     {
+      "id": "linux-b-q3-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=15\nb=8\necho $(( a - b + 9 ))",
+      "lang": "bash",
+      "options": [
+       "16",
+       "15",
+       "10",
+       "17",
+       "129"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 16"
+     },
+     {
+      "id": "linux-b-q3-12",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=23\nb=7\necho $(( a - b + 4 ))",
+      "lang": "bash",
+      "options": [
+       "7",
+       "20",
+       "165",
+       "6",
+       "21"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 20"
+     },
+     {
+      "id": "linux-b-q3-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' gilas heyva nar banan armud > meyve.txt\nwc -l < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "5",
+       "4",
+       "6",
+       "28",
+       "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q3-14",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "touch skript.sh\nchmod 640 skript.sh\nstat -c %A skript.sh",
+      "lang": "bash",
+      "answer": "-rw-r-----",
+      "explanation": "Hər rəqəm r=4, w=2, x=1 cəmidir: sahib, qrup, digərləri. Düzgün cavab: -rw-r-----"
+     },
+     {
+      "id": "linux-b-q3-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\necho son1 >> log.txt\necho son2 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "2",
+       "6",
+       "4",
+       "3",
+       "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-b-q3-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt fayl2.txt fayl3.txt fayl4.txt\nmkdir qovluq0 qovluq1 qovluq2\nls -d */ | wc -l",
+      "lang": "bash",
+      "options": [
+       "4",
+       "1",
+       "5",
+       "3",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-b-q3-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho sətir1 >> log.txt\necho sətir2 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "0",
+       "4",
+       "3",
+       "1",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-b-q3-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt fayl2.txt fayl3.txt\nmkdir qovluq0 qovluq1 qovluq2\nls | wc -l",
+      "lang": "bash",
+      "options": [
+       "6",
+       "5",
+       "7",
+       "8",
+       "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 7"
+     },
+     {
+      "id": "linux-b-q3-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' erik armud gilas uzum heyva > meyve.txt\nwc -l < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "5",
+       "28",
+       "7",
+       "4",
+       "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q3-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' erik gilas uzum heyva armud > meyve.txt\nwc -c < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "29",
+       "27",
+       "30",
+       "28",
+       "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 28"
+     }
+    ],
+    [
+     {
+      "id": "linux-b-q4-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho sətir1 >> log.txt\necho sətir2 >> log.txt\necho sətir3 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\necho son1 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "4",
+       "1",
+       "5",
+       "3",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-b-q4-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=29\nb=4\necho $(( a * b + 4 ))",
+      "lang": "bash",
+      "options": [
+       "29",
+       "120",
+       "11",
+       "121",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 120"
+     },
+     {
+      "id": "linux-b-q4-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt fayl2.txt fayl3.txt fayl4.txt\nmkdir qovluq0\nls | wc -l",
+      "lang": "bash",
+      "options": [
+       "7",
+       "6",
+       "8",
+       "5",
+       "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "linux-b-q4-04",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt fayl2.txt fayl3.txt\nmkdir qovluq0 qovluq1\nls -d */ | wc -l",
+      "lang": "bash",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-b-q4-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=13\nb=6\necho $(( a - b + 2 ))",
+      "lang": "bash",
+      "options": [
+       "10",
+       "3",
+       "4",
+       "80",
+       "9"
+      ],
+      "correctIndex": 4,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 9"
+     },
+     {
+      "id": "linux-b-q4-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho sətir1 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\necho son1 >> log.txt\necho son2 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "3",
+       "5",
+       "2",
+       "6",
+       "4"
+      ],
+      "correctIndex": 4,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-b-q4-07",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt\nmkdir qovluq0\nls | wc -l",
+      "lang": "bash",
+      "options": [
+       "4",
+       "5",
+       "1",
+       "2",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-b-q4-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Cari qovluğun tam yolunu göstərən əmr hansıdır?",
+      "options": [
+       "ls",
+       "path",
+       "pwd",
+       "cd",
+       "whereami"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: pwd"
+     },
+     {
+      "id": "linux-b-q4-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho sətir1 >> log.txt\necho sətir2 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\necho son1 >> log.txt\necho son2 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "2",
+       "3",
+       "6",
+       "4",
+       "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-b-q4-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "touch skript.sh\nchmod 444 skript.sh\nstat -c %A skript.sh",
+      "lang": "bash",
+      "answer": "-r--r--r--",
+      "explanation": "Hər rəqəm r=4, w=2, x=1 cəmidir: sahib, qrup, digərləri. Düzgün cavab: -r--r--r--"
+     },
+     {
+      "id": "linux-b-q4-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\necho son1 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "1",
+       "5",
+       "3",
+       "4",
+       "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-b-q4-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "touch skript.sh\nchmod 711 skript.sh\nstat -c %A skript.sh",
+      "lang": "bash",
+      "answer": "-rwx--x--x",
+      "explanation": "Hər rəqəm r=4, w=2, x=1 cəmidir: sahib, qrup, digərləri. Düzgün cavab: -rwx--x--x"
+     },
+     {
+      "id": "linux-b-q4-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho sətir1 >> log.txt\necho sətir2 >> log.txt\necho sətir3 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\necho son1 >> log.txt\necho son2 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "4",
+       "2",
+       "5",
+       "3",
+       "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-b-q4-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' erik banan heyva nar > meyve.txt\nwc -w < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "3",
+       "4",
+       "5",
+       "21",
+       "6"
+      ],
+      "correctIndex": 1,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-b-q4-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\necho son1 >> log.txt\necho son2 >> log.txt\necho son3 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "3",
+       "7",
+       "4",
+       "5",
+       "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q4-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho sətir1 >> log.txt\necho sətir2 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\necho son1 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "2",
+       "3",
+       "4",
+       "1",
+       "5"
+      ],
+      "correctIndex": 1,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-b-q4-17",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo sətir0 >> log.txt\necho sətir1 >> log.txt\necho sətir2 >> log.txt\necho yeni0 > log.txt\necho son0 >> log.txt\necho son1 >> log.txt\necho son2 >> log.txt\necho son3 >> log.txt\nwc -l < log.txt",
+      "lang": "bash",
+      "options": [
+       "3",
+       "7",
+       "4",
+       "6",
+       "5"
+      ],
+      "correctIndex": 4,
+      "explanation": "> faylın məzmununu silib yenidən yazır, >> isə sonuna əlavə edir. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q4-18",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' uzum heyva alma banan erik nar > f.txt\nhead -n 3 f.txt | tail -n 1",
+      "lang": "bash",
+      "answer": "alma",
+      "explanation": "Düzgün cavab: alma"
+     },
+     {
+      "id": "linux-b-q4-19",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' uzum heyva nar gilas armud erik > meyve.txt\nwc -w < meyve.txt",
+      "lang": "bash",
+      "answer": "6",
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 6"
+     },
+     {
+      "id": "linux-b-q4-20",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt fayl2.txt fayl3.txt fayl4.txt\nmkdir qovluq0 qovluq1\nls | wc -l",
+      "lang": "bash",
+      "options": [
+       "6",
+       "8",
+       "9",
+       "5",
+       "7"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 7"
+     }
+    ],
+    [
+     {
+      "id": "linux-b-q5-01",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=8\nb=2\necho $(( a * b + 6 ))",
+      "lang": "bash",
+      "options": [
+       "6",
+       "12",
+       "23",
+       "22",
+       "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 22"
+     },
+     {
+      "id": "linux-b-q5-02",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=26\nb=4\necho $(( a - b + 1 ))",
+      "lang": "bash",
+      "options": [
+       "23",
+       "105",
+       "7",
+       "3",
+       "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 23"
+     },
+     {
+      "id": "linux-b-q5-03",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt\nmkdir qovluq0 qovluq1 qovluq2\nls -d */ | wc -l",
+      "lang": "bash",
+      "options": [
+       "5",
+       "2",
+       "3",
+       "4",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-b-q5-04",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=21\nb=8\necho $(( a % b + 2 ))",
+      "lang": "bash",
+      "options": [
+       "15",
+       "8",
+       "7",
+       "4",
+       "170"
+      ],
+      "correctIndex": 2,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 7"
+     },
+     {
+      "id": "linux-b-q5-05",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "ad=Leyla\nsalam=\"Salam $ad\"\necho '$ad' \"$salam\" ${#ad}",
+      "lang": "bash",
+      "options": [
+       "$ad Salam Leyla 7",
+       "$ad Salam Leyla 6",
+       "$ad Salam Leyla 3",
+       "$ad Salam Leyla 4",
+       "$ad Salam Leyla 5"
+      ],
+      "correctIndex": 4,
+      "explanation": "Tək dırnaq içində dəyişən açılmır, cüt dırnaqda açılır; ${#ad} uzunluqdur. Düzgün cavab: $ad Salam Leyla 5"
+     },
+     {
+      "id": "linux-b-q5-06",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=12\nb=5\necho $(( a % b + 9 ))",
+      "lang": "bash",
+      "options": [
+       "11",
+       "10",
+       "69",
+       "16",
+       "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 11"
+     },
+     {
+      "id": "linux-b-q5-07",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' armud erik banan heyva uzum > meyve.txt\nwc -l < meyve.txt",
+      "lang": "bash",
+      "answer": "5",
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-b-q5-08",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt fayl2.txt fayl3.txt fayl4.txt\nmkdir qovluq0 qovluq1 qovluq2\nls | wc -l",
+      "lang": "bash",
+      "options": [
+       "9",
+       "6",
+       "7",
+       "8",
+       "10"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 8"
+     },
+     {
+      "id": "linux-b-q5-09",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=19\nb=5\necho $(( a * b + 9 ))",
+      "lang": "bash",
+      "options": [
+       "12",
+       "23",
+       "105",
+       "104",
+       "13"
+      ],
+      "correctIndex": 3,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 104"
+     },
+     {
+      "id": "linux-b-q5-10",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir layihe\ncd layihe\ntouch fayl0.txt fayl1.txt fayl2.txt\nmkdir qovluq0 qovluq1 qovluq2\nls | wc -l",
+      "lang": "bash",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "linux-b-q5-11",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=29\nb=5\necho $(( a * b + 8 ))",
+      "lang": "bash",
+      "options": [
+       "32",
+       "153",
+       "12",
+       "13",
+       "154"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 153"
+     },
+     {
+      "id": "linux-b-q5-12",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=27\nb=7\necho $(( a / b + 8 ))",
+      "lang": "bash",
+      "answer": "11",
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 11"
+     },
+     {
+      "id": "linux-b-q5-13",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=12\nb=6\necho $(( a - b + 1 ))",
+      "lang": "bash",
+      "options": [
+       "7",
+       "73",
+       "3",
+       "1",
+       "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 7"
+     },
+     {
+      "id": "linux-b-q5-14",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=24\nb=9\necho $(( a * b + 7 ))",
+      "lang": "bash",
+      "options": [
+       "22",
+       "13",
+       "9",
+       "224",
+       "223"
+      ],
+      "correctIndex": 4,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 223"
+     },
+     {
+      "id": "linux-b-q5-15",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' gilas banan uzum nar > meyve.txt\nwc -c < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "20",
+       "23",
+       "21",
+       "4",
+       "22"
+      ],
+      "correctIndex": 2,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 21"
+     },
+     {
+      "id": "linux-b-q5-16",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=19\nb=5\necho $(( a - b + 3 ))",
+      "lang": "bash",
+      "options": [
+       "6",
+       "7",
+       "98",
+       "18",
+       "17"
+      ],
+      "correctIndex": 4,
+      "explanation": "$(( )) tam ədəd hesabı aparır: bölmə tam bölmədir. Düzgün cavab: 17"
+     },
+     {
+      "id": "linux-b-q5-17",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' alma gilas erik armud heyva uzum > f.txt\ntail -n 1 f.txt | tail -n 1",
+      "lang": "bash",
+      "answer": "uzum",
+      "explanation": "Düzgün cavab: uzum"
+     },
+     {
+      "id": "linux-b-q5-18",
+      "level": "beginner",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' gilas banan erik heyva uzum nar armud > meyve.txt\nwc -w < meyve.txt",
+      "lang": "bash",
+      "options": [
+       "9",
+       "8",
+       "38",
+       "6",
+       "7"
+      ],
+      "correctIndex": 4,
+      "explanation": "wc -l sətirləri, -w sözləri, -c baytları (sətir sonu simvolu da daxil) sayır. Düzgün cavab: 7"
+     },
+     {
+      "id": "linux-b-q5-19",
+      "level": "beginner",
+      "type": "single",
+      "text": "Faylı silən əmr hansıdır?",
+      "options": [
+       "del",
+       "rm",
+       "rmdir",
+       "erase",
+       "unlink-all"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: rm"
+     },
+     {
+      "id": "linux-b-q5-20",
+      "level": "beginner",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' gilas armud uzum erik alma heyva > f.txt\ntail -n 1 f.txt | tail -n 1",
+      "lang": "bash",
+      "answer": "heyva",
+      "explanation": "Düzgün cavab: heyva"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "intermediate",
+   "name": "Orta",
+   "quizzes": [
+    [
+     {
+      "id": "linux-i-q1-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Ubuntu/Debian-da paket quraşdırmaq üçün hansı əmr istifadə olunur?",
+      "options": [
+       "yum get",
+       "brew add",
+       "apt install",
+       "pkg-get",
+       "pacman -I"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: apt install"
+     },
+     {
+      "id": "linux-i-q1-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "s=0\nfor i in $(seq 4 5); do\n    if (( i % 2 == 0 )); then\n        s=$(( s + i ))\n    fi\ndone\necho $s",
+      "lang": "bash",
+      "options": [
+       "4",
+       "5",
+       "6",
+       "3",
+       "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-i-q1-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Seki 82' 'Sumqayit 91' 'Baki 66' 'Lenkeran 18' 'Gence 87' > d.txt\nawk '{s += $2} END {print s}' d.txt",
+      "lang": "bash",
+      "options": [
+       "343",
+       "344",
+       "342",
+       "345",
+       "346"
+      ],
+      "correctIndex": 1,
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 344"
+     },
+     {
+      "id": "linux-i-q1-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Quba,74,uzum Sumqayit,90,alma Seki,33,alma Baki,43,banan Lenkeran,48,banan > d.csv\ncut -d, -f2 d.csv | sort -n | tail -n 1",
+      "lang": "bash",
+      "options": [
+       "91",
+       "88",
+       "92",
+       "90",
+       "89"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 90"
+     },
+     {
+      "id": "linux-i-q1-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'terminal emri' | tr 'a-z' 'A-Z'",
+      "lang": "bash",
+      "answer": "TERMINAL EMRI",
+      "explanation": "Düzgün cavab: TERMINAL EMRI"
+     },
+     {
+      "id": "linux-i-q1-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'salam dunya' | tr -d 'a'",
+      "lang": "bash",
+      "answer": "slm duny",
+      "explanation": "Düzgün cavab: slm duny"
+     },
+     {
+      "id": "linux-i-q1-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'terminal emri' | tr -s ' ' | wc -w",
+      "lang": "bash",
+      "options": [
+       "0",
+       "4",
+       "2",
+       "3",
+       "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-i-q1-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' armud nar nar armud armud nar heyva nar heyva > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "options": [
+       "nar 6",
+       "nar 3",
+       "nar 5",
+       "nar 4",
+       "nar 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: nar 4"
+     },
+     {
+      "id": "linux-i-q1-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Baki 21' 'Sumqayit 11' 'Gence 98' 'Seki 79' 'Quba 42' > d.txt\nawk '{s += $2} END {print s}' d.txt",
+      "lang": "bash",
+      "options": [
+       "253",
+       "252",
+       "250",
+       "249",
+       "251"
+      ],
+      "correctIndex": 4,
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 251"
+     },
+     {
+      "id": "linux-i-q1-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' uzum gilas heyva armud banan erik alma > f.txt\ngrep -c 'r' f.txt",
+      "lang": "bash",
+      "options": [
+       "3",
+       "1",
+       "2",
+       "5",
+       "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-i-q1-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Seki,23,gilas Sumqayit,14,alma Lenkeran,95,uzum Gence,34,armud Quba,14,armud > d.csv\ncut -d, -f2 d.csv | sort -n | tail -n 1",
+      "lang": "bash",
+      "options": [
+       "95",
+       "93",
+       "97",
+       "96",
+       "94"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 95"
+     },
+     {
+      "id": "linux-i-q1-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'shell skript' | tr -d 'a'",
+      "lang": "bash",
+      "answer": "shell skript",
+      "explanation": "Düzgün cavab: shell skript"
+     },
+     {
+      "id": "linux-i-q1-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'kitabxana' | sed 's/k/0/'",
+      "lang": "bash",
+      "options": [
+       "-1itabxana",
+       "-2itabxana",
+       "2itabxana",
+       "1itabxana",
+       "0itabxana"
+      ],
+      "correctIndex": 4,
+      "explanation": "s/a/b/ yalnız ilk uyğunluğu, s/a/b/g isə hamısını əvəz edir. Düzgün cavab: 0itabxana"
+     },
+     {
+      "id": "linux-i-q1-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'salam dunya' | sed 's/u/0/'",
+      "lang": "bash",
+      "options": [
+       "salam d-2nya",
+       "salam d0nya",
+       "salam d1nya",
+       "salam d2nya",
+       "salam d-1nya"
+      ],
+      "correctIndex": 1,
+      "explanation": "s/a/b/ yalnız ilk uyğunluğu, s/a/b/g isə hamısını əvəz edir. Düzgün cavab: salam d0nya"
+     },
+     {
+      "id": "linux-i-q1-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "s=0\nfor i in $(seq 4 7); do\n    if (( i % 2 == 0 )); then\n        s=$(( s + i ))\n    fi\ndone\necho $s",
+      "lang": "bash",
+      "options": [
+       "10",
+       "12",
+       "8",
+       "11",
+       "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 10"
+     },
+     {
+      "id": "linux-i-q1-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'banana' | sed 's/b/0/'",
+      "lang": "bash",
+      "options": [
+       "0anana",
+       "2anana",
+       "-2anana",
+       "-1anana",
+       "1anana"
+      ],
+      "correctIndex": 0,
+      "explanation": "s/a/b/ yalnız ilk uyğunluğu, s/a/b/g isə hamısını əvəz edir. Düzgün cavab: 0anana"
+     },
+     {
+      "id": "linux-i-q1-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Lenkeran 69' 'Sumqayit 56' 'Baki 99' 'Seki 31' 'Quba 90' > d.txt\nawk '{s += $2} END {print s}' d.txt",
+      "lang": "bash",
+      "answer": "345",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 345"
+     },
+     {
+      "id": "linux-i-q1-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' uzum erik heyva alma gilas nar banan > f.txt\ngrep -c 'r' f.txt",
+      "lang": "bash",
+      "options": [
+       "3",
+       "5",
+       "4",
+       "1",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-i-q1-19",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' heyva alma heyva nar alma alma alma nar armud > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "answer": "alma 4",
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: alma 4"
+     },
+     {
+      "id": "linux-i-q1-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Gence 71' 'Quba 97' 'Lenkeran 79' 'Seki 16' 'Baki 17' > d.txt\nawk '$2 > 70 {c++} END {print c+0}' d.txt",
+      "lang": "bash",
+      "options": [
+       "3",
+       "1",
+       "4",
+       "5",
+       "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 3"
+     }
+    ],
+    [
+     {
+      "id": "linux-i-q2-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' armud uzum nar gilas alma banan heyva > f.txt\ngrep -c 'a' f.txt",
+      "lang": "bash",
+      "options": [
+       "1",
+       "5",
+       "6",
+       "7",
+       "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 6"
+     },
+     {
+      "id": "linux-i-q2-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Jurnal (log) faylları adətən hansı qovluqda saxlanılır?",
+      "options": [
+       "/etc/log",
+       "/home/log",
+       "/tmp/log",
+       "/usr/log",
+       "/var/log"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: /var/log"
+     },
+     {
+      "id": "linux-i-q2-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Lenkeran,81,heyva Gence,48,erik Baki,21,erik Sumqayit,82,gilas Seki,11,heyva > d.csv\ncut -d, -f2 d.csv | sort -n | head -n 1",
+      "lang": "bash",
+      "options": [
+       "10",
+       "12",
+       "13",
+       "9",
+       "11"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 11"
+     },
+     {
+      "id": "linux-i-q2-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "touch a.txt\nmkdir b\n[ -f a.txt ] && echo -n 1 || echo -n 0\n[ -d b ] && echo 1 || echo 0",
+      "lang": "bash",
+      "options": [
+       "10",
+       "11",
+       "9",
+       "12",
+       "13"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 11"
+     },
+     {
+      "id": "linux-i-q2-05",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Gence,16,alma Sumqayit,13,heyva Lenkeran,42,nar Baki,61,alma Seki,59,gilas > d.csv\ncut -d, -f3 d.csv | sort | head -n 1",
+      "lang": "bash",
+      "answer": "alma",
+      "explanation": "Düzgün cavab: alma"
+     },
+     {
+      "id": "linux-i-q2-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Sumqayit 99' 'Gence 27' 'Baki 48' 'Lenkeran 77' 'Quba 56' > d.txt\nawk '$2 > 69 {c++} END {print c+0}' d.txt",
+      "lang": "bash",
+      "answer": "2",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-i-q2-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "s=0\nfor i in $(seq 1 9); do\n    if (( i % 2 == 0 )); then\n        s=$(( s + i ))\n    fi\ndone\necho $s",
+      "lang": "bash",
+      "options": [
+       "21",
+       "18",
+       "19",
+       "22",
+       "20"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "linux-i-q2-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' nar heyva heyva armud armud armud alma armud heyva > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "answer": "armud 4",
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: armud 4"
+     },
+     {
+      "id": "linux-i-q2-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Gence,65,banan Seki,90,banan Baki,46,uzum Quba,22,uzum Lenkeran,29,gilas > d.csv\ncut -d, -f2 d.csv | sort -n | head -n 1",
+      "lang": "bash",
+      "options": [
+       "22",
+       "20",
+       "24",
+       "23",
+       "21"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 22"
+     },
+     {
+      "id": "linux-i-q2-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "s=0\nfor i in $(seq 2 5); do\n    if (( i % 2 == 0 )); then\n        s=$(( s + i ))\n    fi\ndone\necho $s",
+      "lang": "bash",
+      "options": [
+       "6",
+       "4",
+       "8",
+       "7",
+       "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "linux-i-q2-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Sistem konfiqurasiya faylları adətən hansı qovluqda olur?",
+      "options": [
+       "/home",
+       "/tmp",
+       "/etc",
+       "/bin",
+       "/usr/share/doc"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: /etc"
+     },
+     {
+      "id": "linux-i-q2-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' armud alma heyva alma alma armud armud heyva armud > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "answer": "armud 4",
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: armud 4"
+     },
+     {
+      "id": "linux-i-q2-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' nar banan gilas armud alma heyva uzum > f.txt\ngrep -c 'r' f.txt",
+      "lang": "bash",
+      "options": [
+       "5",
+       "2",
+       "4",
+       "3",
+       "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-i-q2-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Gence 63' 'Baki 75' 'Quba 66' 'Sumqayit 46' 'Lenkeran 99' > d.txt\nawk '$2 > 38 {c++} END {print c+0}' d.txt",
+      "lang": "bash",
+      "options": [
+       "7",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-i-q2-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'linux bash' | tr -s ' ' | wc -w",
+      "lang": "bash",
+      "options": [
+       "2",
+       "1",
+       "3",
+       "0",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-i-q2-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'salam dunya' | sed 's/y/0/'",
+      "lang": "bash",
+      "options": [
+       "salam dun2a",
+       "salam dun1a",
+       "salam dun-1a",
+       "salam dun0a",
+       "salam dun-2a"
+      ],
+      "correctIndex": 3,
+      "explanation": "s/a/b/ yalnız ilk uyğunluğu, s/a/b/g isə hamısını əvəz edir. Düzgün cavab: salam dun0a"
+     },
+     {
+      "id": "linux-i-q2-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' heyva heyva nar heyva alma armud armud alma nar > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "options": [
+       "heyva 1",
+       "heyva 4",
+       "heyva 5",
+       "heyva 3",
+       "heyva 2"
+      ],
+      "correctIndex": 3,
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: heyva 3"
+     },
+     {
+      "id": "linux-i-q2-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Lenkeran,18,heyva Sumqayit,16,uzum Baki,67,erik Gence,78,armud Seki,66,banan > d.csv\ncut -d, -f2 d.csv | sort -n | tail -n 1",
+      "lang": "bash",
+      "options": [
+       "78",
+       "77",
+       "79",
+       "76",
+       "80"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 78"
+     },
+     {
+      "id": "linux-i-q2-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' alma nar heyva alma heyva alma heyva heyva nar > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "options": [
+       "heyva 2",
+       "heyva 4",
+       "heyva 5",
+       "heyva 3",
+       "heyva 6"
+      ],
+      "correctIndex": 1,
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: heyva 4"
+     },
+     {
+      "id": "linux-i-q2-20",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' nar alma alma nar alma nar nar alma alma > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "answer": "alma 5",
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: alma 5"
+     }
+    ],
+    [
+     {
+      "id": "linux-i-q3-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Lenkeran 26' 'Seki 52' 'Gence 21' 'Sumqayit 56' 'Quba 11' > d.txt\nawk '{s += $2} END {print s}' d.txt",
+      "lang": "bash",
+      "options": [
+       "164",
+       "165",
+       "166",
+       "168",
+       "167"
+      ],
+      "correctIndex": 2,
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 166"
+     },
+     {
+      "id": "linux-i-q3-02",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'alma-armud' | sed 's/r/0/'",
+      "lang": "bash",
+      "options": [
+       "alma-a2mud",
+       "alma-a0mud",
+       "alma-a-2mud",
+       "alma-a-1mud",
+       "alma-a1mud"
+      ],
+      "correctIndex": 1,
+      "explanation": "s/a/b/ yalnız ilk uyğunluğu, s/a/b/g isə hamısını əvəz edir. Düzgün cavab: alma-a0mud"
+     },
+     {
+      "id": "linux-i-q3-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Gence,38,alma Seki,50,erik Sumqayit,47,erik Quba,72,nar Baki,39,erik > d.csv\ncut -d, -f2 d.csv | sort -n | head -n 1",
+      "lang": "bash",
+      "options": [
+       "36",
+       "38",
+       "40",
+       "39",
+       "37"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 38"
+     },
+     {
+      "id": "linux-i-q3-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' erik gilas heyva alma uzum nar armud > f.txt\ngrep -vc 'n' f.txt",
+      "lang": "bash",
+      "options": [
+       "1",
+       "5",
+       "6",
+       "7",
+       "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 6"
+     },
+     {
+      "id": "linux-i-q3-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' alma heyva heyva heyva armud armud armud alma nar > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "options": [
+       "heyva 5",
+       "heyva 1",
+       "heyva 2",
+       "heyva 3",
+       "heyva 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: heyva 3"
+     },
+     {
+      "id": "linux-i-q3-06",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Quba,12,banan Gence,57,uzum Baki,58,banan Lenkeran,12,banan Sumqayit,35,alma > d.csv\ncut -d, -f2 d.csv | sort -n | head -n 1",
+      "lang": "bash",
+      "answer": "12",
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "linux-i-q3-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'salam dunya' | tr -s ' ' | wc -w",
+      "lang": "bash",
+      "options": [
+       "1",
+       "4",
+       "2",
+       "3",
+       "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-i-q3-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' banan alma gilas nar heyva armud uzum > f.txt\ngrep -c 'a' f.txt",
+      "lang": "bash",
+      "answer": "6",
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 6"
+     },
+     {
+      "id": "linux-i-q3-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' armud nar alma armud alma nar armud nar alma > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "options": [
+       "nar 1",
+       "nar 2",
+       "nar 5",
+       "nar 3",
+       "nar 4"
+      ],
+      "correctIndex": 3,
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: nar 3"
+     },
+     {
+      "id": "linux-i-q3-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Quba 36' 'Gence 19' 'Seki 85' 'Lenkeran 15' 'Baki 63' > d.txt\nawk '$2 > 69 {c++} END {print c+0}' d.txt",
+      "lang": "bash",
+      "options": [
+       "-1",
+       "0",
+       "3",
+       "1",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 1"
+     },
+     {
+      "id": "linux-i-q3-11",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Seki 42' 'Baki 33' 'Lenkeran 46' 'Gence 29' 'Quba 84' > d.txt\nawk '$2 > 79 {c++} END {print c+0}' d.txt",
+      "lang": "bash",
+      "answer": "1",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 1"
+     },
+     {
+      "id": "linux-i-q3-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "sudo əmri nə edir?",
+      "options": [
+       "istifadəçini silir",
+       "paketi silir",
+       "faylı şifrələyir",
+       "əmri başqa istifadəçinin (adətən root) hüquqları ilə icra edir",
+       "sistemi yenidən başladır"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: əmri başqa istifadəçinin (adətən root) hüquqları ilə icra edir"
+     },
+     {
+      "id": "linux-i-q3-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' nar heyva banan erik alma armud uzum > f.txt\ngrep -c 'e' f.txt",
+      "lang": "bash",
+      "options": [
+       "2",
+       "5",
+       "3",
+       "1",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-i-q3-14",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Lenkeran 50' 'Sumqayit 28' 'Quba 54' 'Baki 97' 'Gence 63' > d.txt\nawk '{s += $2} END {print s}' d.txt",
+      "lang": "bash",
+      "answer": "292",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 292"
+     },
+     {
+      "id": "linux-i-q3-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "s=0\nfor i in $(seq 4 6); do\n    if (( i % 2 == 0 )); then\n        s=$(( s + i ))\n    fi\ndone\necho $s",
+      "lang": "bash",
+      "options": [
+       "10",
+       "8",
+       "11",
+       "12",
+       "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 10"
+     },
+     {
+      "id": "linux-i-q3-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "s=0\nfor i in $(seq 2 6); do\n    if (( i % 2 == 0 )); then\n        s=$(( s + i ))\n    fi\ndone\necho $s",
+      "lang": "bash",
+      "options": [
+       "11",
+       "13",
+       "14",
+       "10",
+       "12"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "linux-i-q3-17",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'kitabxana' | sed 's/k/0/g'",
+      "lang": "bash",
+      "options": [
+       "0itabxana",
+       "-1itabxana",
+       "1itabxana",
+       "-2itabxana",
+       "2itabxana"
+      ],
+      "correctIndex": 0,
+      "explanation": "s/a/b/ yalnız ilk uyğunluğu, s/a/b/g isə hamısını əvəz edir. Düzgün cavab: 0itabxana"
+     },
+     {
+      "id": "linux-i-q3-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Sumqayit 74' 'Baki 63' 'Quba 29' 'Seki 94' 'Gence 91' > d.txt\nawk '$2 > 33 {c++} END {print c+0}' d.txt",
+      "lang": "bash",
+      "answer": "4",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-i-q3-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Disk istifadəsini fayl sistemlərinə görə göstərən əmr hansıdır?",
+      "options": [
+       "mount -l",
+       "free -m",
+       "df -h",
+       "du -s",
+       "lsblk -f"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: df -h"
+     },
+     {
+      "id": "linux-i-q3-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' gilas uzum armud alma nar banan erik > f.txt\ngrep -ic 'n' f.txt",
+      "lang": "bash",
+      "options": [
+       "5",
+       "3",
+       "4",
+       "2",
+       "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 2"
+     }
+    ],
+    [
+     {
+      "id": "linux-i-q4-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' armud alma uzum banan heyva gilas erik > f.txt\ngrep -vc 'n' f.txt",
+      "lang": "bash",
+      "options": [
+       "6",
+       "7",
+       "8",
+       "5",
+       "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 6"
+     },
+     {
+      "id": "linux-i-q4-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' gilas uzum heyva nar alma banan erik > f.txt\ngrep -ic 'a' f.txt",
+      "lang": "bash",
+      "answer": "5",
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-i-q4-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' alma alma heyva armud heyva heyva alma armud alma > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "options": [
+       "heyva 2",
+       "alma 3",
+       "alma 6",
+       "alma 4",
+       "alma 5"
+      ],
+      "correctIndex": 3,
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: alma 4"
+     },
+     {
+      "id": "linux-i-q4-04",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Quba,34,heyva Baki,19,gilas Seki,54,armud Gence,87,banan Sumqayit,38,heyva > d.csv\ncut -d, -f3 d.csv | sort | head -n 1",
+      "lang": "bash",
+      "answer": "armud",
+      "explanation": "Düzgün cavab: armud"
+     },
+     {
+      "id": "linux-i-q4-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Gence 68' 'Sumqayit 91' 'Quba 68' 'Lenkeran 64' 'Seki 90' > d.txt\nawk '{s += $2} END {print s}' d.txt",
+      "lang": "bash",
+      "options": [
+       "383",
+       "381",
+       "382",
+       "379",
+       "380"
+      ],
+      "correctIndex": 1,
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 381"
+     },
+     {
+      "id": "linux-i-q4-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Seki,15,heyva Sumqayit,94,nar Baki,76,banan Lenkeran,26,nar Quba,82,uzum > d.csv\ncut -d, -f2 d.csv | sort -n | tail -n 1",
+      "lang": "bash",
+      "options": [
+       "93",
+       "92",
+       "94",
+       "96",
+       "95"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 94"
+     },
+     {
+      "id": "linux-i-q4-07",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "s=0\nfor i in $(seq 4 9); do\n    if (( i % 2 == 0 )); then\n        s=$(( s + i ))\n    fi\ndone\necho $s",
+      "lang": "bash",
+      "answer": "18",
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "linux-i-q4-08",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Gence,95,banan Quba,62,banan Sumqayit,41,uzum Seki,50,uzum Lenkeran,41,nar > d.csv\ncut -d, -f2 d.csv | sort -n | tail -n 1",
+      "lang": "bash",
+      "answer": "95",
+      "explanation": "Düzgün cavab: 95"
+     },
+     {
+      "id": "linux-i-q4-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "s=0\nfor i in $(seq 1 7); do\n    if (( i % 2 == 0 )); then\n        s=$(( s + i ))\n    fi\ndone\necho $s",
+      "lang": "bash",
+      "options": [
+       "13",
+       "14",
+       "10",
+       "11",
+       "12"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "linux-i-q4-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Quba,41,erik Baki,90,heyva Sumqayit,92,nar Seki,94,nar Lenkeran,81,nar > d.csv\ncut -d, -f2 d.csv | sort -n | tail -n 1",
+      "lang": "bash",
+      "options": [
+       "93",
+       "92",
+       "95",
+       "96",
+       "94"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 94"
+     },
+     {
+      "id": "linux-i-q4-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Prosesi ID-sinə görə dayandırmaq üçün siqnal göndərən əmr hansıdır?",
+      "options": [
+       "end",
+       "halt",
+       "term",
+       "stop",
+       "kill"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: kill"
+     },
+     {
+      "id": "linux-i-q4-12",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Sumqayit 49' 'Quba 25' 'Lenkeran 38' 'Seki 43' 'Gence 90' > d.txt\nawk '$2 > 40 {c++} END {print c+0}' d.txt",
+      "lang": "bash",
+      "options": [
+       "4",
+       "5",
+       "1",
+       "3",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-i-q4-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' nar nar alma armud nar nar armud heyva nar > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "options": [
+       "nar 6",
+       "nar 5",
+       "nar 4",
+       "nar 7",
+       "nar 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: nar 5"
+     },
+     {
+      "id": "linux-i-q4-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "s=0\nfor i in $(seq 1 8); do\n    if (( i % 2 == 0 )); then\n        s=$(( s + i ))\n    fi\ndone\necho $s",
+      "lang": "bash",
+      "options": [
+       "19",
+       "22",
+       "21",
+       "18",
+       "20"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 20"
+     },
+     {
+      "id": "linux-i-q4-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "s=0\nfor i in $(seq 2 7); do\n    if (( i % 2 == 0 )); then\n        s=$(( s + i ))\n    fi\ndone\necho $s",
+      "lang": "bash",
+      "options": [
+       "12",
+       "13",
+       "14",
+       "10",
+       "11"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 12"
+     },
+     {
+      "id": "linux-i-q4-16",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'alma-armud' | sed 's/a/0/'",
+      "lang": "bash",
+      "options": [
+       "-1lma-armud",
+       "0lm0-0rmud",
+       "1lma-armud",
+       "2lma-armud",
+       "0lma-armud"
+      ],
+      "correctIndex": 4,
+      "explanation": "s/a/b/ yalnız ilk uyğunluğu, s/a/b/g isə hamısını əvəz edir. Düzgün cavab: 0lma-armud"
+     },
+     {
+      "id": "linux-i-q4-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Gence,92,erik Baki,67,armud Seki,63,uzum Sumqayit,17,gilas Lenkeran,10,heyva > d.csv\ncut -d, -f3 d.csv | sort | tail -n 1",
+      "lang": "bash",
+      "answer": "uzum",
+      "explanation": "Düzgün cavab: uzum"
+     },
+     {
+      "id": "linux-i-q4-18",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'salam dunya' | sed 's/d/0/'",
+      "lang": "bash",
+      "options": [
+       "salam -1unya",
+       "salam 0unya",
+       "salam 1unya",
+       "salam -2unya",
+       "salam 2unya"
+      ],
+      "correctIndex": 1,
+      "explanation": "s/a/b/ yalnız ilk uyğunluğu, s/a/b/g isə hamısını əvəz edir. Düzgün cavab: salam 0unya"
+     },
+     {
+      "id": "linux-i-q4-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'shell skript' | tr -s ' ' | wc -w",
+      "lang": "bash",
+      "options": [
+       "4",
+       "2",
+       "0",
+       "1",
+       "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-i-q4-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "İşləyən prosesləri göstərən əmr hansıdır?",
+      "options": [
+       "jobs-all",
+       "run",
+       "ps",
+       "tasklist",
+       "proc"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: ps"
+     }
+    ],
+    [
+     {
+      "id": "linux-i-q5-01",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' armud heyva alma armud nar heyva alma alma heyva > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "options": [
+       "heyva 2",
+       "alma 2",
+       "heyva 3",
+       "heyva 5",
+       "heyva 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: heyva 3"
+     },
+     {
+      "id": "linux-i-q5-02",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "s=0\nfor i in $(seq 3 9); do\n    if (( i % 2 == 0 )); then\n        s=$(( s + i ))\n    fi\ndone\necho $s",
+      "lang": "bash",
+      "answer": "18",
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "linux-i-q5-03",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "s=0\nfor i in $(seq 4 8); do\n    if (( i % 2 == 0 )); then\n        s=$(( s + i ))\n    fi\ndone\necho $s",
+      "lang": "bash",
+      "options": [
+       "19",
+       "17",
+       "18",
+       "16",
+       "20"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 18"
+     },
+     {
+      "id": "linux-i-q5-04",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' heyva alma armud heyva armud alma nar alma heyva > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "options": [
+       "heyva 5",
+       "heyva 2",
+       "heyva 3",
+       "nar 1",
+       "heyva 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: heyva 3"
+     },
+     {
+      "id": "linux-i-q5-05",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'salam dunya' | sed 's/l/0/'",
+      "lang": "bash",
+      "options": [
+       "sa-1am dunya",
+       "sa1am dunya",
+       "sa0am dunya",
+       "sa-2am dunya",
+       "sa2am dunya"
+      ],
+      "correctIndex": 2,
+      "explanation": "s/a/b/ yalnız ilk uyğunluğu, s/a/b/g isə hamısını əvəz edir. Düzgün cavab: sa0am dunya"
+     },
+     {
+      "id": "linux-i-q5-06",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Gence 63' 'Lenkeran 41' 'Baki 11' 'Quba 79' 'Sumqayit 91' > d.txt\nawk '$2 > 65 {c++} END {print c+0}' d.txt",
+      "lang": "bash",
+      "options": [
+       "4",
+       "3",
+       "2",
+       "1",
+       "0"
+      ],
+      "correctIndex": 2,
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-i-q5-07",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' nar alma nar alma alma nar heyva heyva nar > f.txt\nsort f.txt | uniq -c | sort -rn -k1,1 -k2,2 | head -n 1 | awk '{print $2, $1}'",
+      "lang": "bash",
+      "options": [
+       "nar 5",
+       "heyva 2",
+       "nar 4",
+       "nar 3",
+       "nar 6"
+      ],
+      "correctIndex": 2,
+      "explanation": "uniq yalnız qonşu təkrarları birləşdirir — ona görə əvvəlcə sort lazımdır. Düzgün cavab: nar 4"
+     },
+     {
+      "id": "linux-i-q5-08",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Seki 37' 'Baki 89' 'Sumqayit 97' 'Quba 75' 'Gence 59' > d.txt\nawk '{s += $2} END {print s}' d.txt",
+      "lang": "bash",
+      "options": [
+       "359",
+       "357",
+       "358",
+       "355",
+       "356"
+      ],
+      "correctIndex": 1,
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 357"
+     },
+     {
+      "id": "linux-i-q5-09",
+      "level": "intermediate",
+      "type": "single",
+      "text": "chmod +x skript.sh nə edir?",
+      "options": [
+       "fayla icra (execute) hüququ əlavə edir",
+       "faylın sahibini dəyişir",
+       "faylı arxivləyir",
+       "faylı silir",
+       "faylı gizlədir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: fayla icra (execute) hüququ əlavə edir"
+     },
+     {
+      "id": "linux-i-q5-10",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' alma nar uzum banan erik heyva gilas > f.txt\ngrep -vc 'n' f.txt",
+      "lang": "bash",
+      "options": [
+       "5",
+       "2",
+       "6",
+       "7",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-i-q5-11",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'alma-armud' | sed 's/l/0/'",
+      "lang": "bash",
+      "options": [
+       "a-1ma-armud",
+       "a1ma-armud",
+       "a2ma-armud",
+       "a-2ma-armud",
+       "a0ma-armud"
+      ],
+      "correctIndex": 4,
+      "explanation": "s/a/b/ yalnız ilk uyğunluğu, s/a/b/g isə hamısını əvəz edir. Düzgün cavab: a0ma-armud"
+     },
+     {
+      "id": "linux-i-q5-12",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' alma erik nar armud banan gilas heyva > f.txt\ngrep -ic 'r' f.txt",
+      "lang": "bash",
+      "answer": "3",
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-i-q5-13",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Lenkeran,81,erik Gence,82,erik Seki,50,heyva Baki,58,nar Quba,36,gilas > d.csv\ncut -d, -f2 d.csv | sort -n | head -n 1",
+      "lang": "bash",
+      "options": [
+       "35",
+       "36",
+       "37",
+       "38",
+       "34"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 36"
+     },
+     {
+      "id": "linux-i-q5-14",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' armud uzum heyva erik gilas banan nar > f.txt\ngrep -c 'r' f.txt",
+      "lang": "bash",
+      "options": [
+       "2",
+       "4",
+       "5",
+       "3",
+       "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-i-q5-15",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' Lenkeran,39,alma Quba,78,uzum Seki,52,uzum Gence,69,erik Sumqayit,45,uzum > d.csv\ncut -d, -f2 d.csv | sort -n | head -n 1",
+      "lang": "bash",
+      "options": [
+       "39",
+       "38",
+       "41",
+       "37",
+       "40"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 39"
+     },
+     {
+      "id": "linux-i-q5-16",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo 'linux bash' | tr -d 'a'",
+      "lang": "bash",
+      "answer": "linux bsh",
+      "explanation": "Düzgün cavab: linux bsh"
+     },
+     {
+      "id": "linux-i-q5-17",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' armud alma uzum heyva banan gilas erik > f.txt\ngrep -c 'a' f.txt",
+      "lang": "bash",
+      "answer": "5",
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-i-q5-18",
+      "level": "intermediate",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' alma armud nar banan heyva uzum erik > f.txt\ngrep -vc 'e' f.txt",
+      "lang": "bash",
+      "answer": "5",
+      "explanation": "grep -c uyğun sətirləri sayır, -v uyğun gəlməyənləri seçir. Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-i-q5-19",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Faylın sahibini dəyişən əmr hansıdır?",
+      "options": [
+       "chmod",
+       "chgrp-only",
+       "owner",
+       "chown",
+       "usermod"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: chown"
+     },
+     {
+      "id": "linux-i-q5-20",
+      "level": "intermediate",
+      "type": "single",
+      "text": "Xidmətin (service) vəziyyətini göstərən systemd əmri hansıdır?",
+      "options": [
+       "systemctl status ad",
+       "initctl ad",
+       "systemd show-all",
+       "ps service ad",
+       "service-list ad"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: systemctl status ad"
+     }
+    ]
+   ]
+  },
+  {
+   "level": "advanced",
+   "name": "İrəli",
+   "quizzes": [
+    [
+     {
+      "id": "linux-a-q1-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(armud alma nar uzum heyva)\necho ${a[@]:1:2}",
+      "lang": "bash",
+      "answer": "alma nar",
+      "explanation": "Düzgün cavab: alma nar"
+     },
+     {
+      "id": "linux-a-q1-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Baki 29' 'Baki 42' 'Baki 30' 'Seki 41' 'Seki 34' 'Seki 26' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "answer": "101 Seki",
+      "explanation": "Düzgün cavab: 101 Seki"
+     },
+     {
+      "id": "linux-a-q1-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(banan alma armud erik heyva)\necho ${a[@]:1:2}",
+      "lang": "bash",
+      "answer": "alma armud",
+      "explanation": "Düzgün cavab: alma armud"
+     },
+     {
+      "id": "linux-a-q1-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' erik nar heyva uzum alma armud gilas > f.txt\nsed '2,5d' f.txt | wc -l",
+      "lang": "bash",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-a-q1-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo data > orijinal.txt\nln orijinal.txt hard0.txt\nln orijinal.txt hard1.txt\nln orijinal.txt hard2.txt\nln -s orijinal.txt simvol.txt\nrm orijinal.txt\nstat -c %h hard0.txt",
+      "lang": "bash",
+      "options": [
+       "3",
+       "5",
+       "4",
+       "1",
+       "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sərt keçid (hard link) eyni inode-a işarə edir və orijinal silinsə də məlumat qalır; simvolik keçid isə ad vasitəsilə işarə edir. Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-a-q1-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Inode nədir?",
+      "options": [
+       "fayl haqqında metadata (icazələr, sahib, blok ünvanları) saxlayan struktur",
+       "diskin bölməsi",
+       "prosesin ID-si",
+       "faylın adı",
+       "qovluğun ölçüsü"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: fayl haqqında metadata (icazələr, sahib, blok ünvanları) saxlayan struktur"
+     },
+     {
+      "id": "linux-a-q1-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Seki 19' 'Gence 42' 'Seki 40' 'Seki 18' 'Seki 45' 'Gence 22' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "options": [
+       "123 Seki",
+       "120 Seki",
+       "121 Seki",
+       "122 Seki",
+       "124 Seki"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 122 Seki"
+     },
+     {
+      "id": "linux-a-q1-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(erik alma armud heyva banan)\necho ${a[@]:1:2}",
+      "lang": "bash",
+      "answer": "alma armud",
+      "explanation": "Düzgün cavab: alma armud"
+     },
+     {
+      "id": "linux-a-q1-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(erik nar heyva banan alma)\necho ${#a[@]} ${a[2]}",
+      "lang": "bash",
+      "answer": "5 heyva",
+      "explanation": "Düzgün cavab: 5 heyva"
+     },
+     {
+      "id": "linux-a-q1-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skriptin çıxışı «kod.min» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "f=kod.min.js\necho ___",
+      "lang": "bash",
+      "options": [
+       "${f##*.}",
+       "${#f}",
+       "${f#*.}",
+       "${f%.*}",
+       "${f%%.*}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: ${f%.*}"
+     },
+     {
+      "id": "linux-a-q1-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(banan alma gilas nar erik)\na+=(yeni)\necho ${a[-1]} ${#a[@]}",
+      "lang": "bash",
+      "answer": "yeni 6",
+      "explanation": "Düzgün cavab: yeni 6"
+     },
+     {
+      "id": "linux-a-q1-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(armud nar gilas erik banan)\necho ${a[@]:1:2}",
+      "lang": "bash",
+      "answer": "nar gilas",
+      "explanation": "Düzgün cavab: nar gilas"
+     },
+     {
+      "id": "linux-a-q1-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/x1.log\ntouch a/b/y0.log\ntouch a/b/c/z0.txt\nfind a -name '*.log' | wc -l",
+      "lang": "bash",
+      "options": [
+       "5",
+       "4",
+       "3",
+       "1",
+       "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-a-q1-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/x1.log\ntouch a/x2.log\ntouch a/b/y0.log\ntouch a/b/c/z0.txt\nfind a -name '*.log' | wc -l",
+      "lang": "bash",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-a-q1-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Gence 32' 'Gence 40' 'Gence 11' 'Seki 32' 'Gence 14' 'Gence 18' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "options": [
+       "115 Gence",
+       "113 Gence",
+       "117 Gence",
+       "114 Gence",
+       "116 Gence"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 115 Gence"
+     },
+     {
+      "id": "linux-a-q1-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Lenkeran 19' 'Quba 68' 'Baki 58' 'Gence 66' 'Sumqayit 19' > d.txt\nawk '{s += $2} END {print s}' d.txt",
+      "lang": "bash",
+      "answer": "230",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 230"
+     },
+     {
+      "id": "linux-a-q1-17",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "umask 002\nmkdir d\nstat -c %a d",
+      "lang": "bash",
+      "options": [
+       "774",
+       "773",
+       "777",
+       "775",
+       "776"
+      ],
+      "correctIndex": 3,
+      "explanation": "Yeni fayl üçün baza 666, qovluq üçün 777-dir; umask-dakı bitlər bu icazələrdən çıxarılır. Düzgün cavab: 775"
+     },
+     {
+      "id": "linux-a-q1-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(uzum alma heyva nar armud)\necho ${#a[@]} ${a[2]}",
+      "lang": "bash",
+      "options": [
+       "3 heyva",
+       "6 heyva",
+       "4 heyva",
+       "7 heyva",
+       "5 heyva"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 5 heyva"
+     },
+     {
+      "id": "linux-a-q1-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "umask 077\ntouch f.txt\nstat -c %a f.txt",
+      "lang": "bash",
+      "options": [
+       "598",
+       "599",
+       "601",
+       "600",
+       "602"
+      ],
+      "correctIndex": 3,
+      "explanation": "Yeni fayl üçün baza 666, qovluq üçün 777-dir; umask-dakı bitlər bu icazələrdən çıxarılır. Düzgün cavab: 600"
+     },
+     {
+      "id": "linux-a-q1-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo x > f0.log\necho x x > f1.log\necho y > notes.txt\nls *.log | xargs wc -w | tail -n 1 | awk '{print $1}'",
+      "lang": "bash",
+      "options": [
+       "2",
+       "5",
+       "1",
+       "4",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "xargs siyahını əmrin arqumentlərinə çevirir; wc bir neçə fayl üçün sonda «total» sətrini verir. Düzgün cavab: 3"
+     }
+    ],
+    [
+     {
+      "id": "linux-a-q2-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Gence 89' 'Seki 15' 'Sumqayit 26' 'Quba 52' 'Lenkeran 62' > d.txt\nawk '{s += $2} END {print s}' d.txt",
+      "lang": "bash",
+      "answer": "244",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 244"
+     },
+     {
+      "id": "linux-a-q2-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "umask 027\ntouch f.txt\nstat -c %a f.txt",
+      "lang": "bash",
+      "answer": "640",
+      "explanation": "Yeni fayl üçün baza 666, qovluq üçün 777-dir; umask-dakı bitlər bu icazələrdən çıxarılır. Düzgün cavab: 640"
+     },
+     {
+      "id": "linux-a-q2-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(uzum armud nar banan gilas)\na+=(yeni)\necho ${a[-1]} ${#a[@]}",
+      "lang": "bash",
+      "options": [
+       "yeni 8",
+       "yeni 7",
+       "yeni 6",
+       "yeni 5",
+       "yeni 4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: yeni 6"
+     },
+     {
+      "id": "linux-a-q2-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Seki 31' 'Quba 50' 'Gence 20' 'Sumqayit 41' 'Lenkeran 11' > d.txt\nawk '$2 > 31 {c++} END {print c+0}' d.txt",
+      "lang": "bash",
+      "answer": "2",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-a-q2-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(banan alma heyva nar uzum)\na+=(yeni)\necho ${a[-1]} ${#a[@]}",
+      "lang": "bash",
+      "options": [
+       "yeni 8",
+       "yeni 7",
+       "yeni 6",
+       "yeni 4",
+       "yeni 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: yeni 6"
+     },
+     {
+      "id": "linux-a-q2-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' nar gilas armud uzum erik alma banan > f.txt\nsed '2,4d' f.txt | wc -l",
+      "lang": "bash",
+      "options": [
+       "4",
+       "6",
+       "2",
+       "5",
+       "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-a-q2-07",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Lenkeran 19' 'Baki 80' 'Gence 61' 'Sumqayit 65' 'Seki 98' > d.txt\nawk '{s += $2} END {print s}' d.txt",
+      "lang": "bash",
+      "answer": "323",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 323"
+     },
+     {
+      "id": "linux-a-q2-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(erik armud alma uzum banan)\necho ${a[@]:1:2}",
+      "lang": "bash",
+      "answer": "armud alma",
+      "explanation": "Düzgün cavab: armud alma"
+     },
+     {
+      "id": "linux-a-q2-09",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo x > f0.log\necho x x > f1.log\necho x x x > f2.log\necho y > notes.txt\nls *.log | xargs wc -w | tail -n 1 | awk '{print $1}'",
+      "lang": "bash",
+      "options": [
+       "7",
+       "5",
+       "8",
+       "4",
+       "6"
+      ],
+      "correctIndex": 4,
+      "explanation": "xargs siyahını əmrin arqumentlərinə çevirir; wc bir neçə fayl üçün sonda «total» sətrini verir. Düzgün cavab: 6"
+     },
+     {
+      "id": "linux-a-q2-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Load average (uptime-da) nəyi göstərir?",
+      "options": [
+       "yaddaş istifadəsini faizlə",
+       "müəyyən dövr ərzində icra üçün gözləyən və ya işləyən proseslərin orta sayını",
+       "şəbəkə trafikini",
+       "CPU temperaturunu",
+       "disk sürətini"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: müəyyən dövr ərzində icra üçün gözləyən və ya işləyən proseslərin orta sayını"
+     },
+     {
+      "id": "linux-a-q2-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo x > f0.log\necho x x > f1.log\necho x x x > f2.log\necho x x x x > f3.log\necho x x x x x > f4.log\necho y > notes.txt\nls *.log | xargs wc -w | tail -n 1 | awk '{print $1}'",
+      "lang": "bash",
+      "options": [
+       "13",
+       "17",
+       "15",
+       "16",
+       "14"
+      ],
+      "correctIndex": 2,
+      "explanation": "xargs siyahını əmrin arqumentlərinə çevirir; wc bir neçə fayl üçün sonda «total» sətrini verir. Düzgün cavab: 15"
+     },
+     {
+      "id": "linux-a-q2-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Seki 70' 'Gence 38' 'Sumqayit 80' 'Lenkeran 45' 'Baki 63' > d.txt\nawk '{s += $2} END {print s}' d.txt",
+      "lang": "bash",
+      "answer": "296",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 296"
+     },
+     {
+      "id": "linux-a-q2-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/x1.log\ntouch a/x2.log\ntouch a/b/y0.log\ntouch a/b/y1.log\ntouch a/b/y2.log\ntouch a/b/c/z0.txt\nfind a -name '*.log' | wc -l",
+      "lang": "bash",
+      "answer": "6",
+      "explanation": "Düzgün cavab: 6"
+     },
+     {
+      "id": "linux-a-q2-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Baki 50' 'Gence 40' 'Gence 30' 'Baki 30' 'Gence 31' 'Seki 35' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "options": [
+       "99 Gence",
+       "103 Gence",
+       "101 Gence",
+       "102 Gence",
+       "100 Gence"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 101 Gence"
+     },
+     {
+      "id": "linux-a-q2-15",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Quba 21' 'Seki 61' 'Gence 97' 'Baki 81' 'Lenkeran 57' > d.txt\nawk '{s += $2} END {print s}' d.txt",
+      "lang": "bash",
+      "answer": "317",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 317"
+     },
+     {
+      "id": "linux-a-q2-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skriptin çıxışı «arxiv.tar» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "f=arxiv.tar.gz\necho ___",
+      "lang": "bash",
+      "options": [
+       "${f%%.*}",
+       "${#f}",
+       "${f#*.}",
+       "${f##*.}",
+       "${f%.*}"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: ${f%.*}"
+     },
+     {
+      "id": "linux-a-q2-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Lenkeran 30' 'Gence 99' 'Quba 10' 'Baki 31' 'Seki 37' > d.txt\nawk '$2 > 45 {c++} END {print c+0}' d.txt",
+      "lang": "bash",
+      "answer": "1",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 1"
+     },
+     {
+      "id": "linux-a-q2-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo data > orijinal.txt\nln orijinal.txt hard0.txt\nln orijinal.txt hard1.txt\nln -s orijinal.txt simvol.txt\nrm orijinal.txt\ncat simvol.txt 2>/dev/null || echo qırıq",
+      "lang": "bash",
+      "answer": "qırıq",
+      "explanation": "Sərt keçid (hard link) eyni inode-a işarə edir və orijinal silinsə də məlumat qalır; simvolik keçid isə ad vasitəsilə işarə edir. Düzgün cavab: qırıq"
+     },
+     {
+      "id": "linux-a-q2-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo data > orijinal.txt\nln orijinal.txt hard0.txt\nln -s orijinal.txt simvol.txt\nrm orijinal.txt\nstat -c %h hard0.txt",
+      "lang": "bash",
+      "options": [
+       "-1",
+       "2",
+       "3",
+       "0",
+       "1"
+      ],
+      "correctIndex": 4,
+      "explanation": "Sərt keçid (hard link) eyni inode-a işarə edir və orijinal silinsə də məlumat qalır; simvolik keçid isə ad vasitəsilə işarə edir. Düzgün cavab: 1"
+     },
+     {
+      "id": "linux-a-q2-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/b/y0.log\ntouch a/b/y1.log\ntouch a/b/c/z0.txt\nfind a -name '*.log' | wc -l",
+      "lang": "bash",
+      "options": [
+       "2",
+       "4",
+       "5",
+       "3",
+       "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3"
+     }
+    ],
+    [
+     {
+      "id": "linux-a-q3-01",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "umask 022\ntouch f.txt\nstat -c %a f.txt",
+      "lang": "bash",
+      "options": [
+       "645",
+       "643",
+       "646",
+       "644",
+       "642"
+      ],
+      "correctIndex": 3,
+      "explanation": "Yeni fayl üçün baza 666, qovluq üçün 777-dir; umask-dakı bitlər bu icazələrdən çıxarılır. Düzgün cavab: 644"
+     },
+     {
+      "id": "linux-a-q3-02",
+      "level": "advanced",
+      "type": "single",
+      "text": "SUID biti qoyulmuş icra faylı necə işləyir?",
+      "options": [
+       "yalnız root icra edə bilər",
+       "heç kim icra edə bilməz",
+       "qovluqdakı faylları gizlədir",
+       "faylı silinməz edir",
+       "faylın sahibinin hüquqları ilə icra olunur"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: faylın sahibinin hüquqları ilə icra olunur"
+     },
+     {
+      "id": "linux-a-q3-03",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/x1.log\ntouch a/x2.log\ntouch a/b/y0.log\ntouch a/b/y1.log\ntouch a/b/y2.log\ntouch a/b/c/z0.txt\nfind a -type d | wc -l",
+      "lang": "bash",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-a-q3-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo data > orijinal.txt\nln orijinal.txt hard0.txt\nln orijinal.txt hard1.txt\nln -s orijinal.txt simvol.txt\nrm orijinal.txt\nstat -c %h hard0.txt",
+      "lang": "bash",
+      "options": [
+       "3",
+       "0",
+       "4",
+       "1",
+       "2"
+      ],
+      "correctIndex": 4,
+      "explanation": "Sərt keçid (hard link) eyni inode-a işarə edir və orijinal silinsə də məlumat qalır; simvolik keçid isə ad vasitəsilə işarə edir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-a-q3-05",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Seki 39' 'Baki 30' 'Baki 22' 'Seki 13' 'Seki 45' 'Baki 48' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "options": [
+       "99 Baki",
+       "100 Baki",
+       "101 Baki",
+       "98 Baki",
+       "102 Baki"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 100 Baki"
+     },
+     {
+      "id": "linux-a-q3-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/x1.log\ntouch a/x2.log\ntouch a/b/y0.log\ntouch a/b/c/z0.txt\ntouch a/b/c/z1.txt\nfind a -maxdepth 2 -type f | wc -l",
+      "lang": "bash",
+      "options": [
+       "3",
+       "6",
+       "5",
+       "4",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-a-q3-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Sticky bit (məs. /tmp-də) nəyi təmin edir?",
+      "options": [
+       "faylları şifrələyir",
+       "qovluğu gizlədir",
+       "faylları avtomatik silir",
+       "qovluğu silinməz edir",
+       "qovluqdakı faylı yalnız onun sahibi (və root) silə bilər"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: qovluqdakı faylı yalnız onun sahibi (və root) silə bilər"
+     },
+     {
+      "id": "linux-a-q3-08",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "ls yoxdur.txt 2>/dev/null; echo $?",
+      "lang": "bash",
+      "options": [
+       "2",
+       "3",
+       "0",
+       "4",
+       "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "$? son əmrin çıxış kodudur: 0 — uğur, sıfırdan fərqli — xəta. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-a-q3-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/b/y0.log\ntouch a/b/y1.log\ntouch a/b/y2.log\ntouch a/b/c/z0.txt\nfind a -name '*.log' | wc -l",
+      "lang": "bash",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-a-q3-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Gence 14' 'Seki 38' 'Gence 45' 'Baki 15' 'Seki 11' 'Baki 39' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "answer": "59 Gence",
+      "explanation": "Düzgün cavab: 59 Gence"
+     },
+     {
+      "id": "linux-a-q3-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "ls movcud_deyil 2>&1 >/dev/null | wc -l",
+      "lang": "bash",
+      "options": [
+       "2",
+       "3",
+       "1",
+       "0",
+       "-1"
+      ],
+      "correctIndex": 2,
+      "explanation": "2> stderr-i, > stdout-u yönləndirir; yönləndirmələrin sırası vacibdir. Düzgün cavab: 1"
+     },
+     {
+      "id": "linux-a-q3-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(armud uzum nar heyva erik)\na+=(yeni)\necho ${a[-1]} ${#a[@]}",
+      "lang": "bash",
+      "options": [
+       "yeni 8",
+       "yeni 4",
+       "yeni 6",
+       "yeni 5",
+       "yeni 7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: yeni 6"
+     },
+     {
+      "id": "linux-a-q3-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Lenkeran 89' 'Quba 10' 'Gence 30' 'Seki 69' 'Baki 12' > d.txt\nawk '$2 > 31 {c++} END {print c+0}' d.txt",
+      "lang": "bash",
+      "answer": "2",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-a-q3-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo data > orijinal.txt\nln orijinal.txt hard0.txt\nln orijinal.txt hard1.txt\nln orijinal.txt hard2.txt\nln -s orijinal.txt simvol.txt\nrm orijinal.txt\ncat simvol.txt 2>/dev/null || echo qırıq",
+      "lang": "bash",
+      "answer": "qırıq",
+      "explanation": "Sərt keçid (hard link) eyni inode-a işarə edir və orijinal silinsə də məlumat qalır; simvolik keçid isə ad vasitəsilə işarə edir. Düzgün cavab: qırıq"
+     },
+     {
+      "id": "linux-a-q3-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Gence 16' 'Seki 14' 'Baki 34' 'Gence 37' 'Gence 15' 'Baki 19' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "options": [
+       "69 Gence",
+       "68 Gence",
+       "70 Gence",
+       "67 Gence",
+       "66 Gence"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 68 Gence"
+     },
+     {
+      "id": "linux-a-q3-16",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/x1.log\ntouch a/b/y0.log\ntouch a/b/y1.log\ntouch a/b/c/z0.txt\ntouch a/b/c/z1.txt\nfind a -name '*.log' | wc -l",
+      "lang": "bash",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-a-q3-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/x1.log\ntouch a/x2.log\ntouch a/b/y0.log\ntouch a/b/c/z0.txt\nfind a -type d | wc -l",
+      "lang": "bash",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-a-q3-18",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/b/y0.log\ntouch a/b/c/z0.txt\ntouch a/b/c/z1.txt\nfind a -maxdepth 2 -type f | wc -l",
+      "lang": "bash",
+      "answer": "2",
+      "explanation": "Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-a-q3-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' armud nar banan uzum heyva alma gilas > f.txt\nsed -n '1,2p' f.txt | tail -n 1",
+      "lang": "bash",
+      "answer": "nar",
+      "explanation": "Düzgün cavab: nar"
+     },
+     {
+      "id": "linux-a-q3-20",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/x1.log\ntouch a/b/y0.log\ntouch a/b/c/z0.txt\nfind a -maxdepth 2 -type f | wc -l",
+      "lang": "bash",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     }
+    ],
+    [
+     {
+      "id": "linux-a-q4-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' alma erik gilas armud banan heyva nar > f.txt\nsed -n '2,3p' f.txt | tail -n 1",
+      "lang": "bash",
+      "answer": "gilas",
+      "explanation": "Düzgün cavab: gilas"
+     },
+     {
+      "id": "linux-a-q4-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' gilas alma armud heyva uzum erik nar > f.txt\nsed -n '3,4p' f.txt | tail -n 1",
+      "lang": "bash",
+      "answer": "heyva",
+      "explanation": "Düzgün cavab: heyva"
+     },
+     {
+      "id": "linux-a-q4-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo x > f0.log\necho x x > f1.log\necho x x x > f2.log\necho x x x x > f3.log\necho y > notes.txt\nls *.log | xargs wc -w | tail -n 1 | awk '{print $1}'",
+      "lang": "bash",
+      "options": [
+       "8",
+       "11",
+       "12",
+       "9",
+       "10"
+      ],
+      "correctIndex": 4,
+      "explanation": "xargs siyahını əmrin arqumentlərinə çevirir; wc bir neçə fayl üçün sonda «total» sətrini verir. Düzgün cavab: 10"
+     },
+     {
+      "id": "linux-a-q4-04",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/b/y0.log\ntouch a/b/y1.log\ntouch a/b/c/z0.txt\ntouch a/b/c/z1.txt\nfind a -name '*.log' | wc -l",
+      "lang": "bash",
+      "options": [
+       "2",
+       "5",
+       "1",
+       "3",
+       "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-a-q4-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(gilas alma banan uzum nar)\necho ${a[@]:1:2}",
+      "lang": "bash",
+      "answer": "alma banan",
+      "explanation": "Düzgün cavab: alma banan"
+     },
+     {
+      "id": "linux-a-q4-06",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' armud banan nar alma heyva gilas uzum > f.txt\nsed '3,5d' f.txt | wc -l",
+      "lang": "bash",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-a-q4-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(gilas banan uzum erik armud)\na+=(yeni)\necho ${a[-1]} ${#a[@]}",
+      "lang": "bash",
+      "options": [
+       "yeni 4",
+       "yeni 8",
+       "yeni 7",
+       "yeni 5",
+       "yeni 6"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: yeni 6"
+     },
+     {
+      "id": "linux-a-q4-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' heyva erik armud nar banan gilas uzum > f.txt\nsed '1,3d' f.txt | wc -l",
+      "lang": "bash",
+      "answer": "4",
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-a-q4-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' alma banan nar armud uzum gilas heyva > f.txt\nsed -n '2,4p' f.txt | tail -n 1",
+      "lang": "bash",
+      "answer": "armud",
+      "explanation": "Düzgün cavab: armud"
+     },
+     {
+      "id": "linux-a-q4-10",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' heyva erik gilas nar alma banan uzum > f.txt\nsed -n '3,5p' f.txt | tail -n 1",
+      "lang": "bash",
+      "answer": "alma",
+      "explanation": "Düzgün cavab: alma"
+     },
+     {
+      "id": "linux-a-q4-11",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "( exit 3 ); echo $?",
+      "lang": "bash",
+      "options": [
+       "1",
+       "2",
+       "5",
+       "4",
+       "3"
+      ],
+      "correctIndex": 4,
+      "explanation": "$? son əmrin çıxış kodudur: 0 — uğur, sıfırdan fərqli — xəta. Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-a-q4-12",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/x1.log\ntouch a/x2.log\ntouch a/b/y0.log\ntouch a/b/y1.log\ntouch a/b/c/z0.txt\ntouch a/b/c/z1.txt\nfind a -type d | wc -l",
+      "lang": "bash",
+      "answer": "3",
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-a-q4-13",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "{ echo bir; echo iki >&2; echo uc; } 2>/dev/null | wc -l",
+      "lang": "bash",
+      "options": [
+       "1",
+       "2",
+       "0",
+       "3",
+       "4"
+      ],
+      "correctIndex": 1,
+      "explanation": "2> stderr-i, > stdout-u yönləndirir; yönləndirmələrin sırası vacibdir. Düzgün cavab: 2"
+     },
+     {
+      "id": "linux-a-q4-14",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' uzum erik nar armud gilas banan alma > f.txt\nsed -n '3,6p' f.txt | tail -n 1",
+      "lang": "bash",
+      "answer": "banan",
+      "explanation": "Düzgün cavab: banan"
+     },
+     {
+      "id": "linux-a-q4-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(alma armud uzum erik nar)\na+=(yeni)\necho ${a[-1]} ${#a[@]}",
+      "lang": "bash",
+      "options": [
+       "yeni 8",
+       "yeni 4",
+       "yeni 6",
+       "yeni 5",
+       "yeni 7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: yeni 6"
+     },
+     {
+      "id": "linux-a-q4-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' banan erik armud heyva alma uzum nar > f.txt\nsed '2,5d' f.txt | wc -l",
+      "lang": "bash",
+      "options": [
+       "5",
+       "3",
+       "4",
+       "1",
+       "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-a-q4-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Gence 16' 'Seki 45' 'Gence 32' 'Seki 50' 'Baki 43' 'Seki 38' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "answer": "133 Seki",
+      "explanation": "Düzgün cavab: 133 Seki"
+     },
+     {
+      "id": "linux-a-q4-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' nar heyva gilas banan uzum erik armud > f.txt\nsed '3,6d' f.txt | wc -l",
+      "lang": "bash",
+      "options": [
+       "1",
+       "4",
+       "3",
+       "5",
+       "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 3"
+     },
+     {
+      "id": "linux-a-q4-19",
+      "level": "advanced",
+      "type": "single",
+      "text": "nohup əmr & nə edir?",
+      "options": [
+       "əmri dayandırır",
+       "əmrin çıxışını silir",
+       "əmri cron-a əlavə edir",
+       "əmri arxa planda, terminal bağlansa da işləməyə davam edəcək şəkildə başladır",
+       "əmri root kimi icra edir"
+      ],
+      "correctIndex": 3,
+      "explanation": "Düzgün cavab: əmri arxa planda, terminal bağlansa da işləməyə davam edəcək şəkildə başladır"
+     },
+     {
+      "id": "linux-a-q4-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "SIGKILL (kill -9) ilə SIGTERM (kill -15) arasındakı fərq nədir?",
+      "options": [
+       "SIGTERM tutula bilməz",
+       "SIGTERM prosesə düzgün bağlanmaq imkanı verir, SIGKILL isə tutula bilməz və dərhal dayandırır",
+       "SIGKILL yalnız root üçündür",
+       "fərq yoxdur",
+       "SIGKILL prosesi yenidən başladır"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: SIGTERM prosesə düzgün bağlanmaq imkanı verir, SIGKILL isə tutula bilməz və dərhal dayandırır"
+     }
+    ],
+    [
+     {
+      "id": "linux-a-q5-01",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "echo data > orijinal.txt\nln orijinal.txt hard0.txt\nln -s orijinal.txt simvol.txt\nrm orijinal.txt\ncat simvol.txt 2>/dev/null || echo qırıq",
+      "lang": "bash",
+      "answer": "qırıq",
+      "explanation": "Sərt keçid (hard link) eyni inode-a işarə edir və orijinal silinsə də məlumat qalır; simvolik keçid isə ad vasitəsilə işarə edir. Düzgün cavab: qırıq"
+     },
+     {
+      "id": "linux-a-q5-02",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Gence 15' 'Baki 15' 'Baki 43' 'Gence 29' 'Seki 41' 'Baki 48' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "answer": "106 Baki",
+      "explanation": "Düzgün cavab: 106 Baki"
+     },
+     {
+      "id": "linux-a-q5-03",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skriptin çıxışı «hesabat.final» olması üçün ___ yerinə nə yazılmalıdır?",
+      "code": "f=hesabat.final.pdf\necho ___",
+      "lang": "bash",
+      "options": [
+       "${f##*.}",
+       "${#f}",
+       "${f%.*}",
+       "${f#*.}",
+       "${f%%.*}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: ${f%.*}"
+     },
+     {
+      "id": "linux-a-q5-04",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Baki 47' 'Baki 14' 'Gence 47' 'Seki 21' 'Baki 27' 'Seki 36' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "answer": "88 Baki",
+      "explanation": "Düzgün cavab: 88 Baki"
+     },
+     {
+      "id": "linux-a-q5-05",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Gence 27' 'Gence 32' 'Baki 25' 'Gence 19' 'Gence 15' 'Seki 29' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "answer": "93 Gence",
+      "explanation": "Düzgün cavab: 93 Gence"
+     },
+     {
+      "id": "linux-a-q5-06",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "grep -q zzz /dev/null; echo $?",
+      "lang": "bash",
+      "options": [
+       "-1",
+       "0",
+       "3",
+       "1",
+       "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "$? son əmrin çıxış kodudur: 0 — uğur, sıfırdan fərqli — xəta. Düzgün cavab: 1"
+     },
+     {
+      "id": "linux-a-q5-07",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' banan nar gilas alma erik heyva uzum > f.txt\nsed '2,3d' f.txt | wc -l",
+      "lang": "bash",
+      "options": [
+       "5",
+       "6",
+       "7",
+       "4",
+       "3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-a-q5-08",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Seki 21' 'Seki 17' 'Seki 40' 'Baki 32' 'Gence 13' 'Baki 24' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "answer": "78 Seki",
+      "explanation": "Düzgün cavab: 78 Seki"
+     },
+     {
+      "id": "linux-a-q5-09",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Seki 17' 'Seki 37' 'Baki 32' 'Gence 14' 'Baki 31' 'Baki 13' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "answer": "76 Baki",
+      "explanation": "Düzgün cavab: 76 Baki"
+     },
+     {
+      "id": "linux-a-q5-10",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/b/y0.log\ntouch a/b/y1.log\ntouch a/b/y2.log\ntouch a/b/c/z0.txt\ntouch a/b/c/z1.txt\nfind a -maxdepth 2 -type f | wc -l",
+      "lang": "bash",
+      "options": [
+       "2",
+       "3",
+       "6",
+       "5",
+       "4"
+      ],
+      "correctIndex": 4,
+      "explanation": "Düzgün cavab: 4"
+     },
+     {
+      "id": "linux-a-q5-11",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Seki 40' 'Sumqayit 90' 'Baki 21' 'Quba 75' 'Gence 29' > d.txt\nawk '{s += $2} END {print s}' d.txt",
+      "lang": "bash",
+      "answer": "255",
+      "explanation": "awk hər sətri sahələrə ($1, $2, ...) bölür; END bloku sonda işləyir. Düzgün cavab: 255"
+     },
+     {
+      "id": "linux-a-q5-12",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Baki 36' 'Gence 37' 'Baki 10' 'Baki 11' 'Seki 13' 'Baki 14' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "options": [
+       "70 Baki",
+       "71 Baki",
+       "72 Baki",
+       "73 Baki",
+       "69 Baki"
+      ],
+      "correctIndex": 1,
+      "explanation": "Düzgün cavab: 71 Baki"
+     },
+     {
+      "id": "linux-a-q5-13",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Baki 46' 'Gence 31' 'Seki 12' 'Gence 40' 'Seki 27' 'Seki 42' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "answer": "81 Seki",
+      "explanation": "Düzgün cavab: 81 Seki"
+     },
+     {
+      "id": "linux-a-q5-14",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "umask 002\ntouch f.txt\nstat -c %a f.txt",
+      "lang": "bash",
+      "options": [
+       "664",
+       "662",
+       "665",
+       "663",
+       "666"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yeni fayl üçün baza 666, qovluq üçün 777-dir; umask-dakı bitlər bu icazələrdən çıxarılır. Düzgün cavab: 664"
+     },
+     {
+      "id": "linux-a-q5-15",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' gilas nar alma uzum banan heyva erik > f.txt\nsed '2,3d' f.txt | wc -l",
+      "lang": "bash",
+      "options": [
+       "5",
+       "6",
+       "7",
+       "3",
+       "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-a-q5-16",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "mkdir -p a/b/c\ntouch a/x0.log\ntouch a/x1.log\ntouch a/x2.log\ntouch a/b/y0.log\ntouch a/b/y1.log\ntouch a/b/c/z0.txt\nfind a -maxdepth 2 -type f | wc -l",
+      "lang": "bash",
+      "options": [
+       "3",
+       "6",
+       "5",
+       "4",
+       "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "Düzgün cavab: 5"
+     },
+     {
+      "id": "linux-a-q5-17",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' 'Seki 41' 'Seki 20' 'Gence 33' 'Seki 16' 'Gence 19' 'Baki 19' > d.txt\nawk '{s[$1] += $2} END {for (k in s) print s[k], k}' d.txt | sort -rn | head -n 1",
+      "lang": "bash",
+      "answer": "77 Seki",
+      "explanation": "Düzgün cavab: 77 Seki"
+     },
+     {
+      "id": "linux-a-q5-18",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "umask 026\ntouch f.txt\nstat -c %a f.txt",
+      "lang": "bash",
+      "options": [
+       "642",
+       "640",
+       "638",
+       "641",
+       "639"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yeni fayl üçün baza 666, qovluq üçün 777-dir; umask-dakı bitlər bu icazələrdən çıxarılır. Düzgün cavab: 640"
+     },
+     {
+      "id": "linux-a-q5-19",
+      "level": "advanced",
+      "type": "open",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "a=(armud gilas banan nar erik)\na+=(yeni)\necho ${a[-1]} ${#a[@]}",
+      "lang": "bash",
+      "answer": "yeni 6",
+      "explanation": "Düzgün cavab: yeni 6"
+     },
+     {
+      "id": "linux-a-q5-20",
+      "level": "advanced",
+      "type": "single",
+      "text": "Skript icra olunduqda ekrana nə çıxacaq?",
+      "code": "printf '%s\\n' banan alma nar gilas armud uzum heyva > f.txt\nsed '3,5d' f.txt | wc -l",
+      "lang": "bash",
+      "options": [
+       "4",
+       "2",
+       "6",
+       "3",
+       "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "Düzgün cavab: 4"
+     }
+    ]
+   ]
+  }
+ ]
+}

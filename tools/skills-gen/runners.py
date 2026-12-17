@@ -296,3 +296,174 @@ def run_batch(lang, progs):
     if not progs:
         return []
     return {"python": run_python, "js": run_js, "java": run_java, "cpp": run_cpp, "sql": run_sql}[lang](progs)
+
+
+# ================= əlavə dillər: hər proqram ayrıca kompilyasiya/icra olunur =================
+import concurrent.futures as _cf
+
+
+def _par(fn, items, workers=4):
+    out = [None] * len(items)
+    with _cf.ThreadPoolExecutor(max_workers=workers) as ex:
+        futs = {ex.submit(fn, i, it): i for i, it in enumerate(items)}
+        for f in _cf.as_completed(futs):
+            try:
+                out[futs[f]] = f.result()
+            except Exception:
+                out[futs[f]] = None
+    return out
+
+
+def _run(cmd, cwd, timeout=10, env=None):
+    try:
+        r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=timeout, env=env)
+    except subprocess.TimeoutExpired:
+        return None
+    return r.stdout if r.returncode == 0 else None
+
+
+def run_go(progs):
+    base = _work("go")
+
+    def one(i, p):
+        d = f"{base}/{i}"
+        os.makedirs(d)
+        open(f"{d}/main.go", "w").write(p)
+        if _run(["go", "build", "-o", "a", "main.go"], d, 120) is None:
+            return None
+        return _run(["./a"], d)
+    return _par(one, progs)
+
+
+def run_rust(progs):
+    base = _work("rust")
+
+    def one(i, p):
+        d = f"{base}/{i}"
+        os.makedirs(d)
+        open(f"{d}/main.rs", "w").write(p)
+        if _run(["rustc", "--edition", "2021", "-A", "warnings", "-o", "a", "main.rs"], d, 120) is None:
+            return None
+        return _run(["./a"], d)
+    return _par(one, progs)
+
+
+def run_php(progs):
+    base = _work("php")
+
+    def one(i, p):
+        d = f"{base}/{i}"
+        os.makedirs(d)
+        open(f"{d}/m.php", "w").write(p)
+        return _run(["php", "-d", "display_errors=stderr", "-d", "error_reporting=E_ALL", "m.php"], d)
+    return _par(one, progs)
+
+
+TSC = "/opt/npm-tools/node_modules/typescript/bin/tsc"
+
+
+def run_ts(progs):
+    """Bütün fayllar bir tsc ilə (strict) yoxlanır; tip xətası olan proqram None qaytarır, qalanları node ilə icra olunur."""
+    d = _work("ts")
+    os.makedirs(f"{d}/src")
+    for i, p in enumerate(progs):
+        open(f"{d}/src/p{i}.ts", "w").write(p + "\nexport {};\n")
+    # Sintaksis xətası olan fayl varsa, tsc digər fayllarda tip yoxlamasını atlayır. Ona görə sintaksis xətalı fayllar
+    # çıxarılıb tsc təkrar işə salınır — tip xətaları yalnız bütün qalan fayllar sintaktik düzgün olanda hesablanır.
+    bad, todo = set(), list(range(len(progs)))
+    while True:
+        shutil.rmtree(f"{d}/out", ignore_errors=True)
+        r = subprocess.run(["node", TSC, "--strict", "--target", "es2020", "--module", "commonjs", "--lib", "es2020,dom",
+                            "--outDir", f"{d}/out", "--rootDir", f"{d}/src"] + [f"{d}/src/p{i}.ts" for i in todo],
+                           capture_output=True, text=True, timeout=600, cwd=d)
+        errs = re.findall(r"src/p(\d+)\.ts\(\d+,\d+\): error TS(\d+)", r.stdout + r.stderr)
+        syn = {int(i) for i, code in errs if code.startswith("1")}
+        if syn:
+            bad |= syn
+            todo = [i for i in todo if i not in syn]
+            continue
+        bad |= {int(i) for i, code in errs}
+        break
+
+    def one(i, p):
+        if i in bad or not os.path.exists(f"{d}/out/p{i}.js"):
+            return None
+        return _run(["node", f"{d}/out/p{i}.js"], d)
+    return _par(one, progs)
+
+
+def run_bash(progs):
+    """progs: (gizli hazırlıq, skript). Hər biri təmiz qovluqda; git üçün sabit istifadəçi və tarix."""
+    base = _work("bash")
+
+    def one(i, p):
+        setup, script = p if isinstance(p, tuple) else ("", p)
+        d = f"{base}/{i}"
+        os.makedirs(f"{d}/home")
+        env = {"PATH": os.environ["PATH"], "HOME": f"{d}/home", "LC_ALL": "C.UTF-8", "LANG": "C.UTF-8", "TZ": "UTC",
+               "GIT_AUTHOR_NAME": "Ali", "GIT_AUTHOR_EMAIL": "ali@example.com", "GIT_COMMITTER_NAME": "Ali",
+               "GIT_COMMITTER_EMAIL": "ali@example.com", "GIT_AUTHOR_DATE": "2025-01-01T10:00:00Z",
+               "GIT_COMMITTER_DATE": "2025-01-01T10:00:00Z", "GIT_CONFIG_NOSYSTEM": "1"}
+        subprocess.run(["git", "config", "--global", "init.defaultBranch", "main"], env=env, capture_output=True)
+        subprocess.run(["git", "config", "--global", "advice.detachedHead", "false"], env=env, capture_output=True)
+        os.makedirs(f"{d}/w")
+        open(f"{d}/setup.sh", "w").write(setup)
+        open(f"{d}/s.sh", "w").write(script)
+        if setup and _run(["bash", f"{d}/setup.sh"], f"{d}/w", 20, env) is None:
+            return None
+        return _run(["bash", f"{d}/s.sh"], f"{d}/w", 20, env)
+    return _par(one, progs)
+
+
+def run_excel(progs, chunk=150):
+    out = []
+    for i in range(0, len(progs), chunk):
+        out += _run_excel_chunk(progs[i:i + chunk])
+    return out
+
+
+def _run_excel_chunk(progs):
+    """progs: dict(cells={"A1": dəyər, ...}, formula="=..."). Hər proqram ayrıca vərəqdə, düstur Z1 xanasında.
+    LibreOffice Calc faylı yenidən hesablayır; nəticə oxunur. Xəta dəyərləri (#N/A və s.) None sayılır."""
+    import openpyxl
+    d = _work("xl")
+    wb = openpyxl.Workbook()
+    wb.remove(wb.active)
+    for i, p in enumerate(progs):
+        ws = wb.create_sheet(f"q{i}")
+        for addr, v in p["cells"].items():
+            ws[addr] = v
+        ws["Z1"] = p["formula"]
+    wb.save(f"{d}/in.xlsx")
+    subprocess.run(["soffice", "--headless", "--calc", "--convert-to", "xlsx:Calc MS Excel 2007 XML", "--outdir", f"{d}/out", f"{d}/in.xlsx"],
+                   capture_output=True, timeout=600, env={**os.environ, "HOME": d})
+    wb2 = openpyxl.load_workbook(f"{d}/out/in.xlsx", data_only=True)
+    out = []
+    for i in range(len(progs)):
+        v = wb2[f"q{i}"]["Z1"].value
+        if v is None or (isinstance(v, str) and v.startswith("#")):
+            out.append(None)
+        elif isinstance(v, bool):
+            out.append("TRUE" if v else "FALSE")
+        elif isinstance(v, (int, float)):
+            if float(v).is_integer():
+                out.append(str(int(v)))
+            elif abs(v * 100 - round(v * 100)) < 1e-9:
+                out.append(repr(round(float(v), 2)))
+            else:
+                out.append(None)  # 2-dən çox onluq rəqəm: göstərilmə formatından asılıdır, sual atılır
+        else:
+            out.append(str(v))
+    return out
+
+
+_BASE_RUN = run_batch
+
+
+def run_batch(lang, progs):
+    if not progs:
+        return []
+    extra = {"go": run_go, "rust": run_rust, "php": run_php, "ts": run_ts, "bash": run_bash, "excel": run_excel}
+    if lang in extra:
+        return extra[lang](progs)
+    return _BASE_RUN(lang, progs)
