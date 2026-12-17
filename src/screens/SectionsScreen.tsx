@@ -96,7 +96,7 @@ export const SectionsScreen: React.FC<SectionsScreenProps> = ({ onSelectScreen }
                       <span className="text-stone-500 dark:text-stone-400">
                         {section.directQuizzes
                           ? `${topics[0] ? quizzesOf(setup.grade, topics[0].id).length : 0} quiz · hər quizdə bir mətn · ${qCount} sual`
-                          : `Bilik səviyyəsi · ${topics.length} mövzu · ${topics.length * 3} quiz`}
+                          : `Bilik səviyyəsi · ${topics.length} mövzu · ${topics.reduce((n, t) => n + quizzesOf(setup.grade, t.id).length, 0)} quiz`}
                       </span>
                       <span className="font-bold text-ink dark:text-white">{avg}%</span>
                     </div>

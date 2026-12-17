@@ -1,6 +1,6 @@
 # Career Arena · Exam Arena
 
-9–11-ci sinif şagirdləri üçün buraxılış imtahanlarına hazırlıq platforması: frontend, backend API və 900 suallıq sual bankı.
+9–11-ci sinif şagirdləri üçün buraxılış imtahanlarına hazırlıq platforması: frontend, backend API və 15184 suallıq sual bankı və 9600 suallıq bacarıq testləri.
 
 **Stack:** React 19 · TypeScript · Vite · Tailwind CSS 4 · lucide-react · motion · Node.js API (node:http + node:sqlite)
 
@@ -55,16 +55,16 @@ tools/question-gen/        # sual bankının generatorları və validator (bax: 
 
 ## Sual bankı
 
-**11430 sual**, hamısı orijinal suallardır. Bütün fənlərdə 9 və 11-ci sinif — yalnız çətin, 10-cu sinif — orta və çətin. Kataloqdakı bölmə və mövzular bütün siniflər üçün eynidir, suallar isə sinfə (9, 10, 11) görə fərqlənir.
+**15184 sual**, hamısı orijinal suallardır (əsas 3 quiz + hər mövzuya əlavə Quiz 4; əlavə quizlərin heç bir sualı əvvəlkiləri təkrarlamır). Bütün fənlərdə 9 və 11-ci sinif — yalnız çətin, 10-cu sinif — orta və çətin. Kataloqdakı bölmə və mövzular bütün siniflər üçün eynidir, suallar isə sinfə (9, 10, 11) görə fərqlənir.
 
 | Fənn | Mövzular | Hər sinifdə |
 | --- | --- | --- |
-| Riyaziyyat | 16 mövzu (ədədlər, cəbr, həndəsə, statistika və ehtimal) | 16 × 3 × 20 = 960 (11-ci sinif: 15 mövzu, 900) |
-| Azərbaycan dili | 18 mövzu: fonetika, leksika, əsas nitq hissələri (6), köməkçi nitq hissələri (5), sintaksis, durğu işarələri | 18 × 3 quiz × 30 sual = 1620 |
-| İngilis dili | Grammar (10 mövzu: tenses, conditionals, passive, articles, quantifiers, nouns, adjectives, pronouns, numerals, adverbs), Vocabulary (3 mövzu: word formation, phrasal verbs, prepositions and prepositional phrases) + Reading | 13 × 3 quiz × 30 sual + Reading 10 × 8 = 1250 |
+| Riyaziyyat | 16 mövzu (ədədlər, cəbr, həndəsə, statistika və ehtimal) | 16 × 4 × 20 = 1280 (11-ci sinif: 15 mövzu, 1200) |
+| Azərbaycan dili | 18 mövzu: fonetika, leksika, əsas nitq hissələri (6), köməkçi nitq hissələri (5), sintaksis, durğu işarələri | 18 × 4 quiz × 30 sual = 2160 |
+| İngilis dili | Grammar (10 mövzu: tenses, conditionals, passive, articles, quantifiers, nouns, adjectives, pronouns, numerals, adverbs), Vocabulary (3 mövzu: word formation, phrasal verbs, prepositions and prepositional phrases) + Reading | 13 × 4 quiz × 30 sual + Reading 11 × 8 = 1648 |
 
-- **Quizlər:** mövzu səhifəsində hər mövzunun altında «Quiz 1 / 2 / 3» düymələri var. Bir neçə mövzu seçib qarışıq sınaq da qurmaq olar.
-- **Reading** mövzulara bölünmür: hər sinif üçün 10 quiz, hər quizdə bir orijinal mətn və ona aid 8 sual.
+- **Quizlər:** mövzu səhifəsində hər mövzunun altında «Quiz 1 / 2 / 3 / 4» düymələri var. Bir neçə mövzu seçib qarışıq sınaq da qurmaq olar.
+- **Reading** mövzulara bölünmür: hər sinif üçün 11 quiz, hər quizdə bir orijinal mətn və ona aid 8 sual.
 - İngilis dili qrammatika və lüğət sualları çoxtələblidir (bir neçə boşluq birlikdə, düzgün cümlə, 11-ci sinifdə «hər iki cümləsi düzgün olan variant»); səhv variantların əksəriyyətində yalnız bir hissə səhvdir.
 - Variantlı suallarda 5 variant (A–E) var, riyaziyyatda bəzi suallar açıqdır (cavab yazılır).
 - Riyaziyyatda «Orta qiymət və moda» mövzusu 11-ci sinifdə yoxdur; həndəsə suallarının bir hissəsində çertyoj (SVG, JSON-da `image` sahəsi) var.

@@ -1,6 +1,7 @@
 """Sual bankının yoxlanması:
 - hər sinif × fənn faylında gözlənilən mövzular var
-- riyaziyyat: 3 quiz × 20; Azərbaycan və İngilis dili: 3 quiz × 30; Reading: 10 quiz × 8
+- riyaziyyat: 4 quiz × 20; Azərbaycan və İngilis dili: 4 quiz × 30; Reading: 11 quiz × 8
+- əlavə quiz (Quiz 4; Reading-də Quiz 11) əvvəlki quizlərin heç bir sualını təkrarlamır
 - unikal id, boş sahə yoxdur, çətinlik orta/çətin
 - variantlı suallarda 5 fərqli variant və düzgün cavab indeksi
 - quiz daxilində eyni sual təkrarlanmır"""
@@ -18,7 +19,8 @@ EXPECTED = {
            "eng-num", "eng-adv", "eng-word", "eng-phrasal", "eng-prep", "eng-reading"],
 }
 PER_QUIZ = {"eng-reading": 8}
-N_QUIZ = {"eng-reading": 10}
+N_QUIZ = {"eng-reading": 11}
+BASE_N = {"eng-reading": 10}
 # «Orta qiymət və moda» 11-ci sinifdə yoxdur
 SKIP = {(11, "math"): {"stat-avg"}}
 
@@ -38,7 +40,7 @@ for grade in (9, 10, 11):
             errors.append(f"{f.name}: mövzular uyğun deyil: {got}")
         for t in d["topics"]:
             need = PER_QUIZ.get(t["topicId"], 20 if subject == "math" else 30)
-            nq = N_QUIZ.get(t["topicId"], 3)
+            nq = N_QUIZ.get(t["topicId"], 4)
             if len(t["quizzes"]) != nq:
                 errors.append(f"{f.name}/{t['topicId']}: {len(t['quizzes'])} quiz ({nq} olmalıdır)")
             seen_topic = set()
@@ -87,6 +89,28 @@ for grade in (9, 10, 11):
                     else:
                         errors.append(f"{qid}: naməlum tip {q['type']}")
 
+# ---- əlavə quiz: əvvəlki suallarla təkrar yoxdur (bütün siniflər üzrə) ----
+old_math, old_lang, new = set(), set(), []
+for grade in (9, 10, 11):
+    for subject in EXPECTED:
+        d = json.loads((DATA / f"grade{grade}-{subject}.json").read_text(encoding="utf-8"))
+        for t in d["topics"]:
+            nb = BASE_N.get(t["topicId"], 3)
+            for qi, quiz in enumerate(t["quizzes"]):
+                for q in quiz:
+                    if qi < nb:
+                        if subject == "math":
+                            old_math.add(q["text"])
+                        elif q["type"] == "single":
+                            old_lang.add((q["text"], q.get("passage"), q["options"][q["correctIndex"]]))
+                    else:
+                        new.append((subject, q))
+for subject, q in new:
+    if subject == "math" and q["text"] in old_math:
+        errors.append(f"{q['id']}: əvvəlki quizdəki sualı təkrarlayır")
+    if subject != "math" and q["type"] == "single" and (q["text"], q.get("passage"), q["options"][q["correctIndex"]]) in old_lang:
+        errors.append(f"{q['id']}: əvvəlki quizdəki sualı (eyni şərt və eyni düzgün cavab) təkrarlayır")
+print(f"Əlavə quiz: {len(new)} yeni sual, əvvəlki suallarla müqayisə olundu")
 print(f"{total} sual yoxlanıldı")
 if errors:
     print("\n".join(errors[:50]))

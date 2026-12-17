@@ -149,7 +149,7 @@ export const TopicsScreen: React.FC<TopicsScreenProps> = ({ onSelectScreen }) =>
           </h1>
           <p className="text-sm text-stone-500 dark:text-stone-400 mt-2">{section.description}</p>
           <p className="text-sm text-stone-600 dark:text-stone-300 mt-3">
-            Hər mövzuda 3 quiz var (hərəsində 20 sual). Quizi birbaşa başlada və ya bir neçə mövzu
+            Hər mövzuda 4 quiz var (riyaziyyatda hərəsində 20, dil fənlərində 30 sual). Quizi birbaşa başlada və ya bir neçə mövzu
             seçib qarışıq sınaq qura bilərsən.
           </p>
           <GradePicker className="mt-4" />
